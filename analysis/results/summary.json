@@ -1,0 +1,73 @@
+{
+  "nodes": 1063440,
+  "theorem_nodes": 818755,
+  "isolated_from_users": 53519,
+  "input_typed_rows": 15587378,
+  "discarded_self_rows": 0,
+  "unique_links": 10944946,
+  "type_only": 833598,
+  "value_only": 5468916,
+  "both": 4642432,
+  "walk_totals": {
+    "direct": 10944946,
+    "w2": 90099533,
+    "w3": 737941581,
+    "w4": 5510255327
+  },
+  "target_closures": {
+    "riemannHypothesis": {
+      "matching_nodes": 1,
+      "inclusive_nodes": 806982,
+      "max_shortest_distance": 51
+    },
+    "riemannZeta_eq_zero_re": {
+      "matching_nodes": 1,
+      "inclusive_nodes": 806983,
+      "max_shortest_distance": 51
+    },
+    "LFunction_ne_zero_of_half_lt_re": {
+      "matching_nodes": 1,
+      "inclusive_nodes": 806981,
+      "max_shortest_distance": 50
+    },
+    "LFunction_eq_zero_re": {
+      "matching_nodes": 1,
+      "inclusive_nodes": 806991,
+      "max_shortest_distance": 51
+    },
+    "LFunction_eq_zero_re_of_isPrimitive": {
+      "matching_nodes": 1,
+      "inclusive_nodes": 806984,
+      "max_shortest_distance": 51
+    }
+  },
+  "in_any_target_cone": 807003,
+  "pagerank": {
+    "iterations": 24,
+    "last_l1_difference": 8.34321102361436e-11,
+    "damping": 0.85,
+    "sum": 1.0
+  },
+  "unique_reach_nodes": 1063440,
+  "first_input_id": 0,
+  "elapsed_seconds": 50.69,
+  "inputs_sha256": {
+    "nodes.tsv": "0abf7481d2d6a85c17fe307691e3e18cbe109e55a68837bfb391a8f3af857b26",
+    "edges.tsv": "508ef86db1b68147da1bfb2843361b2e977bf4da9e52d2e1318b21b26af61fb6"
+  },
+  "shells_max_horizon": 4,
+  "native_leader_candidates": 335,
+  "shells_cross_checks": {
+    "previous_leaders": 183,
+    "seeded_four_order_bfs": 128,
+    "all_direct": 1063440
+  },
+  "shells_layer_totals": [
+    10944946,
+    31441757,
+    47092186,
+    43516840
+  ],
+  "all_shells_sha256": "041b92f3a4231af04bb48baa30ef9216044fcaeb4a9c6b382b56f680504dba63",
+  "sqlite_integrity_check": "ok"
+}

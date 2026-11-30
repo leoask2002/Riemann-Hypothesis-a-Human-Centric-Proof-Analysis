@@ -1,0 +1,208 @@
+{
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "archive_bytes": 239275554,
+  "original_commit": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "parts": [
+    {
+      "file": "lean.tar.gz.part01",
+      "bytes": 18000000,
+      "sha256": "86974b1c242ca7b6748f3299df4fc64ee0f6e06c776ac964fb64888101a3de77"
+    },
+    {
+      "file": "lean.tar.gz.part02",
+      "bytes": 18000000,
+      "sha256": "1c2a2477354a9dfa97ff1ce54861e96ed885bd456fffbaaabc2028314a229c42"
+    },
+    {
+      "file": "lean.tar.gz.part03",
+      "bytes": 18000000,
+      "sha256": "1465a23b1b579a881e24e5ffaf7c4c3727af28ea24741f1ec80e1d67947530a3"
+    },
+    {
+      "file": "lean.tar.gz.part04",
+      "bytes": 18000000,
+      "sha256": "3929e327eecb4e2c5c7cae30e104e6a4a52fa6b82d28325bcda8e9da1c86893b"
+    },
+    {
+      "file": "lean.tar.gz.part05",
+      "bytes": 18000000,
+      "sha256": "f25d7e80f7c4ad6d674aa18b323ca760f848857c8755501c149317c38a66c75d"
+    },
+    {
+      "file": "lean.tar.gz.part06",
+      "bytes": 18000000,
+      "sha256": "a8c651a68327811b37dce3cca8eda5e0b2102fa227c0d395cbb7553e4dd69939"
+    },
+    {
+      "file": "lean.tar.gz.part07",
+      "bytes": 18000000,
+      "sha256": "65c7e502a9b236a0f68d9e0aa6e089d4c09b9fc7a0960a149384063ccbe5e869"
+    },
+    {
+      "file": "lean.tar.gz.part08",
+      "bytes": 18000000,
+      "sha256": "71b027ad6e4179c3a50ce72921e3fec0a2dd751ec7472ac2c644ad145a50ec7e"
+    },
+    {
+      "file": "lean.tar.gz.part09",
+      "bytes": 18000000,
+      "sha256": "47718977ebaa8613f1647e93134479780db9320c5fa911463fd312a6257b796f"
+    },
+    {
+      "file": "lean.tar.gz.part10",
+      "bytes": 18000000,
+      "sha256": "1d85ece78e0779cec26b0cce29c6462d9f90180e56d78120b152df101715240b"
+    },
+    {
+      "file": "lean.tar.gz.part11",
+      "bytes": 18000000,
+      "sha256": "cf83a159d1a9540012229c376562587dd966da10cd657cbcef53acfd03232448"
+    },
+    {
+      "file": "lean.tar.gz.part12",
+      "bytes": 18000000,
+      "sha256": "1aa5415bd2db83b2689afeeb946419303b3c4f599ae790ad74d38465f768b502"
+    },
+    {
+      "file": "lean.tar.gz.part13",
+      "bytes": 18000000,
+      "sha256": "2de4edbce8ebdbfd0b94bc89bab518c7294209f408ec5b14a7be9e4832d9da81"
+    },
+    {
+      "file": "lean.tar.gz.part14",
+      "bytes": 5275554,
+      "sha256": "53f8ea43a9b5dcab97b84a52f3ac2848711c844a5420a4c56418093bacb3c6f6"
+    }
+  ],
+  "part_checksums_source": "https://github.com/tamnd/riemann-lean/blob/af705e0d9a5904326eb0693310e36d9484df7f8f/manifests/parts.sha256",
+  "published_file_manifest": "https://github.com/tamnd/riemann-lean/blob/af705e0d9a5904326eb0693310e36d9484df7f8f/manifests/files.sha256",
+  "recreated_manifest_git_blob": "04ad69b8e29fc19c3ceac6a2abd292df9f49f3c7",
+  "recreated_manifest_bytes": 29917078,
+  "recreated_manifest_sha256": "380706b2ca07209ec036033503a2cfb11ce3d5a7dc002d172174f4b41d65d0a6",
+  "counts": {
+    "source_files": 175187,
+    "source_bytes": 1030531854,
+    "physical": 17374215,
+    "blank": 1842456,
+    "explicit_imports": 909822,
+    "lf": 17374215,
+    "missing_final_lf": 0,
+    "source_files_with_block_comment_marker": 0,
+    "source_files_with_line_comment_marker": 0,
+    "source_files_with_cr": 0,
+    "archive_regular_files": 175190,
+    "archive_regular_bytes": 1030536719,
+    "non_source_files": 3,
+    "nonblank": 15531759,
+    "project_import_occurrences": 753569,
+    "external_import_occurrences": 156253,
+    "unique_explicit_module_pairs": 889764,
+    "unique_project_module_pairs": 753261,
+    "unique_external_module_names": 348,
+    "modules_with_no_explicit_imports": 0,
+    "reachable_from_Main_via_explicit_project_imports_including_Main": 175187
+  },
+  "source_roots": {
+    "(src root)": {
+      "source_files": 2,
+      "source_bytes": 1216,
+      "physical": 28,
+      "blank": 9,
+      "explicit_imports": 3,
+      "lf": 28,
+      "missing_final_lf": 0
+    },
+    "BuildAid": {
+      "source_files": 5,
+      "source_bytes": 850,
+      "physical": 20,
+      "blank": 5,
+      "explicit_imports": 10,
+      "lf": 20,
+      "missing_final_lf": 0
+    },
+    "CompanionTheory": {
+      "source_files": 2027,
+      "source_bytes": 11296366,
+      "physical": 194218,
+      "blank": 20236,
+      "explicit_imports": 9008,
+      "lf": 194218,
+      "missing_final_lf": 0
+    },
+    "Development": {
+      "source_files": 141928,
+      "source_bytes": 767288236,
+      "physical": 12232663,
+      "blank": 1182625,
+      "explicit_imports": 806498,
+      "lf": 12232663,
+      "missing_final_lf": 0
+    },
+    "Formalism": {
+      "source_files": 18254,
+      "source_bytes": 164903481,
+      "physical": 3200748,
+      "blank": 410772,
+      "explicit_imports": 51645,
+      "lf": 3200748,
+      "missing_final_lf": 0
+    },
+    "GroundTheory": {
+      "source_files": 8507,
+      "source_bytes": 54564791,
+      "physical": 1119138,
+      "blank": 155855,
+      "explicit_imports": 30513,
+      "lf": 1119138,
+      "missing_final_lf": 0
+    },
+    "Lemmata": {
+      "source_files": 167,
+      "source_bytes": 452342,
+      "physical": 9232,
+      "blank": 671,
+      "explicit_imports": 808,
+      "lf": 9232,
+      "missing_final_lf": 0
+    },
+    "PositivityTheory": {
+      "source_files": 449,
+      "source_bytes": 3109326,
+      "physical": 55130,
+      "blank": 7434,
+      "explicit_imports": 1631,
+      "lf": 55130,
+      "missing_final_lf": 0
+    },
+    "ReciprocityTheory": {
+      "source_files": 3845,
+      "source_bytes": 28914051,
+      "physical": 563016,
+      "blank": 64844,
+      "explicit_imports": 9697,
+      "lf": 563016,
+      "missing_final_lf": 0
+    },
+    "Supplements": {
+      "source_files": 3,
+      "source_bytes": 1195,
+      "physical": 22,
+      "blank": 5,
+      "explicit_imports": 9,
+      "lf": 22,
+      "missing_final_lf": 0
+    }
+  },
+  "tsv_sha256": {
+    "files.tsv": "aab513080c72260bf05a5bf89192d3c10bf62b9c45bfb08ab09d754f1cb82639",
+    "imports.tsv": "59b69aca683cab66e635b23f554d03d2e98b05f44062b6b6fb40fb4156914eaf"
+  },
+  "method": [
+    "Physical lines count LF terminators plus a final nonempty unterminated line.",
+    "Blank lines contain only ASCII space, tab, CR, vertical tab or form feed. Nonblank includes all remaining lines.",
+    "Every regular archive file has an exact byte count and SHA-256. Line counts are given on UTF-8-decodable files.",
+    "Explicit line-initial Lean imports only. The graph records source file imports, not which mathematical declarations the kernel depends on. Implicit Init imports are excluded.",
+    "Module name = source path below lean/src, with .lean removed and slashes replaced by dots. External = named target absent from the release source tree."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "version": 3,
+  "cutoff": "2026-11-20",
+  "writeup": "host.md",
+  "companions": [
+    "host-pairs.md",
+    "host-dyadic.md",
+    "host-small-primes.md",
+    "host-parity.md"
+  ],
+  "rows": [
+    {
+      "id": "G02",
+      "before": "open",
+      "after": "derived",
+      "exact_implication": "PairEx for fixed M,ε,J at every sufficiently late Y",
+      "derived": "nested congruence-conditioned second moments and zero-density exclusions plus two Perron cutoffs",
+      "first_unverified": "none at PairEx",
+      "alternate": "class-wise averaging; one exceptional squarefree product; stronger 19/20 box"
+    },
+    {
+      "id": "G08",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "uniform bound for summed negative-twist Sha at the required x",
+      "derived": "fixed E,h all-prime finiteness and finite support; dyadic, critical sign, exceptional fixed-layer estimates",
+      "first_unverified": "opposite-sign character-obstruction estimates uniformly on the moving fields",
+      "alternate": "all-primes K-theory height too large across unrestricted twists"
+    },
+    {
+      "id": "G10",
+      "before": "open",
+      "after": "derived",
+      "exact_implication": "odd projector decomposition and uniform dyadic comparison/centers on the same E",
+      "derived": "TwoBase, ABound, effective small-twist control, critical-sign odd budget, recombination with the separately supplied G14 budget",
+      "first_unverified": "none at stated local scope; G14 supplies opposite odd budget",
+      "alternate": "level-3 transfer + Hurewicz; critical higher-class-number route at final minus-budget interface"
+    },
+    {
+      "id": "G13",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "one ℓ-independent integer majorizes the sum of normalized orbit-obstruction lengths",
+      "derived": "Galois norm and multiplicity-aware divisibility from a quantitative separating trace list",
+      "first_unverified": "OneCharU_s upper length in precisely the permitted representation family; common quantitative trace list",
+      "alternate": "Kato rank-two Euler systems and the lower-dimensional Selmer comparison do not yield this bound"
+    },
+    {
+      "id": "G14",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "joint bound on odd-plus cohomological lengths, all coefficient primes",
+      "derived": "prime partition, fixed exceptional odd layer and constants independent of test set",
+      "first_unverified": "exterior OneCharU_s and interior automorphy/rigidity that compare the character obstruction to the layer",
+      "alternate": "critical-sign values apply to opposite sign; per-prime caps do not cover unbounded exterior test sets"
+    },
+    {
+      "id": "G17",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "one design with uniform arithmetic and chain closure for the actual geometric index",
+      "derived": "all PairGood tests and dyadic/critical-sign budgets; same-family specialization",
+      "first_unverified": "opposite-sign arithmetic estimate plus realized uniform geometric links of same F",
+      "alternate": "common-level and quaternion-host precedents lack both quantitative interfaces"
+    },
+    {
+      "id": "J11",
+      "before": "open",
+      "after": "derived",
+      "exact_implication": "prime pair at X^(1/J) used unchanged in the later window",
+      "derived": "PairEx and evaluation of the incoming VWinAt on exactly that pair, rescale at x/κ",
+      "first_unverified": "none as a local join; J12/J14 supply the incoming field hypothesis",
+      "alternate": "two-stage conditioned sampling, then same-field specialization"
+    },
+    {
+      "id": "J12",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "fixed-field obstruction is finite with a uniform moving-window budget",
+      "derived": "each fixed field/weight has finite support; dyadic and odd critical sign now meet budget",
+      "first_unverified": "G13/G14 opposite-sign estimates for the same field",
+      "alternate": "generic K-theory bound has the wrong growth in h"
+    },
+    {
+      "id": "J14",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "all coefficient primes on the same E within sqrt(exp(x^ε))",
+      "derived": "critical-sign and dyadic sums plus the complete elementary partition",
+      "first_unverified": "unbounded exterior and exceptional interior returns in G14",
+      "alternate": "relative higher class numbers only bound the critical sign"
+    },
+    {
+      "id": "J16",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "admitted R, H0 extended with the same native finite set and realized design",
+      "derived": "prime pair and short norms supply extension once arithmetic and rank/geometry premises hold",
+      "first_unverified": "G13/G14 all-fields window and G17 realized design/chain",
+      "alternate": "two separately selected hosts need not intersect"
+    }
+  ]
+}

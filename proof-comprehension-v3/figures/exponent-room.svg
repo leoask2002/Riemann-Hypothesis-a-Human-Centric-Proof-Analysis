@@ -1,0 +1,31 @@
+<svg width="500" height="255" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 255" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title-exponent-room desc-exponent-room"><title id="title-exponent-room">Room between exponents</title><desc id="desc-exponent-room">0.500 &lt; 0.509 &lt; 0.520 &lt; 0.540. The bound lies below the analytic threshold.</desc>
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="255"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-255)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="500" height="255" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,98%); fill-rule: evenodd;"/>
+			<text x="28" y="220" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,440) scale(1,-1)">Real parts and bound exponents</text>
+			<path d="M 37,124 L 465,124 Z" style="stroke: rgb(9%,21%,20%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 49,124 L 49,100 Z" style="stroke: rgb(9%,21%,20%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="49.0" cy="124" r="4" style="stroke: rgb(9%,21%,20%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,21%,20%); fill-rule: evenodd;"/>
+			<text x="30.235" y="81" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,162) scale(1,-1)">0.500</text>
+			<text x="20.998" y="59" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,118) scale(1,-1)">critical line</text>
+			<path d="M 139,124 L 139,152 Z" style="stroke: rgb(0%,38%,30%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="139.00000000000006" cy="124" r="4" style="stroke: rgb(0%,38%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,38%,30%); fill-rule: evenodd;"/>
+			<text x="120.23500000000006" y="160" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(0%,38%,30%); stroke:none;" transform="translate(0,320) scale(1,-1)">0.509</text>
+			<text x="94.31200000000005" y="180" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,38%,30%); stroke:none;" transform="translate(0,360) scale(1,-1)">geometric bound</text>
+			<path d="M 249,124 L 249,100 Z" style="stroke: rgb(16%,30%,52%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="249.00000000000017" cy="124" r="4" style="stroke: rgb(16%,30%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,30%,52%); fill-rule: evenodd;"/>
+			<text x="230.23500000000018" y="81" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(16%,30%,52%); stroke:none;" transform="translate(0,162) scale(1,-1)">0.520</text>
+			<text x="202.65000000000018" y="59" style="font-family: Helvetica; font-size: 12px;fill: rgb(16%,30%,52%); stroke:none;" transform="translate(0,118) scale(1,-1)">window threshold</text>
+			<path d="M 449,124 L 449,152 Z" style="stroke: rgb(59%,27%,12%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="449.00000000000034" cy="124" r="4" style="stroke: rgb(59%,27%,12%); stroke-linecap: butt; stroke-width: 1; fill: rgb(59%,27%,12%); fill-rule: evenodd;"/>
+			<text x="430.23500000000035" y="160" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(59%,27%,12%); stroke:none;" transform="translate(0,320) scale(1,-1)">0.540</text>
+			<text x="410.64800000000037" y="180" style="font-family: Helvetica; font-size: 12px;fill: rgb(59%,27%,12%); stroke:none;" transform="translate(0,360) scale(1,-1)">proposed zero</text>
+			<text x="28" y="24" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,48) scale(1,-1)">Example with epsilon = 0.001 and theta = 0.520.</text>
+		</g>
+	</g>
+</svg>

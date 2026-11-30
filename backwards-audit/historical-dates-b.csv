@@ -1,0 +1,15 @@
+primary_url,date,kind,evidence_url
+https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf,1977,original volume publication year from the coauthor bibliography,https://www-users.cse.umn.edu/~odlyzko/doc/zeta.html
+https://algo.inria.fr/flajolet/Publications/book.pdf,2009-01-15,print publication date from Cambridge for the first edition,https://www.cambridge.org/core/books/analytic-combinatorics/7E37474C43E9B95C90BEDE082CF28708
+https://annals.math.princeton.edu/1979/190-2/p05,1979-03,original print issue date from the Annals,https://annals.math.princeton.edu/1979/109-2
+https://arxiv.org/abs/math/0405392,2002-03,original print issue date precedes the 2004 arXiv upload of the published version,https://annals.math.princeton.edu/articles/category/2002/155/155-2
+https://ocw.mit.edu/courses/18-757-representations-of-lie-groups-fall-2023/mit18_757_f23_lec07.pdf,2024-01-02,first located time-stamped author archive containing the exact numbered statements from the Fall 2023 lecture,https://arxiv.org/abs/2401.01446v1
+https://web.math.princeton.edu/~nmk/old/congKlvS.pdf,1975-07,original issue date from Springer,https://link.springer.com/article/10.1007/BF02547966
+https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf,2011,original chapter publication year from the volume contents,https://academic.hep.com.cn/fed/CN/chapter/9781571462275/chapter06
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B3E68012A2D52921315F6AA9AE59CD3/S0010437X02000453a.pdf/adjoint_lvalues_and_primes_of_congruence_for_hilbert_modular_forms.pdf,2002-07,original print issue date from the journal archive,https://www.cambridge.org/core/journals/compositio-mathematica/article/adjoint-lvalues-and-primes-of-congruence-for-hilbert-modular-forms/9B3E68012A2D52921315F6AA9AE59CD3
+https://www.cs.bgu.ac.il/~elkinm/progfree_math.pdf,2008-01-28,first located public version on author arXiv record,https://arxiv.org/abs/0801.4310v1
+https://www.cs.uleth.ca/~kadiri/articles/explicit_zerofree_regions_for_dirichlet_l_functions.pdf,2018-04-03,publisher online date of the cited article rather than the different 2005 arXiv paper,https://www.cambridge.org/core/journals/mathematika/article/abs/explicit-zerofree-regions-for-dirichlet-l-functions/D291D5E4BC8C4D277847D2DEF054AEFD
+https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en,1979,original publication year on the first page of the journal facsimile,https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en
+https://www.math.kyoto-u.ac.jp/~ikeda/gp_revised.pdf,2009-12-15,publisher online date for the article in the February 2010 issue,https://link.springer.com/article/10.1007/s00039-009-0040-4
+https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf,2001-11-21,first located public version of the argument on author arXiv record,https://arxiv.org/abs/math/0111238v1
+https://www.numdam.org/article/AST_2004__295__117_0.pdf,2004,original publication year from publisher issue as archived by Numdam,https://www.numdam.org/book-part/AST_2004__295__117_0/

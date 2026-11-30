@@ -1,0 +1,763 @@
+[
+  {
+    "id": "C01",
+    "verdict": "earlier",
+    "what": "Multiply the transition functions when tensoring pulled-back line bundles.",
+    "boundary": "The earlier cubical line-bundle construction supplies the operation; the exported chart identity has its own types and indices.",
+    "evidence": [
+      {
+        "name": "Stacks Project, effective Cartier divisors and invertible sheaves",
+        "url": "https://stacks.math.columbia.edu/tag/0C4S",
+        "match": "The Stacks Project identifies the line bundle of a sum of Cartier divisors with the tensor product of the individual bundles, multiplying their local equations and transition data."
+      },
+      {
+        "name": "Ando–Hopkins–Strickland, cubical structures and the Witten genus",
+        "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/musix2.pdf",
+        "match": "Ando, Hopkins and Strickland form an alternating tensor product of pullbacks along partial sums on an elliptic curve. Trivializing the resulting cubical line bundle enters their construction of the sigma orientation."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/GroupHomPullback.lean#L91"
+  },
+  {
+    "id": "C02",
+    "verdict": "earlier",
+    "what": "Pull back a unit and compare its restrictions on intersecting charts.",
+    "boundary": "Cox, Little and Schenck use this compatibility for a toric Cartier divisor. The representative uses it locally, before gluing.",
+    "evidence": [
+      {
+        "name": "Toric Varieties (2011), Proposition 6.2.7, pp. 281–282",
+        "url": "https://pi.math.cornell.edu/~tsh/cornell-only/cox-little-schenck-toric.pdf",
+        "match": "Cox, Little and Schenck pull back the invertible monomial transition functions of a torus-invariant Cartier divisor and identify their restrictions on overlaps. This constructs the pullback line bundle."
+      },
+      {
+        "name": "Stacks Project, pullback of an effective Cartier divisor",
+        "url": "https://stacks.math.columbia.edu/tag/0C4S",
+        "match": "Constructing the pullback of a defined Cartier divisor uses pullbacks of its local equations. Their unit ratios agree after restricting to smaller overlaps."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/GroupHomPullback.lean#L22"
+  },
+  {
+    "id": "C03",
+    "verdict": "earlier",
+    "what": "Multiply upper-unitriangular factors inside the same unipotent group.",
+    "boundary": "The factorization and supercharacter applications do not concern the target inertia representation.",
+    "evidence": [
+      {
+        "name": "André–Neto, supercharacters of Sylow p-subgroups",
+        "url": "https://msp.org/pjm/2009/239-2/pjm-v239-n2-p01-s.pdf",
+        "match": "André and Neto study supercharacters of Sylow p-subgroups of finite classical groups through their realization inside the upper unitriangular group, whose product stays in that group."
+      },
+      {
+        "name": "Fomin–Zelevinsky, double Bruhat cells and factorization",
+        "url": "https://arxiv.org/abs/math/9802056",
+        "match": "Fomin and Zelevinsky give factorization coordinates on double Bruhat cells. In type A, products of elementary upper root-group matrices stay in the upper unitriangular subgroup."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsUpUniMulAlt.lean#L9"
+  },
+  {
+    "id": "C04",
+    "verdict": "earlier",
+    "what": "Choose a dominating valuation ring to realize a prescribed center.",
+    "boundary": "The target turns inclusion into equality at a maximal ideal in its specified ring.",
+    "evidence": [
+      {
+        "name": "Stacks Project, Lemma 26.20.4 and the valuative criterion",
+        "url": "https://stacks.math.columbia.edu/tag/01KA",
+        "match": "In the valuative criterion for universal closedness, a valuation ring dominating a local domain realizes a specified specialization as the image of the generic and closed points of its spectrum."
+      },
+      {
+        "name": "Knaf–Kuhlmann, local uniformization of Abhyankar places",
+        "url": "https://arxiv.org/abs/math/0304159",
+        "match": "Knaf and Kuhlmann choose regular local models dominated by the valuation ring of an Abhyankar place. Local uniformization improves the model at this particular center."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/CompanionTheory/AutomorphicTheory/HeckeStandardModules/ExistsCen.lean#L111"
+  },
+  {
+    "id": "C05",
+    "verdict": "earlier",
+    "what": "Recover a functional on finite functions by testing singleton coordinates in the duality pairing.",
+    "boundary": "The coordinate trick predates the proof. The target’s integral-order inclusion, including the absence of division by the group order, is a further claim.",
+    "evidence": [
+      {
+        "name": "Rubinstein-Salzedo, Cartier duality §1, cyclic example",
+        "url": "https://virtualmath1.stanford.edu/~conrad/mordellsem/Notes/L06.pdf",
+        "match": "Cartier duality exchanges the constant cyclic group scheme and the group of roots of unity. Dualizing finite function coordinates produces the character evaluation pairing over the base ring."
+      },
+      {
+        "name": "MacWilliams, weight distribution theorem",
+        "url": "https://www.terpconnect.umd.edu/~abarg/ECC/macwilliams1963.pdf",
+        "match": "MacWilliams computes a character sum on a finite linear code and transforms its weight enumerator into that of the dual code. Values on individual group elements assemble linearly into a function on characters."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicSpectrum/Definitions/CommutativeAlgebra/DualTopTwoNeTop.lean#L51"
+  },
+  {
+    "id": "C06",
+    "verdict": "earlier",
+    "what": "Keep a common coefficient bound under finite addition by the ultrametric inequality.",
+    "boundary": "A finite sum of sequences and an analytic normed algebra implement the same inequality. Their chosen bound and convergence requirements differ.",
+    "evidence": [
+      {
+        "name": "Tate, Rigid analytic spaces, affinoid algebras",
+        "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=mat&option_lang=eng&paperid=511&wshow=paper",
+        "match": "In Tate's construction of the algebra of restricted power series, coefficientwise addition preserves the Gauss-norm bound by the nonarchimedean triangle inequality."
+      },
+      {
+        "name": "Einsiedler–Kapranov–Lind, hypersurface case",
+        "url": "https://arxiv.org/abs/math/0408311",
+        "match": "Einsiedler, Kapranov and Lind use the valuation of a finite sum of monomials to locate nonarchimedean hypersurfaces. A unique term of least valuation precludes cancellation to zero."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/Main.lean#L7"
+  },
+  {
+    "id": "C07",
+    "verdict": "earlier",
+    "what": "Represent divisor sections by rational functions subject to a pole bound.",
+    "boundary": "The earlier divisor and coding applications use this identification. The Lean representative checks its compatibility with a local presentation.",
+    "evidence": [
+      {
+        "name": "Khuri-Makdisi, linear algebra algorithms for divisors",
+        "url": "https://arxiv.org/abs/math/0105182",
+        "match": "Khuri-Makdisi represents divisors using subspaces of Riemann–Roch sections and computes Jacobian operations by linear algebra and multiplication of sections."
+      },
+      {
+        "name": "Tsfasman–Vlăduţ–Zink, curve codes",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/mana.19821090103",
+        "match": "Tsfasman, Vlăduţ and Zink use spaces of functions whose poles are bounded by a divisor and evaluate them at rational points to construct codes from modular and Shimura curves."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/IsEqnIffGeneratesAtInv.lean#L777"
+  },
+  {
+    "id": "C08",
+    "verdict": "part",
+    "what": "Arithmetic orbit counts already separate contributions from different types and track the error terms.",
+    "boundary": "The earlier works do not give the signed three-term correction for this inert-prime orbit average.",
+    "evidence": [
+      {
+        "name": "Bhargava–Shankar, binary quartic orbit counts",
+        "url": "https://arxiv.org/abs/1006.1002",
+        "match": "Bhargava and Shankar count binary quartic orbits of bounded invariants, isolating contributions from different regions and controlling exceptional or negligible orbits before extracting an average 2-Selmer size."
+      },
+      {
+        "name": "Lagarias–Odlyzko, effective Chebotarev, §§2–4",
+        "url": "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+        "match": "Lagarias and Odlyzko separate Frobenius classes and ramified contributions in weighted prime-ideal counts, retaining explicit errors in the passage to a Chebotarev estimate."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/OrbitLabellings/FInertSubEatILeOrbitAverageSubErrors.lean#L7"
+  },
+  {
+    "id": "C09",
+    "verdict": "earlier",
+    "what": "Use multiplicity one of the lowest K-type in a discrete-series representation.",
+    "boundary": "The role is the uniqueness of a copy of the lowest type. The Lean statement’s parameter and group hypotheses still matter.",
+    "evidence": [
+      {
+        "name": "H. Yamashita (1993), Associated Varieties and Gelfand–Kirillov Dimensions for the Discrete Series, §2",
+        "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/0826-03.pdf",
+        "match": "The discrete-series characterization singles out the lowest K-type occurring with multiplicity one."
+      },
+      {
+        "name": "Adams–Afgoustidis, lowest K-types and local Langlands",
+        "url": "https://arxiv.org/abs/2402.03552",
+        "match": "Adams and Afgoustidis extract the lowest K-types of real-group representations from refined Langlands parameters, connecting compact restriction data with packet labels."
+      },
+      {
+        "name": "Afgoustidis, Mackey–Higson bijection",
+        "url": "https://arxiv.org/abs/1510.02650",
+        "match": "Afgoustidis uses preservation of lowest K-types to identify representations across the Mackey–Higson correspondence between a real reductive group and its motion group."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/DiscreteSeriesSU/GapInv.lean#L14"
+  },
+  {
+    "id": "C10",
+    "verdict": "earlier",
+    "what": "Pair complex-conjugate embeddings of a CM field to count its infinite places.",
+    "boundary": "This is the degree count used when choosing a CM type. It does not transfer the later target measure identities.",
+    "evidence": [
+      {
+        "name": "Andreatta et al., CM types and the averaged height theorem",
+        "url": "https://annals.math.princeton.edu/2018/187-2/p03",
+        "match": "Andreatta, Goren, Howard and Madapusi Pera choose one embedding per conjugate pair to define a CM type. Counting those choices is part of the averaged Colmez formula for Faltings heights."
+      },
+      {
+        "name": "Shin, unitary-group and archimedean data",
+        "url": "https://math.berkeley.edu/~swshin/StableGal.pdf",
+        "match": "Shin describes unitary signatures at the archimedean places of the totally real field and uses conjugate embeddings on the CM side in the Shimura-variety construction of Galois representations."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HeisenbergConjugationMeasurePreserving.lean#L766"
+  },
+  {
+    "id": "C11",
+    "verdict": "earlier",
+    "what": "Glue local regularizations by a smooth maximum while retaining positivity information.",
+    "boundary": "The source estimates concern their own potentials or subsolutions. The target chooses a shifted reference chart under additional overlap estimates.",
+    "evidence": [
+      {
+        "name": "Demailly, Regularization of closed positive currents",
+        "url": "https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/regularization.pdf",
+        "match": "Demailly regularizes potentials locally and glues controlled local approximants in the regularization of closed positive currents, keeping track of positivity lost in the process."
+      },
+      {
+        "name": "Harvey–Lawson–Pliś, Richberg technique",
+        "url": "https://arxiv.org/abs/2005.04033",
+        "match": "Harvey, Lawson and Pliś use a regularized maximum in a Richberg-type local-to-global construction to smooth strict subsolutions of convex subequations."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean#L30"
+  },
+  {
+    "id": "C12",
+    "verdict": "earlier",
+    "what": "Set the parameter of a root-subgroup factor to zero to recover the original frame.",
+    "boundary": "The matrix group examples use the same identity operation. Full factorization charts may have different allowed parameters.",
+    "evidence": [
+      {
+        "name": "Fomin–Zelevinsky, elementary root factors",
+        "url": "https://arxiv.org/abs/math/9802056",
+        "match": "Fomin and Zelevinsky use elementary root subgroup parametrizations in factorization coordinates. At zero parameter an elementary unipotent factor acts as the identity. Open Bruhat-cell coordinate domains can separately require nonzero parameters."
+      },
+      {
+        "name": "Lynch–Park, product-of-exponentials formula",
+        "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/4-1-2-product-of-exponentials-formula-in-the-end-effector-frame/",
+        "match": "The body-frame product-of-exponentials formula multiplies a robot's home pose by exponential factors for its joint displacements. At zero angles every factor is the identity and the formula gives the home pose."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ArakelovVolumes/UpperBounds/DivStatementPfLC.lean#L26"
+  },
+  {
+    "id": "C13",
+    "verdict": "earlier",
+    "what": "Pass an annihilating smooth functional to the quotient while preserving smoothness.",
+    "boundary": "This is the duality device for a subrepresentation and quotient. The local proof verifies the stabilizer inclusion for its subquotient.",
+    "evidence": [
+      {
+        "name": "Bernstein–Zelevinsky, induced representations I, §2",
+        "url": "https://www.numdam.org/item/ASENS_1977_4_10_4_441_0/",
+        "match": "Bernstein and Zelevinsky use the smooth contragredient and duality of exact sequences to pass between subrepresentations and quotients in analyzing induced p-adic representations."
+      },
+      {
+        "name": "Casselman, Jacquet modules and asymptotics",
+        "url": "https://www.claymath.org/wp-content/uploads/2022/03/cmip013c.pdf",
+        "match": "Casselman's canonical pairing identifies the contragredient of one Jacquet module with the Jacquet module for the opposite parabolic. Functionals must descend to coinvariant quotients and retain smoothness."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/GrothendieckRingPolynomial/ClassProductIrreducibleCast.lean#L77"
+  },
+  {
+    "id": "C14",
+    "verdict": "earlier",
+    "what": "Use contravariance of cohomological pullback when composing geometric maps.",
+    "boundary": "Earlier Galois and Hecke actions depend on this functoriality. The particular base change and direct-sum comparison is local.",
+    "evidence": [
+      {
+        "name": "Deligne, La conjecture de Weil I",
+        "url": "https://www.numdam.org/articles/10.1007/BF02684373/",
+        "match": "Deligne acts on ℓ-adic cohomology by Frobenius when relating its traces and eigenvalues to point counts over finite extensions. Pullbacks along iterates give the corresponding powers of the operator."
+      },
+      {
+        "name": "Shin, Shimura-variety cohomology",
+        "url": "https://math.berkeley.edu/~swshin/StableGal.pdf",
+        "match": "Shin extracts Galois representations from Shimura-variety cohomology carrying compatible Galois and Hecke actions. Functoriality lets geometric maps and correspondences act consistently at different levels."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Divisors/IsCorrOpOfAvg.lean#L20"
+  },
+  {
+    "id": "C15",
+    "verdict": "earlier",
+    "what": "Use right-subgroup invariance of a coset indicator to compute with representatives.",
+    "boundary": "The target needs only the invariance identity. Compactness and topology enter subsequent arguments.",
+    "evidence": [
+      {
+        "name": "Iwahori–Matsumoto, Hecke ring of a p-adic group",
+        "url": "https://www.numdam.org/article/PMIHES_1965__25__5_0.pdf",
+        "match": "Iwahori and Matsumoto use characteristic functions of Iwahori double cosets as Hecke-algebra elements. Right invariance makes the double-coset multiplication computation well defined."
+      },
+      {
+        "name": "Greenberg–Voight, lattice methods for algebraic modular forms",
+        "url": "https://jvoight.github.io/articles/orthohecke-240123.pdf",
+        "match": "Greenberg and Voight compute Hecke operators on fixed-level algebraic modular forms by decomposing a double coset into right cosets. Right invariance allows evaluation on representatives."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/GroundTheory/AutomorphicForms/AdelicDixmierMalliavinProduct.lean#L67"
+  },
+  {
+    "id": "C16",
+    "verdict": "earlier",
+    "what": "Use the vanishing of positive-degree additive cohomology of a Galois field module.",
+    "boundary": "The Artin–Schreier application uses that acyclicity. The second comparison illustrates only degree one.",
+    "evidence": [
+      {
+        "name": "Stacks Project, Artin–Schreier sequence",
+        "url": "https://stacks.math.columbia.edu/tag/0A3J",
+        "match": "The Artin–Schreier sequence uses vanishing of positive-degree additive cohomology to compute characteristic-p étale cohomology, in particular cyclic p-torsors from the quotient by x↦xᵖ−x."
+      },
+      {
+        "name": "Nguyễn Duy Tân, Special unipotent groups are split",
+        "url": "https://arxiv.org/abs/1807.11564",
+        "match": "Nguyễn Duy Tân uses the triviality of torsors for additive groups in the split case of the characterization of special smooth unipotent groups over a field."
+      }
+    ],
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to the mapped publications was identified in the November release note or the listed representative Lean module(s). A named construction in code does not identify a specific publication.",
+    "target_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/GroundTheory/ProfiniteCohomology/AdditiveHilbert.lean#L72"
+  },
+  {
+    "id": "M01",
+    "verdict": "earlier",
+    "what": "Represent zeta zeros by the spectral data of an operator.",
+    "boundary": "Connes and Meyer assign zeros spectral roles. Neither supplies Masullo’s limiting divisor theorem for every shrinking strip.",
+    "evidence": [
+      {
+        "name": "Connes, Trace formula in noncommutative geometry (1998) · §III and introduction",
+        "url": "https://arxiv.org/pdf/math/9811068",
+        "match": "Connes represents critical zeros as an absorption spectrum of the idèle-class action. His construction gives a different role, as resonances, to possible off-line zeros."
+      },
+      {
+        "name": "Meyer, A spectral interpretation (2004) · construction and character formula",
+        "url": "https://arxiv.org/abs/math/0412277",
+        "match": "Meyer constructs a nuclear Fréchet-space operator whose spectrum gives all nontrivial zeta zeros with multiplicity. This realization alone imposes no critical-line condition."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "Masullo compares his spectral construction with Connes and Meyer in his introduction and §1.5.1.",
+    "target_url": "https://math216.wordpress.com/wp-content/uploads/2026/11/the-music-of-the-primes.pdf#page=519"
+  },
+  {
+    "id": "M02",
+    "verdict": "earlier",
+    "what": "Compare local geometric trace contributions with a global spectral or explicit formula.",
+    "boundary": "Connes gives a concrete setting, including a positive-characteristic equivalence. Masullo needs a number-field identity uniform in the strip width.",
+    "evidence": [
+      {
+        "name": "Connes, Trace formula in noncommutative geometry (1998) · §VII Thm 4 and §VIII Thm 5",
+        "url": "https://arxiv.org/pdf/math/9811068",
+        "match": "Connes computes contributions for finite sets of places. His §VIII Thm 5 gives a global trace/RH equivalence in positive characteristic. That theorem’s field hypothesis is essential when comparing it with Masullo’s number-field setting."
+      },
+      {
+        "name": "Arthur, A local trace formula (1991) · introduction and main local trace formula",
+        "url": "https://www.claymath.org/library/cw/arthur/pdf/39.pdf",
+        "match": "Arthur proves a local trace formula for a reductive group over a local field, relating weighted orbital integrals to spectral distributions. His truncation and comparison illustrate what proving the geometric–spectral equality entails in a different setting."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "Masullo explicitly identifies Connes’ S-local trace formula as the antecedent of the trace calculation (§1.5.1).",
+    "target_url": "https://github.com/mccorvie/riemann-masullo/issues/2469"
+  },
+  {
+    "id": "M03",
+    "verdict": "earlier",
+    "what": "Regularize the singularity of a local trace distribution at the multiplicative identity.",
+    "boundary": "Earlier regularizations fix a normalization. They do not establish uniform boundedness of Masullo’s particular cutoff family.",
+    "evidence": [
+      {
+        "name": "Connes, Trace formula in noncommutative geometry (1998) · §V Thm 3 and Appendix II Thm 6",
+        "url": "https://arxiv.org/pdf/math/9811068",
+        "match": "Connes normalizes a distributional integral with singular denominator |1−u| at the identity and carries that normalization into the explicit formula."
+      },
+      {
+        "name": "Connes & Consani, Weil positivity at the archimedean place (2020) · introduction, Thm 1 and Appendix B, Eq. (150)",
+        "url": "https://arxiv.org/pdf/2006.13771",
+        "match": "Connes and Consani define the distribution at 1 through a principal value and explicitly control the difference between a compressed trace and the Weil distribution."
+      }
+    ],
+    "credit_status": "Named in related context",
+    "credit_note": "Masullo credits Connes’ trace calculation; the explicit comparison to the Connes–Consani regularization and its relevance to the audit are identified here.",
+    "target_url": "https://github.com/ityonemo/music-of-primes"
+  },
+  {
+    "id": "M04",
+    "verdict": "earlier",
+    "what": "Choose the support of a test to select or suppress individual prime-power contributions.",
+    "boundary": "The support operation is the same. Evaluating the conflicting local and global formulas at 2 is the later audit’s specific test.",
+    "evidence": [
+      {
+        "name": "Gonek, A formula of Landau (1985) · opening Landau formula and uniform theorem",
+        "url": "https://www.sas.rochester.edu/mth/people/faculty/gonek-steve/assets/pdf/8-landau-form.pdf",
+        "match": "Gonek’s uniform form of Landau’s formula sums x^ρ over zeros ρ and picks out Λ(x) in its main term. At x=2 the selected arithmetic coefficient is log 2."
+      },
+      {
+        "name": "Connes & Consani, Weil positivity at the archimedean place (2020) · introduction and Appendix B, Eq. (149)",
+        "url": "https://arxiv.org/pdf/2006.13771",
+        "match": "Connes and Consani work with tests supported in (½,2) precisely to exclude every finite prime contribution and isolate the infinite place."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "This particular support test belongs to Naslund’s review. Its attribution to the earlier comparison papers was not established.",
+    "target_url": "https://github.com/enaslund/rh-verification"
+  },
+  {
+    "id": "M05",
+    "verdict": "earlier",
+    "what": "Use separation of nearby nodes to test whether an interpolating functional can have bounded norm.",
+    "boundary": "Super-resolution provides the same conditioning obstruction. The application to this proposed zero-spectrum estimate requires its own norm and test vectors.",
+    "evidence": [
+      {
+        "name": "Moitra, Super-resolution and the condition number (2014) · main conditioning and impossibility theorems",
+        "url": "https://arxiv.org/abs/1408.1681",
+        "match": "Moitra proves a separation-dependent conditioning transition for Fourier/Vandermonde measurement matrices and exhibits instances that noise makes effectively indistinguishable."
+      },
+      {
+        "name": "Candès & Fernandez-Granda, Towards a mathematical theory of super-resolution (2012) · Thm 1.2 and dual polynomial construction",
+        "url": "https://arxiv.org/abs/1203.5871",
+        "match": "Candès and Fernandez-Granda build bounded trigonometric polynomials interpolating prescribed signs on separated point sources. Their minimum separation is a sufficient hypothesis for exact recovery."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "The conditioning argument is from the review of equation (10.3.1.18). The two super-resolution papers are comparisons selected by the map.",
+    "target_url": "https://github.com/mccorvie/riemann-masullo/issues/1169"
+  },
+  {
+    "id": "M06",
+    "verdict": "earlier",
+    "what": "Establish trace class by factoring into Hilbert–Schmidt operators before computing a trace.",
+    "boundary": "This resolves an operator-theoretic obligation in comparable proofs. The arithmetic trace identity needs separate justification.",
+    "evidence": [
+      {
+        "name": "Bornemann, Numerical evaluation of Fredholm determinants (2008) · §8, Airy kernel factorization",
+        "url": "https://arxiv.org/pdf/0804.2543",
+        "match": "Bornemann factors the Airy kernel into two Hilbert–Schmidt operators, proving it is trace class and giving the corresponding Fredholm determinant a rigorous meaning."
+      },
+      {
+        "name": "Brislawn, Traceable integral kernels (1991) · §§3–4, diagonal trace formula",
+        "url": "https://msp.org/pjm/1991/150-2/pjm-v150-n2-p03-s.pdf",
+        "match": "Brislawn recovers a measurable kernel’s diagonal by averaging and proves when its integral gives the trace. The identification requires hypotheses on the operator and the representative on the diagonal."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "The target is an operator-theoretic follow-up in the review. The map supplies the Bornemann and Brislawn comparisons.",
+    "target_url": "https://github.com/mccorvie/riemann-masullo/issues/1169"
+  },
+  {
+    "id": "M07",
+    "verdict": "earlier",
+    "what": "Calibrate a Haar measure by a computable Fourier, volume or growth normalization.",
+    "boundary": "The earlier choices fix constants. They do not validate the scalar appearing in the draft or its repair.",
+    "evidence": [
+      {
+        "name": "Connes, Trace formula in noncommutative geometry (1998) · §III Eq. (14) and Appendix I Eqs. (32)–(36)",
+        "url": "https://arxiv.org/pdf/math/9811068",
+        "match": "Connes normalizes multiplicative Haar mass by logarithmic growth and, separately, additive covolume by covol(k)=1. Those choices fix the constants in the trace and Poisson formulas."
+      },
+      {
+        "name": "Kudla, Tate’s thesis, §§3–4 · §§3–4, local and global functional equations",
+        "url": "https://u.cs.biu.ac.il/~reznikov/courses/kudla-1.pdf",
+        "match": "In his worked proof of Tate’s functional equation, Kudla takes local self-dual additive measures relative to a fixed character and assembles them into the global measure. The choices determine Fourier inversion and the local factors."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "The calibration test is part of Goyal’s review. A citation by that reviewer to the particular earlier comparisons was not established.",
+    "target_url": "https://github.com/dvgyl/masullo-grh-proof-audit"
+  },
+  {
+    "id": "M08",
+    "verdict": "earlier",
+    "what": "Test a number-field zeta identity by factoring it over the rationals in the quadratic case.",
+    "boundary": "The factorization predates the audit; testing the proposed field-dependent constants at discriminant five is the later application.",
+    "evidence": [
+      {
+        "name": "Sutherland, Dirichlet L-functions and primes in progressions · lecture 18, pp. 3–4",
+        "url": "https://math.mit.edu/classes/18.785/2018fa/LectureNotes18.pdf",
+        "match": "Sutherland factors ζ of ℚ(i) using its splitting primes, reducing the nonvanishing step for primes 1 mod 4 to the Dedekind zeta residue."
+      },
+      {
+        "name": "Cañizo Rincón, Dedekind zeta and the class number formula (2002) · §2, application to quadratic class numbers",
+        "url": "https://kskedlaya.org/Math254B/zetafunction.pdf",
+        "match": "Cañizo Rincón combines the quadratic splitting law, ζ_K/ζ and the analytic class number formula to express quadratic class numbers using a Dirichlet L-value."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "The quadratic-field test is in Goyal’s review. The two earlier applications are supplied by the map.",
+    "target_url": "https://github.com/dvgyl/masullo-grh-proof-audit"
+  },
+  {
+    "id": "M09",
+    "verdict": "earlier",
+    "what": "Choose a window in a pair-correlation statistic to bound the proportion of simple zeros.",
+    "boundary": "This window weights pairs of zero ordinates. A whole interval on which a prime-sum ceiling holds is a different use of a window.",
+    "evidence": [
+      {
+        "name": "Montgomery, The pair correlation of zeros (1973) · theorem and simple-zeros corollary",
+        "url": "https://www-personal.umich.edu/~hlm/paircor1.pdf",
+        "match": "Montgomery evaluates a weighted pair statistic, then assumes RH to infer that at least two thirds of the zeros are simple. His zero-side positivity depends on real ordinates after the critical-line parametrization."
+      },
+      {
+        "name": "Baluyot, Goldston, Suriajaya & Turnage-Butterbaugh (2023) · main unconditional pair-correlation theorem",
+        "url": "https://arxiv.org/abs/2306.04799",
+        "match": "Baluyot and coauthors obtain an unconditional pair-correlation formula allowing zeros off the critical line. This supplies arithmetic information used by the 2026 argument."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "Alpöge and Furman name the Montgomery–Taylor window and credit Montgomery and the later unconditional pair-correlation work in §§1–2.",
+    "target_url": "https://arxiv.org/html/2608.13637v2"
+  },
+  {
+    "id": "M10",
+    "verdict": "part",
+    "what": "Finite Weil forms and the use of inertia to count off-line pairs were already documented by Bombieri.",
+    "boundary": "The specific combination of positive index, rank and a second-moment estimate for the unconditional proportion needs a joint predecessor.",
+    "evidence": [
+      {
+        "name": "Bombieri, Remarks on Weil’s quadratic functional I (2000) · introduction and finite-dimensional part",
+        "url": "https://www.bdim.eu/item?id=RLIN_2000_9_11_3_183_0",
+        "match": "Bombieri studies finite truncations of Weil’s quadratic form and counts their negative eigenvalues via invariance under deformation, relating negative directions to off-line zeros under stated hypotheses."
+      },
+      {
+        "name": "Waldron, Generalised Welch bound equality sequences (2003) · Eq. (1.1) and generalized Welch inequality",
+        "url": "https://www.math.auckland.ac.nz/~waldron/Preprints/Welch-bound/CLN-02-481.pdf",
+        "match": "Waldron bounds sums of squared inner products using the Gram matrix and the number of independent signal directions. Equality characterizes tight frames. The indefinite Weil form needs the additional inertia analysis."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "Alpöge and Furman explicitly credit Bombieri for the negative-index observation and distinguish it from their rank/positive-index/second-moment combination (§1).",
+    "target_url": "https://arxiv.org/html/2608.13637v2"
+  },
+  {
+    "id": "M11",
+    "verdict": "part",
+    "what": "The immediately earlier Alpöge–Furman proof combines an inertia estimate with a second moment to count zeros.",
+    "boundary": "Lamzouri’s single Hilbert-space inequality for a conjugation-invariant multiset is a different reduction. The earlier result establishes the same proportions by another argument.",
+    "evidence": [
+      {
+        "name": "Alpöge & Furman, More than two thirds (August 2026) · §§1.2, 3 and 5",
+        "url": "https://arxiv.org/html/2608.13637v2",
+        "match": "The August paper counts the same kinds of zeros through the inertia and second moment of a finite Hermitian form. Lamzouri explicitly recovers its proportions by a shorter Hilbert-space argument."
+      },
+      {
+        "name": "Cohn & Elkies, New upper bounds on sphere packings I (2003) · Thm 3.2 and its proof",
+        "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n2-p09.pdf",
+        "match": "Cohn and Elkies convert a sum over point pairs into a global nonnegative Fourier expression to bound sphere-packing density. Their real point configurations and test-function constraints differ from conjugation-invariant complex zero multisets."
+      }
+    ],
+    "credit_status": "Named in related context",
+    "credit_note": "Lamzouri names Alpöge and Furman as predecessors for the proportions and contrasts their matrix proof with his new method (abstract and introduction).",
+    "target_url": "https://arxiv.org/html/2609.02882v2"
+  },
+  {
+    "id": "M12",
+    "verdict": "earlier",
+    "what": "Count critical-line zeros in a moving height interval shorter than the main scale.",
+    "boundary": "Earlier estimates count odd-order or simple zeros under their stated interval-length conditions. The new constants require Wang’s argument.",
+    "evidence": [
+      {
+        "name": "Karatsuba, Zeta zeros on short intervals (1984) · main theorem",
+        "url": "https://www.mathnet.ru/eng/im1456",
+        "match": "Karatsuba counts odd-order zeros on the line over intervals of length T^(27/82+ε), obtaining a lower bound proportional to the expected local scale H log T. Odd order allows multiplicities greater than one."
+      },
+      {
+        "name": "Steuding, Simple zeros in short intervals (2002) · main result, pp. 259–308",
+        "url": "https://doi.org/10.1023/A:1019767816190",
+        "match": "Steuding uses a local mollified mean square and Levinson’s method to show a positive proportion of simple critical-line zeros when H≥T^0.552. Wang’s pair-correlation route supplies explicit proportions."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "Wang’s introduction and bibliography discuss earlier short-interval critical-zero estimates, including Steuding.",
+    "target_url": "https://arxiv.org/html/2609.07918v2"
+  },
+  {
+    "id": "M13",
+    "verdict": "earlier",
+    "what": "Use a reciprocal L-series to connect Möbius-sum cancellation with zero-free regions.",
+    "boundary": "Earlier work uses the same transform connection, sometimes in the converse direction. The October mean-square bound for this Hecke family remains target-specific.",
+    "evidence": [
+      {
+        "name": "Soundararajan, Partial sums of the Möbius function (2007) · introduction and Perron-contour proof",
+        "url": "https://arxiv.org/abs/0705.0723",
+        "match": "Starting from RH, Soundararajan bounds partial sums of μ by controlling 1/ζ on an inversion contour. The ordinary-series cancellation exponent and the zero-free abscissa are two sides of the same transform."
+      },
+      {
+        "name": "Inoue, Partial sums of Möbius functions (2021) · §1, statements for progressions and abelian number fields",
+        "url": "https://www.numdam.org/item/JTNB_2021__33_2_273_0.pdf",
+        "match": "Inoue obtains zero-explicit formulas for Möbius sums in arithmetic progressions and abelian number fields by analyzing reciprocals, including finite Euler corrections for imprimitive characters."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "The source documents the reciprocal-series method; a target citation to the specific predecessor applications listed here was not established.",
+    "target_url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf"
+  },
+  {
+    "id": "M14",
+    "verdict": "part",
+    "what": "Cubic theta coefficients, Poisson or Voronoi transformation and large-sieve estimates recur in earlier cubic-Hecke proofs.",
+    "boundary": "The sources do not show both evaluations of this completed sum with the surviving cube indices and extraction of the chosen reciprocal L-function.",
+    "evidence": [
+      {
+        "name": "David, de Faveri, Dunn & Stucky, Non-vanishing for cubic Hecke L-functions (2024 v1) · Thm 1.1 and method of proof",
+        "url": "https://arxiv.org/abs/2410.03048v1",
+        "match": "David and coauthors use Patterson’s cubic-theta coefficients, a cubic large sieve and mollified moments to prove central nonvanishing for a positive proportion of a cubic Hecke family."
+      },
+      {
+        "name": "Dunn & Radziwiłł, Bias in cubic Gauss sums (2024) · main theorem and Voronoi-formula byproduct",
+        "url": "https://annals.math.princeton.edu/2024/200-3/p03",
+        "match": "Dunn and Radziwiłł develop an explicit level-aspect Voronoi formula for cubic Gauss sums and evaluate their bias over primes under Hecke GRH. This conditional result supplies a methodological comparison to transforming cubic coefficients."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "The September paper explicitly credits Patterson’s cubic theta series, Dunn–Radziwiłł’s cusp expansions and the cubic-Hecke comparisons in its introduction. These citations concern ingredients.",
+    "target_url": "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex"
+  },
+  {
+    "id": "M15",
+    "verdict": "earlier",
+    "what": "Use reciprocity, duality and recursive large-sieve estimates to control a character-family mean square.",
+    "boundary": "The earlier character orders and sums differ. The stated cancellation rate in the October paper is a further conclusion.",
+    "evidence": [
+      {
+        "name": "Heath-Brown, A mean value estimate for real character sums (1995) · main quadratic large sieve theorem and proof",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3Ab188b365-d8d1-4267-8548-49f01e6cb6a7",
+        "match": "Heath-Brown derives an averaged bound for sums against quadratic characters using reciprocity, duality and iterative estimates. The character order and the sum to be controlled differ here."
+      },
+      {
+        "name": "Blomer, Goldmakher & Louvel, L-functions with n-th order twists (2011) · Thm 1.3, §3 and Cor. 1.6",
+        "url": "https://arxiv.org/abs/1112.1650",
+        "match": "Blomer, Goldmakher and Louvel use a large sieve for n-th order characters for subconvexity, central nonvanishing and zero density. Their family estimate allows exceptional zeros compatible with a density theorem."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "The September manuscript explicitly relates its moment arguments to Heath-Brown’s quadratic large sieve and discusses higher-order variants. The attribution is established for that branch; the October result has its own hypotheses.",
+    "target_url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf"
+  },
+  {
+    "id": "M16",
+    "verdict": "part",
+    "what": "Both the number-field large sieve and truncated-inverse zero detection have close prior uses.",
+    "boundary": "An earlier proof making the same asymmetric, prime-compensated moment comparison and obtaining the resulting exponent was not located.",
+    "evidence": [
+      {
+        "name": "Huxley, The large sieve inequality for algebraic number fields (1968) · main number-field large sieve",
+        "url": "https://doi.org/10.1112/S0025579300002540",
+        "match": "Huxley’s large sieve on number fields bounds averages over separated frequencies. September applies the planar version to reduced fractions on the Eisenstein lattice."
+      },
+      {
+        "name": "Maynard & Pratt, Half-isolated zeros and zero-density estimates (2022) · Appendix C, classical zero-detection argument",
+        "url": "https://arxiv.org/html/2206.11729",
+        "match": "Maynard and Pratt use Dirichlet-polynomial detectors for exceptional zero configurations. September explicitly cites their classical truncated-inverse treatment and adds its own compensated moment comparisons."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "The September manuscript compares the first-stage inequality with Huxley’s and cites Maynard–Pratt for zero detection. This credits components.",
+    "target_url": "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex"
+  },
+  {
+    "id": "M17",
+    "verdict": "part",
+    "what": "Geometric slope bounds and optimization of distributional bounds under moment constraints both predate the companion.",
+    "boundary": "The two examples cover different ingredients of the integrated rank-shortfall calculation and its sharp capped extremum.",
+    "evidence": [
+      {
+        "name": "Bost, Algebraic leaves of algebraic foliations (2001) · Props. 4.5–4.6",
+        "url": "https://doi.org/10.1007/s10240-001-8191-3",
+        "match": "Bost bounds the slopes of images of filtered maps by their heights and the slopes of the source. The companion uses an additional rank estimate for possibly overlapping images."
+      },
+      {
+        "name": "Bertsimas & Popescu, Optimal inequalities in probability theory (2005) · §2, moment problem and its dual",
+        "url": "https://web.mit.edu/~dbertsim/www/papers/ioana/Optimal-inequalities-in-probability-theory-A-convex-optimization-approach-SIAM15.pdf",
+        "match": "Bertsimas and Popescu optimize probability bounds under moment constraints by majorizing the target function with a polynomial. The companion’s line majorant is the first-moment version for its capped shortfall."
+      }
+    ],
+    "credit_status": "Named in related context",
+    "credit_note": "The companion cites Bost for an input. It presents the integrated dimension estimate as a refinement; Bertsimas–Popescu is a comparison added here.",
+    "target_url": "https://github.com/twinheterodox/three-simplifications-dirichlet-grh/blob/main/paper/three-simplifications-dirichlet-grh.tex"
+  },
+  {
+    "id": "M18",
+    "verdict": "part",
+    "what": "Earlier comparison methods align a distribution before averaging and use characters to control distance from uniformity.",
+    "boundary": "They do not set the comparison weight to the derivative order divided by the evaluation point and then bound this arithmetic coset distortion.",
+    "evidence": [
+      {
+        "name": "Shimodaira, Improving predictive inference under covariate shift (2000) · weighted likelihood and target-risk derivation",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0378375800001154",
+        "match": "Shimodaira weights the observed likelihood by a target-to-source density ratio to evaluate risk under a specified covariate distribution. Both align the target before averaging, with different weights and objectives."
+      },
+      {
+        "name": "Diaconis & Shahshahani, Generating a random permutation (1981) · upper bound lemma and random-transposition theorem",
+        "url": "https://www.imo.universite-paris-saclay.fr/~pierre-loic.meliot/symmetric/texts/Diaconis%2C%20Shahshahani%20-%20Generating%20a%20random%20permutation%20with%20random%20transpositions.pdf",
+        "match": "Diaconis and Shahshahani use Fourier coefficients and characters to bound the total variation distance between a random-transposition law and the uniform law. The companion uses character averages to control the effect of a coset-weight mismatch."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "The companion states the weight alignment explicitly. Its text does not identify either matched work as the origin of this choice.",
+    "target_url": "https://github.com/twinheterodox/three-simplifications-dirichlet-grh/blob/main/paper/three-simplifications-dirichlet-grh.tex"
+  },
+  {
+    "id": "M19",
+    "verdict": "part",
+    "what": "Nonnegative trigonometric multipliers and frequency-shifted analytic terms were already used in zero-free-region arguments.",
+    "boundary": "The combination that relocates each positive real pole, preserves the one-sided ceiling and permits the sign-change theorem is narrower.",
+    "evidence": [
+      {
+        "name": "Kaczorowski & Pintz, Oscillatory properties I (1986) · Thm 1, Eq. (2.2) and Cor. 1",
+        "url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "match": "Kaczorowski and Pintz derive sign changes in multiplicative intervals from singularities of a Mellin transform and regularity at the real boundary. The companion supplies the preceding pole relocation to meet their hypotheses."
+      },
+      {
+        "name": "Kadiri, Explicit zero-free regions for Dirichlet L-functions · positive trigonometric polynomial and zero-free-region argument",
+        "url": "https://www.cs.uleth.ca/~kadiri/articles/explicit_zerofree_regions_for_dirichlet_l_functions.pdf",
+        "match": "Kadiri uses nonnegative trigonometric polynomials to combine shifted logarithmic derivatives into inequalities excluding Dirichlet zeros. Her shifts work on a different transform and do not assert the companion’s relocation lemma."
+      }
+    ],
+    "credit_status": "Credited for this idea",
+    "credit_note": "The companion explicitly invokes Kaczorowski–Pintz for frequent sign changes. That credit concerns the downstream theorem; Kadiri’s shift is a historical comparison.",
+    "target_url": "https://github.com/twinheterodox/three-simplifications-dirichlet-grh/blob/main/paper/three-simplifications-dirichlet-grh.tex"
+  },
+  {
+    "id": "M20",
+    "verdict": "part",
+    "what": "Mellin smoothing and multiplication by the transform of a kernel were already used to analyze arithmetic sums.",
+    "boundary": "No listed work establishes the entire shorter-window reduction for this logarithmic average with the required nonvanishing and sign of the multiplier.",
+    "evidence": [
+      {
+        "name": "Flajolet, Gourdon & Dumas, Mellin transforms and asymptotics (1995) · fundamental correspondence and harmonic-sum applications",
+        "url": "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+        "match": "Flajolet, Gourdon and Dumas apply Mellin separation to scaled sums, turning a smoothing kernel and its dilations into multiplicative factors so poles govern asymptotic terms."
+      },
+      {
+        "name": "Kuo & Murty, On a conjecture of Birch and Swinnerton-Dyer (2005) · §§2–3, weighted prime-power sums",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf",
+        "match": "Kuo and Murty use weighted prime-power sums attached to an elliptic curve to relate averages of Euler-product coefficients to analytic behavior at the central point. Their kernel and endpoint theorem differ from this local logarithmic average."
+      }
+    ],
+    "credit_status": "Attribution unverified",
+    "credit_note": "The companion gives the integral criterion. Its source text did not establish a citation to either of the mapped smoothing examples for this step.",
+    "target_url": "https://github.com/twinheterodox/three-simplifications-dirichlet-grh/blob/main/paper/three-simplifications-dirichlet-grh.tex"
+  }
+]

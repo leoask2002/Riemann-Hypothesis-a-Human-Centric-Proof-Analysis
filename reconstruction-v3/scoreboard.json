@@ -1,0 +1,33 @@
+{
+  "operations": {
+    "derived": 54,
+    "open": 8,
+    "scope": 1
+  },
+  "junctions": {
+    "derived": 28,
+    "open": 6
+  },
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "original_whole_operation_bins": {
+    "0": 10,
+    "2+": 34,
+    "1": 14
+  },
+  "revisited_rows": 31,
+  "route_headers": 155,
+  "ordered_reachability_tests": 854,
+  "reachable": 470,
+  "conditional_exports": 5,
+  "unconditional_historical_export_derivations": 0,
+  "untested_named_joins": 0,
+  "new_inventory_candidates_in_v3": 1,
+  "supplementary_operations": {
+    "R06": "derived"
+  },
+  "expanded_operations": {
+    "derived": 55,
+    "open": 8,
+    "scope": 1
+  }
+}

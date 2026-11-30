@@ -1,0 +1,133 @@
+{
+  "includedPages": [
+    "chapters/01-one-zero.md",
+    "chapters/02-analytic-windows.md",
+    "chapters/03-arithmetic-window.md",
+    "chapters/04-geometric-comparison.md",
+    "chapters/05-five-conclusions.md",
+    "chapters/06-reconstruct.md",
+    "review/specialist-witnesses.md",
+    "review/reading-and-benchmarks.md",
+    "review/coverage.md",
+    "review/solutions.md",
+    "review/revisions.md"
+  ],
+  "pendingPages": [],
+  "sourceSHA256": {
+    "chapters/01-one-zero.md": "0178efd7979624f6bc4f5c8a1ff5664c89fcb4d512ee20bfbacb365338b9a9ba",
+    "chapters/02-analytic-windows.md": "7161b9cc97b3b834a344ccd9b4b67f1280501795bd6526b698a7a38ed772a17d",
+    "chapters/03-arithmetic-window.md": "c65b74fc44d65187a09a9664d4427c44e50a95216dc870b8aaef1e0c40560ef5",
+    "chapters/04-geometric-comparison.md": "d549f19ad6faa3c64f75cbe11f94e500039655f20b62959eb07f4055a06224a0",
+    "chapters/05-five-conclusions.md": "ffe131593422e58597be711ae9d4442b734abcd125c6e6ecfe40e27cb72e1434",
+    "chapters/06-reconstruct.md": "47978f437a5bc040dbaa12ebd07d8b3a007685d8d8bb37e0fa0adcef4dbff051",
+    "review/specialist-witnesses.md": "d08faf8997848b2492a77801de62b4ca85f1f01f5e13ae03779102766c6f524b",
+    "review/reading-and-benchmarks.md": "c2e28086e3311da8080e4249bb9010a4283ee1d8dc74e47a20adccb0256f5227",
+    "review/coverage.md": "cbd265aecc7734d16ff4b66920b8089ba4dd659481e06f24226bcd9edb0afdf9",
+    "review/solutions.md": "7c6dc6ed9d4b94d3270c55758417de7b8eb853a72f8e1d6f95247f9b996fe004",
+    "review/revisions.md": "d86081d42e1c29dadf655c23d40dd7e65b828f12cd0577f8bf21bec074eb4b4b"
+  },
+  "htmlSHA256": "a347af7152bdd9c8847a6fe59829be4293d83f43e84539a18d6401d621f0c019",
+  "htmlBytes": 526964,
+  "browser": "158.0.8127.36",
+  "offline": true,
+  "testedWidths": [
+    320,
+    390,
+    1100
+  ],
+  "mermaidDiagrams": [
+    {
+      "name": "01-one-zero-1",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "02-analytic-windows-1",
+      "nodes": 7,
+      "edges": 6
+    },
+    {
+      "name": "02-analytic-windows-2",
+      "nodes": 8,
+      "edges": 10
+    },
+    {
+      "name": "03-arithmetic-window-1",
+      "nodes": 9,
+      "edges": 10
+    },
+    {
+      "name": "03-arithmetic-window-2",
+      "nodes": 8,
+      "edges": 7
+    },
+    {
+      "name": "03-arithmetic-window-3",
+      "nodes": 9,
+      "edges": 9
+    },
+    {
+      "name": "04-geometric-comparison-1",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "04-geometric-comparison-2",
+      "nodes": 8,
+      "edges": 7
+    },
+    {
+      "name": "04-geometric-comparison-3",
+      "nodes": 7,
+      "edges": 6
+    },
+    {
+      "name": "04-geometric-comparison-4",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "04-geometric-comparison-5",
+      "nodes": 6,
+      "edges": 5
+    },
+    {
+      "name": "05-five-conclusions-1",
+      "nodes": 4,
+      "edges": 3
+    },
+    {
+      "name": "05-five-conclusions-2",
+      "nodes": 8,
+      "edges": 7
+    },
+    {
+      "name": "specialist-witnesses-1",
+      "nodes": 9,
+      "edges": 8
+    }
+  ],
+  "quantitativeFigures": [
+    "exponent-room",
+    "moment-window",
+    "scale-transport",
+    "chain-balance",
+    "reflected-zero",
+    "landmark-reuse"
+  ],
+  "totalNodeLabelsChecked": 101,
+  "mathmlExpressions": 296,
+  "embeddedWorkbenches": 1,
+  "checks": [
+    "SVG node labels fit their boxes",
+    "all images decode offline",
+    "no external network requests",
+    "internal links resolve",
+    "chapter and math counts match",
+    "all images fit the viewport",
+    "page width fits each viewport",
+    "figure enlargement and Escape dismissal",
+    "print hides reader controls",
+    "offline embedded exponent, cutoff and subgroup experiments respond"
+  ]
+}

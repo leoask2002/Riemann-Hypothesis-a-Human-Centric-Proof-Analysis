@@ -1,0 +1,6 @@
+theorem,closure_constants,external_closure_constants,direct_external_constants,direct_pairs
+riemannHypothesis,1484705,214544,67980,95857996
+riemannZeta_eq_zero_re,1484707,214544,67980,95858035
+LFunction_ne_zero_of_half_lt_re,1484697,214539,67976,95857545
+LFunction_eq_zero_re,1484710,214541,67979,95858712
+LFunction_eq_zero_re_of_isPrimitive,1484700,214539,67976,95857965

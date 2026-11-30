@@ -1,0 +1,62 @@
+{
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "ledger_counts": {
+    "operations": {
+      "derived": 54,
+      "open": 8,
+      "scope": 1
+    },
+    "junctions": {
+      "derived": 28,
+      "open": 6
+    },
+    "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "original_whole_operation_bins": {
+      "0": 10,
+      "2+": 34,
+      "1": 14
+    },
+    "revisited_rows": 31,
+    "route_headers": 155,
+    "ordered_reachability_tests": 854,
+    "reachable": 470,
+    "conditional_exports": 5,
+    "unconditional_historical_export_derivations": 0,
+    "untested_named_joins": 0,
+    "new_inventory_candidates_in_v3": 1,
+    "supplementary_operations": {
+      "R06": "derived"
+    },
+    "expanded_operations": {
+      "derived": 55,
+      "open": 8,
+      "scope": 1
+    }
+  },
+  "negative_controls": {
+    "changed_frozen_field": "rejected",
+    "missing_row": "rejected",
+    "changed_pinned_endpoint": "rejected",
+    "false_promotion": "rejected"
+  },
+  "compiled_checks": {
+    "database_sha256": "aec73f1b3024beb2e60fe1d362c97fe7eb0e9c1933875a454d4a4c4188e62875",
+    "unique_arcs": 170,
+    "headers": 155,
+    "source_files": 97,
+    "archive_blocks": 37,
+    "positive_routes": 470,
+    "scope": "Saved positive witnesses replayed. Negative reachability was recomputed by route_audit.py. No Lean rebuild."
+  },
+  "supplementary_R06": {
+    "paths": 36,
+    "headers": 35,
+    "compared_export_ids": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ]
+  }
+}

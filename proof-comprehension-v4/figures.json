@@ -1,0 +1,82 @@
+{
+  "01-one-zero-1": [
+    "Where the estimates meet",
+    "Both branches reach derivatives of the transform of one fixed prime sum. The pole estimate must hold at the orders selected by the window."
+  ],
+  "03-arithmetic-window-1": [
+    "The character inside the moving field",
+    "The congruence and quadratic conditions vary with the auxiliary data. The kernel condition for the target character persists. Recovering the character itself also requires its membership in the retained family."
+  ],
+  "scale-transport": [
+    "Transport between the two scale variables",
+    "The change of variable carries the interval endpoints as well as the size estimate. Enlarging the initial scale makes the prime cutoff valid on the entire transported interval."
+  ],
+  "04-geometric-comparison-1": [
+    "Comparison of the two period models",
+    "Test-vector matching and convergence enter before the scalar identity can be used for every compatible vector. This makes the two evaluations of a selected period comparable."
+  ],
+  "chain-balance": [
+    "The competing costs of a lift chain",
+    "With chain length modeled as a power of the prime scale, the two exponents cross at one half. The crossing locates the balance. The lattice and denominator theorems supply the bounds and losses."
+  ],
+  "exponent-room": [
+    "Room to choose the error exponent",
+    "The four markers belong to one exponent axis. Choosing a smaller admissible loss moves the bound to the left while the proposed zero stays fixed."
+  ],
+  "moment-window": [
+    "Concentration at a selected derivative order",
+    "The normalized kernel is plotted for an illustrative order. Its weight extends beyond the shaded interval, so a separate tail estimate enters the proof."
+  ],
+  "reflected-zero": [
+    "Reflection and the inverse character",
+    "The functional equation takes the example point to three quarters minus two times the imaginary unit. The label of the primitive character changes at the same time."
+  ],
+  "05-five-conclusions-2": [
+    "Five statements from a common half-plane",
+    "The primitive and general strip statements have distinct domains. The two zeta formulations use the modulus-one argument and the same proof term."
+  ],
+  "landmark-reuse": [
+    "Direct uses of four selected declarations",
+    "The labels give the number of distinct direct users in the full project graph. Bar length uses a base-ten logarithmic scale. These four selected declarations illustrate reuse. Mathematical necessity and effects on readers require separate evidence."
+  ],
+  "specialist-witnesses-1": [
+    "Where the seven specialist results enter",
+    "Period comparison needs both a special value and continuation. The covolume branch joins a height estimate to a count. Local and global arithmetic estimates supply the admissible hosts."
+  ],
+  "02-analytic-windows-1": [
+    "Order of choice in the window hypothesis",
+    "Read from the fixed character down to a single scale. The family may depend on the loss parameter and the selected host may depend on the scale."
+  ],
+  "02-analytic-windows-2": [
+    "The two pole cases at the selected order",
+    "The off-axis and real-pole branches both give a lower bound at the order supplied by a late window. Its growth rate is incompatible with the upper estimate."
+  ],
+  "03-arithmetic-window-2": [
+    "Order of choice in the field construction",
+    "The pair of primes and the common interval must precede specialization to an individual field or finite prime set."
+  ],
+  "03-arithmetic-window-3": [
+    "Uniform control over finite prime sets",
+    "Finiteness of each local obstruction and a joint estimate for every finite set serve different roles when selecting the prime budget."
+  ],
+  "04-geometric-comparison-2": [
+    "Bringing both estimates to a common grid",
+    "A common grid and actual existence of compatible bundle data make it possible to apply both geometric estimates together."
+  ],
+  "04-geometric-comparison-3": [
+    "One family and the witness at each scale",
+    "Fixing the family first allows the proof to choose one suitable member wherever the pointwise estimate is needed. Both comparisons use that member."
+  ],
+  "04-geometric-comparison-4": [
+    "Subgroup averaging and the residual terms",
+    "Orthogonality annihilates nontrivial restrictions. A character trivial on the chosen subgroup can survive and then needs an explicit estimate."
+  ],
+  "04-geometric-comparison-5": [
+    "Accounting for losses at the point of transfer",
+    "The final exponent includes the costs of the construction. The free loss parameter was chosen so their sum still lies below the exclusion threshold."
+  ],
+  "05-five-conclusions-1": [
+    "Conductor descent in the quartic example",
+    "Removing the redundant Euler factor at seven gives the primitive zero to which the completed functional equation applies. The half-plane result then excludes its reflected partner."
+  ]
+}

@@ -29,3 +29,17 @@ Review B01 in the atlas. The Iwahori double-coset calculation supplies coefficie
 ### Return to the endpoint
 
 Check which character the functional equation supplies after reflection. Then recover the imprimitive cases, explicit pole exception and zeta specialization in their respective domains. Compare A18 (a single operation) with A21 (the combined endpoint package). A second reading follows C01: the compact version selects a favorable auxiliary point for a remainder comparison. The mathematical role and order of quantifiers differ from the whole-window input. [Original five statements](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean) · [Compact source](https://github.com/lsernau/grh-lean/blob/72fead102f66/grh-compact/src/New/Main.lean#L131)
+
+## Read the five conclusions without changing their hypotheses
+
+| Export in the original Main.lean | In words |
+| --- | --- |
+| `riemannHypothesis` | The Mathlib proposition for the Riemann zeta function. |
+| `riemannZeta_eq_zero_re` | A zeta zero other than the excluded negative even integers, with s different from 1, has real part 1/2. |
+| `LFunction_ne_zero_of_half_lt_re` | For a character modulo a nonzero modulus and Re(s) > 1/2, exclude the exceptional combination of the trivial character and s = 1. The L-function is then nonzero. |
+| `LFunction_eq_zero_re` | A zero of any such character in the open critical strip has real part 1/2. |
+| `LFunction_eq_zero_re_of_isPrimitive` | The zero statement in that open strip with the additional assumption of primitivity. |
+
+**Try the inference yourself.** Suppose one construction gives a host with a small height, and a second construction gives a host with enough divisibility. What lets you put the two estimates into one determinant inequality? You need the same eligible host, or a proved transfer carrying one estimate to the other host with controlled loss. Take two points, red and blue. Give only red the height property and only blue the divisibility property. Both existence statements are true and the proposed joint conclusion fails. The [checked Lean example](../lean/ReadingExamples.lean) proves exactly that logical distinction. The arithmetic problem is to provide the missing compatibility with its actual parameters. [G17 case study](../reconstruction-v2/G17-common-host.md)
+
+A second check is to point to the sign and the derivative order on both sides of the analytic comparison before using a zero to obtain a contradiction. To extend the result by symmetry, say aloud which character appears after reflection. If you can explain those two transitions and locate their hypotheses in the atlas, you can follow the main route without reading the declarations in file order. [Formal definitions](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Statements.lean)

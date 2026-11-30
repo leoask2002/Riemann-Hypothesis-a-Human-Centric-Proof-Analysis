@@ -1,0 +1,157 @@
+[
+  {
+    "title": "Why and how mathematicians read proofs: An exploratory study",
+    "authors": "Keith Weber & Juan Pablo Mejía-Ramos",
+    "year": 2011,
+    "url": "https://doi.org/10.1007/s10649-010-9292-z",
+    "design": "Semi-structured interviews, interpreted alongside earlier validation protocols",
+    "population": "Nine research mathematicians",
+    "finding": "Readers described seeking methods and ideas. Authors distinguish checking individual inferences, following subarguments as units and relying on others’ judgments.",
+    "limit": "Recollections and an analytical synthesis. They establish possible reading practices, without their frequency or efficacy.",
+    "open": "https://sites.math.rutgers.edu/~jpmejia/files/Weber_Mejia_%282011ESM%29.pdf"
+  },
+  {
+    "title": "Why and how mathematicians read proofs: Further evidence from a survey study",
+    "authors": "Juan Pablo Mejía-Ramos & Keith Weber",
+    "year": 2014,
+    "url": "https://doi.org/10.1007/s10649-013-9514-2",
+    "design": "Internet questionnaire contrasting reading published work and refereeing",
+    "population": "118 practicing mathematicians recruited from leading US mathematics departments",
+    "finding": "Respondents commonly reported seeking insight, considering examples, attending to high-level ideas and relying on author or journal reputation. Reports of refereeing had a different emphasis.",
+    "limit": "Self-selection and reported habits. The survey did not observe anyone reading or measure later comprehension.",
+    "open": "https://sites.math.rutgers.edu/~jpmejia/files/Mejia-Ramos%20%26%20Weber%20%28survey%29.pdf"
+  },
+  {
+    "title": "Expert and Novice Approaches to Reading Mathematical Proofs",
+    "authors": "Matthew Inglis & Lara Alcock",
+    "year": 2012,
+    "url": "https://doi.org/10.5951/jresematheduc.43.4.0358",
+    "design": "Eye tracking during judgments of purported proofs",
+    "population": "18 first-year mathematics students and 12 academic mathematicians, one UK university",
+    "finding": "Mathematicians shifted attention more between consecutive lines. Students spent relatively more time on prominent surface features. Even mathematicians disagreed on some validity decisions.",
+    "limit": "A fixation locates the eyes. The proposed reconstruction of unstated reasons is an inference. Expertise was observed, not assigned.",
+    "open": "https://mjinglis.github.io/files/JRME_EyeMovements.pdf"
+  },
+  {
+    "title": "Watching mathematicians read mathematics",
+    "authors": "Matthew Inglis & Lara Alcock",
+    "year": 2018,
+    "url": "https://weizmann.elsevierpure.com/ws/files/112548495/re_PME42_Vol3_PV.pdf2018.pdf",
+    "design": "Eye tracking with a stated operational test for initial skimming; conference report",
+    "population": "10 doctoral-level permanent mathematics department staff, one UK university. Each chose an unread paper or monograph of 4–53 pages.",
+    "finding": "None met the paper-level criterion of reaching the last third in the first third of reading time. The trajectories differed and included local rereading.",
+    "limit": "Structured laboratory reading and a particular definition of skimming. Slow overview reading and workplace triage may look different.",
+    "open": "https://weizmann.elsevierpure.com/ws/files/112548495/re_PME42_Vol3_PV.pdf2018.pdf"
+  },
+  {
+    "title": "Reading Proofs for Validation and Comprehension: An Expert-Novice Eye-Movement Study",
+    "authors": "Anja Panse, Lara Alcock & Matthew Inglis",
+    "year": 2018,
+    "url": "https://doi.org/10.1007/s40753-018-0077-6",
+    "design": "Counterbalanced within-reader task instructions; eight gaze measures and Bayesian comparisons",
+    "population": "16 research mathematicians and 16 second/third-year undergraduates recorded, 12 and 14 respectively retained after tracking exclusions",
+    "finding": "Most comparisons favored similar observable reading in the two instructions. One within-subject result favored more between-line movements during comprehension.",
+    "limit": "Two short proofs. Similar eye behavior under the prompts does not establish identical reasoning or equal comprehension and validation skills.",
+    "open": "https://mjinglis.github.io/files/IJRUME2018.pdf"
+  },
+  {
+    "title": "Self-Explanation Training Improves Proof Comprehension",
+    "authors": "Mark Hodds, Lara Alcock & Matthew Inglis",
+    "year": 2014,
+    "url": "https://doi.org/10.5951/jresematheduc.45.1.0062",
+    "design": "Randomized booklet comparison, separate eye-tracking experiment, and classroom follow-up",
+    "population": "UK mathematics undergraduates. Experiment 1 allocated 38 per condition; Experiment 2 enrolled 32; Experiment 3 analyzed 107 attending both sessions.",
+    "finding": "Training to explain why steps follow improved the first comprehension test (d = 0.950). The classroom contrasts were d = 0.410 immediately and 0.350 twenty days later, on a different proof.",
+    "limit": "Active control and measured retention strengthen this result. Several short proofs and a twenty-day delay leave far transfer and long-term independent use open.",
+    "open": "https://mjinglis.github.io/files/JRME_SelfExpl_Paper.pdf"
+  },
+  {
+    "title": "Comprehending Structured Proofs",
+    "authors": "Evan Fuller et al.",
+    "year": 2014,
+    "url": "https://jieem.pgsscogna.com.br/jieem/article/download/84/74",
+    "design": "Qualitative reading sessions followed by a randomized web comparison of linear and hierarchical presentations",
+    "population": "Quantitative study recruited 300 mathematics undergraduates across 50 highly ranked US departments",
+    "finding": "Structured presentation improved recognition of the proof’s high-level summary. It showed no general advantage on justification, application to another setting or example items. Some readers complained about searching between levels.",
+    "limit": "Two target arguments and short exposure to the unfamiliar format. Summary recognition differs from generating a summary independently.",
+    "open": "https://jieem.pgsscogna.com.br/jieem/article/download/84/74"
+  },
+  {
+    "title": "Beweisverständnis im Mathematikstudium unterstützen: Vergleich unterschiedlicher Varianten der Strategie „Illustrieren am Beispiel“",
+    "authors": "Thomas Bauer et al.",
+    "year": 2022,
+    "url": "https://doi.org/10.1007/s13138-021-00191-6",
+    "design": "2 × 2 intervention crossing constructing/tracing an example with symbolic/graphical representation",
+    "population": "166 students from several real analysis courses, reading a proof of the monotone subsequence theorem",
+    "finding": "Grades and prior subject knowledge predicted comprehension. The four ways of working through a stepwise example yielded no demonstrated advantage for a particular version.",
+    "limit": "All groups worked with examples. These contrasts cannot estimate a benefit versus reading without any example. Published online in 2021.",
+    "open": "https://link.springer.com/article/10.1007/s13138-021-00191-6"
+  },
+  {
+    "title": "The Role of Pictures in Reading Mathematical Proofs: An Eye Movement Study",
+    "authors": "Jana T. Beitlich et al.",
+    "year": 2014,
+    "url": "https://eric.ed.gov/?id=ED599716",
+    "design": "Eye tracking on three pictured proofs followed by content questions; conference report",
+    "population": "Eight participants in Germany: six university staff with mathematics degrees and two mathematics majors",
+    "finding": "All attended to the pictures. Text attracted more fixation time on two of the three items, and readers shifted between diagram and text.",
+    "limit": "Small mixed sample and no text-only control. Looking at a diagram is evidence of attention, insufficient to establish a learning improvement.",
+    "open": "https://files.eric.ed.gov/fulltext/ED599716.pdf"
+  },
+  {
+    "title": "Embodied Geometric Reasoning: Dynamic Gestures During Intuition, Insight, and Proof",
+    "authors": "Mitchell J. Nathan et al.",
+    "year": 2021,
+    "url": "https://doi.org/10.1037/edu0000638",
+    "design": "Coding of spontaneously produced gesture and speech during geometric proof production",
+    "population": "90 US university students, 85 undergraduate and five graduate, with varied mathematical preparation",
+    "finding": "Dynamic representational gestures were associated with stronger proof performance on shared plane-geometry conjectures. Representations of movement conveyed mathematical information.",
+    "limit": "This is production of informal geometric arguments. Spontaneous gesture and skill may share a cause. Published online in 2020.",
+    "open": "https://files.eric.ed.gov/fulltext/ED628081.pdf"
+  },
+  {
+    "title": "Does restricting hand gestures impair mathematical reasoning?",
+    "authors": "Candace Walkington et al.",
+    "year": 2019,
+    "url": "https://doi.org/10.1016/j.learninstruc.2019.101225",
+    "design": "Within-person comparison of hand restriction and free gesture on geometry conjectures",
+    "population": "108 university learners recruited, 107 analyzed across mathematics and other majors",
+    "finding": "Restricting the hands did not detectably worsen proof, insight, intuition or recall. In unrestricted trials spontaneous dynamic gestures were associated with performance.",
+    "limit": "The treatment suppressed overt spontaneous hand movements. It did not teach structured gestures or eliminate imagery and other possible strategies.",
+    "open": "https://magiclab.wceruw.org/wp-content/uploads/2022/11/Restricting_Gesture_2019.pdf"
+  },
+  {
+    "title": "Mathematical expertise: the role of domain-specific knowledge for memory and creativity",
+    "authors": "Michaela A. Meier et al.",
+    "year": 2023,
+    "url": "https://doi.org/10.1038/s41598-023-39309-w",
+    "design": "Matched-group comparison of structured and disrupted mathematical displays and creativity tasks",
+    "population": "115 mathematically trained participants and 109 comparison participants matched on age, gender and educational level",
+    "finding": "For a theorem-and-proof item, trained participants recalled more in its meaningful form (d = 0.74), with a smaller advantage for its disrupted form (d = 0.27). Across three numerical items, group differences appeared only for meaningful structure. Domain-general creativity showed no group difference.",
+    "limit": "Matching controls selected covariates. Recalling units of a briefly displayed proof does not test the ability to justify the steps or apply its strategy. Figural items showed other patterns.",
+    "open": "https://www.nature.com/articles/s41598-023-39309-w.pdf"
+  },
+  {
+    "title": "Assessing Proof Reading Comprehension Using Summaries",
+    "authors": "Ben Davies & Ian Jones",
+    "year": 2022,
+    "url": "https://doi.org/10.1007/s40753-021-00157-6",
+    "design": "Pairwise judgments of student summaries and interviews about judges’ reasons",
+    "population": "Nine researchers at one English university assessed summaries of a single Cantor diagonal argument",
+    "finding": "The majority preference matched earlier comparative scores in 19 of 20 pairs. Judges differed over desired detail and brevity while attending to accuracy and key objects.",
+    "limit": "The pairs were drawn from the earlier dataset. Agreement on rankings is not an independent replication or a direct measure of transfer. Published online in 2021.",
+    "open": "https://link.springer.com/article/10.1007/s40753-021-00157-6"
+  },
+  {
+    "title": "Beyond Proof Construction and Proof Comprehension: Investigating Students’ Presentation of Mathematical Proofs Through Video Explanations",
+    "authors": "Huixin Gao & Tanya Evans",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s40753-026-00319-4",
+    "design": "Observational course assessment linking rated explanation videos with a delayed near-transfer exam problem",
+    "population": "143 undergraduates in a University of Auckland calculus course",
+    "finding": "Students explained a supplied irrationality proof for √6 and later proved irrationality of √10. The exam score correlated r = .37 with teaching-assistant ratings and r = .33 with peer ratings of the earlier video.",
+    "limit": "Same proof family, one course, different tasks and scoring. These correlations do not estimate a causal benefit of making a video or establish distant transfer.",
+    "open": "https://link.springer.com/article/10.1007/s40753-026-00319-4"
+  }
+]
+

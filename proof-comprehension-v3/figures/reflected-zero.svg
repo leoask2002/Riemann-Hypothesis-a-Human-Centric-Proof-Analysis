@@ -1,0 +1,27 @@
+<svg width="500" height="255" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 255" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title-reflected-zero desc-reflected-zero"><title id="title-reflected-zero">A zero reflected with the inverse character</title><desc id="desc-reflected-zero">A hypothetical zero at 0.25+2i descends to the conductor and reflects to 0.75-2i of the inverse primitive character. The shaded part of the open strip has real part greater than one half.</desc>
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="255"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-255)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="500" height="255" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,98%); fill-rule: evenodd;"/>
+			<text x="22" y="224" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,448) scale(1,-1)">Where the reflected zero would be</text>
+			<rect x="253.5" y="52" width="192.5" height="137" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(89%,93%,90%); fill-rule: evenodd;"/>
+			<path d="M 61,119 L 455,119 Z" style="stroke: rgb(9%,21%,20%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 61,52 L 61,191 Z" style="stroke: rgb(74%,80%,77%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 4, 3;"/>
+			<text x="57.664" y="35" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,70) scale(1,-1)">0</text>
+			<path d="M 253.5,52 L 253.5,191 Z" style="stroke: rgb(16%,30%,52%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 4, 3;"/>
+			<text x="245.16" y="35" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,70) scale(1,-1)">0.5</text>
+			<path d="M 446,52 L 446,191 Z" style="stroke: rgb(74%,80%,77%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 4, 3;"/>
+			<text x="442.664" y="35" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,70) scale(1,-1)">1</text>
+			<path d="M 157.25,179 L 349.75,59 Z" style="stroke: rgb(59%,27%,12%); stroke-linecap: butt; stroke-width: 1.7; stroke-dasharray: 3, 4;"/>
+			<circle cx="157.25" cy="179" r="4" style="stroke: rgb(16%,30%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,30%,52%); fill-rule: evenodd;"/>
+			<circle cx="349.75" cy="59" r="4" style="stroke: rgb(59%,27%,12%); stroke-linecap: butt; stroke-width: 1; fill: rgb(59%,27%,12%); fill-rule: evenodd;"/>
+			<text x="111.93799999999999" y="189" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(16%,30%,52%); stroke:none;" transform="translate(0,378) scale(1,-1)">s = 0.25 + 2i</text>
+			<text x="358.75" y="68" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(59%,27%,12%); stroke:none;" transform="translate(0,136) scale(1,-1)">1 - s = 0.75 - 2i</text>
+			<text x="25" y="10" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,20) scale(1,-1)">Horizontal: real part. Vertical: imaginary part. Shaded: right half.</text>
+		</g>
+	</g>
+</svg>

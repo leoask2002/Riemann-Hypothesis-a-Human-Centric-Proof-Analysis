@@ -1,0 +1,257 @@
+[
+  {
+    "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+    "authors": "Roediger & Karpicke",
+    "year": 2006,
+    "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+    "design": "Two controlled prose-learning experiments comparing repeated study and free-recall tests without feedback.",
+    "population": "College students reading short passages.",
+    "finding": "Repeated reading did better at five minutes. Prior retrieval produced better recall at two days or one week.",
+    "limit": "The endpoint was recall of studied prose. The experiments do not estimate time to mastery."
+  },
+  {
+    "title": "Retrieval Practice Produces More Learning than Elaborative Studying with Concept Mapping",
+    "authors": "Karpicke & Blunt",
+    "year": 2011,
+    "url": "https://doi.org/10.1126/science.1199327",
+    "design": "Two experiments compared closed-book retrieval and elaborative open-book concept mapping, including matched practice time.",
+    "population": "Undergraduates learning short science texts.",
+    "finding": "A week later retrieval improved verbatim and inference performance, including when the final assessment required a concept map.",
+    "limit": "The inferences were grounded in the studied texts. General scientific expertise was outside the outcome.",
+    "open": "https://learninglab.psych.purdue.edu/downloads/2011/2011_Karpicke_Blunt_Science.pdf"
+  },
+  {
+    "title": "Learning With Retrieval-Based Concept Mapping",
+    "authors": "Blunt & Karpicke",
+    "year": 2014,
+    "url": "https://doi.org/10.1037/a0035934",
+    "design": "Two experiments. Experiment 2 crossed paragraph versus map format with availability of the text.",
+    "population": "Undergraduates reading educational texts.",
+    "finding": "One week later both closed-book formats outperformed additional study on verbatim and inference questions. The two retrieval formats did not differ reliably.",
+    "limit": "A mechanism follow-up by the same team. A null format contrast does not establish equivalence in every setting.",
+    "open": "https://learninglab.psych.purdue.edu/downloads/2014/2014_Blunt_Karpicke_JEDP.pdf"
+  },
+  {
+    "title": "Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying",
+    "authors": "Butler",
+    "year": 2010,
+    "url": "https://doi.org/10.1037/a0019902",
+    "design": "Four experiments compared repeated testing and restudy of prose followed by a new test one week later.",
+    "population": "College students learning topics from prose passages.",
+    "finding": "Testing improved retention and transfer to new inference questions. In one experiment, test items applied a shared principle to a different knowledge domain.",
+    "limit": "Even the cross-domain items shared a principle with the studied material. This design does not establish unrestricted far transfer."
+  },
+  {
+    "title": "Transfer of Test-Enhanced Learning: Meta-Analytic Review and Synthesis",
+    "authors": "Pan & Rickard",
+    "year": 2018,
+    "url": "https://doi.org/10.1037/bul0000151",
+    "design": "Meta-analysis of 192 transfer effects from 122 experiments in 67 articles.",
+    "population": "10,382 participants across experimental studies.",
+    "finding": "The pooled advantage of retrieval over nontesting reexposure on transfer was d = 0.40, 95% CI [0.31, 0.50].",
+    "limit": "Initial retrieval success, format and response relationships mattered. Pooled effects combine delays and types of transfer.",
+    "open": "https://sc-pan.github.io/pdf/PR_2018.pdf"
+  },
+  {
+    "title": "Testing (Quizzing) Boosts Classroom Learning: A Systematic and Meta-Analytic Review",
+    "authors": "Yang et al.",
+    "year": 2021,
+    "url": "https://doi.org/10.1037/bul0000309",
+    "design": "Systematic review and meta-analysis of classroom quizzing, 222 independent studies.",
+    "population": "48,478 students across academic settings.",
+    "finding": "Classroom quizzing improved achievement on average, g = 0.499. Control activities, feedback and other design features moderated effects.",
+    "limit": "Achievement tests varied. The pooled value does not estimate time saved or an effect for any single curriculum."
+  },
+  {
+    "title": "Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis",
+    "authors": "Cepeda et al.",
+    "year": 2006,
+    "url": "https://doi.org/10.1037/0033-2909.132.3.354",
+    "design": "Quantitative review of 839 assessments from 317 experiments in 184 articles.",
+    "population": "Participants in studies of verbal learning and recall.",
+    "finding": "The interstudy interval associated with the best later recall generally lengthened as the desired retention interval lengthened.",
+    "limit": "Constraints of the verbal-recall literature limit direct application of numerical gaps to other forms of learning.",
+    "open": "https://www.evullab.org/pdf/CepedaPashlerVulWixtedRohrer-PB-2006.pdf"
+  },
+  {
+    "title": "Spacing Effects in Learning: A Temporal Ridgeline of Optimal Retention",
+    "authors": "Cepeda et al.",
+    "year": 2008,
+    "url": "https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+    "design": "Controlled study varied the gap before a fact review and the delay from review to the final test.",
+    "population": "More than 1,350 participants studying facts.",
+    "finding": "For retention over one week, the best gap was approximately 20–40% of the final delay. For retention over a year it was about 5–10%.",
+    "limit": "A longer elapsed schedule can improve recall. The study does not prescribe optimal intervals for all material or measure minutes to mastery.",
+    "open": "https://escholarship.org/uc/item/0kp5q19x"
+  },
+  {
+    "title": "The Shuffling of Mathematics Problems Improves Learning",
+    "authors": "Rohrer & Taylor",
+    "year": 2007,
+    "url": "https://doi.org/10.1007/s11251-007-9015-8",
+    "design": "Two experiments studied spacing within one problem type and shuffling versus blocking multiple types.",
+    "population": "College students learning mathematics procedures.",
+    "finding": "Spacing and mixed practice improved performance on tests one week later. Blocked practice could produce better performance during practice.",
+    "limit": "Mixing often spaces repetitions of any one type. The mixed comparison alone cannot assign its whole benefit to strategy discrimination."
+  },
+  {
+    "title": "A Randomized Controlled Trial of Interleaved Mathematics Practice",
+    "authors": "Rohrer, Dedrick, Hartwig & Cheung",
+    "year": 2020,
+    "url": "https://doi.org/10.1037/edu0000367",
+    "design": "Cluster-randomized classroom trial. Students used differently arranged assignments across four months and took a common review.",
+    "population": "54 seventh-grade mathematics classes.",
+    "finding": "An unannounced test one month later averaged 61% with interleaving and 38% with blocking, d = 0.83.",
+    "limit": "The package changed the distribution of practice and the need to select strategies. Test scores do not measure time to mastery.",
+    "open": "https://files.eric.ed.gov/fulltext/ED595322.pdf"
+  },
+  {
+    "title": "Systematic Replication Study of Interleaved Math Practice",
+    "authors": "Matlen et al.",
+    "year": 2026,
+    "url": "https://escholarship.org/uc/item/9429f5h9",
+    "design": "Systematic classroom replication, reporting two of three planned cohorts with a four-week delayed mathematics test.",
+    "population": "813 sixth- and seventh-grade students in eight school districts.",
+    "finding": "The delayed advantage for interleaving was smaller than in the original trial, g = 0.18, p < .05.",
+    "limit": "This proceedings report covers two cohorts, with implementation changes and a shared author with the original trial.",
+    "open": "https://escholarship.org/content/qt9429f5h9/qt9429f5h9.pdf"
+  },
+  {
+    "title": "Similarity Matters: A Meta-Analysis of Interleaved Learning and Its Moderators",
+    "authors": "Brunmair & Richter",
+    "year": 2019,
+    "url": "https://doi.org/10.1037/bul0000209",
+    "design": "Meta-analysis of 59 studies, 158 samples and 238 effect sizes.",
+    "population": "Learners completing category, verbal and mathematics tasks.",
+    "finding": "The overall estimate favored interleaving, g = 0.42. Mathematics tasks favored interleaving, g = 0.34, while word materials favored blocking, g = −0.39.",
+    "limit": "The text studies did not show a reliable overall advantage. Material and similarity restrict generalization.",
+    "open": "https://www.uni-wuerzburg.de/fileadmin/06020400/2019/Brunmair_Richter_in_press__2019_META-ANALYSIS_OF_INTERLEAVED_LEARNING.pdf"
+  },
+  {
+    "title": "A Meta-analytic Review of the Effectiveness of Spacing and Retrieval Practice for Mathematics Learning",
+    "authors": "Murray, Horner & Göbel",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s10648-025-10035-1",
+    "design": "Separate meta-analyses of spacing versus massing and retrieval versus restudy for mathematics.",
+    "population": "Mathematics learners in 27 spacing studies and seven retrieval studies.",
+    "finding": "Spacing gave g = 0.28 across 53 effects. Retrieval gave g = 0.18 across 32 effects, with a confidence interval including zero.",
+    "limit": "The retrieval evidence was sparse. Its interval supports uncertainty about the mean, not a general finding of harm.",
+    "open": "https://link.springer.com/article/10.1007/s10648-025-10035-1"
+  },
+  {
+    "title": "A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms",
+    "authors": "Ruitenburg et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s10648-026-10225-5",
+    "design": "Three-level meta-analyses of 233 effects from 53 authentic classroom studies published from 2006 to 2024.",
+    "population": "7,303 students in primary and secondary education.",
+    "finding": "Average standardized effects favored retrieval (g = 0.37), distributed practice (g = 0.20) and interleaving (g = 0.40).",
+    "limit": "The sets of studies differ across interventions. Comparing their averages cannot rank methods head to head.",
+    "open": "https://link.springer.com/article/10.1007/s10648-026-10225-5"
+  },
+  {
+    "title": "The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra",
+    "authors": "Sweller & Cooper",
+    "year": 1985,
+    "url": "https://doi.org/10.1207/s1532690xci0201_3",
+    "design": "Five experiments on algebra expertise and schema acquisition included contrasts between studying completed solutions and conventional problem solving.",
+    "population": "School pupils and university students in the expertise comparisons, with inexperienced learners in the training comparisons.",
+    "finding": "Example study required less acquisition time and supported faster, more accurate solutions of later algebra problems with the same structure.",
+    "limit": "Benefits depended on similarity to the learned structure. Solution speed is a different outcome from broad transfer or durable mastery."
+  },
+  {
+    "title": "When Problem Solving Is Superior to Studying Worked Examples",
+    "authors": "Kalyuga, Chandler, Tuovinen & Sweller",
+    "year": 2001,
+    "url": "https://doi.org/10.1037/0022-0663.93.3.579",
+    "design": "Training experiments compared worked examples with independent problem solving as domain knowledge developed.",
+    "population": "Mechanical-trade apprentices.",
+    "finding": "Worked examples initially helped inexperienced learners. With more task-specific knowledge, problem solving became more effective than continued example study.",
+    "limit": "Expertise was relative to the specific task and training. The result does not specify a universal threshold for withdrawing guidance."
+  },
+  {
+    "title": "From Example Study to Problem Solving: Smooth Transitions Help Learning",
+    "authors": "Renkl, Atkinson, Maier & Staley",
+    "year": 2002,
+    "url": "https://doi.org/10.1080/00220970209599510",
+    "design": "One field experiment and two laboratory experiments tested fading worked-out solution steps and the order of fading.",
+    "population": "Students learning multistep problem solving.",
+    "finding": "Gradually leaving steps to learners improved near transfer compared with alternating complete examples and whole problems. Backward fading performed better in the tested comparison.",
+    "limit": "The strongest conclusion concerned near transfer. The studies do not prescribe a universal order for every domain."
+  },
+  {
+    "title": "Transitioning From Studying Examples to Solving Problems: Effects of Self-Explanation Prompts and Fading Worked-Out Steps",
+    "authors": "Atkinson, Renkl & Merrill",
+    "year": 2003,
+    "url": "https://doi.org/10.1037/0022-0663.95.4.774",
+    "design": "Two experiments tested targeted self-explanation prompts and fading of worked steps in learning to solve problems.",
+    "population": "Students learning from worked examples.",
+    "finding": "Combining principle-focused prompts with faded steps improved near and far transfer within the tasks, without increasing time on task.",
+    "limit": "Equal time with higher scores is evidence of efficiency under the tested conditions. Time to a fixed mastery threshold was not measured."
+  },
+  {
+    "title": "A Meta-analysis of the Worked Examples Effect on Mathematics Performance",
+    "authors": "Barbieri et al.",
+    "year": 2023,
+    "url": "https://doi.org/10.1007/s10648-023-09745-1",
+    "design": "Meta-analysis of 55 experimental or quasi-experimental studies in 43 articles, contributing 181 effects.",
+    "population": "Mathematics learners from elementary school through postsecondary education.",
+    "finding": "The average benefit of worked examples for mathematics performance was g = 0.48.",
+    "limit": "The studies used varied controls and outcomes. Self-explanation prompts did not have a uniformly positive moderator effect.",
+    "open": "https://www.danamillercotto.com/uploads/4/7/7/2/47725475/barbieri_et_al__2023__we_meta-analysis.pdf"
+  },
+  {
+    "title": "Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy",
+    "authors": "van Gog et al.",
+    "year": 2015,
+    "url": "https://doi.org/10.1007/s10648-015-9297-3",
+    "design": "Four experiments compared restudying a worked example with testing by problem solving or recall after initial example study.",
+    "population": "University and vocational students in four samples of 120, 124, 129 and 75.",
+    "finding": "Testing did not reliably improve delayed problem solving over further example study. Experiment 1 included tests at five minutes and one week.",
+    "limit": "These comparisons concern learning multistep problems from examples, under the particular testing manipulations used.",
+    "open": "https://link.springer.com/article/10.1007/s10648-015-9297-3"
+  },
+  {
+    "title": "Productive Failure in Learning Math",
+    "authors": "Kapur",
+    "year": 2014,
+    "url": "https://doi.org/10.1111/cogs.12107",
+    "design": "Two randomized studies compared problem generation followed by instruction with teaching before problem solving or learning from others’ attempts.",
+    "population": "In the first study, 75 ninth graders in India studied variability.",
+    "finding": "After two matched one-hour instructional phases, generation first improved conceptual understanding and transfer on an immediate assessment. Both sequences supported high procedural performance.",
+    "limit": "Immediate assessment leaves delayed retention and time to mastery open. A correlation between generated ideas and scores does not identify mediation.",
+    "open": "https://www.cse.iitk.ac.in/users/se367/14/Readings/papers/kapur-14_productive-failure-in-learning-math.pdf"
+  },
+  {
+    "title": "When Problem Solving Followed by Instruction Works: Evidence for Productive Failure",
+    "authors": "Sinha & Kapur",
+    "year": 2021,
+    "url": "https://doi.org/10.3102/00346543211019105",
+    "design": "Meta-analysis of 166 comparisons from 53 studies contrasting problem solving before instruction with instruction before problem solving.",
+    "population": "Learners across grade levels and subject areas.",
+    "finding": "The pooled result favored problem solving followed by instruction, g = 0.36, 95% CI [0.20, 0.51].",
+    "limit": "Patterns for grades 2–5 and domain-general skills favored instruction first. These are subgroup results, and both sequences contain instruction.",
+    "open": "https://journals.sagepub.com/doi/10.3102/00346543211019105"
+  },
+  {
+    "title": "When failure fails to be productive: probing the effectiveness of productive failure for learning beyond STEM domains",
+    "authors": "Nachtigall, Serova & Rummel",
+    "year": 2020,
+    "url": "https://doi.org/10.1007/s11251-020-09525-2",
+    "design": "Two quasi-experimental classroom comparisons of the order of instruction and problem solving in social science.",
+    "population": "Two samples of tenth graders, n = 212 and n = 152, studying social-scientific research methods.",
+    "finding": "Neither study found superiority for problem solving before instruction.",
+    "limit": "Nonrandom assignment and the selected curriculum limit causal scope. Nonsignificance does not establish equivalence.",
+    "open": "https://link.springer.com/article/10.1007/s11251-020-09525-2"
+  },
+  {
+    "title": "The worked-example effect: Not an artefact of lousy control conditions",
+    "authors": "Schwonke et al.",
+    "year": 2009,
+    "url": "https://doi.org/10.1016/j.chb.2008.12.011",
+    "design": "Two experiments compared standard tutored problem solving with a version of the same computer tutor using faded worked examples, recording learning minutes and transfer separately.",
+    "population": "Secondary students learning circle geometry, 50 in Experiment 1 and 30 in Experiment 2.",
+    "finding": "Mean learning times were 30.0 vs 35.4 minutes in Experiment 1 and 30.0 vs 39.2 in Experiment 2, favoring faded examples. Immediate conceptual scores rose in Experiment 2. Procedural transfer did not differ reliably.",
+    "limit": "A short tutor lesson and immediate posttests cannot establish long-term mastery, and nonsignificant score differences do not prove equivalence."
+  }
+]

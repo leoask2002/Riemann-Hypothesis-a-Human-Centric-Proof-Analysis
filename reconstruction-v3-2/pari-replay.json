@@ -1,0 +1,12 @@
+{
+  "engine": "PARI/GP 2.19.1",
+  "source": "https://pari.math.u-bordeaux.fr/pub/pari/windows/Pari64-2-19-1.exe",
+  "distribution_sha256": "9d7f79324f0eb5c195671dfeb000131b7fea1b5713ae8c91fb1ba592b09d9be8",
+  "input": "one-char.gp",
+  "input_sha256": "17fea0ad6ec606cbb639d80633943d5e903fc6981ea1a414f3e28b28265a8668",
+  "invocation": "gp -fq one-char.gp",
+  "runs": 2,
+  "review": "Two members of the same AI team ran the script. The second run used a fresh temporary directory and checked the distribution and input digests.",
+  "stdout_rows": [[32706961,171,[57,3],1],[3011,7],[4903,11],[2927,11],[7,11,0]],
+  "interpretation": "The last entry in the first row is bnfcertify(B)=1. The last row gives the character, its Tate twist, and the residual trace at norm 169."
+}

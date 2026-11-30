@@ -1,0 +1,46 @@
+[
+  {
+    "id": 213414,
+    "name": "GlobalTheory.FlagHodge.isUnit_allDet",
+    "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/LbIsoOfCoboundary.lean",
+    "line": 112,
+    "seed": 2026112904,
+    "depth": "shallow",
+    "use": "low",
+    "population": 1839,
+    "source": "112 theorem isUnit_allDet (k : X.F.J) : IsUnit (allDet X k) := by\n113   refine X.YY.toRingedSpace.isUnit_of_isUnit_germ _ _ fun x hx => ?_\n114   obtain ⟨W, hW, hxW, hle⟩ := exists_isAffineOpen_mem_and_subset (X := X.YY) (U := X.F.U k) (x := x) hx\n115   obtain ⟨φ, hφ⟩ := exists_eigFrame X hW (tau hW) (tau_le hW le_rfl)\n116   obtain ⟨f, hf⟩ := hφ k hle (tau_le hW hle)\n117   have hu := isUnit_frameDet (X.F.M k).toMChart (X.F.inM (tau_le hW hle) rfl) f\n118   rw [← ev_allDet X k _ hf, ev_tau hW hle] at hu\n119   have := hu.map (X.YY.presheaf.germ W x hxW).hom\n120   rwa [show (X.YY.presheaf.germ W x hxW).hom (resG X.YY hle (allDet X k)) = _ from\n121     X.YY.presheaf.germ_res_apply (homOfLE hle) x hxW _] at this\n122 \n123 theorem lbIso_detOm_Llam : LBIso X.detOm (X.Llam (mu0 Dw)) := by\n124   classical\n125   rw [FlagCover.Llam, unitaryWeightExponentVector_signatureWeightMuZero]\n126   refine lbIso_of_coboundary X.F.isLB_detOm (fun k => (isUnit_allDet X k).unit) fun k k' =>\n127     ext_ev_loc fun x hx => ?_\n128   obtain ⟨W, hW, hxW, hle⟩ := exists_isAffineOpen_mem_and_subset (X := X.YY) (U := X.F.U k ⊓ X.F.U k') (x := x) hx\n129   refine ⟨W, hxW, fun S _ z hh hzW => ?_⟩\n130   have hz := le_preimage_mono inf_le_left hh\n131   have hz' := le_preimage_mono inf_le_right hh\n132   have hM := le_preimage_inf (X.F.inM hz rfl) (X.F.inM hz' rfl)\n133   obtain ⟨φ, hφ⟩ := exists_eigFrame X hW z hzW\n134   obtain ⟨f, hf⟩ := hφ k (fun _ h => (hle h).1) hz\n135   obtain ⟨f', hf'⟩ := hφ k' (fun _ h => (hle h).2) hz'\n136   have hco : ∀ τ, f.co f' τ = (X.F.B k k' τ).map (ev z _ hh) := fun τ => by\n137     ext a i"
+  },
+  {
+    "id": 464398,
+    "name": "GlobalTheory.Published.AbelianDeRham.bcMor",
+    "file": "Development/AbelianVarietyTheory/PublishedTheorems/Divisors₂/CrysToDRBijective.lean",
+    "line": 17,
+    "seed": 2026112905,
+    "depth": "shallow",
+    "use": "high",
+    "population": 368,
+    "source": "17 theorem bcMor {R R' : Type} [CommRing R] [CommRing R'] [Algebra R R'] {A : Over (Sp R)} [GrpObj A]\n18     {A' : Over (Sp R')} [GrpObj A'] {φ : A'.left ⟶ A.left}\n19     (h : IsGrpPullback A' A (spMap (algebraMap R R')) φ) :\n20     GrpMor (dp0 R) (𝟙 _) A (dp0 R') (𝟙 _) A' (algebraMap R R') (spMap (algebraMap R R')) φ :=\n21   GrpMor.of_isGrpPullback (isDPMorphism_of_eq_bot _ rfl _ _)\n22     ((Category.comp_id _).trans (Category.id_comp _).symm) h\n23 \n24 def Free : Prop :=\n25   ∀ (R : Type) [CommRing R] (A : Over (Sp R)) [GrpObj A] (g : ℕ), IsAbelianScheme A →\n26     SmoothOfRelativeDimension g A.hom →\n27     AllPrim (dp0 R) (𝟙 _) A ∧\n28     Module.Finite R (FirstDeRham (A.hom ≫ 𝟙 _)) ∧ Module.Projective R (FirstDeRham (A.hom ≫ 𝟙 _)) ∧\n29     (∀ p : PrimeSpectrum R, Module.rankAtStalk (FirstDeRham (A.hom ≫ 𝟙 _)) p = 2 * g) ∧\n30     ∃ e : ⋀[R]^2 (FirstDeRham (A.hom ≫ 𝟙 _)) ≃ₗ[R] SecondDeRham (A.hom ≫ 𝟙 _),\n31       ∀ a b, e (exteriorPower.ιMulti R 2 ![a, b]) = cup _ a b\n32 \n33 def Hodge : Prop :=\n34   ∀ (R : Type) [CommRing R] (A : Over (Sp R)) [GrpObj A] (g : ℕ), IsAbelianScheme A →\n35     SmoothOfRelativeDimension g A.hom →\n36     LieExact A ∧ (∃ N : Submodule R (primDR A), IsCompl (PrimitiveSubmodule A) N) ∧\n37     Module.Finite R (PrimitiveSubmodule A) ∧ Module.Projective R (PrimitiveSubmodule A) ∧\n38     ∀ p : PrimeSpectrum R, Module.rankAtStalk (PrimitiveSubmodule A) p = g\n39 \n40 def BaseChange : Prop :=\n41   ∀ (R : Type) [CommRing R] (A : Over (Sp R)) [GrpObj A] (g : ℕ), IsAbelianScheme A →\n42     SmoothOfRelativeDimension g A.hom →"
+  },
+  {
+    "id": 105003,
+    "name": "GlobalTheory.CenterLocU.cT_cT'",
+    "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CenterLocalUnitaryGroupFinitePlaceScalar.lean",
+    "line": 34,
+    "seed": 2026112906,
+    "depth": "deep",
+    "use": "low",
+    "population": 432915,
+    "source": "34 theorem cT_cT' (σ : A →+* A) (hσ : ∀ x, σ (σ x) = x) (M : Matrix n n A) : cT σ (cT σ M) = M := by\n35   ext i j; simp [cT, hσ]\n36 \n37 theorem cayley_unitary (σ : A →+* A) (J B V : Matrix n n A) (s : A) (hs : σ s = s)\n38     (hB : cT σ B * J + J * B = 0) (hV1 : (s • (1 : Matrix n n A) - B) * V = 1) :\n39     cT σ ((s • (1 : Matrix n n A) + B) * V) * J * ((s • (1 : Matrix n n A) + B) * V) = J := by\n40   set S : Matrix n n A := s • (1 : Matrix n n A) with hSdef\n41   have hS : cT σ S = S := by rw [hSdef, cT_smul', cT_one, hs]\n42   have hc : ∀ M : Matrix n n A, S * M = M * S := fun M => by\n43     rw [hSdef, Matrix.smul_mul, Matrix.mul_smul, Matrix.one_mul, Matrix.mul_one]\n44   have key : cT σ (S + B) * J * (S + B) = cT σ (S - B) * J * (S - B) := by\n45     rw [cT_add', cT_sub', hS]\n46     have e1 : (S + cT σ B) * J * (S + B) - (S - cT σ B) * J * (S - B)\n47         = (S * J * B + cT σ B * J * S) + (S * J * B + cT σ B * J * S) := by noncomm_ring\n48     have e2 : S * J * B + cT σ B * J * S = 0 := by\n49       rw [Matrix.mul_assoc (cT σ B) J S, ← hc J, ← Matrix.mul_assoc, ← hc (cT σ B),\n50         Matrix.mul_assoc S J B, Matrix.mul_assoc S (cT σ B) J, ← Matrix.mul_add, add_comm, hB, Matrix.mul_zero]\n51     rw [e2, add_zero] at e1\n52     exact sub_eq_zero.1 e1\n53   calc cT σ ((S + B) * V) * J * ((S + B) * V) = cT σ V * (cT σ (S + B) * J * (S + B)) * V := by\n54         rw [cT_mul]; simp only [Matrix.mul_assoc]\n55     _ = cT σ V * (cT σ (S - B) * J * (S - B)) * V := by rw [key]\n56     _ = cT σ ((S - B) * V) * J * ((S - B) * V) := by rw [cT_mul]; simp only [Matrix.mul_assoc]\n57     _ = J := by rw [hV1, cT_one, Matrix.one_mul, Matrix.mul_one]\n58 \n59 theorem comm_of_comm_cayley (g B V : Matrix n n A) (s : A) (h2s : IsUnit (2 * s))"
+  },
+  {
+    "id": 414920,
+    "name": "GlobalTheory.SW.TensVac.ip_smul_left",
+    "file": "Development/AbelianVarietyTheory/Proofs/SiegelThetaTransformation/TensorLatticeVacuaExistUnique.lean",
+    "line": 22,
+    "seed": 2026112907,
+    "depth": "deep",
+    "use": "high",
+    "population": 2761,
+    "source": "22 theorem ip_smul_left (c : ℂ) (h : IsSB φ) (h' : IsSB ψ) : SW.ip (c • φ) ψ = c * SW.ip φ ψ := by\n23   have hm := sb_mul_conj h h'\n24   have e : (fun x => (c • φ) x * conj (ψ x)) = c • fun x => φ x * conj (ψ x) := by\n25     funext x; simp only [Pi.smul_apply, smul_eq_mul, mul_assoc]\n26   unfold SW.ip; rw [e]; exact (GlobalTheory.T.rationalSchwartzBruhat_algebra_integral_linear ℚ κ ι _ _ hm hm).2.2.2.2.2.1 c\n27 \n28 theorem ip_add_left (h : IsSB φ) (h₂ : IsSB φ') (h' : IsSB ψ) :\n29     SW.ip (φ + φ') ψ = SW.ip φ ψ + SW.ip φ' ψ := by\n30   have hm := sb_mul_conj h h'\n31   have hm' := sb_mul_conj h₂ h'\n32   have e : (fun x => (φ + φ') x * conj (ψ x)) =\n33       (fun x => φ x * conj (ψ x)) + fun x => φ' x * conj (ψ x) := by\n34     funext x; simp only [Pi.add_apply, add_mul]\n35   unfold SW.ip; rw [e]; exact (GlobalTheory.T.rationalSchwartzBruhat_algebra_integral_linear ℚ κ ι _ _ hm hm').2.2.2.2.1\n36 \n37 theorem ip_conj (h : IsSB φ) (h' : IsSB ψ) : SW.ip ψ φ = conj (SW.ip φ ψ) := by\n38   have hm := sb_mul_conj h h'\n39   have e : (fun x => ψ x * conj (φ x)) = fun x => conj (φ x * conj (ψ x)) := by\n40     funext x; simp only [map_mul, RCLike.conj_conj, mul_comm]\n41   unfold SW.ip; rw [e]; exact (GlobalTheory.T.rationalSchwartzBruhat_algebra_integral_linear ℚ κ ι _ _ hm hm).2.2.2.2.2.2.1\n42 \n43 theorem ip_smul_right (c : ℂ) (h : IsSB φ) (h' : IsSB ψ) :\n44     SW.ip φ (c • ψ) = conj c * SW.ip φ ψ := by\n45   have hm := sb_mul_conj h h'\n46   have e : (fun x => φ x * conj ((c • ψ) x)) = conj c • fun x => φ x * conj (ψ x) := by\n47     funext x; simp only [Pi.smul_apply, smul_eq_mul, map_mul]; ring"
+  }
+]

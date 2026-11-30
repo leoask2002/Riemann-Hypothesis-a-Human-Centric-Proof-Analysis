@@ -1,0 +1,1113 @@
+{
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "method": "Separate reverse breadth-first searches by consumer on the full typed project edge relation, with supplier ID tie-breaking. Paths are then reported forward. Every hop is looked up again by its two IDs. Each named endpoint is matched to an original source header; included excerpts are verbatim prefixes, not parsed or re-elaborated type signatures.",
+  "source_check": "14 authenticated original archive parts",
+  "scope_limit": "A path can pass through a structure or a statement type. Existence of a path establishes reachability, not a direct body call, logical necessity, proof of the English interpretation, or the sole possible proof.",
+  "pairs_tested": 26,
+  "pairs_reachable": 24,
+  "total_tested_hops_with_repetitions": 76,
+  "distinct_path_or_endpoint_nodes": 63,
+  "named_source_headers_checked": 30,
+  "source_files_sha256": {
+    "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean": "9499fa43238b9c910e57e94876e38849d72bdf1574dd181258f19651066ac531",
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/EqSmulOfStableGraph.lean": "507543b4fda7bd0d74338829b550f731be7255950686945905d22b2f49bdb12a",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean": "425bd4e7cef263fd37a5b6c46639c3d31df40a9cb91e4894a71c30e313bba3fa",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean": "3c71cf0dabc617e3d1ab9fc04939c311e4242912407cdfbc71c8e0764563d558",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean": "7b0b75bee74bfb55a2e0fcd21485f3442e7f9acccf6353830ac1a3f89b92bc9e",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVCore.lean": "695927bf54a16053ae211e0d1f7ad26217806520d60f884459f9c0d7aac1460d",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVFinalU.lean": "e836cb91d3eb918c869735f33c8da9f1ac049b6b5f28220163d3fd31ec333e27",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean": "f824d3f7873a493432bdfcbdc279fa82d70a6a9dbaac44c2a30316cada2eae3e",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean": "d2df45a5cf337190ae6f885e8e43056ae4e804ae8da250a2ab0abd64b1ca7080",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean": "576e18ba083451bcffe9e94075dc8d22ccfa6995fa8d30d68ea108b1cc910cf0",
+    "Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean": "784b9d6aed0292547065a98f2577d41f82269332559815f38fc85da4f69369b3",
+    "Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean": "cd70757dd71088386ae322de0a4ce80adaeec30c2fcfe5f2ae03ae2b69e515b9",
+    "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean": "a5f71e107087e37b2c598709795b0f56c0a6741cf1e8ab99ee1f97e2fce0fe34",
+    "Development/AutomorphicArithmetic/CharacterBoxes/SupplyChi.lean": "70a11ba909e03b9153a6beacce24da22f3224b8192ec6980b7f27018961be81b",
+    "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean": "41c1edf737bb6e1a4791d4440488a885889209db750698359ab4d1e237dc2f6e",
+    "Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean": "349d9eafe63952c2fa4ccb2055bef7de0144d442c552196183fe48f01958f033",
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean": "3252473ba2654b05e9d2ea0781ea91b4c7eadcca0def18b0f21d20212c2f0316",
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean": "57f49606e6ffd8cab45672d8d4b9c7ded6c0b6b0d140821cc51b5baeb4f67ab5",
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean": "4ce94b876b46e0a3b038c4bfe9ade933c7225170bf07421109ee862fd5941e3d",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean": "eecf2f98834f098f5c20b839a36ee2078014b7a25a2c90f88481831bd73f8eb2",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean": "a5cf2b557f264868eb1179b6cc2ad0bf826cae78bdf7429e615d269c569e8a29",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean": "b78ea71866812c4d1f3df65f1f3f3e702fa65ec2bb1ea61ca1a250b6fdd536bd",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/GaloisRepresentationsOfThetaLift.lean": "3f72f1644a6214bb5b90a5e9bac5e33b0474d52eb22f2f1841d443ed342531c2",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean": "0cfbca6cb7d1da543ee9d24c30faeeb3f68838f91c4f6c2c0e682e025c8b9a44",
+    "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean": "73abeaad38ed40bde0c2f974f53cae9d851e72d23ae389dea129b2bbddc58bc8",
+    "Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean": "9d38c47879d3c02199f747433f009ba4cf6eb44d7480f031e5763a2ee271950e",
+    "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean": "02d09bb042cbcb56956053a9a4ca75302f5a2cc93583f299005078f4656826aa",
+    "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean": "b70c2177d57dfcd03f82784741813b7c6e6b525c69ffec5cae5527f03013a364",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean": "a3a74ae81a392a3a1157a3acee46f547f20e70a7a51bbe502be107f0c336b506",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean": "b83b5954a3f280e16c6fc539f3ea671256c182c6792684e9fd94311c63b5652f",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean": "4483ebcc8829884c0cbf29b70ba8226feb35e4436b743cf748d7d07a2f479e68",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean": "46ab513870a3412794c7277c0ef3017c40ea2116ead1b437a01cd8ade88bfb6a",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean": "246b74eeb03dae250c45b46c155b3590cb53c2bac86f5e35f4b74338db487068",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean": "e761e876e3236895eec1b67b5a2118846ddfcc6883eed367ac6cc78523da15f2",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean": "545f4dbcc8b67e0d001951fcad7abaa8250d335a64a6950adf5ce69fee5f30a0",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean": "7d1d7972a4abe1284c5e4da9dd65a6eb605b06efb5e993b298fe5aaed88e9adf",
+    "Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean": "fcfc50f0151ae18442a877ab9193933f99b922a5d812aa7569ccc4665156f1dd",
+    "Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean": "d73a7120fc8aa16f6a4f9f0d9f986455044454b274c9a391844811e145aea188",
+    "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean": "afbbf8ec0a8aca08b7935c6118c76eef06b2eee896805e7de277b9d4e09fc52b",
+    "Main.lean": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939",
+    "Supplements/Kernels/MainTheorems.lean": "1e734200b9b6a6d2a968743bd0c433d614bd6606cf538ac6d4f0ff70044dde53"
+  },
+  "checks": [
+    {
+      "question": "pole-to-window",
+      "supplier": 519480,
+      "consumer": 519471,
+      "status": "reachable",
+      "shortest_length": 2,
+      "node_ids_in_forward_order": [
+        519480,
+        519483,
+        519471
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "window-criterion-to-fixed-target",
+      "supplier": 519471,
+      "consumer": 514708,
+      "status": "reachable",
+      "shortest_length": 2,
+      "node_ids_in_forward_order": [
+        519471,
+        552455,
+        514708
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "field-kernel-to-supply",
+      "supplier": 514612,
+      "consumer": 514691,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        514612,
+        552922,
+        514617,
+        514691
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "rescaling-to-supply",
+      "supplier": 514704,
+      "consumer": 514691,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        514704,
+        552922,
+        514617,
+        514691
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "supply-to-top-specialization",
+      "supplier": 514691,
+      "consumer": 559316,
+      "status": "reachable",
+      "shortest_length": 1,
+      "node_ids_in_forward_order": [
+        514691,
+        559316
+      ],
+      "use_by_successive_edge": [
+        "body"
+      ]
+    },
+    {
+      "question": "joint-counts-to-row-window",
+      "supplier": 482679,
+      "consumer": 502037,
+      "status": "reachable",
+      "shortest_length": 8,
+      "node_ids_in_forward_order": [
+        482679,
+        482680,
+        500367,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "descended-representation-to-galois-row",
+      "supplier": 531305,
+      "consumer": 533517,
+      "status": "reachable",
+      "shortest_length": 7,
+      "node_ids_in_forward_order": [
+        531305,
+        531299,
+        531300,
+        532846,
+        532848,
+        532849,
+        532850,
+        533517
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "galois-row-to-every-character",
+      "supplier": 533517,
+      "consumer": 514633,
+      "status": "reachable",
+      "shortest_length": 1,
+      "node_ids_in_forward_order": [
+        533517,
+        514633
+      ],
+      "use_by_successive_edge": [
+        "body"
+      ]
+    },
+    {
+      "question": "countable-scalar-comparison-to-theta",
+      "supplier": 428803,
+      "consumer": 555482,
+      "status": "reachable",
+      "shortest_length": 4,
+      "node_ids_in_forward_order": [
+        428803,
+        555221,
+        555222,
+        555481,
+        555482
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "theta-comparison-to-literature-assembly",
+      "supplier": 555482,
+      "consumer": 556496,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        555482,
+        559048,
+        559049,
+        556496
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "siegel-weil-to-literature-assembly",
+      "supplier": 655523,
+      "consumer": 556496,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        655523,
+        556474,
+        556475,
+        556496
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "eisenstein-continuation-to-literature-assembly",
+      "supplier": 685973,
+      "consumer": 556496,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        685973,
+        556473,
+        556475,
+        556496
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "chow-height-to-covolume",
+      "supplier": 553980,
+      "consumer": 559312,
+      "status": "reachable",
+      "shortest_length": 1,
+      "node_ids_in_forward_order": [
+        553980,
+        559312
+      ],
+      "use_by_successive_edge": [
+        "body"
+      ]
+    },
+    {
+      "question": "small-sections-to-covolume",
+      "supplier": 554288,
+      "consumer": 559312,
+      "status": "reachable",
+      "shortest_length": 1,
+      "node_ids_in_forward_order": [
+        554288,
+        559312
+      ],
+      "use_by_successive_edge": [
+        "body"
+      ]
+    },
+    {
+      "question": "covolume-to-literature-assembly",
+      "supplier": 559312,
+      "consumer": 556496,
+      "status": "reachable",
+      "shortest_length": 1,
+      "node_ids_in_forward_order": [
+        559312,
+        556496
+      ],
+      "use_by_successive_edge": [
+        "body"
+      ]
+    },
+    {
+      "question": "finite-comparison-to-window-inequality",
+      "supplier": 552448,
+      "consumer": 552487,
+      "status": "reachable",
+      "shortest_length": 1,
+      "node_ids_in_forward_order": [
+        552448,
+        552487
+      ],
+      "use_by_successive_edge": [
+        "body"
+      ]
+    },
+    {
+      "question": "level-window-to-fixed-target",
+      "supplier": 933521,
+      "consumer": 514708,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        933521,
+        933522,
+        933523,
+        514708
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "duality-to-arithmetic-window",
+      "supplier": 342370,
+      "consumer": 502037,
+      "status": "reachable",
+      "shortest_length": 8,
+      "node_ids_in_forward_order": [
+        342370,
+        500369,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "tower-bound-to-arithmetic-window",
+      "supplier": 479514,
+      "consumer": 502037,
+      "status": "reachable",
+      "shortest_length": 7,
+      "node_ids_in_forward_order": [
+        479514,
+        500367,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "all-characters-to-zeta-RH",
+      "supplier": 514633,
+      "consumer": 1022210,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "all-characters-to-zeta-zeros",
+      "supplier": 514633,
+      "consumer": 1022211,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "all-characters-to-right-half-plane",
+      "supplier": 514633,
+      "consumer": 1022212,
+      "status": "reachable",
+      "shortest_length": 2,
+      "node_ids_in_forward_order": [
+        514633,
+        1063436,
+        1022212
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "all-characters-to-general-strip",
+      "supplier": 514633,
+      "consumer": 1022213,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "all-characters-to-primitive-strip",
+      "supplier": 514633,
+      "consumer": 1022214,
+      "status": "reachable",
+      "shortest_length": 3,
+      "node_ids_in_forward_order": [
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "use_by_successive_edge": [
+        "body",
+        "body",
+        "body"
+      ]
+    },
+    {
+      "question": "check-whether-analytic-criterion-supplies-rescaling",
+      "supplier": 519471,
+      "consumer": 514704,
+      "status": "no_directed_project_path",
+      "shortest_length": null,
+      "node_ids_in_forward_order": [],
+      "use_by_successive_edge": []
+    },
+    {
+      "question": "check-whether-concrete-galois-row-supplies-conditional-rescaling",
+      "supplier": 533517,
+      "consumer": 514704,
+      "status": "no_directed_project_path",
+      "shortest_length": null,
+      "node_ids_in_forward_order": [],
+      "use_by_successive_edge": []
+    }
+  ],
+  "nodes": {
+    "342370": {
+      "name": "GlobalTheory.PoitouTateConj.poitouTateDuality_of_normalised",
+      "kind": "theorem",
+      "file": "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean",
+      "line": 223,
+      "source_line": "theorem poitouTateDuality_of_normalised (h : PoitouTateNormalised) : PoitouTateDuality := by",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem poitouTateDuality_of_normalised (h : PoitouTateNormalised) : PoitouTateDuality := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean#L223"
+    },
+    "428803": {
+      "name": "GlobalTheory.SquareAgree.eq_smul_of_stable_graph",
+      "kind": "theorem",
+      "file": "Development/AbelianVarietyTheory/Proofs/TwistedOperators/EqSmulOfStableGraph.lean",
+      "line": 19,
+      "source_line": "theorem eq_smul_of_stable_graph : ∀ (D : D7) (X : HSp D) (Pi : ModuleCat.{0} ℂ) (rf : GA D X → Module.End ℂ Pi) (rl : D.what₂.Tau → Matrix (Fin X.rank) (Fin X.rank) ℂ → Module.End ℂ Pi), IsIrred X Pi rf rl → Module.rank ℂ Pi ≤ Cardinal.aleph0 → ∀ S : Submodule ℂ (Pi × Pi), (∀ g ∈ GfC X, ∀ x ∈ S, (rf g x.1, rf g x.2) ∈ S) → (∀ τ, ∀ Y ∈ lieAt X τ, ∀ x ∈ S, (rl τ Y x.1, rl τ Y x.2) ∈ S) → (∀ x : Pi, ((x, 0) : Pi × Pi) ∈ S → x = 0) → (∀ y : Pi, ((0, y) : Pi × Pi) ∈ S → y = 0) → (∀ x : Pi, ∃ y : Pi, ((x, y) : Pi × Pi) ∈ S) → ∃ c : ℂ, c ≠ 0 ∧ ∀ x y : Pi, ((x, y) : Pi × Pi) ∈ S → y = c • x := by",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem eq_smul_of_stable_graph : ∀ (D : D7) (X : HSp D) (Pi : ModuleCat.{0} ℂ) (rf : GA D X → Module.End ℂ Pi) (rl : D.what₂.Tau → Matrix (Fin X.rank) (Fin X.rank) ℂ → Module.End ℂ Pi), IsIrred X Pi rf rl → Module.rank ℂ Pi ≤ Cardinal.aleph0 → ∀ S : Submodule ℂ (Pi × Pi), (∀ g ∈ GfC X, ∀ x ∈ S, (rf g x.1, rf g x.2) ∈ S) → (∀ τ, ∀ Y ∈ lieAt X τ, ∀ x ∈ S, (rl τ Y x.1, rl τ Y x.2) ∈ S) → (∀ x : Pi, ((x, 0) : Pi × Pi) ∈ S → x = 0) → (∀ y : Pi, ((0, y) : Pi × Pi) ∈ S → y = 0) → (∀ x : Pi, ∃ y : Pi, ((x, y) : Pi × Pi) ∈ S) → ∃ c : ℂ, c ≠ 0 ∧ ∀ x y : Pi, ((x, y) : Pi × Pi) ∈ S → y = c • x := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/EqSmulOfStableGraph.lean#L19"
+    },
+    "479514": {
+      "name": "UpperTheory.V.FW.ferreroWashington",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean",
+      "line": 104,
+      "source_line": "theorem UpperTheory.V.FW.ferreroWashington : UpperTheory.V.Published.FerreroWashington := by",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.V.FW.ferreroWashington : UpperTheory.V.Published.FerreroWashington := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean#L104"
+    },
+    "482679": {
+      "name": "UpperTheory.V.HV.jointWin_of_counts",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean",
+      "line": 25,
+      "source_line": "theorem jointWin_of_counts (hP : GlobalTheory.Published.PoitouTateDuality) (hF : LocalFinitenessK) (hT : LocalTateDualityK) {CK : ℝ}",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem jointWin_of_counts (hP : GlobalTheory.Published.PoitouTateDuality) (hF : LocalFinitenessK) (hT : LocalTateDualityK) {CK : ℝ}\n    (hK : LemmaK CK) {K : BConst} (hB : ThmBab K 401) (h1 : CountI) (h2 : CountII) (h3 : CountIII) (h5 : CountV)\n    (hZ : CountZ) : JointWin 401 :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean#L25"
+    },
+    "482680": {
+      "name": "UpperTheory.V.HV.vwin_of_counts",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean",
+      "line": 30,
+      "source_line": "theorem vwin_of_counts (hP : GlobalTheory.Published.PoitouTateDuality) (hF : LocalFinitenessK) (hT : LocalTateDualityK) {CK : ℝ}",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean#L30"
+    },
+    "499756": {
+      "name": "UpperTheory.V.HV.DescentVanishingReductions.countII_and_countIII_of_printsH_of_sp4In",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean",
+      "line": 33,
+      "source_line": "theorem countII_and_countIII_of_printsH_of_sp4In (hH : _root_.UpperTheory.V.Af.HypothesesH') (hK : ∃ CK : ℝ, LemmaK CK) (hS : _root_.UpperTheory.V.Aut.SymplecticFourImageDense) : CountII ∧ CountIII := by",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean#L33"
+    },
+    "500367": {
+      "name": "UpperTheory.V.HV.Core.of_four_alt",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVCore.lean",
+      "line": 18,
+      "source_line": "theorem of_four_alt (hN : _root_.GlobalTheory.Mem.LiteralAutomorphy.LiteratureRankNHypothesis) (hK : ∃ CK : ℝ, LemmaK CK) (h1 : CountI) (h2 : CountII) (h3 : CountIII) (h5 : CountV) : VWin := by",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVCore.lean#L18"
+    },
+    "500369": {
+      "name": "UpperTheory.V.HV.U.pt_s",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVFinalU.lean",
+      "line": 11,
+      "source_line": "theorem pt_s (hN : _root_.GlobalTheory.Mem.LiteralAutomorphy.LiteratureRankNHypothesis) : GlobalTheory.Published.PoitouTateDuality := GlobalTheory.PoitouTateConj.poitouTateDuality_of_normalised hN.coh.pt",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVFinalU.lean#L11"
+    },
+    "501862": {
+      "name": "UpperTheory.One.Join.v_window_of_depth_zero_residual_bc_cm",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean",
+      "line": 55,
+      "source_line": "theorem UpperTheory.One.Join.v_window_of_depth_zero_residual_bc_cm (O : _root_.UpperTheory.LiteratureTheorems.OpenImageCondition)",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean#L55"
+    },
+    "501864": {
+      "name": "UpperTheory.One.Join.automorphic_window_of_inputs",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean",
+      "line": 71,
+      "source_line": "theorem UpperTheory.One.Join.automorphic_window_of_inputs (O : _root_.UpperTheory.LiteratureTheorems.OpenImageCondition)",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean#L71"
+    },
+    "502037": {
+      "name": "UpperTheory.One.vwin_of_row",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean",
+      "line": 4,
+      "source_line": "theorem UpperTheory.One.vwin_of_row (h : UpperTheory.GalStar.Row0b fun h rc => UpperTheory.Zero.LLC.IsRecT h rc) : UpperTheory.Top.VWin :=",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.One.vwin_of_row (h : UpperTheory.GalStar.Row0b fun h rc => UpperTheory.Zero.LLC.IsRecT h rc) : UpperTheory.Top.VWin :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean#L4"
+    },
+    "502100": {
+      "name": "UpperTheory.V.HV.DescentVanishingReductions.vwin_of_hypotheses_H_E_alt",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean",
+      "line": 25,
+      "source_line": "theorem vwin_of_hypotheses_H_E_alt (hH : _root_.UpperTheory.V.Af.HypothesesH') : VWin :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean#L25"
+    },
+    "502101": {
+      "name": "UpperTheory.V.HV.DescentVanishingReductions.v_window_of_automorphy_csd_ss_mono_odd",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean",
+      "line": 30,
+      "source_line": "theorem v_window_of_automorphy_csd_ss_mono_odd (hN : _root_.GlobalTheory.Mem.LiteralAutomorphy.LiteratureRankNHypothesis) : VWin :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean#L30"
+    },
+    "502102": {
+      "name": "UpperTheory.V.v_window_of_literal_automorphy_n",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean",
+      "line": 33,
+      "source_line": "theorem UpperTheory.V.v_window_of_literal_automorphy_n (hN : _root_.GlobalTheory.Mem.LiteralAutomorphy.LiteratureRankNHypothesis) : VWin :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean#L33"
+    },
+    "514612": {
+      "name": "UpperTheory.Top.fieldChi",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean",
+      "line": 20,
+      "source_line": "theorem UpperTheory.Top.fieldChi :",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.Top.fieldChi :\n    ∀ ψ : PChar, ∃ c e0 : ℕ, 1 ≤ c ∧ ∀ e ≥ e0, ∀ q d b : ℕ, HostHyp q d → q ≠ 3 → Nat.Coprime ψ.N (q * d) → 4 * ψ.N ≤ b →\n      (∀ p : ℕ, p.Prime → p ≠ 2 → p ≤ b → jacobiSym (-(d : ℤ)) p = 1) →\n      ∃ (φ : Frame) (H : HostAx φ), φ.e = e ∧ φ.ord = c * 2 ^ e ∧ H.q = q ∧ H.d = d ∧ φ.o = (Level.cyc ψ).o ∧ FieldRows H.toHostRaw b ∧\n        H.QS ∣ Nat.lcm (2 ^ (e + 2)) ψ.N ∧ H.QS ≤ 4 * ψ.N * φ.ord ∧\n        H.KeptInXp (Level.cyc ψ).KEPT ∧ H.ExceptionalCharacterKept (Level.cyc ψ).KEPT (Level.cyc ψ).psK ∧\n        KerChi ψ H.toHostRaw ∧ TwistForm ψ H.toHostRaw := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean#L20"
+    },
+    "514617": {
+      "name": "UpperTheory.Top.supplyOfAdm",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean",
+      "line": 17,
+      "source_line": "theorem UpperTheory.Top.supplyOfAdm :",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean#L17"
+    },
+    "514633": {
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "source_line": "theorem UpperTheory.FinalTheorems.everyCharacter : UpperTheory.EveryCharacter :=",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.FinalTheorems.everyCharacter : UpperTheory.EveryCharacter :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L10"
+    },
+    "514691": {
+      "name": "UpperTheory.Top.supplyChi",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/SupplyChi.lean",
+      "line": 8,
+      "source_line": "theorem UpperTheory.Top.supplyChi :",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.Top.supplyChi :\n    ∀ ψ : PChar, VWinAt ψ 401 → HostExW (3 / 2) (GChi ψ).req := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/SupplyChi.lean#L8"
+    },
+    "514704": {
+      "name": "UpperTheory.Top.winPairs",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+      "line": 5,
+      "source_line": "theorem UpperTheory.Top.winPairs :",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.Top.winPairs :\n    ∀ (ψ : PChar) (eps c : ℝ), 0 < eps → eps < 1 / 52 → 1 ≤ c → VWinAt ψ 401 → PairEx →\n      ∃ J : ℝ, 1 ≤ J ∧ ∀ y : ℝ, ∃ Z : ℝ, y ≤ Z ∧ ∀ x : ℝ, Z ≤ x → x ≤ Z ^ ((3 : ℝ) / 2) →\n        ∃ (Y : ℝ) (q d e : ℕ), WinDatum ψ eps J c x Y q d e := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L5"
+    },
+    "514708": {
+      "name": "UpperTheory.Top.zeroFreeAll_of_topG",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+      "line": 26,
+      "source_line": "theorem zeroFreeAll_of_topG {la : ℝ} (hla : 1 < la) (h : TopG) (hS : ∀ ψ : PChar, HostExW la (GChi ψ).req) : ZeroFreeAll := by",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem zeroFreeAll_of_topG {la : ℝ} (hla : 1 < la) (h : TopG) (hS : ∀ ψ : PChar, HostExW la (GChi ψ).req) : ZeroFreeAll := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean#L26"
+    },
+    "519471": {
+      "name": "Deduction.zeroFree_of_rpow_window",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean",
+      "line": 11,
+      "source_line": "theorem zeroFree_of_rpow_window (F : CharFamily) {θ δ C : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ)",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem zeroFree_of_rpow_window (F : CharFamily) {θ δ C : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ)\n    (h : ∀ Y₀ : ℝ, ∃ Y : ℝ, Y₀ ≤ Y ∧ ∀ y ∈ Set.Icc Y (Y ^ (1 + δ)), Gm F y ≤ C * y ^ θ) :\n    ZeroFree F θ :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean#L11"
+    },
+    "519480": {
+      "name": "Deduction.landau_window",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean",
+      "line": 83,
+      "source_line": "theorem landau_window {g : ℝ → ℝ} {Φ : ℂ → ℂ} {Z : Set ℂ} (hP : PoleData g Φ Z) {θ δ : ℝ}",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem landau_window {g : ℝ → ℝ} {Φ : ℂ → ℂ} {Z : Set ℂ} (hP : PoleData g Φ Z) {θ δ : ℝ}\n    (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ) (hW : WindowHypU g θ δ) : ∀ ρ ∈ Z, ρ.re ≤ θ := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83"
+    },
+    "519483": {
+      "name": "Deduction.lemmaL",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean",
+      "line": 13,
+      "source_line": "theorem lemmaL (F : CharFamily) {θ δ : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ) (h : WindowHyp F θ δ) :",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L13"
+    },
+    "531299": {
+      "name": "UpperTheory.Gal.Desc.desc",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean",
+      "line": 28,
+      "source_line": "theorem desc : GlobalTheory.Cong.Desc :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean#L28"
+    },
+    "531300": {
+      "name": "UpperTheory.Gal.Desc.descOffT",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean",
+      "line": 31,
+      "source_line": "theorem descOffT : GlobalTheory.Cong.DescOffT := GlobalTheory.Cong.descOffT_of_desc desc",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean#L31"
+    },
+    "531305": {
+      "name": "UpperTheory.Gal.Desc.desc_of",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean",
+      "line": 127,
+      "source_line": "theorem desc_of (hB : BcSpeh) (h1 : CompUnique) (h3 : OneFactor) (hJ : GlobalTheory.Published.JacquetShalikaBound)",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem desc_of (hB : BcSpeh) (h1 : CompUnique) (h3 : OneFactor) (hJ : GlobalTheory.Published.JacquetShalikaBound)\n    (hM : GlobalTheory.Published.CuspidalMultiplicityOne) (hR : SR.SplitRigid) (hT : GOne.Thin) (hU : GOne.UnitOf) (hW : WeakAll) :\n    GlobalTheory.Cong.Desc := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean#L127"
+    },
+    "532846": {
+      "name": "UpperTheory.Gal.Int.coreAll_of",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "line": 20,
+      "source_line": "theorem coreAll_of (seed : SeedFinOdd) (cong : CongFinOdd) (up : UpperTheory.TP.TLiftK) : GlobalTheory.RoadU.CoreAll :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L20"
+    },
+    "532848": {
+      "name": "UpperTheory.Gal.Int.galoisLocalGlobal_of_geometry_lift",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "line": 27,
+      "source_line": "theorem galoisLocalGlobal_of_geometry_lift (geo : UpperTheory.Gal.Int.Geo.GeoOne) (up : UpperTheory.TP.TLiftK) : UpperTheory.GalStar.Row0 recT :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L27"
+    },
+    "532849": {
+      "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_of_geometry_lift",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "line": 30,
+      "source_line": "theorem galoisLocalGlobalStrong_of_geometry_lift (geo : UpperTheory.Gal.Int.Geo.GeoOne) (up : UpperTheory.TP.TLiftK) : UpperTheory.GalStar.Row0b recT :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L30"
+    },
+    "532850": {
+      "name": "UpperTheory.Gal.Int.galoisRepresentations_of_thetaLift",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/GaloisRepresentationsOfThetaLift.lean",
+      "line": 6,
+      "source_line": "theorem galoisRepresentations_of_thetaLift (up : UpperTheory.TP.TLiftK) : UpperTheory.GalStar.Row0b recT := galoisLocalGlobalStrong_of_geometry_lift UpperTheory.Gal.Int.Geo.geoOne_holds up",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/GaloisRepresentationsOfThetaLift.lean#L6"
+    },
+    "533517": {
+      "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean",
+      "line": 6,
+      "source_line": "theorem galoisLocalGlobalStrong_recParameter : UpperTheory.GalStar.Row0b recT := galoisRepresentations_of_thetaLift UpperTheory.TP.K.tLiftK",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem galoisLocalGlobalStrong_recParameter : UpperTheory.GalStar.Row0b recT := galoisRepresentations_of_thetaLift UpperTheory.TP.K.tLiftK",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean#L6"
+    },
+    "552448": {
+      "name": "UpperTheory.Comparison₂.core_gm",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean",
+      "line": 12,
+      "source_line": "theorem UpperTheory.Comparison₂.core_gm :",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.Comparison₂.core_gm :\n    ∀ (Λ : Level) (eD eL K cHH eK C eps : ℝ), 0 < eps → ∃ x1 : ℝ, ∀ x ≥ x1, ∀ (φ : Frame) (H : HostAx φ) (TT : Finset φ.A),\n      EAtH Λ H.toHostRaw TT x eps C → CoreAtH H.toHostRaw TT eD eL K cHH eK eps x →\n        Λ.Gm x ≤ x ^ ((1 : ℝ) / 2 + (eD + eL + 7) * eps) := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean#L12"
+    },
+    "552455": {
+      "name": "UpperTheory.Comparison₂.formB",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean",
+      "line": 8,
+      "source_line": "theorem UpperTheory.Comparison₂.formB :",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean#L8"
+    },
+    "552487": {
+      "name": "UpperTheory.Comparison₂.windowInequality_of_artinInputs",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean",
+      "line": 17,
+      "source_line": "theorem windowInequality_of_artinInputs",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem windowInequality_of_artinInputs\n    (h : ∀ {eps : ℝ} (Fm : Fam eps) (eD eL K cHH eK CL x : ℝ), Tied Fm eD eL K cHH eK CL x → FamCoreConstantBounds (core Fm) eD eL K cHH eK x)\n    (Λ : Level) : ChebyshevInequalityOnWindows @core @Tied Λ := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean#L17"
+    },
+    "552922": {
+      "name": "UpperTheory.T3.supplyOfAdmOf",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+      "line": 13,
+      "source_line": "theorem UpperTheory.T3.supplyOfAdmOf :",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L13"
+    },
+    "553980": {
+      "name": "ChowFormHeightComparison₂.chow_form_height_comparison",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean",
+      "line": 11,
+      "source_line": "theorem ChowFormHeightComparison₂.chow_form_height_comparison : _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → ∀ (K V Ω : Type) [Field K] [NumberField K] [AddCommGroup V] [Module K V] [Module (𝓞 K) V] [IsScalarTower (𝓞 K) K V] [Field Ω] [Algebra K Ω] (Nm : (K →+* ℂ) → V → ℝ) (W : Submodule (𝓞 K) V) (ev : V →ₗ[K] Ω) (D : ℕ) (X : AlgebraicGeometry.Scheme.{0}) [AlgebraicGeometry.IsIntegral X] (p : X ⟶ Sp (𝓞 K)) (L : GlobalTheory.HermLB p) (ψ : Ω →+* X.functionField) (s : W → L.B.Sec) (t a : ℝ), (∀ σ : K →+* ℂ, (starRingEnd ℂ).comp σ ≠ σ) → HasGram Nm → (∀ σ x, Nm ((starRingEnd ℂ).comp σ) x = Nm σ x) → W.FG → Submodule.span K (W : Set V) = ⊤ → GlobalTheory.DegVal.GenRatios ev → 0 < imageDeg ev D → GlobalTheory.ImageModel.IsModelOf Nm W ev D p L ψ s → (L.shift (fun _ => t) (fun _ => rfl)).IsSelfInter a → a ≤ (Module.finrank ℚ K : ℝ) * ((D : ℝ) + 1) * ((imageDeg ev D : ℝ) * (imageHeight Nm W ev D + t)) :=",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem ChowFormHeightComparison₂.chow_form_height_comparison : _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → ∀ (K V Ω : Type) [Field K] [NumberField K] [AddCommGroup V] [Module K V] [Module (𝓞 K) V] [IsScalarTower (𝓞 K) K V] [Field Ω] [Algebra K Ω] (Nm : (K →+* ℂ) → V → ℝ) (W : Submodule (𝓞 K) V) (ev : V →ₗ[K] Ω) (D : ℕ) (X : AlgebraicGeometry.Scheme.{0}) [AlgebraicGeometry.IsIntegral X] (p : X ⟶ Sp (𝓞 K)) (L : GlobalTheory.HermLB p) (ψ : Ω →+* X.functionField) (s : W → L.B.Sec) (t a : ℝ), (∀ σ : K →+* ℂ, (starRingEnd ℂ).comp σ ≠ σ) → HasGram Nm → (∀ σ x, Nm ((starRingEnd ℂ).comp σ) x = Nm σ x) → W.FG → Submodule.span K (W : Set V) = ⊤ → GlobalTheory.DegVal.GenRatios ev → 0 < imageDeg ev D → GlobalTheory.ImageModel.IsModelOf Nm W ev D p L ψ s → (L.shift (fun _ => t) (fun _ => rfl)).IsSelfInter a → a ≤ (Module.finrank ℚ K : ℝ) * ((D : ℝ) + 1) * ((imageDeg ev D : ℝ) * (imageHeight Nm W ev D + t)) :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean#L11"
+    },
+    "554288": {
+      "name": "PositivityTheory.Xj7N.small_sections_injective",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean",
+      "line": 13,
+      "source_line": "theorem PositivityTheory.Xj7N.small_sections_injective : PositivityTheory.Xj7N.NV → _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → ∀ (D : D7) (T : Core D) (j : ℕ) (Y : Deep T j) (e : ℕ) (o : ℝ), Y.Good e o → 2 < Module.finrank ℚ D.host.E / 2 → ∀ (Z : Comp Y.d.Xo₂ Y.d.c₂) (u : GlobalTheory.AllWt.Weight (T.Q.Dw j)) (X : AlgebraicGeometry.Scheme.{0}) [AlgebraicGeometry.IsIntegral X] (p : X ⟶ Sp (𝓞 Y.d.c₂.F)) (L : GlobalTheory.HermLB p) (ψ : Om Z →+* X.functionField) (s : latOn Y.U Z (wtOf (T.Q.Dw j) u 0) → L.B.Sec) (t : ℝ), GoodOn Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0) → GlobalTheory.DegVal.BirOn Y.U Z (wtOf (T.Q.Dw j) u 0) → NoBase Y.U Z (wtOf (T.Q.Dw j) u 0) → 0 < Y.dg u Z → GlobalTheory.ImageModel.IsModelOf (normOn Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0)) (latOn Y.U Z (wtOf (T.Q.Dw j) u 0)) (genPoint Z (cuspOn Y.U Z (wtOf (T.Q.Dw j) u 0))) (dimFlag (T.Q.Dw j)) p L ψ s → ∀ i : ℕ, 1 ≤ i → (smallL Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0) (8 * i) t).encard ≤ ((L.shift (fun _ => t) (fun _ => rfl)).pow (8 * i)).smallSec.encard :=",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem PositivityTheory.Xj7N.small_sections_injective : PositivityTheory.Xj7N.NV → _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → ∀ (D : D7) (T : Core D) (j : ℕ) (Y : Deep T j) (e : ℕ) (o : ℝ), Y.Good e o → 2 < Module.finrank ℚ D.host.E / 2 → ∀ (Z : Comp Y.d.Xo₂ Y.d.c₂) (u : GlobalTheory.AllWt.Weight (T.Q.Dw j)) (X : AlgebraicGeometry.Scheme.{0}) [AlgebraicGeometry.IsIntegral X] (p : X ⟶ Sp (𝓞 Y.d.c₂.F)) (L : GlobalTheory.HermLB p) (ψ : Om Z →+* X.functionField) (s : latOn Y.U Z (wtOf (T.Q.Dw j) u 0) → L.B.Sec) (t : ℝ), GoodOn Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0) → GlobalTheory.DegVal.BirOn Y.U Z (wtOf (T.Q.Dw j) u 0) → NoBase Y.U Z (wtOf (T.Q.Dw j) u 0) → 0 < Y.dg u Z → GlobalTheory.ImageModel.IsModelOf (normOn Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0)) (latOn Y.U Z (wtOf (T.Q.Dw j) u 0)) (genPoint Z (cuspOn Y.U Z (wtOf (T.Q.Dw j) u 0))) (dimFlag (T.Q.Dw j)) p L ψ s → ∀ i : ℕ, 1 ≤ i → (smallL Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0) (8 * i) t).encard ≤ ((L.shift (fun _ => t) (fun _ => rfl)).pow (8 * i)).smallSec.encard :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean#L13"
+    },
+    "555221": {
+      "name": "GlobalTheory.SquareAgree.theta_kernels_agree_up_to_scalar",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean",
+      "line": 79,
+      "source_line": "theorem theta_kernels_agree_up_to_scalar : GlobalTheory.Published.HoweDualityReal → _root_.GlobalTheory.FunPr.ThetaLocalInputs → ∀ (D : D7) (ψ : AddChar (AF D.host.F) ℂ) (θ : InfFam D) (W W₁ X : HSp D) (A : Fr W) (A₁ : Fr W₁)",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean#L79"
+    },
+    "555222": {
+      "name": "GlobalTheory.T.twisted_theta_kernels_agree_up_to_scalar",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean",
+      "line": 189,
+      "source_line": "theorem _root_.GlobalTheory.T.twisted_theta_kernels_agree_up_to_scalar : GlobalTheory.Published.HoweDualityReal → _root_.GlobalTheory.FunPr.ThetaLocalInputs → ∀ (D : D7) (ψ : AddChar (AF D.host.F) ℂ) (θ : InfFam D) (W W₁ X : HSp D) (A : Fr W) (A₁ : Fr W₁)",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean#L189"
+    },
+    "555481": {
+      "name": "GlobalTheory.SquareAgree.twisted_theta_integrals_agree",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean",
+      "line": 17,
+      "source_line": "theorem twisted_theta_integrals_agree : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean#L17"
+    },
+    "555482": {
+      "name": "GlobalTheory.T.twisted_square_theta_integrals_eq",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean",
+      "line": 48,
+      "source_line": "theorem _root_.GlobalTheory.T.twisted_square_theta_integrals_eq : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → GlobalTheory.SquareSt.ThetaIntegralsAgree := by",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem _root_.GlobalTheory.T.twisted_square_theta_integrals_eq : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → GlobalTheory.SquareSt.ThetaIntegralsAgree := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean#L48"
+    },
+    "556473": {
+      "name": "UpperTheory.LiteratureTheorems.eis_bl_of_literature",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 561,
+      "source_line": "theorem UpperTheory.LiteratureTheorems.eis_bl_of_literature (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) : GlobalTheory.ThK.Dbl.EisBL :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L561"
+    },
+    "556474": {
+      "name": "UpperTheory.LiteratureTheorems.siegel_weil_std_of_literature",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 563,
+      "source_line": "theorem UpperTheory.LiteratureTheorems.siegel_weil_std_of_literature (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) : GlobalTheory.ThK.Dbl.SiegelWeilStd :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L563"
+    },
+    "556475": {
+      "name": "UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 565,
+      "source_line": "theorem UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) : GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree ∧ GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L565"
+    },
+    "556496": {
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "source_line": "theorem UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) (hV : UpperTheory.Top.VWin) : UpperTheory.EveryCharacter :=",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) (hV : UpperTheory.Top.VWin) : UpperTheory.EveryCharacter :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L810"
+    },
+    "559048": {
+      "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 44,
+      "source_line": "theorem nonempty_hyps_definite_side_of_closed_bound : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.CovTop.CovolumeBoundOfX → ∀ (hL : _root_.UpperTheory.Zero.LLC.RecTExists), (∀ cDep : ℝ, _root_.GlobalTheory.Fc.RL.LinkedAt (_root_.GlobalTheory.Mem.Top.Bl.parametersOfDependence hL cDep) (fun Q L => _root_.GlobalTheory.Fc.R1.SlotNormCondition Q L fun 𝒞 => Formalism.MainNotions.Closed 𝒞 fun Fm _ => _root_.GlobalTheory.NLink.BoundAtTwoThreeFamilyFonAlt Fm)) → Nonempty (_root_.GlobalTheory.Fc.HypsAlt S0.NL _root_.GlobalTheory.Fc.DefiniteSideCondition) := by",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L44"
+    },
+    "559049": {
+      "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 69,
+      "source_line": "theorem every_character_of_theta_integrals_local_matching (P : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses) (F : _root_.GlobalTheory.FunPr.ThetaLocalInputs) (hA : GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree)",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L69"
+    },
+    "559312": {
+      "name": "SelfIntersectionVolumeEstimates.topCovolSlim2_use_alt_alt",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean",
+      "line": 16,
+      "source_line": "theorem topCovolSlim2_use_alt_alt : GlobalTheory.CompanionTheory.Hypotheses₂.ResolutionCharZero → GlobalTheory.CompanionTheory.Hypotheses₂.PrincipalisationCharZero → GlobalTheory.CompanionTheory.Hypotheses₂.PoincareLelongInv → PositivityTheory.MbHsUse.HSUse → ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.MoriwakiBigStatement → HT.FarguesExact → GR.ZarhinStatement → Pub.NefRR → GlobalTheory.Published.SiegelToroidalIntegral → GlobalTheory.Published.ToroidalForFanKS → GlobalTheory.Published.SemiAbelianLieSeminegative → GlobalTheory.Published.PointSeparationPair → GlobalTheory.Published.ArDegree → _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → GlobalTheory.Published.GrothendieckDeformation → _root_.GlobalTheory.CovTop.CovolumeBoundOfX :=",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem topCovolSlim2_use_alt_alt : GlobalTheory.CompanionTheory.Hypotheses₂.ResolutionCharZero → GlobalTheory.CompanionTheory.Hypotheses₂.PrincipalisationCharZero → GlobalTheory.CompanionTheory.Hypotheses₂.PoincareLelongInv → PositivityTheory.MbHsUse.HSUse → ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.MoriwakiBigStatement → HT.FarguesExact → GR.ZarhinStatement → Pub.NefRR → GlobalTheory.Published.SiegelToroidalIntegral → GlobalTheory.Published.ToroidalForFanKS → GlobalTheory.Published.SemiAbelianLieSeminegative → GlobalTheory.Published.PointSeparationPair → GlobalTheory.Published.ArDegree → _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → GlobalTheory.Published.GrothendieckDeformation → _root_.GlobalTheory.CovTop.CovolumeBoundOfX :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean#L16"
+    },
+    "559316": {
+      "name": "UpperTheory.Top.zero_free_all_of_green_v_win",
+      "kind": "theorem",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+      "line": 12,
+      "source_line": "theorem UpperTheory.Top.zero_free_all_of_green_v_win (hG : GlobalTheory.GLq.Green) (hV : UpperTheory.Top.VWin)",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem UpperTheory.Top.zero_free_all_of_green_v_win (hG : GlobalTheory.GLq.Green) (hV : UpperTheory.Top.VWin)\n    (h : Nonempty (_root_.GlobalTheory.Fc.HypsAlt (fun 𝒞 => Closed 𝒞 fun Fm _ => LinkN Fm) _root_.GlobalTheory.Fc.DefiniteSideCondition)) : Formalism.HC.ZeroFreeAll :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean#L12"
+    },
+    "655523": {
+      "name": "PositivityTheory.SiegelWeilFormula.Fin.siegelWeilStd",
+      "kind": "theorem",
+      "file": "Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean",
+      "line": 8,
+      "source_line": "theorem siegelWeilStd : SiegelWeilStd := siegelWeilStd_of_ct (Act.ctSplit_of kfour.auxEx kfour.coefEx)",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem siegelWeilStd : SiegelWeilStd := siegelWeilStd_of_ct (Act.ctSplit_of kfour.auxEx kfour.coefEx)",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean#L8"
+    },
+    "685973": {
+      "name": "PositivityTheory.RgEis.Hd.eisBL",
+      "kind": "theorem",
+      "file": "Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean",
+      "line": 101,
+      "source_line": "theorem eisBL : GlobalTheory.ThK.Dbl.EisBL :=",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem eisBL : GlobalTheory.ThK.Dbl.EisBL :=",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean#L101"
+    },
+    "933521": {
+      "name": "Formalism.HC.level_of_tiedWin",
+      "kind": "theorem",
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 68,
+      "source_line": "theorem level_of_tiedWin {Λ : Level} {la : ℝ} (h112 : ChebyshevInequalityOnWindows @core @Tied Λ) (hB : Λ.FormBAt la)",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem level_of_tiedWin {Λ : Level} {la : ℝ} (h112 : ChebyshevInequalityOnWindows @core @Tied Λ) (hB : Λ.FormBAt la)\n    (h : ChebyshevInequalityAtWindowScale @core @Tied la Λ) : Λ.ZeroFreeLevel := by",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L68"
+    },
+    "933522": {
+      "name": "Formalism.HC.zeroFreeOn_of_tiedWin",
+      "kind": "theorem",
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 83,
+      "source_line": "theorem zeroFreeOn_of_tiedWin {Q : PChar → Prop}",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L83"
+    },
+    "933523": {
+      "name": "Formalism.HC.zeroFreeOn_of_tiedWin_cyc",
+      "kind": "theorem",
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 90,
+      "source_line": "theorem zeroFreeOn_of_tiedWin_cyc {Q : PChar → Prop} {la : ℝ} (hla : 1 < la)",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L90"
+    },
+    "1022210": {
+      "name": "riemannHypothesis",
+      "kind": "theorem",
+      "file": "Main.lean",
+      "line": 4,
+      "source_line": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L4"
+    },
+    "1022211": {
+      "name": "riemannZeta_eq_zero_re",
+      "kind": "theorem",
+      "file": "Main.lean",
+      "line": 6,
+      "source_line": "theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := rhOfAll",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := rhOfAll",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L6"
+    },
+    "1022212": {
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "kind": "theorem",
+      "file": "Main.lean",
+      "line": 8,
+      "source_line": "theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := allChi",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := allChi",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L8"
+    },
+    "1022213": {
+      "name": "LFunction_eq_zero_re",
+      "kind": "theorem",
+      "file": "Main.lean",
+      "line": 10,
+      "source_line": "theorem LFunction_eq_zero_re : DirichletLZerosOnLine := claimAll.2.1",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem LFunction_eq_zero_re : DirichletLZerosOnLine := claimAll.2.1",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L10"
+    },
+    "1022214": {
+      "name": "LFunction_eq_zero_re_of_isPrimitive",
+      "kind": "theorem",
+      "file": "Main.lean",
+      "line": 12,
+      "source_line": "theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := critAll",
+      "leaf_on_source_line": true,
+      "signature_excerpt": "theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := critAll",
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L12"
+    },
+    "1063436": {
+      "name": "allChi",
+      "kind": "theorem",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "source_line": "theorem allChi : UpperTheory.EveryCharacter := UpperTheory.FinalTheorems.everyCharacter",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L7"
+    },
+    "1063437": {
+      "name": "rhOfAll",
+      "kind": "theorem",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 9,
+      "source_line": "theorem rhOfAll : RiemannHypothesis := Formalism.VW.rh_of_every allChi",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L9"
+    },
+    "1063438": {
+      "name": "critAll",
+      "kind": "theorem",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 11,
+      "source_line": "theorem critAll (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (hχ : χ.IsPrimitive) (s : ℂ)",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L11"
+    },
+    "1063439": {
+      "name": "claimAll",
+      "kind": "theorem",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 15,
+      "source_line": "theorem claimAll : Claim.HalfPlane ∧ Claim.Strip ∧ Claim.Zeta :=",
+      "leaf_on_source_line": true,
+      "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L15"
+    }
+  }
+}

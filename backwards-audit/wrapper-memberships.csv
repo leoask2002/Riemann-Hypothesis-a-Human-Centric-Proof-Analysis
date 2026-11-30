@@ -1,0 +1,6 @@
+consumer,producer,statement,term,disposition
+1022210,1063437,RiemannHypothesis,rhOfAll,checked literal forwarding/projection; preserve output predicate
+1022211,1063437,RiemannZetaZerosOnLine,rhOfAll,checked literal forwarding/projection; preserve output predicate
+1022212,1063436,DirichletLNonvanishingRightOfHalf,allChi,checked literal forwarding/projection; preserve output predicate
+1022213,1063439,DirichletLZerosOnLine,claimAll.2.1,checked literal forwarding/projection; preserve output predicate
+1022214,1063438,PrimitiveDirichletLZerosOnLine,critAll,checked literal forwarding/projection; preserve output predicate

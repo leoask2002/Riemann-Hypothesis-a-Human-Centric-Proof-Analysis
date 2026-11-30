@@ -1,0 +1,60 @@
+{
+  "units": {
+    "R": "",
+    "T": "",
+    "W": "R",
+    "F": "RT",
+    "B": "FW",
+    "P": "",
+    "H": "BP",
+    "D": "H"
+  },
+  "context": {
+    "R": "arithmetic",
+    "W": "arithmetic",
+    "T": "geometry",
+    "F": "geometry",
+    "B": "comparison",
+    "P": "analysis",
+    "H": "analysis",
+    "D": "analysis"
+  },
+  "feasible_orders": 30,
+  "frontier": [
+    {
+      "peak": 2,
+      "switches": 4,
+      "criterion_position": 6,
+      "orders": 1,
+      "example": "RTFWBPHD"
+    },
+    {
+      "peak": 3,
+      "switches": 3,
+      "criterion_position": 6,
+      "orders": 1,
+      "example": "RWTFBPHD"
+    },
+    {
+      "peak": 3,
+      "switches": 4,
+      "criterion_position": 5,
+      "orders": 1,
+      "example": "RWTFPBHD"
+    },
+    {
+      "peak": 3,
+      "switches": 5,
+      "criterion_position": 1,
+      "orders": 1,
+      "example": "PRTFWBHD"
+    },
+    {
+      "peak": 4,
+      "switches": 4,
+      "criterion_position": 1,
+      "orders": 1,
+      "example": "PRWTFBHD"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "graph_nodes": 1063440,
+  "unique_pairs": 10944946,
+  "field_labels": [
+    "Algebraic geometry",
+    "Algebraic number theory",
+    "Analysis (general)",
+    "Analytic number theory",
+    "Arithmetic geometry",
+    "Combinatorics",
+    "Complex analysis",
+    "Differential and spectral geometry",
+    "Field theory and polynomials",
+    "Group theory",
+    "Homological algebra and cohomology",
+    "Lie and topological groups",
+    "Linear and multilinear algebra",
+    "Logic and foundations",
+    "Measure theory and integration",
+    "Modular and automorphic forms",
+    "Representation theory",
+    "Rings and commutative algebra",
+    "Unclassified"
+  ],
+  "scopes": {
+    "all": {
+      "declarations": 1063440,
+      "with_direct_evidence": 948928,
+      "no_direct_evidence": 114512,
+      "multiple_prerequisite_labels": 776339,
+      "single_prerequisite_label": 172589,
+      "distinct_prerequisite_pairs_for_these_consumers": 10944946,
+      "mean_profile_over_nonempty": {
+        "Algebraic geometry": 0.23144501216415114,
+        "Algebraic number theory": 0.03609284013874148,
+        "Analysis (general)": 0.0031800596424472953,
+        "Analytic number theory": 0.004201547873698774,
+        "Arithmetic geometry": 0.2569356976663748,
+        "Combinatorics": 0.0004968111323520021,
+        "Complex analysis": 0.019091444040528333,
+        "Differential and spectral geometry": 0.001570712088944199,
+        "Field theory and polynomials": 0.0005187834269219875,
+        "Group theory": 0.0038828950335668177,
+        "Homological algebra and cohomology": 0.007305402408876572,
+        "Lie and topological groups": 0.007213450420983325,
+        "Linear and multilinear algebra": 0.002571589845171174,
+        "Logic and foundations": 2.1076414648951237e-06,
+        "Measure theory and integration": 0.0007501213956589923,
+        "Modular and automorphic forms": 0.04695971975152765,
+        "Representation theory": 0.0618558201040129,
+        "Rings and commutative algebra": 0.06285116909235754,
+        "Unclassified": 0.25307481613222016
+      }
+    },
+    "theorems": {
+      "declarations": 818755,
+      "with_direct_evidence": 742012,
+      "no_direct_evidence": 76743,
+      "multiple_prerequisite_labels": 618250,
+      "single_prerequisite_label": 123762,
+      "distinct_prerequisite_pairs_for_these_consumers": 9208086,
+      "mean_profile_over_nonempty": {
+        "Algebraic geometry": 0.24187718598585653,
+        "Algebraic number theory": 0.03594543693462988,
+        "Analysis (general)": 0.003439242513642864,
+        "Analytic number theory": 0.004172762062281755,
+        "Arithmetic geometry": 0.2644553923367678,
+        "Combinatorics": 0.00046639052948432044,
+        "Complex analysis": 0.019278212432895382,
+        "Differential and spectral geometry": 0.001849913163496752,
+        "Field theory and polynomials": 0.0004869920568717035,
+        "Group theory": 0.0035713121025792026,
+        "Homological algebra and cohomology": 0.0065782516137713656,
+        "Lie and topological groups": 0.007448313539084177,
+        "Linear and multilinear algebra": 0.002614510469338708,
+        "Logic and foundations": 2.6953741988000195e-06,
+        "Measure theory and integration": 0.0007469000769677056,
+        "Modular and automorphic forms": 0.049291251782052924,
+        "Representation theory": 0.06417712780181697,
+        "Rings and commutative algebra": 0.055081843221963994,
+        "Unclassified": 0.2385162660022991
+      }
+    },
+    "ordinary_rh_cone": {
+      "declarations": 806982,
+      "with_direct_evidence": 716924,
+      "no_direct_evidence": 90058,
+      "multiple_prerequisite_labels": 589856,
+      "single_prerequisite_label": 127068,
+      "distinct_prerequisite_pairs_for_these_consumers": 8197610,
+      "mean_profile_over_nonempty": {
+        "Algebraic geometry": 0.23189680016398112,
+        "Algebraic number theory": 0.03543361773983363,
+        "Analysis (general)": 0.003255388612408288,
+        "Analytic number theory": 0.0035930598834057765,
+        "Arithmetic geometry": 0.25033172012157534,
+        "Combinatorics": 0.00017087877941620496,
+        "Complex analysis": 0.019918649307854048,
+        "Differential and spectral geometry": 0.0019996877334006926,
+        "Field theory and polynomials": 0.0002580894940645107,
+        "Group theory": 0.00420285308995093,
+        "Homological algebra and cohomology": 0.008230051555566928,
+        "Lie and topological groups": 0.00785144801559684,
+        "Linear and multilinear algebra": 0.0027297722140056796,
+        "Logic and foundations": 2.789695978932216e-06,
+        "Measure theory and integration": 0.000770798349470567,
+        "Modular and automorphic forms": 0.05118802089104984,
+        "Representation theory": 0.06965568192217826,
+        "Rings and commutative algebra": 0.06051711061280852,
+        "Unclassified": 0.24799358181745387
+      }
+    },
+    "five_target_union": {
+      "declarations": 807003,
+      "with_direct_evidence": 716940,
+      "no_direct_evidence": 90063,
+      "multiple_prerequisite_labels": 589865,
+      "single_prerequisite_label": 127075,
+      "distinct_prerequisite_pairs_for_these_consumers": 8197645,
+      "mean_profile_over_nonempty": {
+        "Algebraic geometry": 0.23189162490691273,
+        "Algebraic number theory": 0.035438359738861204,
+        "Analysis (general)": 0.0032553159616735003,
+        "Analytic number theory": 0.0036042312195127477,
+        "Arithmetic geometry": 0.25032613345111204,
+        "Combinatorics": 0.00017087496590256274,
+        "Complex analysis": 0.019918204781967742,
+        "Differential and spectral geometry": 0.0019996431062300306,
+        "Field theory and polynomials": 0.00025808373426326503,
+        "Group theory": 0.004202759294585293,
+        "Homological algebra and cohomology": 0.008229867884932162,
+        "Lie and topological groups": 0.00785127279428369,
+        "Linear and multilinear algebra": 0.0027297112934887265,
+        "Logic and foundations": 2.7896337210924204e-06,
+        "Measure theory and integration": 0.0007707811475100243,
+        "Modular and automorphic forms": 0.05119241129796313,
+        "Representation theory": 0.06965412741146501,
+        "Rings and commutative algebra": 0.060515760048228784,
+        "Unclassified": 0.2479880473273863
+      }
+    }
+  },
+  "examples": [
+    {
+      "role": "public theorem",
+      "id": 1022210,
+      "name": "riemannHypothesis",
+      "file": "Main.lean",
+      "line": 4,
+      "kind": "theorem",
+      "direct_users": 0,
+      "own_fields": {
+        "Analytic number theory": 1.0
+      },
+      "unique_premises": 1,
+      "evidence": "present",
+      "profile_half_units": {
+        "Analytic number theory": 2
+      },
+      "normalized_profile": {
+        "Analytic number theory": "1"
+      }
+    },
+    {
+      "role": "public theorem",
+      "id": 1022211,
+      "name": "riemannZeta_eq_zero_re",
+      "file": "Main.lean",
+      "line": 6,
+      "kind": "theorem",
+      "direct_users": 0,
+      "own_fields": {
+        "Analytic number theory": 1.0
+      },
+      "unique_premises": 2,
+      "evidence": "present",
+      "profile_half_units": {
+        "Analytic number theory": 4
+      },
+      "normalized_profile": {
+        "Analytic number theory": "1"
+      }
+    },
+    {
+      "role": "public theorem",
+      "id": 1022212,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "kind": "theorem",
+      "direct_users": 0,
+      "own_fields": {
+        "Analytic number theory": 1.0
+      },
+      "unique_premises": 2,
+      "evidence": "present",
+      "profile_half_units": {
+        "Analytic number theory": 4
+      },
+      "normalized_profile": {
+        "Analytic number theory": "1"
+      }
+    },
+    {
+      "role": "public theorem",
+      "id": 1022213,
+      "name": "LFunction_eq_zero_re",
+      "file": "Main.lean",
+      "line": 10,
+      "kind": "theorem",
+      "direct_users": 0,
+      "own_fields": {
+        "Analytic number theory": 1.0
+      },
+      "unique_premises": 5,
+      "evidence": "present",
+      "profile_half_units": {
+        "Algebraic number theory": 3,
+        "Analytic number theory": 4,
+        "Modular and automorphic forms": 3
+      },
+      "normalized_profile": {
+        "Algebraic number theory": "3/10",
+        "Analytic number theory": "2/5",
+        "Modular and automorphic forms": "3/10"
+      }
+    },
+    {
+      "role": "public theorem",
+      "id": 1022214,
+      "name": "LFunction_eq_zero_re_of_isPrimitive",
+      "file": "Main.lean",
+      "line": 12,
+      "kind": "theorem",
+      "direct_users": 0,
+      "own_fields": {
+        "Analytic number theory": 1.0
+      },
+      "unique_premises": 2,
+      "evidence": "present",
+      "profile_half_units": {
+        "Analytic number theory": 4
+      },
+      "normalized_profile": {
+        "Analytic number theory": "1"
+      }
+    },
+    {
+      "role": "theorem with most distinct direct users",
+      "id": 289846,
+      "name": "GlobalTheory.LocalData.isLocalField",
+      "file": "Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean",
+      "line": 194,
+      "kind": "theorem",
+      "direct_users": 3813,
+      "own_fields": {
+        "Algebraic geometry": 0.5,
+        "Arithmetic geometry": 0.5
+      },
+      "unique_premises": 2,
+      "evidence": "present",
+      "profile_half_units": {
+        "Algebraic geometry": 2,
+        "Arithmetic geometry": 2
+      },
+      "normalized_profile": {
+        "Algebraic geometry": "1/2",
+        "Arithmetic geometry": "1/2"
+      }
+    },
+    {
+      "role": "high-use theorem with direct evidence",
+      "id": 1039899,
+      "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.pull_isLB",
+      "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/BCTools.lean",
+      "line": 102,
+      "kind": "theorem",
+      "direct_users": 1976,
+      "own_fields": {
+        "Algebraic geometry": 0.5,
+        "Arithmetic geometry": 0.5
+      },
+      "unique_premises": 12,
+      "evidence": "present",
+      "profile_half_units": {
+        "Algebraic geometry": 12,
+        "Arithmetic geometry": 12
+      },
+      "normalized_profile": {
+        "Algebraic geometry": "1/2",
+        "Arithmetic geometry": "1/2"
+      }
+    },
+    {
+      "role": "high-use theorem with direct evidence",
+      "id": 1040489,
+      "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.exists_chart",
+      "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/PullCub.lean",
+      "line": 84,
+      "kind": "theorem",
+      "direct_users": 1593,
+      "own_fields": {
+        "Algebraic geometry": 0.5,
+        "Arithmetic geometry": 0.5
+      },
+      "unique_premises": 2,
+      "evidence": "present",
+      "profile_half_units": {
+        "Algebraic geometry": 2,
+        "Arithmetic geometry": 2
+      },
+      "normalized_profile": {
+        "Algebraic geometry": "1/2",
+        "Arithmetic geometry": "1/2"
+      }
+    },
+    {
+      "role": "high-use theorem with direct evidence",
+      "id": 1040485,
+      "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.gm_res",
+      "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/PullCub.lean",
+      "line": 23,
+      "kind": "theorem",
+      "direct_users": 1266,
+      "own_fields": {
+        "Algebraic geometry": 0.5,
+        "Arithmetic geometry": 0.5
+      },
+      "unique_premises": 3,
+      "evidence": "present",
+      "profile_half_units": {
+        "Algebraic geometry": 3,
+        "Arithmetic geometry": 3
+      },
+      "normalized_profile": {
+        "Algebraic geometry": "1/2",
+        "Arithmetic geometry": "1/2"
+      }
+    }
+  ],
+  "archive": {
+    "filename": "all-declaration-premise-field-profiles.zip",
+    "bytes": 5120970,
+    "sha256": "f6eb93dbe874fc3662b35b898db4f4508c0ea391a4ef9a1e26d1ab34124e8e9d"
+  }
+}

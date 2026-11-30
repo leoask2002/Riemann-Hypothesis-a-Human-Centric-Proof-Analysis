@@ -1,0 +1,271 @@
+group,metric,rank,id,name,module,kind,score
+All,project_consumers,1,24,Nat,Init.Prelude,inductive,975594
+All,project_consumers,2,0,Eq,Init.Prelude,inductive,930955
+All,project_consumers,3,31,OfNat.ofNat,Init.Prelude,def,773580
+All,project_consumers,4,976,CommSemiring.toSemiring,Mathlib.Algebra.Ring.Defs,def,653560
+All,project_consumers,5,1471,Membership.mem,Init.Prelude,def,605131
+All,project_consumers,6,302,id,Init.Prelude,def,571115
+All,project_consumers,7,1795,CommRing.toCommSemiring,Mathlib.Algebra.Ring.Defs,def,561582
+All,project_consumers,8,1809,DFunLike.coe,Mathlib.Data.FunLike.Basic,def,552450
+All,project_consumers,9,934,Semiring.toNonAssocSemiring,Mathlib.Algebra.Ring.Defs,def,551676
+All,project_consumers,10,5169,SetLike.instMembership,Mathlib.Data.SetLike.Basic,def,542945
+All,project_consumers,11,54,Fin,Init.Prelude,inductive,536181
+All,project_consumers,12,1013,Field.toSemifield,Mathlib.Algebra.Field.Defs,def,534407
+All,project_consumers,13,199,congrArg,Init.Prelude,theorem,518632
+All,project_consumers,14,995,Semifield.toDivisionSemiring,Mathlib.Algebra.Field.Defs,def,498608
+All,project_consumers,15,972,DivisionSemiring.toSemiring,Mathlib.Algebra.Field.Defs,def,492789
+All,project_consumers,16,14,HAdd.hAdd,Init.Prelude,def,489265
+All,project_consumers,17,16,instHAdd,Init.Prelude,def,489265
+All,project_consumers,18,1,Eq.refl,Init.Prelude,constructor,487565
+All,project_consumers,19,324,HMul.hMul,Init.Prelude,def,482770
+All,project_consumers,20,81,instOfNatNat,Init.Prelude,def,477864
+All,project_consumers,21,506,Semiring.toMonoid,Mathlib.Algebra.Ring.Defs,def,466491
+All,project_consumers,22,329,instHMul,Init.Prelude,def,457598
+All,project_consumers,23,212,Eq.symm,Init.Prelude,theorem,445129
+All,project_consumers,24,634,Eq.mpr,Init.Core,def,437991
+All,project_consumers,25,616,Eq.trans,Init.Prelude,theorem,421384
+All,project_consumers,26,33,Zero.toOfNat0,Init.Data.Zero,def,391010
+All,project_consumers,27,848,Field,Mathlib.Algebra.Field.Defs,inductive,387676
+All,project_consumers,28,1199,Field.toDivisionRing,Mathlib.Algebra.Field.Defs,def,362867
+All,project_consumers,29,912,MulZeroClass.toZero,Mathlib.Algebra.GroupWithZero.Defs,def,361565
+All,project_consumers,30,4476,Complex,Mathlib.Data.Complex.Basic,inductive,360437
+All,two_step_walks,1,24,Nat,Init.Prelude,inductive,6660352
+All,two_step_walks,2,976,CommSemiring.toSemiring,Mathlib.Algebra.Ring.Defs,def,4477262
+All,two_step_walks,3,848,Field,Mathlib.Algebra.Field.Defs,inductive,4402396
+All,two_step_walks,4,1795,CommRing.toCommSemiring,Mathlib.Algebra.Ring.Defs,def,4356773
+All,two_step_walks,5,1013,Field.toSemifield,Mathlib.Algebra.Field.Defs,def,4182940
+All,two_step_walks,6,972,DivisionSemiring.toSemiring,Mathlib.Algebra.Field.Defs,def,3756513
+All,two_step_walks,7,995,Semifield.toDivisionSemiring,Mathlib.Algebra.Field.Defs,def,3747798
+All,two_step_walks,8,1471,Membership.mem,Init.Prelude,def,3508213
+All,two_step_walks,9,54,Fin,Init.Prelude,inductive,3347971
+All,two_step_walks,10,5169,SetLike.instMembership,Mathlib.Data.SetLike.Basic,def,3277758
+All,two_step_walks,11,31,OfNat.ofNat,Init.Prelude,def,3113240
+All,two_step_walks,12,55491,NumberField,Mathlib.NumberTheory.NumberField.Basic,inductive,2863599
+All,two_step_walks,13,934,Semiring.toNonAssocSemiring,Mathlib.Algebra.Ring.Defs,def,2740542
+All,two_step_walks,14,0,Eq,Init.Prelude,inductive,2722025
+All,two_step_walks,15,1199,Field.toDivisionRing,Mathlib.Algebra.Field.Defs,def,2719135
+All,two_step_walks,16,532,Subtype,Init.Prelude,inductive,2656652
+All,two_step_walks,17,980,Semifield.toCommSemiring,Mathlib.Algebra.Field.Defs,def,2643888
+All,two_step_walks,18,4476,Complex,Mathlib.Data.Complex.Basic,inductive,2505487
+All,two_step_walks,19,508,CommRing,Mathlib.Algebra.Ring.Defs,inductive,2374591
+All,two_step_walks,20,61609,NumberField.RingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,2309940
+All,two_step_walks,21,61646,NumberField.instCommRingRingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,2296705
+All,two_step_walks,22,1809,DFunLike.coe,Mathlib.Data.FunLike.Basic,def,2215277
+All,two_step_walks,23,506,Semiring.toMonoid,Mathlib.Algebra.Ring.Defs,def,2209970
+All,two_step_walks,24,996,Field.toCommRing,Mathlib.Algebra.Field.Defs,def,1937817
+All,two_step_walks,25,81,instOfNatNat,Init.Prelude,def,1896052
+All,two_step_walks,26,15509,Algebra,Mathlib.Algebra.Algebra.Defs,inductive,1830655
+All,two_step_walks,27,485,Semiring.toAddCommMonoid,Mathlib.Algebra.Ring.Defs,def,1789678
+All,two_step_walks,28,42709,Matrix,Mathlib.LinearAlgebra.Matrix.Defs,def,1672488
+All,two_step_walks,29,14,HAdd.hAdd,Init.Prelude,def,1641858
+All,two_step_walks,30,16,instHAdd,Init.Prelude,def,1641858
+All,three_step_walks,1,24,Nat,Init.Prelude,inductive,29943261
+All,three_step_walks,2,848,Field,Mathlib.Algebra.Field.Defs,inductive,26636444
+All,three_step_walks,3,1795,CommRing.toCommSemiring,Mathlib.Algebra.Ring.Defs,def,20449814
+All,three_step_walks,4,976,CommSemiring.toSemiring,Mathlib.Algebra.Ring.Defs,def,20299191
+All,three_step_walks,5,1013,Field.toSemifield,Mathlib.Algebra.Field.Defs,def,19737001
+All,three_step_walks,6,55491,NumberField,Mathlib.NumberTheory.NumberField.Basic,inductive,18805587
+All,three_step_walks,7,972,DivisionSemiring.toSemiring,Mathlib.Algebra.Field.Defs,def,17145302
+All,three_step_walks,8,995,Semifield.toDivisionSemiring,Mathlib.Algebra.Field.Defs,def,17006495
+All,three_step_walks,9,1471,Membership.mem,Init.Prelude,def,15648523
+All,three_step_walks,10,5169,SetLike.instMembership,Mathlib.Data.SetLike.Basic,def,14766762
+All,three_step_walks,11,1199,Field.toDivisionRing,Mathlib.Algebra.Field.Defs,def,14448667
+All,three_step_walks,12,980,Semifield.toCommSemiring,Mathlib.Algebra.Field.Defs,def,13403934
+All,three_step_walks,13,532,Subtype,Init.Prelude,inductive,13024493
+All,three_step_walks,14,54,Fin,Init.Prelude,inductive,12904359
+All,three_step_walks,15,508,CommRing,Mathlib.Algebra.Ring.Defs,inductive,12332382
+All,three_step_walks,16,61609,NumberField.RingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,11276607
+All,three_step_walks,17,61646,NumberField.instCommRingRingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,11212452
+All,three_step_walks,18,31,OfNat.ofNat,Init.Prelude,def,10916616
+All,three_step_walks,19,996,Field.toCommRing,Mathlib.Algebra.Field.Defs,def,10625057
+All,three_step_walks,20,934,Semiring.toNonAssocSemiring,Mathlib.Algebra.Ring.Defs,def,10454712
+All,three_step_walks,21,4476,Complex,Mathlib.Data.Complex.Basic,inductive,10062913
+All,three_step_walks,22,15509,Algebra,Mathlib.Algebra.Algebra.Defs,inductive,9493836
+All,three_step_walks,23,0,Eq,Init.Prelude,inductive,9122925
+All,three_step_walks,24,506,Semiring.toMonoid,Mathlib.Algebra.Ring.Defs,def,9104363
+All,three_step_walks,25,117391,AlgebraicGeometry.Scheme,Mathlib.AlgebraicGeometry.Scheme,inductive,8054416
+All,three_step_walks,26,61815,NumberField.RingOfIntegers.instAlgebra_1,Mathlib.NumberTheory.NumberField.Basic,def,7724966
+All,three_step_walks,27,485,Semiring.toAddCommMonoid,Mathlib.Algebra.Ring.Defs,def,7419499
+All,three_step_walks,28,1809,DFunLike.coe,Mathlib.Data.FunLike.Basic,def,7238815
+All,three_step_walks,29,63621,Subfield,Mathlib.Algebra.Field.Subfield.Defs,inductive,7103662
+All,three_step_walks,30,1840,NonUnitalCommRing.toNonUnitalNonAssocCommRing,Mathlib.Algebra.Ring.Defs,def,6892657
+Mathlib,project_consumers,1,976,CommSemiring.toSemiring,Mathlib.Algebra.Ring.Defs,def,653560
+Mathlib,project_consumers,2,1795,CommRing.toCommSemiring,Mathlib.Algebra.Ring.Defs,def,561582
+Mathlib,project_consumers,3,1809,DFunLike.coe,Mathlib.Data.FunLike.Basic,def,552450
+Mathlib,project_consumers,4,934,Semiring.toNonAssocSemiring,Mathlib.Algebra.Ring.Defs,def,551676
+Mathlib,project_consumers,5,5169,SetLike.instMembership,Mathlib.Data.SetLike.Basic,def,542945
+Mathlib,project_consumers,6,1013,Field.toSemifield,Mathlib.Algebra.Field.Defs,def,534407
+Mathlib,project_consumers,7,995,Semifield.toDivisionSemiring,Mathlib.Algebra.Field.Defs,def,498608
+Mathlib,project_consumers,8,972,DivisionSemiring.toSemiring,Mathlib.Algebra.Field.Defs,def,492789
+Mathlib,project_consumers,9,506,Semiring.toMonoid,Mathlib.Algebra.Ring.Defs,def,466491
+Mathlib,project_consumers,10,848,Field,Mathlib.Algebra.Field.Defs,inductive,387676
+Mathlib,project_consumers,11,1199,Field.toDivisionRing,Mathlib.Algebra.Field.Defs,def,362867
+Mathlib,project_consumers,12,912,MulZeroClass.toZero,Mathlib.Algebra.GroupWithZero.Defs,def,361565
+Mathlib,project_consumers,13,4476,Complex,Mathlib.Data.Complex.Basic,inductive,360437
+Mathlib,project_consumers,14,485,Semiring.toAddCommMonoid,Mathlib.Algebra.Ring.Defs,def,354107
+Mathlib,project_consumers,15,1418,AddMonoid.toAddZeroClass,Mathlib.Algebra.Group.Defs,def,334269
+Mathlib,project_consumers,16,6033,RingHom,Mathlib.Algebra.Ring.Hom.Defs,inductive,319456
+Mathlib,project_consumers,17,956,Distrib.toMul,Mathlib.Algebra.Ring.Defs,def,318213
+Mathlib,project_consumers,18,960,instDistribOfSemiring,Mathlib.Algebra.Ring.Defs,def,316475
+Mathlib,project_consumers,19,1169,Ring.toAddGroupWithOne,Mathlib.Algebra.Ring.Defs,def,314161
+Mathlib,project_consumers,20,17402,Semiring.toModule,Mathlib.Algebra.Module.Defs,def,309339
+Mathlib,project_consumers,21,980,Semifield.toCommSemiring,Mathlib.Algebra.Field.Defs,def,308211
+Mathlib,project_consumers,22,8271,Fin.fintype,Mathlib.Data.Fintype.Basic,def,307259
+Mathlib,project_consumers,23,1149,AddGroupWithOne.toAddMonoidWithOne,Mathlib.Data.Int.Cast.Defs,def,294654
+Mathlib,project_consumers,24,1268,MulOneClass.toMulOne,Mathlib.Algebra.Group.Defs,def,291514
+Mathlib,project_consumers,25,1415,AddZeroClass.toAddZero,Mathlib.Algebra.Group.Defs,def,289606
+Mathlib,project_consumers,26,996,Field.toCommRing,Mathlib.Algebra.Field.Defs,def,283530
+Mathlib,project_consumers,27,2514,AddCommGroup.toAddCommMonoid,Mathlib.Algebra.Group.Defs,def,282102
+Mathlib,project_consumers,28,935,instMulZeroClassOfSemiring,Mathlib.Algebra.Ring.Defs,def,281782
+Mathlib,project_consumers,29,517,CommRing.toRing,Mathlib.Algebra.Ring.Defs,def,270856
+Mathlib,project_consumers,30,6045,RingHom.instFunLike,Mathlib.Algebra.Ring.Hom.Defs,def,269714
+Mathlib,two_step_walks,1,976,CommSemiring.toSemiring,Mathlib.Algebra.Ring.Defs,def,4477262
+Mathlib,two_step_walks,2,848,Field,Mathlib.Algebra.Field.Defs,inductive,4402396
+Mathlib,two_step_walks,3,1795,CommRing.toCommSemiring,Mathlib.Algebra.Ring.Defs,def,4356773
+Mathlib,two_step_walks,4,1013,Field.toSemifield,Mathlib.Algebra.Field.Defs,def,4182940
+Mathlib,two_step_walks,5,972,DivisionSemiring.toSemiring,Mathlib.Algebra.Field.Defs,def,3756513
+Mathlib,two_step_walks,6,995,Semifield.toDivisionSemiring,Mathlib.Algebra.Field.Defs,def,3747798
+Mathlib,two_step_walks,7,5169,SetLike.instMembership,Mathlib.Data.SetLike.Basic,def,3277758
+Mathlib,two_step_walks,8,55491,NumberField,Mathlib.NumberTheory.NumberField.Basic,inductive,2863599
+Mathlib,two_step_walks,9,934,Semiring.toNonAssocSemiring,Mathlib.Algebra.Ring.Defs,def,2740542
+Mathlib,two_step_walks,10,1199,Field.toDivisionRing,Mathlib.Algebra.Field.Defs,def,2719135
+Mathlib,two_step_walks,11,980,Semifield.toCommSemiring,Mathlib.Algebra.Field.Defs,def,2643888
+Mathlib,two_step_walks,12,4476,Complex,Mathlib.Data.Complex.Basic,inductive,2505487
+Mathlib,two_step_walks,13,508,CommRing,Mathlib.Algebra.Ring.Defs,inductive,2374591
+Mathlib,two_step_walks,14,61609,NumberField.RingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,2309940
+Mathlib,two_step_walks,15,61646,NumberField.instCommRingRingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,2296705
+Mathlib,two_step_walks,16,1809,DFunLike.coe,Mathlib.Data.FunLike.Basic,def,2215277
+Mathlib,two_step_walks,17,506,Semiring.toMonoid,Mathlib.Algebra.Ring.Defs,def,2209970
+Mathlib,two_step_walks,18,996,Field.toCommRing,Mathlib.Algebra.Field.Defs,def,1937817
+Mathlib,two_step_walks,19,15509,Algebra,Mathlib.Algebra.Algebra.Defs,inductive,1830655
+Mathlib,two_step_walks,20,485,Semiring.toAddCommMonoid,Mathlib.Algebra.Ring.Defs,def,1789678
+Mathlib,two_step_walks,21,42709,Matrix,Mathlib.LinearAlgebra.Matrix.Defs,def,1672488
+Mathlib,two_step_walks,22,61815,NumberField.RingOfIntegers.instAlgebra_1,Mathlib.NumberTheory.NumberField.Basic,def,1637316
+Mathlib,two_step_walks,23,6033,RingHom,Mathlib.Algebra.Ring.Hom.Defs,inductive,1633550
+Mathlib,two_step_walks,24,8271,Fin.fintype,Mathlib.Data.Fintype.Basic,def,1518258
+Mathlib,two_step_walks,25,17402,Semiring.toModule,Mathlib.Algebra.Module.Defs,def,1514281
+Mathlib,two_step_walks,26,117391,AlgebraicGeometry.Scheme,Mathlib.AlgebraicGeometry.Scheme,inductive,1509688
+Mathlib,two_step_walks,27,2514,AddCommGroup.toAddCommMonoid,Mathlib.Algebra.Group.Defs,def,1500470
+Mathlib,two_step_walks,28,6024,Complex.instSemiring,Mathlib.Data.Complex.Basic,def,1431094
+Mathlib,two_step_walks,29,66478,NumberField.RingOfIntegers.instIsDedekindDomain,Mathlib.NumberTheory.NumberField.Basic,theorem,1236269
+Mathlib,two_step_walks,30,66480,NumberField.RingOfIntegers.instIsFractionRing,Mathlib.NumberTheory.NumberField.Basic,theorem,1220093
+Mathlib,three_step_walks,1,848,Field,Mathlib.Algebra.Field.Defs,inductive,26636444
+Mathlib,three_step_walks,2,1795,CommRing.toCommSemiring,Mathlib.Algebra.Ring.Defs,def,20449814
+Mathlib,three_step_walks,3,976,CommSemiring.toSemiring,Mathlib.Algebra.Ring.Defs,def,20299191
+Mathlib,three_step_walks,4,1013,Field.toSemifield,Mathlib.Algebra.Field.Defs,def,19737001
+Mathlib,three_step_walks,5,55491,NumberField,Mathlib.NumberTheory.NumberField.Basic,inductive,18805587
+Mathlib,three_step_walks,6,972,DivisionSemiring.toSemiring,Mathlib.Algebra.Field.Defs,def,17145302
+Mathlib,three_step_walks,7,995,Semifield.toDivisionSemiring,Mathlib.Algebra.Field.Defs,def,17006495
+Mathlib,three_step_walks,8,5169,SetLike.instMembership,Mathlib.Data.SetLike.Basic,def,14766762
+Mathlib,three_step_walks,9,1199,Field.toDivisionRing,Mathlib.Algebra.Field.Defs,def,14448667
+Mathlib,three_step_walks,10,980,Semifield.toCommSemiring,Mathlib.Algebra.Field.Defs,def,13403934
+Mathlib,three_step_walks,11,508,CommRing,Mathlib.Algebra.Ring.Defs,inductive,12332382
+Mathlib,three_step_walks,12,61609,NumberField.RingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,11276607
+Mathlib,three_step_walks,13,61646,NumberField.instCommRingRingOfIntegers,Mathlib.NumberTheory.NumberField.Basic,def,11212452
+Mathlib,three_step_walks,14,996,Field.toCommRing,Mathlib.Algebra.Field.Defs,def,10625057
+Mathlib,three_step_walks,15,934,Semiring.toNonAssocSemiring,Mathlib.Algebra.Ring.Defs,def,10454712
+Mathlib,three_step_walks,16,4476,Complex,Mathlib.Data.Complex.Basic,inductive,10062913
+Mathlib,three_step_walks,17,15509,Algebra,Mathlib.Algebra.Algebra.Defs,inductive,9493836
+Mathlib,three_step_walks,18,506,Semiring.toMonoid,Mathlib.Algebra.Ring.Defs,def,9104363
+Mathlib,three_step_walks,19,117391,AlgebraicGeometry.Scheme,Mathlib.AlgebraicGeometry.Scheme,inductive,8054416
+Mathlib,three_step_walks,20,61815,NumberField.RingOfIntegers.instAlgebra_1,Mathlib.NumberTheory.NumberField.Basic,def,7724966
+Mathlib,three_step_walks,21,485,Semiring.toAddCommMonoid,Mathlib.Algebra.Ring.Defs,def,7419499
+Mathlib,three_step_walks,22,1809,DFunLike.coe,Mathlib.Data.FunLike.Basic,def,7238815
+Mathlib,three_step_walks,23,63621,Subfield,Mathlib.Algebra.Field.Subfield.Defs,inductive,7103662
+Mathlib,three_step_walks,24,1840,NonUnitalCommRing.toNonUnitalNonAssocCommRing,Mathlib.Algebra.Ring.Defs,def,6892657
+Mathlib,three_step_walks,25,1857,NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring,Mathlib.Algebra.Ring.Defs,def,6854218
+Mathlib,three_step_walks,26,1830,NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing,Mathlib.Algebra.Ring.Defs,def,6840588
+Mathlib,three_step_walks,27,42709,Matrix,Mathlib.LinearAlgebra.Matrix.Defs,def,6603217
+Mathlib,three_step_walks,28,66429,NumberField.to_charZero,Mathlib.NumberTheory.NumberField.Basic,theorem,6587886
+Mathlib,three_step_walks,29,1852,CommRing.toNonUnitalCommRing,Mathlib.Algebra.Ring.Defs,def,6554786
+Mathlib,three_step_walks,30,6033,RingHom,Mathlib.Algebra.Ring.Hom.Defs,inductive,6411491
+Mathlib theorem,project_consumers,1,66478,NumberField.RingOfIntegers.instIsDedekindDomain,Mathlib.NumberTheory.NumberField.Basic,theorem,142382
+Mathlib theorem,project_consumers,2,66480,NumberField.RingOfIntegers.instIsFractionRing,Mathlib.NumberTheory.NumberField.Basic,theorem,137103
+Mathlib theorem,project_consumers,3,17303,IsScalarTower.right,Mathlib.Algebra.Algebra.Defs,theorem,115400
+Mathlib theorem,project_consumers,4,28573,Algebra.to_smulCommClass,Mathlib.Algebra.Algebra.Basic,theorem,106766
+Mathlib theorem,project_consumers,5,10664,RingHom.instRingHomClass,Mathlib.Algebra.Ring.Hom.Defs,theorem,94458
+Mathlib theorem,project_consumers,6,66429,NumberField.to_charZero,Mathlib.NumberTheory.NumberField.Basic,theorem,87180
+Mathlib theorem,project_consumers,7,5856,Mathlib.Tactic.Ring.Common.atom_pf,Mathlib.Tactic.Ring.Common,theorem,81166
+Mathlib theorem,project_consumers,8,5851,Mathlib.Tactic.Ring.of_eq,Mathlib.Tactic.Ring.Basic,theorem,81136
+Mathlib theorem,project_consumers,9,5891,Mathlib.Meta.NormNum.IsNat.of_raw,Mathlib.Tactic.NormNum.Result,theorem,80857
+Mathlib theorem,project_consumers,10,5881,Mathlib.Tactic.Ring.Common.add_pf_add_zero,Mathlib.Tactic.Ring.Common,theorem,78859
+Mathlib theorem,project_consumers,11,22964,SubringClass.toSubsemiringClass,Mathlib.Algebra.Ring.Subring.Defs,theorem,74851
+Mathlib theorem,project_consumers,12,5879,Mathlib.Meta.NormNum.isNat_ofNat,Mathlib.Tactic.NormNum.Basic,theorem,74226
+Mathlib theorem,project_consumers,13,5887,Mathlib.Meta.NormNum.IsNat.to_raw_eq,Mathlib.Tactic.NormNum.Result,theorem,74185
+Mathlib theorem,project_consumers,14,5894,Mathlib.Tactic.Ring.Common.zero_mul,Mathlib.Tactic.Ring.Common,theorem,72205
+Mathlib theorem,project_consumers,15,5882,Mathlib.Tactic.Ring.Common.add_mul,Mathlib.Tactic.Ring.Common,theorem,72119
+Mathlib theorem,project_consumers,16,5892,Mathlib.Tactic.Ring.Common.mul_zero,Mathlib.Tactic.Ring.Common,theorem,72119
+Mathlib theorem,project_consumers,17,5883,Mathlib.Tactic.Ring.Common.mul_add,Mathlib.Tactic.Ring.Common,theorem,71920
+Mathlib theorem,project_consumers,18,5872,Mathlib.Tactic.Ring.Common.mul_congr,Mathlib.Tactic.Ring.Common,theorem,70696
+Mathlib theorem,project_consumers,19,5890,Mathlib.Meta.NormNum.isNat_mul,Mathlib.Tactic.NormNum.Basic,theorem,70331
+Mathlib theorem,project_consumers,20,5885,Mathlib.Tactic.Ring.Common.mul_pf_right,Mathlib.Tactic.Ring.Common,theorem,68993
+Mathlib theorem,project_consumers,21,5976,Mathlib.Meta.NormNum.IsNat.to_isInt,Mathlib.Tactic.NormNum.Result,theorem,67486
+Mathlib theorem,project_consumers,22,5974,Mathlib.Meta.NormNum.isInt_neg,Mathlib.Tactic.NormNum.Basic,theorem,67378
+Mathlib theorem,project_consumers,23,10663,RingHomClass.toMonoidWithZeroHomClass,Mathlib.Algebra.Ring.Hom.Defs,theorem,67141
+Mathlib theorem,project_consumers,24,5893,Mathlib.Tactic.Ring.Common.mul_pf_left,Mathlib.Tactic.Ring.Common,theorem,66526
+Mathlib theorem,project_consumers,25,13935,Finset.sum_congr,Mathlib.Algebra.BigOperators.Group.Finset.Basic,theorem,66085
+Mathlib theorem,project_consumers,26,1362,mul_one,Mathlib.Algebra.Group.Defs,theorem,65154
+Mathlib theorem,project_consumers,27,5601,map_mul,Mathlib.Algebra.Group.Hom.Defs,theorem,60888
+Mathlib theorem,project_consumers,28,5858,Mathlib.Tactic.Ring.Common.add_pf_zero_add,Mathlib.Tactic.Ring.Common,theorem,60307
+Mathlib theorem,project_consumers,29,6174,Mathlib.Meta.NormNum.IsInt.to_isNat,Mathlib.Tactic.NormNum.Result,theorem,60298
+Mathlib theorem,project_consumers,30,28506,DivisionRing.isSimpleRing,Mathlib.RingTheory.SimpleRing.Basic,theorem,59090
+Mathlib theorem,two_step_walks,1,66478,NumberField.RingOfIntegers.instIsDedekindDomain,Mathlib.NumberTheory.NumberField.Basic,theorem,1236269
+Mathlib theorem,two_step_walks,2,66480,NumberField.RingOfIntegers.instIsFractionRing,Mathlib.NumberTheory.NumberField.Basic,theorem,1220093
+Mathlib theorem,two_step_walks,3,66429,NumberField.to_charZero,Mathlib.NumberTheory.NumberField.Basic,theorem,990829
+Mathlib theorem,two_step_walks,4,17303,IsScalarTower.right,Mathlib.Algebra.Algebra.Defs,theorem,478192
+Mathlib theorem,two_step_walks,5,28573,Algebra.to_smulCommClass,Mathlib.Algebra.Algebra.Basic,theorem,465178
+Mathlib theorem,two_step_walks,6,22964,SubringClass.toSubsemiringClass,Mathlib.Algebra.Ring.Subring.Defs,theorem,442938
+Mathlib theorem,two_step_walks,7,69798,NumberField.of_subfield,Mathlib.NumberTheory.NumberField.Basic,theorem,438210
+Mathlib theorem,two_step_walks,8,26451,Complex.instCharZero,Mathlib.Data.Complex.Basic,theorem,369268
+Mathlib theorem,two_step_walks,9,63690,SubfieldClass.toSubringClass,Mathlib.Algebra.Field.Subfield.Defs,theorem,340051
+Mathlib theorem,two_step_walks,10,63633,Subfield.instSubfieldClass,Mathlib.Algebra.Field.Subfield.Defs,theorem,219313
+Mathlib theorem,two_step_walks,11,10664,RingHom.instRingHomClass,Mathlib.Algebra.Ring.Hom.Defs,theorem,183236
+Mathlib theorem,two_step_walks,12,28506,DivisionRing.isSimpleRing,Mathlib.RingTheory.SimpleRing.Basic,theorem,168847
+Mathlib theorem,two_step_walks,13,18117,RingHomInvPair.ids,Mathlib.Algebra.Ring.CompTypeclasses,theorem,148372
+Mathlib theorem,two_step_walks,14,59636,IsDomain.of_isSimpleRing,Mathlib.RingTheory.SimpleRing.Principal,theorem,146499
+Mathlib theorem,two_step_walks,15,1222,Nat.instAtLeastTwoHAddOfNat,Mathlib.Data.Nat.Init,theorem,146333
+Mathlib theorem,two_step_walks,16,5856,Mathlib.Tactic.Ring.Common.atom_pf,Mathlib.Tactic.Ring.Common,theorem,130908
+Mathlib theorem,two_step_walks,17,5851,Mathlib.Tactic.Ring.of_eq,Mathlib.Tactic.Ring.Basic,theorem,130868
+Mathlib theorem,two_step_walks,18,5891,Mathlib.Meta.NormNum.IsNat.of_raw,Mathlib.Tactic.NormNum.Result,theorem,130179
+Mathlib theorem,two_step_walks,19,5881,Mathlib.Tactic.Ring.Common.add_pf_add_zero,Mathlib.Tactic.Ring.Common,theorem,126419
+Mathlib theorem,two_step_walks,20,59638,IsPrincipalIdealRing.of_isSimpleRing,Mathlib.RingTheory.SimpleRing.Principal,theorem,123905
+Mathlib theorem,two_step_walks,21,63691,IntermediateField.instSubfieldClass,Mathlib.FieldTheory.IntermediateField.Basic,theorem,123220
+Mathlib theorem,two_step_walks,22,10663,RingHomClass.toMonoidWithZeroHomClass,Mathlib.Algebra.Ring.Hom.Defs,theorem,122381
+Mathlib theorem,two_step_walks,23,61576,HenselianLocalRing.toIsLocalRing,Mathlib.RingTheory.Henselian,theorem,119881
+Mathlib theorem,two_step_walks,24,5887,Mathlib.Meta.NormNum.IsNat.to_raw_eq,Mathlib.Tactic.NormNum.Result,theorem,118338
+Mathlib theorem,two_step_walks,25,61579,Field.henselian,Mathlib.RingTheory.Henselian,theorem,117737
+Mathlib theorem,two_step_walks,26,5894,Mathlib.Tactic.Ring.Common.zero_mul,Mathlib.Tactic.Ring.Common,theorem,115128
+Mathlib theorem,two_step_walks,27,5882,Mathlib.Tactic.Ring.Common.add_mul,Mathlib.Tactic.Ring.Common,theorem,114896
+Mathlib theorem,two_step_walks,28,5892,Mathlib.Tactic.Ring.Common.mul_zero,Mathlib.Tactic.Ring.Common,theorem,114896
+Mathlib theorem,two_step_walks,29,5883,Mathlib.Tactic.Ring.Common.mul_add,Mathlib.Tactic.Ring.Common,theorem,114592
+Mathlib theorem,two_step_walks,30,24771,IsLocalRing.toNontrivial,Mathlib.RingTheory.LocalRing.Defs,theorem,114423
+Mathlib theorem,three_step_walks,1,66429,NumberField.to_charZero,Mathlib.NumberTheory.NumberField.Basic,theorem,6587886
+Mathlib theorem,three_step_walks,2,66478,NumberField.RingOfIntegers.instIsDedekindDomain,Mathlib.NumberTheory.NumberField.Basic,theorem,5962410
+Mathlib theorem,three_step_walks,3,66480,NumberField.RingOfIntegers.instIsFractionRing,Mathlib.NumberTheory.NumberField.Basic,theorem,5918748
+Mathlib theorem,three_step_walks,4,69798,NumberField.of_subfield,Mathlib.NumberTheory.NumberField.Basic,theorem,2619027
+Mathlib theorem,three_step_walks,5,22964,SubringClass.toSubsemiringClass,Mathlib.Algebra.Ring.Subring.Defs,theorem,2227102
+Mathlib theorem,three_step_walks,6,17303,IsScalarTower.right,Mathlib.Algebra.Algebra.Defs,theorem,2042602
+Mathlib theorem,three_step_walks,7,28573,Algebra.to_smulCommClass,Mathlib.Algebra.Algebra.Basic,theorem,2025498
+Mathlib theorem,three_step_walks,8,26451,Complex.instCharZero,Mathlib.Data.Complex.Basic,theorem,1891417
+Mathlib theorem,three_step_walks,9,63690,SubfieldClass.toSubringClass,Mathlib.Algebra.Field.Subfield.Defs,theorem,1801321
+Mathlib theorem,three_step_walks,10,63633,Subfield.instSubfieldClass,Mathlib.Algebra.Field.Subfield.Defs,theorem,1224463
+Mathlib theorem,three_step_walks,11,28506,DivisionRing.isSimpleRing,Mathlib.RingTheory.SimpleRing.Basic,theorem,611578
+Mathlib theorem,three_step_walks,12,63691,IntermediateField.instSubfieldClass,Mathlib.FieldTheory.IntermediateField.Basic,theorem,585537
+Mathlib theorem,three_step_walks,13,59636,IsDomain.of_isSimpleRing,Mathlib.RingTheory.SimpleRing.Principal,theorem,526563
+Mathlib theorem,three_step_walks,14,10664,RingHom.instRingHomClass,Mathlib.Algebra.Ring.Hom.Defs,theorem,526009
+Mathlib theorem,three_step_walks,15,4245,Rat.instIsOrderedAddMonoid,Mathlib.Algebra.Order.Ring.Rat,theorem,464456
+Mathlib theorem,three_step_walks,16,18117,RingHomInvPair.ids,Mathlib.Algebra.Ring.CompTypeclasses,theorem,443579
+Mathlib theorem,three_step_walks,17,1222,Nat.instAtLeastTwoHAddOfNat,Mathlib.Data.Nat.Init,theorem,442292
+Mathlib theorem,three_step_walks,18,61907,Subgroup.instSubgroupClass,Mathlib.Algebra.Group.Subgroup.Defs,theorem,440698
+Mathlib theorem,three_step_walks,19,59638,IsPrincipalIdealRing.of_isSimpleRing,Mathlib.RingTheory.SimpleRing.Principal,theorem,424474
+Mathlib theorem,three_step_walks,20,61576,HenselianLocalRing.toIsLocalRing,Mathlib.RingTheory.Henselian,theorem,415054
+Mathlib theorem,three_step_walks,21,61579,Field.henselian,Mathlib.RingTheory.Henselian,theorem,406736
+Mathlib theorem,three_step_walks,22,114360,CommRingCat.Colimits.hasColimits_commRingCat,Mathlib.Algebra.Category.Ring.Colimits,theorem,404259
+Mathlib theorem,three_step_walks,23,24771,IsLocalRing.toNontrivial,Mathlib.RingTheory.LocalRing.Defs,theorem,397155
+Mathlib theorem,three_step_walks,24,58446,IsPrincipalIdealRing.isDedekindDomain,Mathlib.RingTheory.DedekindDomain.Basic,theorem,387830
+Mathlib theorem,three_step_walks,25,66724,Valued.isTopologicalDivisionRing,Mathlib.Topology.Algebra.Valued.ValuedField,theorem,380640
+Mathlib theorem,three_step_walks,26,20070,IsScalarTower.left,Mathlib.Algebra.Group.Action.Defs,theorem,378373
+Mathlib theorem,three_step_walks,27,66693,Valued.toIsUniformAddGroup,Mathlib.Topology.Algebra.Valued.ValuationTopology,theorem,370490
+Mathlib theorem,three_step_walks,28,22799,smulCommClass_self,Mathlib.Algebra.Group.Action.Defs,theorem,324787
+Mathlib theorem,three_step_walks,29,10663,RingHomClass.toMonoidWithZeroHomClass,Mathlib.Algebra.Ring.Hom.Defs,theorem,321128
+Mathlib theorem,three_step_walks,30,22965,Subring.instSubringClass,Mathlib.Algebra.Ring.Subring.Defs,theorem,316241

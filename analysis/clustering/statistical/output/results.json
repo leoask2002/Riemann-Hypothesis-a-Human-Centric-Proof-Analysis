@@ -1,0 +1,434 @@
+{
+  "counts": {
+    "cohort": 818755,
+    "body_theorem_pairs": 1699281,
+    "both_directions": 498638,
+    "premises_only": 27581,
+    "users_only": 271862,
+    "none": 20674,
+    "cone_total": 648297,
+    "cone_active": 644505
+  },
+  "results": {
+    "context": {
+      "k": 16,
+      "silhouette_best_k": 48,
+      "eligible": 798081,
+      "full_mean_sse": 0.33669950055761716,
+      "lloyd_objective": [
+        0.3370920740713582,
+        0.3367074920753046,
+        0.33670339616468103,
+        0.33670250399686186,
+        0.3367019772473738,
+        0.3367014860897486,
+        0.3367012129095046,
+        0.33670080832727844,
+        0.33669947343398277,
+        0.33669948802652705,
+        0.33669950055761716
+      ],
+      "soft_ratio_mins": {
+        "0.75": 104690,
+        "0.85": 48330,
+        "0.9": 31636,
+        "0.95": 10976
+      },
+      "silhouette_after_refit": 0.5856422231954289
+    },
+    "ward": {
+      "k": 16,
+      "microclusters": 96,
+      "silhouette": 0.588565994913763,
+      "ari_vs_context": 0.8409140117905661
+    },
+    "premises": {
+      "k": 12,
+      "silhouette_best_k": 48,
+      "eligible": 526219,
+      "full_mean_sse": 0.11685832939447452,
+      "lloyd_objective": [
+        0.11691815690092147,
+        0.11685864350029042,
+        0.11685832478983649,
+        0.11685832939447452
+      ],
+      "soft_ratio_mins": {
+        "0.75": 23229,
+        "0.85": 15304,
+        "0.9": 12780,
+        "0.95": 6076
+      },
+      "silhouette_after_refit": 0.7918646794357458
+    },
+    "heat": {
+      "k": 16,
+      "silhouette_best_k": 48,
+      "eligible": 798081,
+      "full_mean_sse": 0.5355214273886681,
+      "lloyd_objective": [
+        0.5652364221014984,
+        0.564730252881682,
+        0.5647146726250408,
+        0.5647093928155819,
+        0.5647068724182469,
+        0.5647054230229798,
+        0.5647041966949483,
+        0.5647030599875202,
+        0.5647019799163835,
+        0.5647006055455907,
+        0.564699083131215,
+        0.5646975204863685,
+        0.5646953278781709,
+        0.5646913234749169,
+        0.5646831785638138,
+        0.5646593799192169,
+        0.5642473204445888,
+        0.5597811664620781,
+        0.5565088478996851,
+        0.5531727344836216,
+        0.5497541116130478,
+        0.5477505237416124,
+        0.5467531132437797,
+        0.5460726280883826,
+        0.5452271394203437,
+        0.5436644553761771,
+        0.5422382120669194,
+        0.5414406248983492,
+        0.5406223868993354,
+        0.5396526511756256,
+        0.538493009345266,
+        0.5374927163688404,
+        0.5365989674832878,
+        0.5359670786293519,
+        0.5356431064776909
+      ],
+      "soft_ratio_mins": {
+        "0.75": 183219,
+        "0.85": 75394,
+        "0.9": 44348,
+        "0.95": 21170
+      },
+      "silhouette_after_refit": 0.36996257439718
+    }
+  },
+  "comparisons": [
+    {
+      "left": "context",
+      "right": "premises",
+      "shared": 526219,
+      "ari": 0.7702483397953769
+    },
+    {
+      "left": "context",
+      "right": "heat",
+      "shared": 798081,
+      "ari": 0.6640134611749118
+    },
+    {
+      "left": "context",
+      "right": "ward",
+      "shared": 798081,
+      "ari": 0.8409140117905661
+    },
+    {
+      "left": "premises",
+      "right": "heat",
+      "shared": 526219,
+      "ari": 0.5195716004656111
+    },
+    {
+      "left": "heat",
+      "right": "ward",
+      "shared": 798081,
+      "ari": 0.6208129736791639
+    }
+  ],
+  "context_checks": {
+    "context": {
+      "sampled_shared_prerequisites": 279287,
+      "co_user_agreement": 0.8141016230615818,
+      "independent_label_baseline": 0.19391257320264577,
+      "direct_pairs_considered": 1699281,
+      "direct_pair_same_group": 0.6626167184826994
+    },
+    "heat": {
+      "sampled_shared_prerequisites": 279287,
+      "co_user_agreement": 0.6486768091604693,
+      "independent_label_baseline": 0.13194737115307237,
+      "direct_pairs_considered": 1699281,
+      "direct_pair_same_group": 0.45963086740803905
+    },
+    "ward": {
+      "sampled_shared_prerequisites": 279287,
+      "co_user_agreement": 0.7981681925760955,
+      "independent_label_baseline": 0.16571371008225202,
+      "direct_pairs_considered": 1699281,
+      "direct_pair_same_group": 0.6457372265093295
+    },
+    "premises": {
+      "sampled_shared_prerequisites": 279287,
+      "co_user_agreement": 0.9287435505411995,
+      "independent_label_baseline": 0.22659474593639137,
+      "direct_pairs_considered": 1070507,
+      "direct_pair_same_group": 0.8623596109133336
+    }
+  },
+  "section_dimensions": [
+    "Development/AbelianVarietyTheory",
+    "Development/AutomorphicArithmetic",
+    "Formalism/LocalToGlobal",
+    "Development/AutomorphicSpectrum",
+    "Development/WeilBound",
+    "ReciprocityTheory/ReductiveGroups",
+    "Formalism/SharpRestriction",
+    "Formalism/HermitianCurvature",
+    "GroundTheory/HeightsAndTheta",
+    "Formalism/PeriodIntegrals",
+    "GroundTheory/AutomorphicForms",
+    "Development/ResolutionOfSingularities",
+    "GroundTheory/PAdicHodge",
+    "GroundTheory/GlobalFields",
+    "GroundTheory/ProfiniteCohomology",
+    "CompanionTheory/SpectralGeometry",
+    "Development/EtaleCohomology",
+    "GroundTheory/LocalFields",
+    "Formalism/GL3MeanSquares",
+    "Formalism/ThetaLogCoordinates",
+    "GroundTheory/ArithmeticGeometry",
+    "CompanionTheory/AutomorphicTheory",
+    "PositivityTheory/AutomorphicForms",
+    "ReciprocityTheory/AnalyticForms",
+    "Other sections"
+  ],
+  "exact_named_anchors": {
+    "prerequisites": [
+      {
+        "id": 289846,
+        "degree": 3028,
+        "name": "GlobalTheory.LocalData.isLocalField",
+        "file": "Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean",
+        "line": 194
+      },
+      {
+        "id": 1039899,
+        "degree": 1930,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.pull_isLB",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/BCTools.lean",
+        "line": 102
+      },
+      {
+        "id": 1040489,
+        "degree": 1562,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.exists_chart",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/PullCub.lean",
+        "line": 84
+      },
+      {
+        "id": 1040485,
+        "degree": 1252,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.gm_res",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/PullCub.lean",
+        "line": 23
+      },
+      {
+        "id": 1040844,
+        "degree": 1251,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.val_pull",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/ValCalc.lean",
+        "line": 127
+      },
+      {
+        "id": 1040638,
+        "degree": 1193,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.isGrpPullback_pullback",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/SabPull.lean",
+        "line": 132
+      },
+      {
+        "id": 1040832,
+        "degree": 1035,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.gs_res",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/ValCalc.lean",
+        "line": 37
+      },
+      {
+        "id": 1040492,
+        "degree": 1024,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.mem_pull",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/PullCub.lean",
+        "line": 105
+      },
+      {
+        "id": 1040837,
+        "degree": 995,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.Good.mem",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/ValCalc.lean",
+        "line": 90
+      },
+      {
+        "id": 1040830,
+        "degree": 925,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.gs_mul",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/ValCalc.lean",
+        "line": 29
+      },
+      {
+        "id": 1040842,
+        "degree": 910,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.val_mul",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/ValCalc.lean",
+        "line": 115
+      },
+      {
+        "id": 1040833,
+        "degree": 887,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.gs_pull",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/ValCalc.lean",
+        "line": 50
+      },
+      {
+        "id": 1040496,
+        "degree": 834,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.isGen_iff",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/PullCub.lean",
+        "line": 135
+      },
+      {
+        "id": 1040846,
+        "degree": 832,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.val_corr",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/ValCalc.lean",
+        "line": 139
+      },
+      {
+        "id": 1041270,
+        "degree": 823,
+        "name": "ReciprocityTheory.ChartRestriction.G.DVR.pullGen_isGen",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/DiscreteValuationRings/LBPull.lean",
+        "line": 59
+      },
+      {
+        "id": 1039892,
+        "degree": 803,
+        "name": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.congr",
+        "file": "ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/BCTools.lean",
+        "line": 30
+      }
+    ],
+    "consumers": [
+      {
+        "id": 652341,
+        "degree": 191,
+        "name": "PositivityTheory.Pf1.HilbertSamuelMoriwaki.hsChain",
+        "file": "Development/WeilBound/CoreStatements/AutomorphicKernels/MoriwakiBigness/MoriwakiBigTheorem/HSChain.lean",
+        "line": 180
+      },
+      {
+        "id": 705140,
+        "degree": 169,
+        "name": "PositivityTheory.Sph.Tr.endAB_sph",
+        "file": "Development/WeilBound/ThetaLifts/SphericalLattices/SphericalClosure/EndCore.lean",
+        "line": 64
+      },
+      {
+        "id": 568650,
+        "degree": 164,
+        "name": "GlobalTheory.CompanionTheory.Ar.Branch.branchProperAtPoint",
+        "file": "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/BranchProperAtPointHolds.lean",
+        "line": 166
+      },
+      {
+        "id": 705139,
+        "degree": 140,
+        "name": "PositivityTheory.Sph.Tr.closeSph",
+        "file": "Development/WeilBound/ThetaLifts/SphericalLattices/SphericalClosure/CloseSph.lean",
+        "line": 28
+      },
+      {
+        "id": 968417,
+        "degree": 134,
+        "name": "GroundTheory.Heights₂.Heights.GreenSymmetry.of_remaining",
+        "file": "GroundTheory/HeightsAndTheta/Heights/ArithmeticBezout/Assembly.lean",
+        "line": 256
+      },
+      {
+        "id": 515392,
+        "degree": 133,
+        "name": "UpperTheory.Et.EtaleTopology.top",
+        "file": "Development/AutomorphicArithmetic/CommutativeAlgebra/EtaleCohomology/EtaleTopology.lean",
+        "line": 133
+      },
+      {
+        "id": 652330,
+        "degree": 102,
+        "name": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_use",
+        "file": "Development/WeilBound/CoreStatements/AutomorphicKernels/MoriwakiBigness/HilbertSamuelApplications/LineOfLargeDegreeOfUse.lean",
+        "line": 10
+      },
+      {
+        "id": 626838,
+        "degree": 101,
+        "name": "GlobalTheory.CompanionTheory.Ar.Giv.lineOfLargeDegree_of_moriwaki",
+        "file": "Development/AutomorphicSpectrum/Proofs/MetricProofs/LineOfLargeDegreeOfMoriwaki.lean",
+        "line": 115
+      },
+      {
+        "id": 529588,
+        "degree": 95,
+        "name": "field0",
+        "file": "Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/ExistsChartLiftOfFiniteCover.lean",
+        "line": 101
+      },
+      {
+        "id": 983349,
+        "degree": 71,
+        "name": "GroundTheory.Heights₂.Heights.HilbertSamuel.TheoremHSMBlock.of_open",
+        "file": "GroundTheory/HeightsAndTheta/Heights/HilbertSamuel/AssemblyConditional.lean",
+        "line": 124
+      },
+      {
+        "id": 515790,
+        "degree": 63,
+        "name": "UpperTheory.Et.purAll",
+        "file": "Development/AutomorphicArithmetic/CommutativeAlgebra/EtaleCohomology/PurTop.lean",
+        "line": 63
+      },
+      {
+        "id": 349247,
+        "degree": 62,
+        "name": "GlobalTheory.XiIntSteps.xi_int_of_ties",
+        "file": "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/UniversalSeriesCoefficientsIntegralCoreForms.lean",
+        "line": 69
+      },
+      {
+        "id": 422343,
+        "degree": 62,
+        "name": "GlobalTheory.torusAlgebraic_of_sections_of_veryAmple",
+        "file": "Development/AbelianVarietyTheory/Proofs/ToricGeometry/TorusAlgebraicOfSectionsOfVeryAmple.lean",
+        "line": 133
+      },
+      {
+        "id": 795581,
+        "degree": 62,
+        "name": "Formalism.L2.KerInert.BeCob.rdictMain",
+        "file": "Formalism/LocalToGlobal/InertKernelTheory/InertCoprimeLemmas/RepDict.lean",
+        "line": 301
+      },
+      {
+        "id": 1023876,
+        "degree": 62,
+        "name": "Ad3.R.rs_of",
+        "file": "PositivityTheory/AutomorphicForms/PublishedInputs/CuspidalContinuity/ArchimedeanCuspidal/VerticalStrips/RsOf.lean",
+        "line": 66
+      },
+      {
+        "id": 672361,
+        "degree": 61,
+        "name": "PositivityTheory.AdelicQuotientData.rsPole_of_inputs",
+        "file": "Development/WeilBound/CoreStatements/PublishedTheorems/JacquetShalikaRigidity/RsPoleOfInputs.lean",
+        "line": 74
+      }
+    ]
+  }
+}

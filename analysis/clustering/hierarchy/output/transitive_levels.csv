@@ -1,0 +1,3 @@
+parent_depth,parents,children,transitive_extra_equal,transitive_extra_directopt,transitive_extra_transopt,direct_extra_equal,direct_extra_directopt,direct_extra_transopt
+1,5,25,3432539,3646501,3370077,52711,47494,52599
+2,25,125,4600338,4610465,4310178,59731,54223,59033

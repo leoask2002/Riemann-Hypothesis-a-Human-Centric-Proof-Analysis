@@ -1,0 +1,5 @@
+id,label,name,direct,target_mask
+761091,D7 (structure),Formalism.BasicNotions.D7,138867,31
+289846,isLocalField,GlobalTheory.LocalData.isLocalField,3813,31
+514633,everyCharacter,UpperTheory.FinalTheorems.everyCharacter,2,31
+519471,Window criterion,Deduction.zeroFree_of_rpow_window,1,31

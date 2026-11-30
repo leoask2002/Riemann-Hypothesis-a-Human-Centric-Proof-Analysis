@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Cognitive Principles of Multimedia Learning: The Role of Modality and Contiguity",
+    "authors": "Moreno & Mayer",
+    "year": 1999,
+    "url": "https://doi.org/10.1037/0022-0663.91.2.358",
+    "open": "https://www.davidlewisphd.com/courses/EDD8121/readings/1999-MorenoMayer.pdf",
+    "design": "Two experiments varied placement, sensory mode and timing of words accompanying an animation of lightning formation.",
+    "population": "College students with little prior knowledge of meteorology",
+    "finding": "Nearby text improved learning relative to separated text. Across both experiments, narration produced better performance than written explanations. Brief, sequential narration performed as well as simultaneous narration on the authors’ tests.",
+    "limit": "Immediate retention, transfer and matching with a brief, paced animation do not establish how to deliver a long self-paced explanation."
+  },
+  {
+    "title": "When auditory presentations should and should not be a component of multimedia instruction",
+    "authors": "Leahy, Chandler & Sweller",
+    "year": 2003,
+    "url": "https://doi.org/10.1002/acp.877",
+    "open": "https://tecfa.unige.ch/tecfa/teaching/methodo/Leahy_etal03.pdf",
+    "design": "Two randomized comparisons of instructional formats for reading temperature graphs",
+    "population": "Australian students aged 10–11 with little graph-reading experience, 48 in Experiment 1 and 30 in Experiment 2",
+    "finding": "When the instructions and graph needed one another, spoken instructions helped on questions requiring several pieces of information. When the graph already contained the explanation, adding duplicate speech lowered performance.",
+    "limit": "The experiments used different graph layouts, and exposure times differed in the second experiment. The result concerns compulsory audio in these layouts."
+  },
+  {
+    "title": "How seductive details do their damage: A theory of cognitive interest in science learning",
+    "authors": "Harp & Mayer",
+    "year": 1998,
+    "url": "https://doi.org/10.1037/0022-0663.90.3.414",
+    "open": "https://www.researchgate.net/profile/Richard-Mayer-4/publication/232595492_How_Seductive_Details_Do_Their_Damage_A_Theory_of_Cognitive_Interest_in_Science_Learning/links/57799b8408ae4645d611f204/How-Seductive-Details-Do-Their-Damage-A-Theory-of-Cognitive-Interest-in-Science-Learning.pdf",
+    "design": "Four experiments varied interesting but causally irrelevant anecdotes and illustrations in an explanation of lightning",
+    "population": "University undergraduates with low self-reported meteorology knowledge",
+    "finding": "Adding tangential details reduced recall of main ideas and the number of problem-solving solutions. Placing the details first intensified the effect, while placing them last reduced it.",
+    "limit": "The texts differ in what students must read. The findings cannot be generalized to an example that actually explains a step in the causal model."
+  },
+  {
+    "title": "Inconsistent seduction: Addressing confounds and methodological issues in the study of the seductive detail effect",
+    "authors": "Tislar & Steelman",
+    "year": 2021,
+    "url": "https://doi.org/10.1002/brb3.2322",
+    "open": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8442593/",
+    "design": "A 3 × 2 experiment crossed the interest level of supplementary details with whether a plate-tectonics lesson provided objectives.",
+    "population": "Undergraduates studying a short plate-tectonics lesson",
+    "finding": "Highly interesting details had an inconsistent effect. For core recall, a cost appeared only among participants given learning objectives. Transfer results depended on the comparison.",
+    "limit": "One subject and small cells limit effect-size precision. Word count, reading difficulty and judged importance can alter the comparison."
+  },
+  {
+    "title": "An Exploratory Study of Reading Mathematical Expressions by Braille Readers",
+    "authors": "van Leendert et al.",
+    "year": 2019,
+    "url": "https://doi.org/10.1177/0145482X18822024",
+    "open": "https://repub.eur.nl/pub/125966/Repub_125966.pdf",
+    "design": "Finger tracking and eye tracking during four mathematical reading and solving tasks",
+    "population": "Three Dutch braille readers and five print readers with usable recordings",
+    "finding": "The two experienced braille readers averaged about 3.5 times the print readers’ time on these items. Individual scan paths showed different ways of returning to parts of the expression.",
+    "limit": "The sample is small and groups differ in age, experience and familiarity with notation. Elapsed time includes physical access and cannot be used as a score of mathematical understanding."
+  },
+  {
+    "title": "How Blind Individuals Recall Mathematical Expressions in Auditory, Tactile, and Auditory–Tactile Modalities",
+    "authors": "Riga & Kouroupetroglou",
+    "year": 2024,
+    "url": "https://doi.org/10.3390/mti8070057",
+    "open": "https://www.mdpi.com/2414-4088/8/7/57",
+    "design": "Within-participant immediate transcription after fixed speech, embossed Nemeth braille, or braille followed by speech",
+    "population": "16 blind Greek-speaking volunteers proficient in literary and mathematical braille",
+    "finding": "Participants made more recall errors after speech alone than after either condition that included tactile reading. The combined condition took the longest.",
+    "limit": "The speech rate was fixed, replay and navigation were unavailable, and recall was written in braille. Sequential double exposure and input–output matching affect interpretation."
+  },
+  {
+    "title": "Expanding Audio Access to Mathematics Expressions by Students With Visual Impairments via MathML",
+    "authors": "Frankel, Brownstein & Soiffer",
+    "year": 2017,
+    "url": "https://doi.org/10.1002/ets2.12132",
+    "open": "https://files.eric.ed.gov/fulltext/EJ1168599.pdf",
+    "design": "Educational Testing Service pilot compared navigable spoken mathematics with a learner’s customary braille or print format",
+    "population": "21 high-school students aged 15–19, seven blind and 14 with low vision",
+    "finding": "Students produced similar descriptive scores across navigable spoken math and their usual format on mathematics and expression-parsing questions.",
+    "limit": "Small pilot, limited questions and prior exposure to navigation in 17 students. Similar scores do not demonstrate statistical equivalence or long-term learning."
+  }
+]

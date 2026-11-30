@@ -1,0 +1,249 @@
+{
+  "G02": {
+    "documents": [
+      "host-pairs.md",
+      "host-review.md"
+    ]
+  },
+  "J11": {
+    "documents": [
+      "host-pairs.md",
+      "host-review.md",
+      "host.md"
+    ]
+  },
+  "G04": {
+    "documents": [
+      "galois-descent.md",
+      "galois-review.md"
+    ]
+  },
+  "G05": {
+    "documents": [
+      "galois-parameters.md",
+      "galois-review.md"
+    ]
+  },
+  "G06": {
+    "documents": [
+      "g06-finite-powers.md",
+      "galois-congruences.md",
+      "galois-parameters.md"
+    ],
+    "derived": "A permitted normalization from Newton identities reduces all positive and negative Satake powers to at most (2a+1)|W| tests, uniformly in every later Hecke family. The seed, polynomial estimate and compact archimedean rank-change formula are also reconstructed.",
+    "remaining": "Simultaneous integral-polynomial approximation on J plus the reduced local list by forms with the required type, lacunarity, level and genericity. The internal rank change also needs nonvanishing in the specified definite tower.",
+    "alternate": "Finite Satake power reduction; congruence and density theorems and a finite-probe countermodel. G05 independently bypasses this internal route."
+  },
+  "J09": {
+    "documents": [
+      "galois-congruences.md",
+      "host-fitting.md"
+    ]
+  },
+  "J-local": {
+    "documents": [
+      "galois-parameters.md",
+      "galois-review.md"
+    ]
+  },
+  "G51": {
+    "documents": [
+      "galois-descent.md",
+      "galois-review.md"
+    ]
+  },
+  "G08": {
+    "documents": [
+      "host.md",
+      "host-small-primes.md",
+      "host-fitting.md"
+    ]
+  },
+  "G10": {
+    "documents": [
+      "host-dyadic.md",
+      "host-small-primes.md",
+      "host-parity.md",
+      "host-review.md"
+    ]
+  },
+  "G13": {
+    "documents": [
+      "host.md",
+      "host-fitting.md"
+    ],
+    "derived": "At fixed abelian E,m the odd part of the Huber–Kings regulator expression is a single finite integer bounding all the larger local H² groups. In the real odd-weight semisimple case a nonmaximal finite-field residual circular-unit index gives a numerical certificate. Unramified purity also proves the rank-three and rank-two trace separation against the same Eisenstein trace.",
+    "remaining": "Uniform upper bound on the logarithmic height of that integer (including integral regulator saturation), or quantitative detecting primes at the required precision; on the original route OneCharU_s and a common trace list with its height bound."
+  },
+  "G14": {
+    "documents": [
+      "host.md",
+      "host-parity.md",
+      "host-fitting.md"
+    ],
+    "derived": "Dyadic and critical odd sign meet the budget, including the fixed exceptional layer. The complementary sign has a fixed-field all-prime upper integer. The analytic special-value numerator satisfies the needed growth estimate.",
+    "remaining": "Uniform bound for the other sign over the moving E,m, via the exterior and interior return estimates, or a sufficient integral regulator/finite-index bound. Height-one ideal data miss finite specializations."
+  },
+  "G17": {
+    "documents": [
+      "host.md",
+      "host-fitting.md",
+      "chain-covolume.md",
+      "host-realization.md",
+      "direct-window.md"
+    ]
+  },
+  "J12": {
+    "documents": [
+      "host.md",
+      "host-fitting.md"
+    ]
+  },
+  "J14": {
+    "documents": [
+      "host.md",
+      "host-parity.md",
+      "host-fitting.md"
+    ]
+  },
+  "J16": {
+    "documents": [
+      "host.md",
+      "chain.md",
+      "direct-window.md"
+    ]
+  },
+  "G19": {
+    "documents": [
+      "theta-discrete.md",
+      "g19-multiplicity-review.md",
+      "g19-large-norm-review.md",
+      "theta-real-discrete-review.md",
+      "g19-norm-review.md",
+      "theta-line.md",
+      "theta-global.md",
+      "theta-spectral.md",
+      "theta-matching.md"
+    ],
+    "derived": "At every fixed datum the large integral converges and the supported small integral has rapid quotient-height decay. Both maps are globally nonzero on the actual tests. Strict Jacquet exponents give square integrability, the unique global head gives factorization, and the stable auxiliary multiplicity inequality gives a single realization in the original discrete spectrum. The two periods therefore agree up to one nonzero scalar on every matched pair.",
+    "remaining": "",
+    "alternate": "Modern discrete-spectrum construction. The split doubled formula alone leaves a missing restriction; a line-constant-term construction has additional local normalization requirements. Neither substitute is needed for the single-datum result.",
+    "decision": "derived"
+  },
+  "G20": {
+    "documents": [
+      "theta-matching.md",
+      "theta.md",
+      "g20-review.md"
+    ]
+  },
+  "G21": {
+    "documents": [
+      "theta-decay.md",
+      "theta-decay-review.md"
+    ]
+  },
+  "G22": {
+    "documents": [
+      "theta.md",
+      "theta-review.md"
+    ]
+  },
+  "G23": {
+    "documents": [
+      "theta.md",
+      "theta-review.md"
+    ]
+  },
+  "J17": {
+    "documents": [
+      "theta-discrete.md",
+      "g19-multiplicity-review.md",
+      "g19-large-norm-review.md",
+      "theta-real-discrete-review.md",
+      "g19-norm-review.md",
+      "theta-line.md",
+      "theta-global.md",
+      "theta-decay.md",
+      "theta-matching.md"
+    ],
+    "derived": "For arbitrary allowed source Haar measures and fundamental domains, fix the single-datum scalar and the universal G22 scalar before the small input. Replace any small algebraic test by a full-rank representative in its finite source class using G21. For every later large test with the same quotient image, the product of the two scalars gives equality of functions and the representative satisfies ModInt.",
+    "remaining": "",
+    "alternate": "555481 lines 23–41 consumes only the single-datum projection. Its product c·u agrees with the direct quotient-module computation and the prescribed measures.",
+    "decision": "derived"
+  },
+  "J-Eis": {
+    "documents": [
+      "theta.md",
+      "theta-review.md"
+    ]
+  },
+  "G25": {
+    "documents": [
+      "g25-supplement.md",
+      "chain.md",
+      "g25-ggp.md"
+    ],
+    "derived": "Archimedean rank-one multiplicity yields the common-pair factorization once restricted core nonvanishing is supplied. Finite-dimensional kernel reduction and finite test selection follow.",
+    "remaining": "Realization and weak global nonvanishing on the specified twisted grid, with the uniform relative bound at RealInputE lines 11–19 before the levels vary.",
+    "alternate": "Rallis, He and Nelson comparisons and the rank-one Bessel multiplicity theorem are tested in g25-supplement.md."
+  },
+  "J18": {
+    "documents": [
+      "g25-supplement.md",
+      "host-realization.md",
+      "g25-ggp.md"
+    ]
+  },
+  "G27": {
+    "documents": [
+      "g27-specialization.md",
+      "g27-frame-review.md"
+    ],
+    "derived": "Systems of parameters specialize any violating valuation to a horizontal trait. Semistable reduction supplies an adapted integral eigenframe and a primitive theta generator. Subcanonical bundle and Fourier–Jacobi comparison with the exact rational isotropic tests identifies the bounded cuspidal space at each embedding. The Gram extremum then controls the same model section.",
+    "remaining": "",
+    "decision": "derived",
+    "alternate": "Arbitrary-rank valuation detection, Néron identity model, Lan's bundle and Fourier–Jacobi comparison and Mumford's logarithmic metric bounds. The qualitative result imposes no uniform degree estimate on G31."
+  },
+  "G31": {
+    "documents": [
+      "chain-covolume.md",
+      "chain.md",
+      "chain-torsion.md"
+    ],
+    "derived": "After R02 gives the common bad-prime valuation, the signed weighted height mean and a possibly subunit leading coefficient suffice at UAt. The determinant loss and A log A ≤ 375b are uniform. The rank and four scalar error terms are reconstructed.",
+    "remaining": "Uniform finite-weight lower degree/covolume and upper height bounds for the actual metric and integral evaluations along the same chain, with thresholds fixed before cover and word.",
+    "credit": "Alpöge credits Claude with the square-root length suggestion. Stepanov documents the earlier multiplicity and square-root mechanism."
+  },
+  "G49": {
+    "documents": [
+      "host-realization.md",
+      "g25-supplement.md",
+      "chain-covolume.md"
+    ],
+    "derived": "The seven-stage assembly, pullback and overlap identities, lattice intersection and projective image model with supplied rational and Gram data are reconstructed.",
+    "remaining": "Construct the common rational core and period columns on the admissible family. Nonzero determinants at each complex fiber and a lower valuation on individual toric values do not bound the cost of their inverses.",
+    "alternate": "Moduli descent and normalization of the generated image; Cramer's rule locates determinant loss/least singular value, shared with G25/J18 and G31/J20."
+  },
+  "R02": {
+    "documents": [
+      "chain-r02-closure.md",
+      "r02-review.md"
+    ]
+  },
+  "J20": {
+    "documents": [
+      "chain-covolume.md",
+      "chain-r02-closure.md",
+      "chain-torsion.md"
+    ],
+    "derived": "Use the reconstructed toric denominator on the normalized lattice. Exterior powers, summable valuations and the weaker signed mean reduce the same-chain problem to the finite-weight bounds.",
+    "remaining": "Integral Petersson degree/metric comparison and translating-word height bounds uniformly on that actual chain."
+  },
+  "J-toric": {
+    "documents": [
+      "chain-r02-closure.md",
+      "r02-review.md"
+    ]
+  }
+}

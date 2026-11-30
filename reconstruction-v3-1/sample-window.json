@@ -1,0 +1,26 @@
+{
+  "interval": [
+    4096,
+    262144
+  ],
+  "grid_points": 31,
+  "prime_powers": 23150,
+  "scale": 1000000000000000000,
+  "log_series_terms": 22,
+  "alternating_terms": 32768,
+  "certified_upper_bound": "G_m(y) <= sqrt(y) throughout the displayed closed interval",
+  "conductor_checks": {
+    "1": {
+      "largest_upper_ratio_per_million": 634655,
+      "intervals": 30
+    },
+    "4": {
+      "largest_upper_ratio_per_million": 642576,
+      "intervals": 30
+    }
+  },
+  "derivative_quotient_enclosure": [
+    "192816706453248601/785405792559170567",
+    "16082160790820967/65449211166908533"
+  ]
+}

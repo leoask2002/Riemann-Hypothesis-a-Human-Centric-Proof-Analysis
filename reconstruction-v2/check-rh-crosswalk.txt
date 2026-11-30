@@ -1,0 +1,106 @@
+"""Check the RH manuscript crosswalk against the pinned graph and source archive."""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import lzma
+import random
+import sqlite3
+from collections import Counter, defaultdict
+from pathlib import Path
+from zipfile import ZipFile
+
+PIN = "40e56bab026552e089d7afcfeff08d2defb9c005"
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+def read_csv(path):
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        return list(csv.DictReader(stream))
+
+def check_sources(path, references):
+    wanted = defaultdict(set)
+    for reference in references:
+        filename, number = reference.rsplit("#L", 1)
+        wanted["lean/src/" + filename].add(int(number))
+    with ZipFile(path) as bundle:
+        receipt = json.loads(bundle.read("project/receipt.json"))
+        require(receipt["project"] == PIN, "source revision differs")
+        groups = defaultdict(list)
+        with bundle.open("project/files.tsv") as stream:
+            for row in csv.DictReader(io.TextIOWrapper(stream, encoding="utf-8"), delimiter="\t"):
+                if row["path"] in wanted:
+                    groups[int(row["block"])].append(row)
+        seen = set()
+        for block, rows in groups.items():
+            raw = lzma.decompress(bundle.read(f"project/blocks/{block:03}.xz"))
+            for row in rows:
+                filename = row["path"]
+                start = int(row["offset"])
+                data = raw[start:start + int(row["bytes"])]
+                require(hashlib.sha256(data).hexdigest() == row["sha256"], filename)
+                length = len(data.decode("utf-8").splitlines())
+                require(all(1 <= n <= length for n in wanted[filename]), filename)
+                seen.add(filename)
+        require(seen == set(wanted), "missing source paths")
+    print("Source references and files", len(references), len(seen))
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("methods", type=Path)
+    p.add_argument("junctions", type=Path)
+    p.add_argument("--database", type=Path)
+    p.add_argument("--archive", type=Path)
+    args = p.parse_args()
+    methods = read_csv(args.methods)
+    junctions = read_csv(args.junctions)
+    ids = {r["method_id"] for r in methods}
+    require(len(ids) == len(methods) == 58, "method roster")
+    labels = Counter(r["qualifying_uses_bin"] for r in methods)
+    require(labels == {"2+": 34, "1": 14, "0": 10}, "historical score")
+    require(len({r["junction"] for r in junctions}) == len(junctions) == 27, "junction roster")
+    tagged = defaultdict(set)
+    references = set()
+    for row in junctions:
+        for method in json.loads(row["all_original_ids_json"]):
+            tagged[method].add(row["junction"])
+        for col in ("source", "consumer_or_second_source"):
+            url = row[col]
+            require("/" + PIN + "/src/" in url, url)
+            references.add(url.split("/src/", 1)[1])
+    for row in methods:
+        key = row["method_id"]
+        require(set(json.loads(row["junctions_json"])) == tagged[key], key)
+        require(len(json.loads(row["witnesses_json"])) >= 2, key + " comparison records")
+        references.update(json.loads(row["source_lines_json"]))
+    missing = sorted(key for key in ids if not tagged[key])
+    print("Methods, junctions and historical bins", len(ids), len(junctions), dict(labels))
+    print("Recorded operations absent from the 27 junction tags", missing)
+    if args.database:
+        uri = args.database.resolve().as_uri() + "?mode=ro"
+        with sqlite3.connect(uri, uri=True) as db:
+            masks = Counter()
+            for row in methods:
+                pair = (int(row["prerequisite_id"]), int(row["consumer_id"]))
+                hit = db.execute("""SELECT e.kind_mask, a.target_distance, b.target_distance
+                    FROM edges e JOIN scores a ON a.id=e.prerequisite
+                    JOIN scores b ON b.id=e.consumer
+                    WHERE e.prerequisite=? AND e.consumer=?
+                    AND a.target_mask>0 AND b.target_mask>0""", pair).fetchone()
+                require(hit and hit[0] == int(row["edge_mask"]) and hit[0] & 2
+                        and hit[2] < hit[1], row["method_id"] + " compiled edge")
+                masks[hit[0]] += 1
+            print("Body-only / body-and-type edges", dict(masks))
+            for i, bounds in enumerate(((1, 4), (5, 12), (13, 999999))):
+                eligible = [r[0] for r in db.execute("""SELECT id FROM ranked WHERE
+                    is_theorem=1 AND target_mask>0 AND target_distance BETWEEN ? AND ?
+                    ORDER BY id""", bounds)]
+                print("Blind-spot sample", bounds, random.Random(20261129+i).sample(eligible, 2))
+    if args.archive:
+        check_sources(args.archive, references)
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,100 @@
+554     obtain ⟨r', hr'⟩ := hy i
+555     rw [← hr, ← hr', mul_comm, ← Algebra.smul_def]
+556     exact Submodule.smul_mem _ _ (star_coe_mem_one r')
+557 
+558 theorem mem_localization_standardLattice (P : HeightOneSpectrum (𝓞 E)) (x : Sp E n) :
+559     x ∈ localization₂ P.asIdeal (stdLat E n) ↔ ∀ i, IntAt P (x i) := by
+560   constructor
+561   · intro hx i
+562     obtain ⟨s, hs, h⟩ := (mem_locP P _ x).1 hx
+563     obtain ⟨r, hr⟩ := (mem_stdLat _).1 h i
+564     exact ⟨r, s, hs, by rw [hr, Pi.smul_apply, Algebra.smul_def]⟩
+565   · intro H
+566     have : x = ∑ i, (Pi.single i (x i) : Sp E n) := (Finset.univ_sum_single x).symm
+567     rw [this]
+568     refine Submodule.sum_mem _ fun i _ => ?_
+569     obtain ⟨r, s, hs, h⟩ := H i
+570     refine (mem_locP P _ _).2 ⟨s, hs, ?_⟩
+571     have e : s • (Pi.single i (x i) : Sp E n) = Pi.single i (algebraMap (𝓞 E) E r) := by
+572       rw [← Pi.single_smul, Algebra.smul_def, ← h]
+573     rw [e]
+574     exact single_mem_stdLat i r
+575 
+576 theorem Deco.base_ok [NeZero n] : (Deco.base E n ST SG).Ok where
+577   lat := stdLat_lattice
+578   uni := stdLat_unimodular
+579   f_add P x hx y hy := by
+580     replace hx : x ∈ localization₂ P.1.asIdeal (stdLat E n) := hx
+581     replace hy : y ∈ localization₂ P.1.asIdeal (stdLat E n) := hy
+582     have hxy : x + y ∈ localization₂ P.1.asIdeal (stdLat E n) := Submodule.add_mem _ hx hy
+583     simp only [Deco.base]
+584     rw [if_pos hxy, if_pos hx, if_pos hy]
+585     exact reduction_add ((mem_localization_standardLattice _ _).1 hx _) ((mem_localization_standardLattice _ _).1 hy _)
+586   f_smul P a x hx := by
+587     replace hx : x ∈ localization₂ P.1.asIdeal (stdLat E n) := hx
+588     have hax : a • x ∈ localization₂ P.1.asIdeal (stdLat E n) := Submodule.smul_mem _ a hx
+589     simp only [Deco.base]
+590     rw [if_pos hax, if_pos hx]
+591     exact redP_osmul a ((mem_localization_standardLattice _ _).1 hx _)
+592   f_off P x hx := by
+593     replace hx : x ∉ localization₂ P.1.asIdeal (stdLat E n) := hx
+594     simp only [Deco.base]
+595     rw [if_neg hx]
+596   f_ne P := by
+597     have h1 : (Pi.single (lastIdx n) (algebraMap (𝓞 E) E 1) : Sp E n) ∈ stdLat E n := single_mem_stdLat _ 1
+598     refine ⟨_, h1, ?_⟩
+599     simp only [Deco.base]
+600     rw [if_pos (le_locP _ _ h1), Pi.single_eq_same, reduction_coe, map_one]
+601     exact one_ne_zero
+602   be_add w x hx y hy := by
+603     replace hx : x ∈ localization₂ w.1.asIdeal (stdLat E n) := hx
+604     replace hy : y ∈ localization₂ w.1.asIdeal (stdLat E n) := hy
+605     have hxy : x + y ∈ localization₂ w.1.asIdeal (stdLat E n) := Submodule.add_mem _ hx hy
+606     simp only [Deco.base]
+607     rw [if_pos hxy, if_pos hx, if_pos hy]
+608     funext i
+609     exact reduction_add ((mem_localization_standardLattice _ _).1 hx _) ((mem_localization_standardLattice _ _).1 hy _)
+610   be_smul w a x hx := by
+611     replace hx : x ∈ localization₂ w.1.asIdeal (stdLat E n) := hx
+612     have hax : a • x ∈ localization₂ w.1.asIdeal (stdLat E n) := Submodule.smul_mem _ a hx
+613     simp only [Deco.base]
+614     rw [if_pos hax, if_pos hx]
+615     funext i
+616     exact redP_osmul a ((mem_localization_standardLattice _ _).1 hx _)
+617   be_off w x hx := by
+618     replace hx : x ∉ localization₂ w.1.asIdeal (stdLat E n) := hx
+619     simp only [Deco.base]
+620     rw [if_neg hx]
+621   be_surj w c := by
+622     choose r hr using fun i => Ideal.Quotient.mk_surjective (c i)
+623     have h1 : (fun i => algebraMap (𝓞 E) E (r i) : Sp E n) ∈ stdLat E n :=
+624       (mem_stdLat _).2 fun i => ⟨r i, rfl⟩
+625     refine ⟨_, h1, ?_⟩
+626     simp only [Deco.base]
+627     rw [if_pos (le_locP _ _ h1)]
+628     funext i
+629     rw [reduction_coe, hr]
+630   be_ker w x hx h0 := by
+631     replace hx : x ∈ stdLat E n := hx
+632     simp only [Deco.base] at h0
+633     rw [if_pos (le_locP _ _ hx)] at h0
+634     have hx' := (mem_stdLat _).1 hx
+635     choose r hr using hx'
+636     have hmem : ∀ i, r i ∈ w.1.asIdeal := by
+637       intro i
+638       have := congrFun h0 i
+639       rw [← hr i, reduction_coe] at this
+640       exact Ideal.Quotient.eq_zero_iff_mem.1 this
+641     have : x = ∑ i, r i • (Pi.single i (algebraMap (𝓞 E) E 1) : Sp E n) := by
+642       funext j
+643       simp [Finset.sum_apply, Pi.single_apply, Algebra.smul_def, hr]
+644     rw [this]
+645     exact Submodule.sum_mem _ fun i _ =>
+646       Submodule.smul_mem_smul (hmem i) (single_mem_stdLat i 1)
+647 
+648 variable (E n ST SG) in
+649 
+650 def DecoSet.base [NeZero n] : DecoSet E n ST SG := ⟨Deco.base E n ST SG, Deco.base_ok⟩
+651 
+652 theorem Deco.Ok.ext_on {d d' : Deco E n ST SG} (hd : d.Ok) (hd' : d'.Ok) (hN : d.N = d'.N)
+653     (hf : ∀ (P : ST), ∀ x ∈ d.N, d.f P x = d'.f P x)

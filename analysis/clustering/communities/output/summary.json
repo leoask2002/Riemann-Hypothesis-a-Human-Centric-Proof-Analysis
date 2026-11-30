@@ -1,0 +1,131 @@
+{
+  "active": 798081,
+  "all_theorems": 818755,
+  "direct_rows": 1699281,
+  "reciprocally_linked_pairs": 0,
+  "unassigned": 20674,
+  "input_components": 3326,
+  "largest_input_component": 784243,
+  "input_components_size_2_or_3": 2347,
+  "input_component_distribution": {
+    "median": 2.0,
+    "p90": 8.0
+  },
+  "models": {
+    "g1": {
+      "gamma": 1.0,
+      "communities": 4197,
+      "raw_groups": 4189,
+      "raw_disconnected": 5,
+      "modularity": 0.9258728013107111,
+      "raw_modularity": 0.9258701955575356,
+      "kmeans_modularity_at_same_gamma": 0.4977705347992792,
+      "section_modularity_at_same_gamma": 0.6034313356689307,
+      "retained_pairs": 1619542,
+      "cross_pairs": 79739,
+      "retained_fraction": 0.9530748593081427,
+      "weak_components_split": 1,
+      "unchanged_whole_weak_components": 3325,
+      "largest": 42936,
+      "size_median": 3.0,
+      "size_p90": 33.0,
+      "size_2_to_10": 3243,
+      "size_1": 0,
+      "size_100_or_more": 209,
+      "ari_kmeans": 0.05801160224080103,
+      "ari_ward": 0.058999036227111654,
+      "ari_source_sections": 0.05524386321300261,
+      "ari_exact_field_profile": 0.041204160811168795,
+      "top_cross": [
+        {
+          "prerequisite_community": 7,
+          "consumer_community": 3,
+          "direct_pairs": 4745
+        },
+        {
+          "prerequisite_community": 3,
+          "consumer_community": 7,
+          "direct_pairs": 3890
+        },
+        {
+          "prerequisite_community": 3,
+          "consumer_community": 5,
+          "direct_pairs": 3308
+        },
+        {
+          "prerequisite_community": 5,
+          "consumer_community": 3,
+          "direct_pairs": 2696
+        },
+        {
+          "prerequisite_community": 4,
+          "consumer_community": 1,
+          "direct_pairs": 1684
+        },
+        {
+          "prerequisite_community": 2,
+          "consumer_community": 8,
+          "direct_pairs": 1359
+        }
+      ]
+    },
+    "g2": {
+      "gamma": 2.0,
+      "communities": 4314,
+      "raw_groups": 4307,
+      "raw_disconnected": 5,
+      "modularity": 0.9091478469995831,
+      "raw_modularity": 0.9091395793006409,
+      "kmeans_modularity_at_same_gamma": 0.33292435111585894,
+      "section_modularity_at_same_gamma": 0.34725145930171186,
+      "retained_pairs": 1594816,
+      "cross_pairs": 104465,
+      "retained_fraction": 0.9385239992679256,
+      "weak_components_split": 1,
+      "unchanged_whole_weak_components": 3325,
+      "largest": 26566,
+      "size_median": 3.0,
+      "size_p90": 50.0,
+      "size_2_to_10": 3256,
+      "size_1": 0,
+      "size_100_or_more": 310,
+      "ari_kmeans": 0.03470289856762186,
+      "ari_ward": 0.03471688544642692,
+      "ari_source_sections": 0.03052737183940512,
+      "ari_exact_field_profile": 0.022969182005751626,
+      "top_cross": [
+        {
+          "prerequisite_community": 2,
+          "consumer_community": 1,
+          "direct_pairs": 4039
+        },
+        {
+          "prerequisite_community": 1,
+          "consumer_community": 2,
+          "direct_pairs": 3206
+        },
+        {
+          "prerequisite_community": 11,
+          "consumer_community": 3,
+          "direct_pairs": 1764
+        },
+        {
+          "prerequisite_community": 1,
+          "consumer_community": 5,
+          "direct_pairs": 1129
+        },
+        {
+          "prerequisite_community": 3,
+          "consumer_community": 11,
+          "direct_pairs": 985
+        },
+        {
+          "prerequisite_community": 23,
+          "consumer_community": 1,
+          "direct_pairs": 951
+        }
+      ]
+    }
+  },
+  "ari_gamma1_vs_2": 0.5665670269459436
+}

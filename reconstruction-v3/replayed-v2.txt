@@ -1,0 +1,53 @@
+{
+  "source_pin_in_operation_urls": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "frozen_bins": {
+    "1": 14,
+    "2+": 34,
+    "0": 10
+  },
+  "operation_decisions": {
+    "frozen_58": {
+      "derived": 38,
+      "open": 19,
+      "scope": 1
+    },
+    "added_5": {
+      "derived": 4,
+      "open": 1,
+      "scope": 0
+    },
+    "total_63": {
+      "derived": 42,
+      "open": 20,
+      "scope": 1
+    }
+  },
+  "junction_decisions": {
+    "frozen_27": {
+      "derived": 19,
+      "open": 8,
+      "scope": 0
+    },
+    "added_7": {
+      "derived": 4,
+      "open": 3,
+      "scope": 0
+    },
+    "total_34": {
+      "derived": 23,
+      "open": 11,
+      "scope": 0
+    }
+  },
+  "historical_rows_matched": 58,
+  "archive_source_files_hash_and_line_checked": 59,
+  "compiled_edges_by_mask": {
+    "2": 61,
+    "3": 2
+  },
+  "negative_controls_rejected": {
+    "changed_id": "operation roster: missing=['R01'], unexpected=['R99']",
+    "changed_historical_pair": "A01: frozen row mismatch",
+    "changed_compiled_pair": "A01: missing directed on-route edge"
+  }
+}

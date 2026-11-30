@@ -1,0 +1,180 @@
+{
+  "141": {
+    "head": "03a1e5ad0cab777969313090ee78b35d232ef355",
+    "pr_url": "https://github.com/GTimG/QuasiRiemannTracker/pull/141",
+    "created": "2026-11-13T04:04:27Z",
+    "merged": "2026-11-13T08:28:53Z",
+    "bound": "9908119238306612133369374975000622988619121777878229799765263366946606045502455625911569003364955967645745531862430068266267717/11345012023616779600791582323373494582287250283647959965785871011074347975117040113347744503437234376916434871293982689424818700",
+    "checks": [
+      {
+        "name": "prepare",
+        "conclusion": "success",
+        "completed": "2026-11-13T05:01:11Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43369138610/job/131700554859"
+      },
+      {
+        "name": "test",
+        "conclusion": "success",
+        "completed": "2026-11-13T05:02:12Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43369144876/job/131700568462"
+      },
+      {
+        "name": "deploy",
+        "conclusion": "skipped",
+        "completed": "2026-11-13T05:03:23Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43369145087/job/131701582834"
+      },
+      {
+        "name": "website",
+        "conclusion": "success",
+        "completed": "2026-11-13T05:03:23Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43369145087/job/131700569072"
+      },
+      {
+        "name": "verify (continuum-anchor)",
+        "conclusion": "failure",
+        "completed": "2026-11-13T05:38:50Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43369138610/job/131700803252"
+      },
+      {
+        "name": "admission",
+        "conclusion": "failure",
+        "completed": "2026-11-13T05:39:35Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43369138610/job/131714122248"
+      },
+      {
+        "name": "prepare",
+        "conclusion": "success",
+        "completed": "2026-11-13T06:56:44Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43382115499/job/131742046079"
+      },
+      {
+        "name": "verify (continuum-anchor)",
+        "conclusion": "success",
+        "completed": "2026-11-13T08:26:58Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43382115499/job/131742332188"
+      },
+      {
+        "name": "qrh/pr-admission",
+        "conclusion": "success",
+        "completed": "2026-11-13T08:27:47Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/runs/131742228728"
+      },
+      {
+        "name": "admission",
+        "conclusion": "success",
+        "completed": "2026-11-13T08:27:51Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43382115499/job/131778132188"
+      }
+    ],
+    "wrapper": "/- Copyright (c) 2026 Joseph Bebel. Apache-2.0.\nExtends Sil's marked-anchor method; supporting notices remain in the closure. -/\nimport Candidate.Local.Qrh.TwoSlot.AnchorContinuum.ClosestEndpoint\nset_option autoImplicit false\nnamespace Candidate\ntheorem bound {q : ℕ} [NeZero q] (χ : _root_.DirichletCharacter ℂ q) {s : ℂ}\n    (hs : (9908119238306612133369374975000622988619121777878229799765263366946606045502455625911569003364955967645745531862430068266267717/11345012023616779600791582323373494582287250283647959965785871011074347975117040113347744503437234376916434871293982689424818700 : ℝ) < s.re) (hpole : ¬(χ = 1 ∧ s = 1)) :\n    _root_.DirichletCharacter.LFunction χ s ≠ 0 :=\n  Qrh.TwoSlot.AnchorContinuum.ClosestRational.bound χ hs hpole\nend Candidate\n#print axioms Candidate.bound\n",
+    "wrapper_path": "submissions/2026-11-13-continuum-anchor/src/Candidate/Main.lean",
+    "wrapper_sha256": "9e065d9128d448a38cff706899ef116ad54e160829bd42f43a1e0f031f1c43d0"
+  },
+  "143": {
+    "head": "c74d855c3bdfceeee059501aea76c8b1627b9abd",
+    "pr_url": "https://github.com/GTimG/QuasiRiemannTracker/pull/143",
+    "created": "2026-11-13T10:09:46Z",
+    "merged": "2026-11-15T22:38:11Z",
+    "bound": "9908119238306612133369374975000622988619121777878229799765263366946606045502455625911569003364955967645745531862430068266267717/11345012023616779600791582323373494582287250283647959965785871011074347975117040113347744503437234376916434871293982689424818700",
+    "checks": [
+      {
+        "name": "prepare",
+        "conclusion": "success",
+        "completed": "2026-11-15T21:03:46Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43761452075/job/132956961315"
+      },
+      {
+        "name": "test",
+        "conclusion": "success",
+        "completed": "2026-11-15T21:04:40Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43761455510/job/132956968836"
+      },
+      {
+        "name": "deploy",
+        "conclusion": "skipped",
+        "completed": "2026-11-15T21:05:20Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43761455580/job/132957686906"
+      },
+      {
+        "name": "website",
+        "conclusion": "success",
+        "completed": "2026-11-15T21:05:20Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43761455580/job/132956969279"
+      },
+      {
+        "name": "verify (continuum-exact-contact)",
+        "conclusion": "success",
+        "completed": "2026-11-15T22:35:49Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43761452075/job/132957199949"
+      },
+      {
+        "name": "qrh/pr-admission",
+        "conclusion": "success",
+        "completed": "2026-11-15T22:36:50Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/runs/132957106593"
+      },
+      {
+        "name": "admission",
+        "conclusion": "success",
+        "completed": "2026-11-15T22:36:55Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/43761452075/job/132984087044"
+      }
+    ],
+    "exact": "root([-274959111914881,2643837682856883,-11291220876239226,28111661257098222,-44964545308854309,47916748658170215,-34020380857037616,15517896164111592,-4126408710053184,487371101862528],13/15,7/8)",
+    "wrapper": "/- Copyright (c) 2026 Joseph Bebel. Apache-2.0.\nExact-contact theorem via finite positive-cost constructions, extending Sil's\nmarked-anchor induction. Inherited authors' notices remain in the closure. -/\nimport Candidate.Local.Qrh.TwoSlot.AnchorContinuum.ExactEndpoint\nimport Candidate.Local.Qrh.TwoSlot.AnchorContinuum.PolynomialContact\nset_option autoImplicit false\nnamespace Candidate\n\n/-- Full all-moduli theorem at the exact degree-nine contact. -/\ntheorem exact_contact_bound {q : ℕ} [NeZero q]\n    (χ : _root_.DirichletCharacter ℂ q) {s : ℂ}\n    (hs : Qrh.TwoSlot.AnchorContinuum.Contact.theta < s.re)\n    (hpole : ¬(χ = 1 ∧ s = 1)) :\n    _root_.DirichletCharacter.LFunction χ s ≠ 0 :=\n  Qrh.TwoSlot.AnchorContinuum.ExactEndpoint.bound χ hs hpole\n\n/-- Exact endpoint in the tracker's canonical polynomial-root presentation. -/\ntheorem bound {q : ℕ} [NeZero q] (χ : _root_.DirichletCharacter ℂ q) {s : ℂ}\n    (hs : (sInf {x | (13 / 15) < x ∧ x < (7 / 8) ∧ ((-274959111914881) + x * (2643837682856883 + x * ((-11291220876239226) + x * (28111661257098222 + x * ((-44964545308854309) + x * (47916748658170215 + x * ((-34020380857037616) + x * (15517896164111592 + x * ((-4126408710053184) + x * 487371101862528))))))))) = 0} : ℝ) < s.re) (hpole : ¬(χ = 1 ∧ s = 1)) :\n    _root_.DirichletCharacter.LFunction χ s ≠ 0 := by\n  change Qrh.TwoSlot.AnchorContinuum.PolynomialContact.contact < s.re at hs\n  rw [Qrh.TwoSlot.AnchorContinuum.PolynomialContact.contact_eq] at hs\n  exact exact_contact_bound χ hs hpole\n\ntheorem bound_le : (sInf {x | (13 / 15) < x ∧ x < (7 / 8) ∧ ((-274959111914881) + x * (2643837682856883 + x * ((-11291220876239226) + x * (28111661257098222 + x * ((-44964545308854309) + x * (47916748658170215 + x * ((-34020380857037616) + x * (15517896164111592 + x * ((-4126408710053184) + x * 487371101862528))))))))) = 0} : ℝ) ≤ (9908119238306612133369374975000622988619121777878229799765263366946606045502455625911569003364955967645745531862430068266267717/11345012023616779600791582323373494582287250283647959965785871011074347975117040113347744503437234376916434871293982689424818700 : ℝ) := by\n  change Qrh.TwoSlot.AnchorContinuum.PolynomialContact.contact ≤ _\n  rw [Qrh.TwoSlot.AnchorContinuum.PolynomialContact.contact_eq]\n  exact Qrh.TwoSlot.AnchorContinuum.ClosestRational.target_bounds.1.le\n\ntheorem bound_isolated : ∃! x : ℝ, (13 / 15) < x ∧ x < (7 / 8) ∧ ((-274959111914881) + x * (2643837682856883 + x * ((-11291220876239226) + x * (28111661257098222 + x * ((-44964545308854309) + x * (47916748658170215 + x * ((-34020380857037616) + x * (15517896164111592 + x * ((-4126408710053184) + x * 487371101862528))))))))) = 0 :=\n  Qrh.TwoSlot.AnchorContinuum.PolynomialContact.isolated\n\nend Candidate\n#print axioms Candidate.exact_contact_bound\n#print axioms Candidate.bound\n#print axioms Candidate.bound_le\n#print axioms Candidate.bound_isolated\n",
+    "wrapper_path": "submissions/2026-11-13-continuum-exact-contact/src/Candidate/Main.lean",
+    "wrapper_sha256": "afd18277fd2b030f4339df4637dde4f53f479386c831bd7c800a9953dceb828c"
+  },
+  "144": {
+    "head": "50a933d719e4adf2775fabe9774a53000dfea522",
+    "pr_url": "https://github.com/GTimG/QuasiRiemannTracker/pull/144",
+    "created": "2026-11-20T05:57:05Z",
+    "merged": null,
+    "bound": "436666397/500000000",
+    "checks": [
+      {
+        "name": "test",
+        "conclusion": "success",
+        "completed": "2026-11-20T05:58:49Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/44684408908/job/136115200886"
+      },
+      {
+        "name": "deploy",
+        "conclusion": "skipped",
+        "completed": "2026-11-20T05:59:13Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/44684408858/job/136115901916"
+      },
+      {
+        "name": "website",
+        "conclusion": "success",
+        "completed": "2026-11-20T05:59:13Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/44684408858/job/136115200857"
+      },
+      {
+        "name": "prepare",
+        "conclusion": "success",
+        "completed": "2026-11-20T12:08:29Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/44684408582/job/136277762250"
+      },
+      {
+        "name": "verify (hailey-collet-cycle092)",
+        "conclusion": "failure",
+        "completed": "2026-11-20T15:33:45Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/44684408582/job/136278250242"
+      },
+      {
+        "name": "qrh/pr-admission",
+        "conclusion": "failure",
+        "completed": "2026-11-20T15:34:33Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/runs/136278019989"
+      },
+      {
+        "name": "admission",
+        "conclusion": "failure",
+        "completed": "2026-11-20T15:34:37Z",
+        "url": "https://github.com/GTimG/QuasiRiemannTracker/actions/runs/44684408582/job/136385417119"
+      }
+    ]
+  }
+}

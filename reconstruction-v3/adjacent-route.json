@@ -1,0 +1,1151 @@
+{
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "id": "R06",
+  "frozen_rows": 63,
+  "exports_by_anchor": {
+    "15286": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "15287": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "698202": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "698203": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "247090": [],
+    "555558": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "555072": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ]
+  },
+  "headers": {
+    "15286": {
+      "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.StepBeta",
+      "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "line": 559,
+      "text": "def StepBeta (e₁ e₂ s : ℤˣ) : Prop :="
+    },
+    "15287": {
+      "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.StepAlpha",
+      "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "line": 571,
+      "text": "def StepAlpha (e₁ e₂ s : ℤˣ) : Prop :="
+    },
+    "15289": {
+      "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree",
+      "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "line": 585,
+      "text": "def ThetaIntegralsAgree : Prop :="
+    },
+    "247090": {
+      "name": "GlobalTheory.SqStepBig.step_identity",
+      "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/StageTriangleFactorStepFirst.lean",
+      "line": 201,
+      "text": "theorem step_identity : GlobalTheory.FunPr.Hypotheses₂ → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "514632": {
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "text": "theorem UpperTheory.FinalTheorems.everyCharacter_of_row (h : UpperTheory.GalStar.Row0b fun h rc => UpperTheory.Zero.LLC.IsRecT h rc) : UpperTheory.EveryCharacter :="
+    },
+    "514633": {
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "text": "theorem UpperTheory.FinalTheorems.everyCharacter : UpperTheory.EveryCharacter :="
+    },
+    "555072": {
+      "name": "GlobalTheory.SqStepK.seesaw_first_reduction",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SeesawFirstReductionLevel.lean",
+      "line": 25,
+      "text": "theorem seesaw_first_reduction : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "555073": {
+      "name": "GlobalTheory.T.seesaw_first_reduction_level",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SeesawFirstReductionLevel.lean",
+      "line": 114,
+      "text": "theorem _root_.GlobalTheory.T.seesaw_first_reduction_level : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "555156": {
+      "name": "GlobalTheory.RowTestAssembly.test_vector_at_datum_of_join",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TestVectorAtDatumOfJoin.lean",
+      "line": 20,
+      "text": "theorem GlobalTheory.RowTestAssembly.test_vector_at_datum_of_join : GlobalTheory.Published.SiegelSetUnitary → GlobalTheory.Published.HoweDualityReal → GlobalTheory.Published.GreenCuspidal → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.Mem.LiteralAutomorphy.JoinOut → GlobalTheory.Published.HeckeTateFunctionalEquation → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup.FunctionalsSeparate → AtDat fun _ _ _ _ _ _ _ _ z => Formalism.IndefR.Rat.RowTest (z.R.toCx3 z.F) :="
+    },
+    "555157": {
+      "name": "GlobalTheory.T.test_vector_assembly_holds",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TestVectorAtDatumOfJoin.lean",
+      "line": 39,
+      "text": "theorem _root_.GlobalTheory.T.test_vector_assembly_holds : GlobalTheory.Published.SiegelSetUnitary → GlobalTheory.Published.HoweDualityReal → GlobalTheory.Published.GreenCuspidal → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.Mem.LiteralAutomorphy.JoinOut → GlobalTheory.Published.HeckeTateFunctionalEquation → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup.FunctionalsSeparate → AtDat fun _ _ _ _ _ _ _ _ z => Formalism.IndefR.Rat.RowTest (z.R.toCx3 z.F) := by"
+    },
+    "555303": {
+      "name": "GlobalTheory.SqTower.tower_alt_bis",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TowerOfThetaMatching.lean",
+      "line": 32,
+      "text": "theorem tower_alt_bis : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → LNe → Tower := by"
+    },
+    "555558": {
+      "name": "GlobalTheory.SqStepBig.theta_tower_step_norm_identity",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean",
+      "line": 76,
+      "text": "theorem theta_tower_step_norm_identity : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "555559": {
+      "name": "GlobalTheory.SqStepBig.theta_tower_norm_step_large_rank",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean",
+      "line": 173,
+      "text": "theorem theta_tower_norm_step_large_rank : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "555560": {
+      "name": "GlobalTheory.T.witt_tower_norm_step_of_large_rank",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean",
+      "line": 222,
+      "text": "theorem _root_.GlobalTheory.T.witt_tower_norm_step_of_large_rank : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "555561": {
+      "name": "GlobalTheory.SqStep.theta_tower_norm_step_small_rank",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfSmallRank.lean",
+      "line": 19,
+      "text": "theorem theta_tower_norm_step_small_rank : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "555562": {
+      "name": "GlobalTheory.T.witt_tower_norm_step_of_small_rank",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfSmallRank.lean",
+      "line": 70,
+      "text": "theorem _root_.GlobalTheory.T.witt_tower_norm_step_of_small_rank : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →"
+    },
+    "556475": {
+      "name": "UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 565,
+      "text": "theorem UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) : GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree ∧ GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching :="
+    },
+    "556496": {
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "text": "theorem UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) (hV : UpperTheory.Top.VWin) : UpperTheory.EveryCharacter :="
+    },
+    "559048": {
+      "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 44,
+      "text": "theorem nonempty_hyps_definite_side_of_closed_bound : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.CovTop.CovolumeBoundOfX → ∀ (hL : _root_.UpperTheory.Zero.LLC.RecTExists), (∀ cDep : ℝ, _root_.GlobalTheory.Fc.RL.LinkedAt (_root_.GlobalTheory.Mem.Top.Bl.parametersOfDependence hL cDep) (fun Q L => _root_.GlobalTheory.Fc.R1.SlotNormCondition Q L fun 𝒞 => Formalism.MainNotions.Closed 𝒞 fun Fm _ => _root_.GlobalTheory.NLink.BoundAtTwoThreeFamilyFonAlt Fm)) → Nonempty (_root_.GlobalTheory.Fc.HypsAlt S0.NL _root_.GlobalTheory.Fc.DefiniteSideCondition) := by"
+    },
+    "559049": {
+      "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 69,
+      "text": "theorem every_character_of_theta_integrals_local_matching (P : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses) (F : _root_.GlobalTheory.FunPr.ThetaLocalInputs) (hA : GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree)"
+    },
+    "697785": {
+      "name": "PositivityTheory.ThKG.agree_of_leaves",
+      "file": "Development/WeilBound/ThetaLifts/AgreeOfLeaves.lean",
+      "line": 7,
+      "text": "theorem agree_of_leaves (L : Leaves) (hd : KDecay) (hc : KCoinv) : ThetaIntegralsAgree ∧ LocalMatching :="
+    },
+    "698202": {
+      "name": "PositivityTheory.ThKG.Leaves.kBeta",
+      "file": "Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean",
+      "line": 200,
+      "text": "theorem kBeta : KBeta := by"
+    },
+    "698203": {
+      "name": "PositivityTheory.ThKG.Leaves.kAlpha",
+      "file": "Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean",
+      "line": 220,
+      "text": "theorem kAlpha : KAlpha := by"
+    },
+    "702925": {
+      "name": "PositivityTheory.ThKR.theoremK_head2_of_mod",
+      "file": "Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean",
+      "line": 14,
+      "text": "theorem theoremK_head2_of_mod (hM : PositivityTheory.Sph.ModSt) (h11 : GlobalTheory.ThK.Dbl.EisBL) (h12 : GlobalTheory.ThK.Dbl.SiegelWeilStd) :"
+    },
+    "702927": {
+      "name": "PositivityTheory.ThKR.theoremK_head2",
+      "file": "Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean",
+      "line": 26,
+      "text": "theorem theoremK_head2 (h11 : GlobalTheory.ThK.Dbl.EisBL) (h12 : GlobalTheory.ThK.Dbl.SiegelWeilStd) : ThetaIntegralsAgree ∧ LocalMatching :="
+    },
+    "705139": {
+      "name": "PositivityTheory.Sph.Tr.closeSph",
+      "file": "Development/WeilBound/ThetaLifts/SphericalLattices/SphericalClosure/CloseSph.lean",
+      "line": 28,
+      "text": "theorem PositivityTheory.Sph.Tr.closeSph"
+    },
+    "1022210": {
+      "name": "riemannHypothesis",
+      "file": "Main.lean",
+      "line": 4,
+      "text": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll"
+    },
+    "1022211": {
+      "name": "riemannZeta_eq_zero_re",
+      "file": "Main.lean",
+      "line": 6,
+      "text": "theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := rhOfAll"
+    },
+    "1022212": {
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "text": "theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := allChi"
+    },
+    "1022213": {
+      "name": "LFunction_eq_zero_re",
+      "file": "Main.lean",
+      "line": 10,
+      "text": "theorem LFunction_eq_zero_re : DirichletLZerosOnLine := claimAll.2.1"
+    },
+    "1022214": {
+      "name": "LFunction_eq_zero_re_of_isPrimitive",
+      "file": "Main.lean",
+      "line": 12,
+      "text": "theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := critAll"
+    },
+    "1063436": {
+      "name": "allChi",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "text": "theorem allChi : UpperTheory.EveryCharacter := UpperTheory.FinalTheorems.everyCharacter"
+    },
+    "1063437": {
+      "name": "rhOfAll",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 9,
+      "text": "theorem rhOfAll : RiemannHypothesis := Formalism.VW.rh_of_every allChi"
+    },
+    "1063438": {
+      "name": "critAll",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 11,
+      "text": "theorem critAll (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (hχ : χ.IsPrimitive) (s : ℂ)"
+    },
+    "1063439": {
+      "name": "claimAll",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 15,
+      "text": "theorem claimAll : Claim.HalfPlane ∧ Claim.Strip ∧ Claim.Zeta :="
+    }
+  },
+  "paths": {
+    "15286>247090": {
+      "nodes": [
+        15286,
+        247090
+      ],
+      "edge_masks": [
+        2
+      ]
+    },
+    "15287>247090": {
+      "nodes": [
+        15287,
+        247090
+      ],
+      "edge_masks": [
+        2
+      ]
+    },
+    "15286>555558": {
+      "nodes": [
+        15286,
+        555558
+      ],
+      "edge_masks": [
+        2
+      ]
+    },
+    "15287>555558": {
+      "nodes": [
+        15287,
+        555558
+      ],
+      "edge_masks": [
+        2
+      ]
+    },
+    "15286>555072": {
+      "nodes": [
+        15286,
+        555072
+      ],
+      "edge_masks": [
+        2
+      ]
+    },
+    "15287>555072": {
+      "nodes": [
+        15287,
+        555072
+      ],
+      "edge_masks": [
+        2
+      ]
+    },
+    "555072>1022210": {
+      "nodes": [
+        555072,
+        555073,
+        555561,
+        555562,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555558>1022210": {
+      "nodes": [
+        555558,
+        555559,
+        555560,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15286>1022210": {
+      "nodes": [
+        15286,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15287>1022210": {
+      "nodes": [
+        15287,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698202>1022210": {
+      "nodes": [
+        698202,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698203>1022210": {
+      "nodes": [
+        698203,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555072>1022211": {
+      "nodes": [
+        555072,
+        555073,
+        555561,
+        555562,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555558>1022211": {
+      "nodes": [
+        555558,
+        555559,
+        555560,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15286>1022211": {
+      "nodes": [
+        15286,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15287>1022211": {
+      "nodes": [
+        15287,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698202>1022211": {
+      "nodes": [
+        698202,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698203>1022211": {
+      "nodes": [
+        698203,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555072>1022212": {
+      "nodes": [
+        555072,
+        555073,
+        555561,
+        555562,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555558>1022212": {
+      "nodes": [
+        555558,
+        555559,
+        555560,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15286>1022212": {
+      "nodes": [
+        15286,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15287>1022212": {
+      "nodes": [
+        15287,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698202>1022212": {
+      "nodes": [
+        698202,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698203>1022212": {
+      "nodes": [
+        698203,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555072>1022213": {
+      "nodes": [
+        555072,
+        555073,
+        555561,
+        555562,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555558>1022213": {
+      "nodes": [
+        555558,
+        555559,
+        555560,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15286>1022213": {
+      "nodes": [
+        15286,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15287>1022213": {
+      "nodes": [
+        15287,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698202>1022213": {
+      "nodes": [
+        698202,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698203>1022213": {
+      "nodes": [
+        698203,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555072>1022214": {
+      "nodes": [
+        555072,
+        555073,
+        555561,
+        555562,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "555558>1022214": {
+      "nodes": [
+        555558,
+        555559,
+        555560,
+        555303,
+        555156,
+        555157,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15286>1022214": {
+      "nodes": [
+        15286,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "15287>1022214": {
+      "nodes": [
+        15287,
+        15289,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698202>1022214": {
+      "nodes": [
+        698202,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "698203>1022214": {
+      "nodes": [
+        698203,
+        697785,
+        705139,
+        702925,
+        702927,
+        556475,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "direct_body_projections": {
+    "555558:92": "hK.2.2",
+    "555072:41": "hK.2.1"
+  },
+  "negative_control": "Parallel 247090 has no route to these exports."
+}

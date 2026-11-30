@@ -1,0 +1,78 @@
+{
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "reason": "The exporter records line 0 for five macro-generated declarations. Use the actual generator command, its implementation and the original unsuffixed declaration. These are distinct anchors.",
+  "generator": {
+    "file": "Formalism/HermitianCurvature/HermitianCurvatureProofs/CutMainCpt.lean",
+    "line": 945,
+    "source_line": "cpt_copy_thms",
+    "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutMainCpt.lean#L945"
+  },
+  "elaborator": {
+    "file": "Formalism/HermitianCurvature/HermitianCurvatureProofs/CutCptCopy.lean",
+    "line": 87,
+    "source_line": "elab \"cpt_copy_thms\" : command => do",
+    "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutCptCopy.lean#L87"
+  },
+  "entries": [
+    {
+      "id": 733313,
+      "name": "Formalism.FourierDecayAlt.P.CutBP.glFibreCpt",
+      "raw_line": 0,
+      "template_id": 730487,
+      "template_name": "Formalism.FourierDecayAlt.P.CutBP.glFibre",
+      "template_file": "Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowFibre.lean",
+      "template_line": 37,
+      "template_source_line": "theorem glFibre : GLFibre := by",
+      "template_source_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowFibre.lean#L37",
+      "template_file_git_blob": "8152c6a958cf5fd8968aa017f56bd6da99085fe6"
+    },
+    {
+      "id": 733320,
+      "name": "Formalism.FourierDecayAlt.P.CutBP.low_level_gramCpt",
+      "raw_line": 0,
+      "template_id": 730515,
+      "template_name": "Formalism.FourierDecayAlt.P.CutBP.low_level_gram",
+      "template_file": "Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowGram.lean",
+      "template_line": 112,
+      "template_source_line": "theorem Formalism.FourierDecayAlt.P.CutBP.low_level_gram : Formalism.FourierDecayAlt.P.CutBP.GLGram := Formalism.FourierDecayAlt.P.CutBP.glGram",
+      "template_source_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowGram.lean#L112",
+      "template_file_git_blob": "bc0227bfb466793b6833853db4e392ff2323e156"
+    },
+    {
+      "id": 733323,
+      "name": "Formalism.FourierDecayAlt.P.CutBP.low_level_fibreCpt",
+      "raw_line": 0,
+      "template_id": 730488,
+      "template_name": "Formalism.FourierDecayAlt.P.CutBP.low_level_fibre",
+      "template_file": "Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowFibre.lean",
+      "template_line": 79,
+      "template_source_line": "theorem Formalism.FourierDecayAlt.P.CutBP.low_level_fibre : Formalism.FourierDecayAlt.P.CutBP.GLFibre := Formalism.FourierDecayAlt.P.CutBP.glFibre",
+      "template_source_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowFibre.lean#L79",
+      "template_file_git_blob": "8152c6a958cf5fd8968aa017f56bd6da99085fe6"
+    },
+    {
+      "id": 733329,
+      "name": "Formalism.FourierDecayAlt.P.CutBP.germ_data_low_levelsCpt",
+      "raw_line": 0,
+      "template_id": 730478,
+      "template_name": "Formalism.FourierDecayAlt.P.CutBP.germ_data_low_levels",
+      "template_file": "Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowAll.lean",
+      "template_line": 9,
+      "template_source_line": "theorem germ_data_low_levels : GermDataLowAll :=",
+      "template_source_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermLowAll.lean#L9",
+      "template_file_git_blob": "c278be1bbe0cc7c9e0b81a3c3e2d8d5b446c23ce"
+    },
+    {
+      "id": 733333,
+      "name": "Formalism.FourierDecayAlt.P.CutBP.block_growth_bound_of_compact_coefCpt",
+      "raw_line": 0,
+      "template_id": 730471,
+      "template_name": "Formalism.FourierDecayAlt.P.CutBP.block_growth_bound_of_compact_coef",
+      "template_file": "Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermDone.lean",
+      "template_line": 16,
+      "template_source_line": "theorem block_growth_bound_of_compact_coef (hA : P5.ThmPActual) {Wp Wq : Type} [NormedAddCommGroup Wp] [InnerProductSpace ℂ Wp]",
+      "template_source_url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutGermDone.lean#L16",
+      "template_file_git_blob": "aa14ae4aeeb81efa3041278727a108ad70d64f3d"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "archive": "rh-historical-reconstruction-v3-3.zip",
+  "bytes": 1505904,
+  "sha256": "bf57c28f1c0d91d7637bc3592a7fdcf443aa7fbc697e65cef1d202d2719602ff",
+  "edition_files": 42,
+  "identical_ledger": true,
+  "checks": {
+    "absent_paths": 10,
+    "anchor_export_pairs": 190,
+    "certified_window_upper_ends": [
+      "10^20",
+      "10^27"
+    ],
+    "degree_57_unit_pivots": [
+      [
+        1086611,
+        55,
+        0
+      ],
+      [
+        1303933,
+        55,
+        1
+      ]
+    ],
+    "even_hom_lengths": 121,
+    "exact_cyclic_gauss_sums": 18,
+    "independent_minor_mod_361": 152,
+    "ledger": {
+      "junction": {
+        "derived": 28,
+        "open": 6
+      },
+      "operation": {
+        "derived": 60,
+        "open": 5,
+        "scope": 1
+      }
+    },
+    "marked_frobenius_norm": 169,
+    "order_two_window": [
+      100,
+      10000000000000
+    ],
+    "ordinary_kernel_dimension": 2,
+    "pinned_locators": 112,
+    "positive_paths": 180,
+    "positive_progression": [
+      6,
+      18
+    ],
+    "split_cocycles": 4889,
+    "trace_determinant_mod_6859": 5776,
+    "independent_pari_scripts": 6
+  },
+  "edition_32_verified": "7d3be9d3d1e0e89677ac439a1a38b6b5d643b994af355602fec509032f22f9f7",
+  "companion_verified": "3acbf36a9b61e231f6a760200b11fbe717f3b47051db307a24510ad1685929b8"
+}

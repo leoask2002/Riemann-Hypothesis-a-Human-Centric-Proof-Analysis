@@ -1,0 +1,46 @@
+{
+  "chapters/01-one-zero.md": {
+    "title": "1 · One zero, two ways to see it",
+    "id": "42126b72ec8781eab0b0ea7f4833c813"
+  },
+  "chapters/02-analytic-windows.md": {
+    "title": "2 · How a small prime sum rules out a zero",
+    "id": "42126b72ec87816e8aa3fbab0cd672a4"
+  },
+  "chapters/03-arithmetic-window.md": {
+    "title": "3 · Build a window for one character",
+    "id": "42126b72ec8781b19940f2ff348b720d"
+  },
+  "chapters/04-geometric-comparison.md": {
+    "title": "4 · How geometry bounds the prime sum",
+    "id": "42126b72ec87815ab710eb702af8a6be"
+  },
+  "chapters/05-five-conclusions.md": {
+    "title": "5 · From one half-plane to five conclusions",
+    "id": "42126b72ec87813a8f52fa0c2a6ac980"
+  },
+  "chapters/06-reconstruct.md": {
+    "title": "6 · Reconstruct the argument without the diagrams",
+    "id": "42126b72ec878140a2dbe7151b7c9faa"
+  },
+  "review/specialist-witnesses.md": {
+    "title": "Seven specialist inputs and where they enter",
+    "id": "42126b72ec878136a170cbce52b2c82f"
+  },
+  "review/reading-and-benchmarks.md": {
+    "title": "How the visual edition compares with other long proofs",
+    "id": "42126b72ec8781b2ba85c427a026a0ac"
+  },
+  "review/coverage.md": {
+    "title": "What the coverage audit checked",
+    "id": "42126b72ec8781c6905cec4a5d156e91"
+  },
+  "review/solutions.md": {
+    "title": "Answers to the visual reconstruction",
+    "id": "42126b72ec8781909a7ecdf1532edcb4"
+  },
+  "review/revisions.md": {
+    "title": "What changed on rereading the visual proof",
+    "id": "42126b72ec8781aeb45aec0aa5142def"
+  }
+}

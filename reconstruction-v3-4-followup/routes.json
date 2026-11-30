@@ -1,0 +1,1185 @@
+{
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "decls": 1063440,
+  "anchors": {
+    "500723": {
+      "name": "UpperTheory.V.Z.J.NumberU3U_s",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean",
+      "line": 30
+    },
+    "500724": {
+      "name": "UpperTheory.V.Z.J.OneCharU_s",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean",
+      "line": 49
+    },
+    "471191": {
+      "name": "UpperTheory.V.Af.LevelAt",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean",
+      "line": 102
+    },
+    "488587": {
+      "name": "UpperTheory.V.Z.Win.IsAutCsdA",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/IsAutCsdA.lean",
+      "line": 11
+    },
+    "500574": {
+      "name": "UpperTheory.V.Z.J.count_i_of_printed_bound_k_kato_automorphy",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean",
+      "line": 49
+    },
+    "499775": {
+      "name": "UpperTheory.V.Af.Adm3Alt",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AfStmt.lean",
+      "line": 29
+    }
+  },
+  "paths": {
+    "500723>1022210": {
+      "path": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500724>1022210": {
+      "path": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "471191>1022210": {
+      "path": [
+        471191,
+        494981,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "488587>1022210": {
+      "path": [
+        488587,
+        499806,
+        499808,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500574>1022210": {
+      "path": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "499775>1022210": {
+      "path": [
+        499775,
+        499766,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500723>1022211": {
+      "path": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500724>1022211": {
+      "path": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "471191>1022211": {
+      "path": [
+        471191,
+        494981,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "488587>1022211": {
+      "path": [
+        488587,
+        499806,
+        499808,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500574>1022211": {
+      "path": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "499775>1022211": {
+      "path": [
+        499775,
+        499766,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500723>1022212": {
+      "path": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500724>1022212": {
+      "path": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "471191>1022212": {
+      "path": [
+        471191,
+        494981,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "488587>1022212": {
+      "path": [
+        488587,
+        499806,
+        499808,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500574>1022212": {
+      "path": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "499775>1022212": {
+      "path": [
+        499775,
+        499766,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500723>1022213": {
+      "path": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500724>1022213": {
+      "path": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "471191>1022213": {
+      "path": [
+        471191,
+        494981,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "488587>1022213": {
+      "path": [
+        488587,
+        499806,
+        499808,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500574>1022213": {
+      "path": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "499775>1022213": {
+      "path": [
+        499775,
+        499766,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500723>1022214": {
+      "path": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500724>1022214": {
+      "path": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "type_body": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "471191>1022214": {
+      "path": [
+        471191,
+        494981,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "488587>1022214": {
+      "path": [
+        488587,
+        499806,
+        499808,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "500574>1022214": {
+      "path": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "499775>1022214": {
+      "path": [
+        499775,
+        499766,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "type_body": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "499775>500724": {
+      "path": [
+        499775,
+        500722,
+        500724
+      ],
+      "type_body": [
+        2,
+        2
+      ]
+    },
+    "488587>499775": {
+      "path": [
+        488587,
+        499775
+      ],
+      "type_body": [
+        2
+      ]
+    },
+    "500723>500574": {
+      "path": [
+        500723,
+        500262,
+        500574
+      ],
+      "type_body": [
+        3,
+        2
+      ]
+    },
+    "500724>500574": {
+      "path": [
+        500724,
+        500251,
+        500574
+      ],
+      "type_body": [
+        3,
+        2
+      ]
+    }
+  },
+  "locators": {
+    "Development/AbelianVarietyTheory/Definitions/Divisors/IsHeightIffOfDegreeEq.lean#L189-L205": {
+      "first": "def IsHeight (h : ℝ) : Prop :=",
+      "last": "      ((T.D : ℝ) + 1) * T.del * h = formHeight d T.w T.A f := by",
+      "notes": [
+        "absolute-height.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/HermSysHypOneLeLambdaZero.lean#L15-L76": {
+      "first": "def ht {F : Type} [Field F] [NumberField F] {B N n : ℕ} (w : Matrix (Fin N) (Fin n) F)",
+      "last": "      ht T.w T.A (C c * f ^ e) / (((T.D : ℝ) + 1) * (e * d : ℕ)) = h - (harmonic (T.N - 1) : ℝ) / 2 ∧",
+      "notes": [
+        "absolute-height.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsDegreeParametersBound.lean#L34-L43": {
+      "first": "theorem hsClaim_short_alt_alt : GlobalTheory.CovTop.HypothesesX → _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → GlobalTheory.Published.GrothendieckDeformation → GlobalTheory.HSCore.Quoted → GlobalTheory.Published.SiegelToroidalIntegral → GlobalTheory.Published.ToroidalForFanKS → GlobalTheory.Published.SemiAbelianLieSeminegative → _root_.GlobalTheory.CovTop.DeepGoodness → _root_.GlobalTheory.CovTop.SizeCondition → _root_.GlobalTheory.CovTop.FlatDegreeCondition → _root_.GlobalTheory.CovTop.CoversCondition fun Fm x _ ι p i Y PP _ => ∀ Z, ∃ n Λ β ΛD ΛT J : ℝ, 1 ≤ n ∧ 1 ≤ Λ ∧ 1 ≤ β ∧ 1 ≤ ΛD ∧ 1 ≤ ΛT ∧ Real.log n ≤ PP ∧ Real.log β ≤ PP ∧ Real.log (Y.dg (⟨uW p i, cZero (Fm.D x ι) ((i : ℕ) + 1), (Fm.D x ι).R.k - 2, lenT p i PP⟩ : WtPar (dat p i)).u₁ Z) ≤ PP ∧ Real.log Λ ≤ PP * (kap p i / lenT p i PP + 1) ∧ Real.log ΛD ≤ PP * kap p i ∧ Real.log ΛT ≤ PP * kap p i ∧ J ≤ 4 * (CompHt.dimFlag (dat p i) * PP * (kap p i / lenT p i PP + 1) + lenT p i PP * PP) + 2 * PP * (kap p i / lenT p i PP) * CompHt.dimFlag (dat p i) ∧ Formalism.NormVectorIdentities.Items.HSClaimS 26 (lenT p i PP) (CompHt.dimFlag (dat p i)) n 1 Λ β ΛD ΛT J (Y.dg (⟨uW p i, cZero (Fm.D x ι) ((i : ℕ) + 1), (Fm.D x ι).R.k - 2, lenT p i PP⟩ : WtPar (dat p i)).u₁ Z) (Y.ht (⟨uW p i, cZero (Fm.D x ι) ((i : ℕ) + 1), (Fm.D x ι).R.k - 2, lenT p i PP⟩ : WtPar (dat p i)).u₁ Z) (Y.rkC ((⟨uW p i, cZero (Fm.D x ι) ((i : ℕ) + 1), (Fm.D x ι).R.k - 2, lenT p i PP⟩ : WtPar (dat p i)).wt (lenT p i PP)) Z) (Y.degC ((⟨uW p i, cZero (Fm.D x ι) ((i : ℕ) + 1), (Fm.D x ι).R.k - 2, lenT p i PP⟩ : WtPar (dat p i)).wt (lenT p i PP)) Z) := by",
+      "last": "    (Closed.and (_root_.GlobalTheory.T.short_vectors_span_cusp_lattice_alt h2 hDG hSz hF) (_root_.GlobalTheory.T.short_path_weight_bound_alt h2 hDG hSz hF)))) ?_",
+      "notes": [
+        "absolute-height.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/HeightAddLogNonneg.lean#L66-L95": {
+      "first": "theorem heightAt_eq_of_cover (hPX : _root_.SelfIntersectionVolumeEstimates.VolumeEstimateHypotheses) (hP : _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems) {e : ℕ} {o : ℝ} (hY : Y.Good e o) (hHT : HTCmp Y.d.Xo₂ Y.d.c₂)",
+      "last": "    C0 * errX (ell D) (uPrime (dat p i) u1) g, sl, hcs, add_nonneg hcc hhc, mul_nonneg h0 herr0, hnn, fun Z => ?_, hX,",
+      "notes": [
+        "absolute-height.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/TamagawaPeterssonLambdaSqNonneg.lean#L58-L103": {
+      "first": "  set Φ : ∀ k, Frame ((U σ).X k).Ψ D.R.r → ℝ≥0∞ := fun k u =>",
+      "last": "      calc _ ≤ ∑ k', ∫⁻ z in FF k', Φ k' (ReciprocityTheory.ChartRestriction.G.AR.Inst.cpt ((U σ).X k') (x0 k') z) ∂(muF ((U σ).X k') (x0 k')) :=",
+      "notes": [
+        "absolute-height.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/AutomorphyDescent/AutNewformW.lean#L10-L10": {
+      "first": "",
+      "last": "",
+      "notes": [
+        "exceptional.md",
+        "common-miss.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean#L49-L49": {
+      "first": "def OneCharU_s : Prop :=",
+      "last": "def OneCharU_s : Prop :=",
+      "notes": [
+        "exceptional.md",
+        "adjoint-seven.md",
+        "common-miss.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean#L79-L79": {
+      "first": "  IsSSRep r ∧ ∀ᶠ w : HeightOneSpectrum (𝓞 F) in Filter.cofinite, ∃ B, sat w B ∧ FrobEig ι r w (algSat n (normV w) B)",
+      "last": "  IsSSRep r ∧ ∀ᶠ w : HeightOneSpectrum (𝓞 F) in Filter.cofinite, ∃ B, sat w B ∧ FrobEig ι r w (algSat n (normV w) B)",
+      "notes": [
+        "exceptional.md",
+        "adjoint-seven.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AfStmt.lean#L26-L26": {
+      "first": "section U3",
+      "last": "section U3",
+      "notes": [
+        "exceptional.md",
+        "adjoint-seven.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/IsAutCsdA.lean#L9-L9": {
+      "first": "variable {F Ω : Type} [Field F] [NumberField F] [Field Ω] [Algebra F Ω] {l : ℕ} [Fact l.Prime] {n : ℕ}",
+      "last": "variable {F Ω : Type} [Field F] [NumberField F] [Field Ω] [Algebra F Ω] {l : ℕ} [Fact l.Prime] {n : ℕ}",
+      "notes": [
+        "adjoint-seven.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/AutP.lean#L8-L8": {
+      "first": "namespace UpperTheory.V.Th",
+      "last": "namespace UpperTheory.V.Th",
+      "notes": [
+        "adjoint-seven.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AfStmt.lean#L27-L32": {
+      "first": "variable {K Ω : Type} [Field K] [NumberField K] [Field Ω] [Algebra ℚ Ω] [Algebra K Ω] [IsScalarTower ℚ K Ω]",
+      "last": "  level : Level l N ![(e : ℤ), 0, -(e : ℤ)] ρ",
+      "notes": [
+        "monomial.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean#L89-L114": {
+      "first": "def LevelAway (M : ℕ) (r : G F Ω →* GL (Fin n) (Qbar l)) : Prop :=",
+      "last": "  above : LevelAt l M m r",
+      "notes": [
+        "monomial.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean#L65-L91": {
+      "first": "",
+      "last": "    ∃ χ : Fin n → G F Ω →* (Qbar l)ˣ, (∀ i, KillsMu M (χ i)) ∧ IsDiagOn r (Ine (F := F) A) χ",
+      "notes": [
+        "monomial.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean#L69-L85": {
+      "first": "def FrobEig (ι : Qbar l ≃+* ℂ) (r : G F Ω →* GL (Fin n) (Qbar l)) (w : HeightOneSpectrum (𝓞 F)) (B : Multiset ℂ) : Prop :=",
+      "last": "  ∃ π : CuspSub F n, (CG.mk π).IsRegAlg ∧ GlobalTheory.ContraPair.DualIsConj π ∧ AttC ι r π",
+      "notes": [
+        "monomial.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean#L27-L45": {
+      "first": "structure Adm3U_s {l : ℕ} [Fact l.Prime] {K Ω : Type} [Field K] [NumberField K] [IsCMField K] [Field Ω] [Algebra K Ω] [IsAlgClosure K Ω]",
+      "last": "            ∏ o, ∏ ρ ∈ X o, ‖(ρ σ⁻¹ : Matrix (Fin 3) (Fin 3) (Qbar l)).trace - ι.symm (eis3 (normV w) e (z o))‖",
+      "notes": [
+        "monomial.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L122-L132": {
+      "first": "        subst h3",
+      "last": "    refine hv.mono ?_ (le_of_eq ?_)",
+      "notes": [
+        "outcome.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean#L17-L24": {
+      "first": "theorem windowInequality_of_artinInputs",
+      "last": "  obtain ⟨i, hi⟩ := h Fm _ _ _ _ _ _ _ (hT x (le_of_max_le_left b) hw)",
+      "notes": [
+        "outcome.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean#L49-L59": {
+      "first": "def OneCharU_s : Prop :=",
+      "last": "      Vn Ω c e ψ ≤ 2 * ∑ ρ ∈ X, vl l ((ρ σ : Matrix (Fin 3) (Fin 3) (Qbar l)).trace - t)",
+      "notes": [
+        "prime-449.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/AutomorphyDescent/AutNewformW.lean#L10-L20": {
+      "first": "",
+      "last": "         W (s.restrictScalars ℚ) 1 0, 0, W (s.restrictScalars ℚ) 1 1]",
+      "notes": [
+        "prime-449.md"
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "title": "Origins of the brain networks for advanced mathematics in expert mathematicians",
+    "authors": "Amalric & Dehaene",
+    "year": 2016,
+    "url": "https://doi.org/10.1073/pnas.1603205113",
+    "design": "Cross-sectional fMRI with spoken statements and separate language and arithmetic localizers",
+    "population": "15 professional mathematicians and 15 academically trained controls",
+    "finding": "During reflection, judgments about four branches of mathematics recruited bilateral intraparietal, inferior temporal and dorsal frontal areas in experts. The pattern overlapped more with elementary number and calculation localizers than with language localizers.",
+    "limit": "Four-second judgments of familiar propositions do not identify how a novice learns a concept or how a mathematician constructs a new proof.",
+    "open": "https://www.normalesup.org/~mamalric/publications/PNAS-2016-Amalric_text_and_SI.pdf"
+  },
+  {
+    "title": "On the role of visual experience in mathematical development: Evidence from blind mathematicians",
+    "authors": "Amalric, Denghien & Dehaene",
+    "year": 2018,
+    "url": "https://doi.org/10.1016/j.dcn.2017.09.007",
+    "design": "Auditory mathematical judgments during fMRI, compared with sighted mathematicians",
+    "population": "Three blind professional mathematicians, one congenitally blind and two who lost sight during childhood",
+    "finding": "The three participants recruited the characteristic math-responsive network. Additional occipital recruitment varied between individuals.",
+    "limit": "Only one case addresses lifelong absence of vision. Professional expertise and previous experience were selected, not assigned.",
+    "open": "https://www.normalesup.org/~mamalric/publications/Amalric_2017_On_the_role_of_visual_experience.pdf"
+  },
+  {
+    "title": "Agrammatic but numerate",
+    "authors": "Varley et al.",
+    "year": 2005,
+    "url": "https://doi.org/10.1073/pnas.0407470102",
+    "design": "Acquired-lesion case series comparing grammatical and symbolic arithmetic tasks",
+    "population": "Three men with severe agrammatic aphasia following left-hemisphere damage",
+    "finding": "Participants could calculate using operand order and bracketed expressions despite profound difficulty with sentence grammar.",
+    "limit": "Preserved performance concerns abilities acquired before injury. This evidence cannot determine which resources supported initial learning.",
+    "open": "https://eprints.whiterose.ac.uk/id/eprint/337/1/varleyra1.pdf"
+  },
+  {
+    "title": "The boundaries of language and thought in deductive inference",
+    "authors": "Monti, Parsons & Osherson",
+    "year": 2009,
+    "url": "https://doi.org/10.1073/pnas.0902422106",
+    "design": "Within-participant fMRI comparing connective-based and linguistic inference with grammaticality judgments on matched material",
+    "population": "Healthy adult volunteers",
+    "finding": "Connective-based inference preferentially recruited frontopolar and medial frontal regions, while inferences about sentence roles recruited parts of the left perisylvian language system.",
+    "limit": "The inference types differed in structure and the baseline subtracts shared language processing. These short arguments sample only part of deductive reasoning.",
+    "open": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2718391/"
+  },
+  {
+    "title": "Sources of mathematical thinking: Behavioral and brain-imaging evidence",
+    "authors": "Dehaene et al.",
+    "year": 1999,
+    "url": "https://doi.org/10.1126/science.284.5416.970",
+    "design": "Bilingual learning and language-switch tests with separate fMRI and electrophysiology experiments",
+    "population": "Russian–English bilingual adults in behavioral experiments and separate adult imaging participants",
+    "finding": "Newly learned exact arithmetic showed a training-language advantage. Approximate arithmetic transferred more readily. The imaging contrasts also differed for exact and approximate calculation.",
+    "limit": "Memorizing arithmetic facts, estimating quantities and evaluating advanced propositions place different demands on the learner.",
+    "open": "https://www.unicog.org/publications/DehaeneSpelke_ExactApprox_Science1999.pdf"
+  },
+  {
+    "title": "Neural Activity When People Solve Verbal Problems with Insight",
+    "authors": "Jung-Beeman et al.",
+    "year": 2004,
+    "url": "https://doi.org/10.1371/journal.pbio.0020097",
+    "design": "Self-rated insight on correctly solved compound remote associates, using separate fMRI and scalp EEG experiments",
+    "population": "Young adults aged 18–29. Eighteen entered the fMRI experiment, 13 contributed analyses, and 19 took part in the separate EEG experiment.",
+    "finding": "Reported insight accompanied a greater right anterior superior temporal fMRI response and a right temporal gamma-band increase about 0.3 seconds before the solution button press.",
+    "limit": "The timing is anchored to a response and the label to self-report. The task tests finding a word, not sustained understanding or the truth of a conjecture.",
+    "open": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0020097"
+  },
+  {
+    "title": "Hippocampal and Ventral Medial Prefrontal Activation during Retrieval-Mediated Learning Supports Novel Inference",
+    "authors": "Zeithamova, Dominick & Preston",
+    "year": 2012,
+    "url": "https://doi.org/10.1016/j.neuron.2012.05.010",
+    "design": "Multivariate fMRI during repeated learning of overlapping object and scene pairs, followed by direct and indirect association tests",
+    "population": "34 healthy adults aged 18–29 recruited, 26 analyzed",
+    "finding": "Category-specific reinstatement while viewing a previously learned pair predicted inference about indirectly connected items. Hippocampal and ventromedial prefrontal responses and coupling tracked aspects of integrative learning.",
+    "limit": "The classifier measures reinstatement of a category. A correct indirect choice can also draw on retrieval and recombination at test.",
+    "open": "https://bpb-us-e1.wpmucdn.com/blogs.uoregon.edu/dist/1/8955/files/2014/09/zeithamova2012neuron-phf3f9.pdf"
+  },
+  {
+    "title": "Learning-related representational changes reveal dissociable integration and separation signatures in the hippocampus and prefrontal cortex",
+    "authors": "Schlichting, Mumford & Preston",
+    "year": 2015,
+    "url": "https://doi.org/10.1038/ncomms9151",
+    "design": "Pre/post high-resolution fMRI pattern similarity around blocked or intermixed learning of overlapping novel-object pairs",
+    "population": "30 healthy adults recruited, 26 analyzed, aged 18–27",
+    "finding": "Learning produced integration-related signatures in anterior hippocampus and posterior medial prefrontal cortex and separation-related signatures in posterior hippocampus and anterior medial prefrontal cortex. Established prior pairs favored integration.",
+    "limit": "Voxel-pattern similarity cannot specify what an individual neuron encodes, and short artificial associations differ from real-world concepts.",
+    "open": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4560815/"
+  },
+  {
+    "title": "Differential roles for medial prefrontal and medial temporal cortices in schema-dependent encoding: From congruent to incongruent",
+    "authors": "van Kesteren et al.",
+    "year": 2013,
+    "url": "https://doi.org/10.1016/j.neuropsychologia.2013.05.027",
+    "design": "Encoding fMRI, subjective object–scene congruency ratings and a recognition test the next day",
+    "population": "32 Dutch students enrolled, 26 analyzed, aged 18–27",
+    "finding": "More congruent pairs were remembered better. Successful encoding showed greater medial prefrontal activity with increasing congruency and greater medial temporal activity for incongruent associations.",
+    "limit": "A rating of fit can covary with familiarity or ease of association. The study did not assign people to educational methods.",
+    "open": "https://www.mrc-cbu.cam.ac.uk/wp-content/uploads/www/sites/3/2013/11/VanKesterenEtAl_13_Neuropsychologia_schema_memory.pdf"
+  },
+  {
+    "title": "Schemas and Memory Consolidation",
+    "authors": "Tse et al.",
+    "year": 2007,
+    "url": "https://doi.org/10.1126/science.1135935",
+    "design": "Flavor-cued place learning followed by timed hippocampal lesions and retention probes",
+    "population": "Rats with prolonged training on a set of flavor–place associations",
+    "finding": "Once the spatial framework was established, new associations could be acquired in one trial. Lesions three hours after new learning disrupted subsequent memory, while lesions after 48 hours spared it under the tested conditions.",
+    "limit": "Lesions constrain claims about necessity in this rat task. They do not reveal a human study interval or directly observe transfer of a trace into cortex.",
+    "open": "https://dericbownds.net/uploaded_images/tse.pdf"
+  },
+  {
+    "title": "Topographic Mapping of a Hierarchy of Temporal Receptive Windows Using a Narrated Story",
+    "authors": "Lerner et al.",
+    "year": 2011,
+    "url": "https://doi.org/10.1523/JNEUROSCI.3684-10.2011",
+    "design": "Intersubject correlations of fMRI responses to intact, reordered and backward speech",
+    "population": "15 adults aged 20–36, with usable observations from 11 per condition",
+    "finding": "Early auditory responses synchronized across listeners even with severely disrupted narrative structure. Some higher-order regions showed reliable responses only across longer coherent stretches.",
+    "limit": "Shared timing is a measure of stimulus-locked response. It provides no optimal paragraph, lecture or attention-span duration.",
+    "open": "https://www.honeylab.org/pdfs/lerner_etal_jneuro_2011.pdf"
+  },
+  {
+    "title": "Discovering Event Structure in Continuous Narrative Perception and Memory",
+    "authors": "Baldassano et al.",
+    "year": 2017,
+    "url": "https://doi.org/10.1016/j.neuron.2017.06.041",
+    "design": "Hidden Markov modeling of fMRI patterns in narrative perception, cross-modal comparisons and free recall",
+    "population": "Adult participants in movie viewing, auditory narrative and recall datasets",
+    "finding": "Higher-order regions exhibited longer-lived event patterns than sensory regions. Hippocampal activity at high-level event boundaries predicted later reinstatement of cortical event patterns.",
+    "limit": "The model assumes ordered, relatively stable event patterns. Correlations with recall do not establish that a detected boundary caused consolidation.",
+    "open": "https://www.dpmlab.org/papers/Neuron17.pdf"
+  },
+  {
+    "title": "The influence of context boundaries on memory for the sequential order of events",
+    "authors": "DuBrow & Davachi",
+    "year": 2013,
+    "url": "https://doi.org/10.1037/a0034024",
+    "design": "Three behavioral experiments on judgments about the order of faces and objects across context changes",
+    "population": "Adult volunteers in separate experiments",
+    "finding": "At matched separation, order memory benefited from shared context when people linked successive items. Disrupting associative processing during study removed this difference.",
+    "limit": "This task measured recency discrimination. Item recognition, inference and narrative comprehension have different success criteria.",
+    "open": "https://www.dubrowlab.org/_files/ugd/2ea3f6_c1e2fa92919245e5a915066ac70b2881.pdf"
+  },
+  {
+    "title": "Neurons detect cognitive boundaries to structure episodic memories in humans",
+    "authors": "Zheng et al.",
+    "year": 2022,
+    "url": "https://doi.org/10.1038/s41593-022-01020-w",
+    "design": "Clinically implanted single-neuron recordings while viewing movie clips, followed by scene recognition and temporal-order tests",
+    "population": "20 patients with drug-resistant epilepsy",
+    "finding": "Scene recognition improved for material after a within-film or cross-film cut. Cross-film boundaries impaired order memory. Medial temporal units responded to changes and their activity related to later performance.",
+    "limit": "Clinically selected recording sites sample a small part of the brain. Neural firing was recorded rather than experimentally driven.",
+    "open": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8966433/"
+  },
+  {
+    "title": "Representation of Real-World Event Schemas during Narrative Perception",
+    "authors": "Baldassano, Hasson & Norman",
+    "year": 2018,
+    "url": "https://doi.org/10.1523/JNEUROSCI.0251-18.2018",
+    "design": "Cross-story fMRI pattern comparisons with intact and scrambled four-stage restaurant and airport narratives",
+    "population": "45 adults recruited across two experiments, 44 analyzed",
+    "finding": "Across spoken stories and movies, shared activity patterns tracked corresponding stages of familiar scripts. Medial prefrontal schema effects weakened when stages were scrambled.",
+    "limit": "Two culturally familiar scripts and imposed event stages limit generalization to arbitrary subjects or to novices learning unfamiliar structures.",
+    "open": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6222059/"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "operations": {
+    "derived": 55,
+    "scope": 1,
+    "open": 7
+  },
+  "junctions": {
+    "derived": 28,
+    "open": 6
+  },
+  "expanded_operations": {
+    "derived": 58,
+    "scope": 1,
+    "open": 7
+  },
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "conditional_exports": 5,
+  "end_to_end_historical_exports": 0,
+  "untested_named_joins": 0,
+  "new_inventory_candidates": 2,
+  "version_three_denominator": 64,
+  "frozen_whole_uses": {
+    "2+": 34,
+    "1": 14,
+    "components": 10
+  }
+}

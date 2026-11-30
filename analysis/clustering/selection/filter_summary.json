@@ -1,0 +1,243 @@
+{
+  "classification": {
+    "other context": 149503,
+    "theorem or lemma": 818755,
+    "documented mathematical object": 2,
+    "explicit Prop interface": 93480,
+    "notation": 1679,
+    "generated": 21
+  },
+  "source_read": {
+    "visited": 234469,
+    "prop_interfaces": 93480,
+    "ranges_limited_to_180_lines": 72
+  },
+  "targets": [
+    [
+      1,
+      1022210,
+      "riemannHypothesis"
+    ],
+    [
+      2,
+      1022211,
+      "riemannZeta_eq_zero_re"
+    ],
+    [
+      4,
+      1022212,
+      "LFunction_ne_zero_of_half_lt_re"
+    ],
+    [
+      8,
+      1022213,
+      "LFunction_eq_zero_re"
+    ],
+    [
+      16,
+      1022214,
+      "LFunction_eq_zero_re_of_isPrimitive"
+    ]
+  ],
+  "graphs": {
+    "theorems_body": {
+      "edges": 1699281,
+      "target_size_depth": [
+        [
+          626946,
+          51
+        ],
+        [
+          626946,
+          51
+        ],
+        [
+          626943,
+          50
+        ],
+        [
+          626950,
+          51
+        ],
+        [
+          626946,
+          51
+        ]
+      ],
+      "union": 626960,
+      "all_five": 626942,
+      "eligible": 818755,
+      "proof_union": 626960,
+      "proof_intersection": 626942
+    },
+    "theorems_type_or_body": {
+      "edges": 1701180,
+      "target_size_depth": [
+        [
+          626947,
+          51
+        ],
+        [
+          626947,
+          51
+        ],
+        [
+          626944,
+          50
+        ],
+        [
+          626951,
+          51
+        ],
+        [
+          626947,
+          51
+        ]
+      ],
+      "union": 626961,
+      "all_five": 626943,
+      "eligible": 818755,
+      "proof_union": 626961,
+      "proof_intersection": 626943
+    },
+    "interfaces_body": {
+      "edges": 3207173,
+      "target_size_depth": [
+        [
+          675611,
+          51
+        ],
+        [
+          675611,
+          51
+        ],
+        [
+          675607,
+          50
+        ],
+        [
+          675617,
+          51
+        ],
+        [
+          675611,
+          51
+        ]
+      ],
+      "union": 675628,
+      "all_five": 675606,
+      "eligible": 912237,
+      "proof_union": 626976,
+      "proof_intersection": 626958
+    },
+    "interfaces_type_or_body": {
+      "edges": 3422076,
+      "target_size_depth": [
+        [
+          680580,
+          51
+        ],
+        [
+          680581,
+          51
+        ],
+        [
+          680579,
+          50
+        ],
+        [
+          680589,
+          51
+        ],
+        [
+          680582,
+          51
+        ]
+      ],
+      "union": 680601,
+      "all_five": 680576,
+      "eligible": 912237,
+      "proof_union": 626977,
+      "proof_intersection": 626959
+    },
+    "without_notation_or_generated": {
+      "edges": 10944592,
+      "target_size_depth": [
+        [
+          806830,
+          51
+        ],
+        [
+          806831,
+          51
+        ],
+        [
+          806829,
+          50
+        ],
+        [
+          806839,
+          51
+        ],
+        [
+          806832,
+          51
+        ]
+      ],
+      "union": 806851,
+      "all_five": 806826,
+      "eligible": 1061740,
+      "proof_union": 648197,
+      "proof_intersection": 648179
+    }
+  },
+  "all_context_proof_union": 648297,
+  "all_context_proof_intersection": 648279,
+  "all_context_five_mask_distribution_theorems": [
+    170458,
+    1,
+    1,
+    3,
+    1,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    648279
+  ],
+  "all_context_source_kinds": {
+    "abbrev": 13202,
+    "class": 43,
+    "def": 212819,
+    "generated": 21,
+    "inductive": 121,
+    "instance": 8199,
+    "lemma": 34663,
+    "notation": 1679,
+    "other": 315,
+    "structure": 8286,
+    "theorem": 784092
+  }
+}

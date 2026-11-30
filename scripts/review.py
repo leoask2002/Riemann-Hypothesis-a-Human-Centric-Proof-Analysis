@@ -3,6 +3,7 @@ import csv
 import hashlib
 import html
 import json
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -66,11 +67,17 @@ def main():
                      f'<p>{e(r["hypothesis_check"])}</p>'])
         if r["remaining"]:
             body.append(f'<p><strong>Outstanding</strong> {e(r["remaining"])}</p>')
-        anchors = [link(r[col], label) for col,label in (("producer_source","Producer"),("consumer_source","Consumer")) if r[col]]
+        anchors = [link(url, label) for col, label in (("producer_source", "Producer"), ("consumer_source", "Consumer"))
+                   for url in r[col].split(" | ") if url]
         if anchors:
             body.append('<p>' + ' · '.join(anchors) + '</p>')
         for c in citations[key]:
-            body.append('<p>'+link(c["url"],c["locator"])+' '+e(c["comparison"])+'</p>')
+            parts = [link(c["url"], c["locator"]), e(c["comparison"])]
+            if not c["url"]:
+                parts.extend(link(url, f"Source {i}") for i, url in enumerate(re.findall(r"https?://[^ ]+", c["locator"]), 1))
+            if c["date_evidence_url"] and c["date_evidence_url"] != c["url"]:
+                parts.append(link(c["date_evidence_url"], "Date evidence"))
+            body.append("<p>" + " ".join(parts) + "</p>")
         if consumers[key]:
             body.append('<p>Junctions: '+' · '.join(f'<a href="#{j}">{j}</a>' for j in consumers[key])+'</p>')
         body.append('</details>')
@@ -84,7 +91,7 @@ def main():
     body.append('<script>function reveal(){const node=document.getElementById(location.hash.slice(1));if(node instanceof HTMLDetailsElement)node.open=true}addEventListener("hashchange",reveal);reveal()</script></html>')
     target = ROOT / "figures" / "atlas.html"
     target.parent.mkdir(exist_ok=True)
-    target.write_text("\n".join(body)+"\n", encoding="utf-8")
+    target.write_bytes(("\n".join(body)+"\n").encode("utf-8"))
     print(f"Built {target.name} ({len(ops)} operations and {len(joins)} junctions).")
 
 

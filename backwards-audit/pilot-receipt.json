@@ -1,0 +1,1168 @@
+{
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "node_count": 1063440,
+  "marked_direct_pairs": 43,
+  "checked_absent_paths": [
+    [
+      550971,
+      547607
+    ],
+    [
+      547607,
+      556496
+    ],
+    [
+      971786,
+      972809
+    ],
+    [
+      971786,
+      968922
+    ]
+  ],
+  "source_locators": {
+    "Main.lean#L4-L12": {
+      "start": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll",
+      "end": "theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := critAll"
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/CharFamily.lean#L41-L45": {
+      "start": "def WindowHyp (F : CharFamily) (θ δ : ℝ) : Prop :=",
+      "end": "    ∫ y in Set.Icc Y (Y ^ (1 + δ)), R y * y ^ (-θ - 1) ≤ Y ^ η"
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean#L27-L57": {
+      "start": "theorem windowHyp_of_rpow (F : CharFamily) {θ δ C : ℝ} (hδ : 0 < δ)",
+      "end": "      _ ≤ Y ^ η := hK"
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean#L29-L56": {
+      "start": "theorem windowHypU_of_windowHyp (F : CharFamily) {θ δ : ℝ} (hδ : 0 < δ) (h : WindowHyp F θ δ) :",
+      "end": "      _ = Real.exp (η * Real.log Y) := by rw [Real.rpow_def_of_pos hYpos, mul_comm]"
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean#L11-L14": {
+      "start": "theorem zeroFree_of_rpow_window (F : CharFamily) {θ δ C : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ)",
+      "end": "  lemmaL F hθ hθ1 hδ (windowHyp_of_rpow F hδ h)"
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean#L18-L101": {
+      "start": "lemma landau_tails_chernoff (k : ℕ) {s l U V : ℝ} (hl : 0 ≤ l) (hs : l < s) :",
+      "end": "  · nlinarith [mul_nonneg hδ.le hσU]"
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean#L10-L28": {
+      "start": "theorem landau_coeff {g : ℝ → ℝ} {Φ : ℂ → ℂ} {Z : Set ℂ} (hP : PoleData g Φ Z) (k : ℕ) {s : ℂ} (hs : 2 < s.re) :",
+      "end": "    _ = (g u : ℂ) * (u : ℂ) ^ k * cexp (-s * u) / (k.factorial : ℂ) := by rw [e]"
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L40-L104": {
+      "start": "theorem landau_window_key {g : ℝ → ℝ} {Φ : ℂ → ℂ} {Z : Set ℂ} (hP : PoleData g Φ Z) {θ δ : ℝ}",
+      "end": "      rw [Metric.mem_ball, dist_comm, dist_eq_norm]; exact hr1"
+    },
+    "Formalism/LocalToGlobal/Columns/StdLatUnimodular.lean#L558-L574": {
+      "start": "theorem mem_localization_standardLattice (P : HeightOneSpectrum (𝓞 E)) (x : Sp E n) :",
+      "end": "    exact single_mem_stdLat i r"
+    },
+    "Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean#L131-L131": {
+      "start": "theorem mem_stdAt {x : Sp E n} : x ∈ stdAt E n P ↔ ∀ i, IntAt P (x i) := mem_localization_standardLattice P x",
+      "end": "theorem mem_stdAt {x : Sp E n} : x ∈ stdAt E n P ↔ ∀ i, IntAt P (x i) := mem_localization_standardLattice P x"
+    },
+    "Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean#L364-L375": {
+      "start": "theorem mem_stdAt_succ {x : Sp E N} : x ∈ stdAt E N P ↔ prH E hN x ∈ stdAt E n P ∧ IntAt P (x (Br.iL hN)) := by",
+      "end": "    rw [mem_stdAt_succ hN, mem_stdAt_succ hN, prH_sumE, sumE_last, Units.val_one, one_mul, j.2]⟩"
+    },
+    "Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/CharpolyCoeffValuation.lean#L81-L129": {
+      "start": "theorem UpperTheory.charpoly_coeff_valuation :",
+      "end": "  exact Fin.lt_def.2 (lt_of_lt_of_le hi hj)"
+    },
+    "Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/SeparableOfNewtonPolygon.lean#L116-L177": {
+      "start": "theorem UpperTheory.separable_of_newton_polygon :",
+      "end": "    simpa only [hcoeff, Algebra.smul_def, map_mul, map_natCast, mul_assoc] using hX"
+    },
+    "Development/AutomorphicArithmetic/IntegralCasts/CapelliIdentities/DoubleCosetSeparation.lean#L51-L125": {
+      "start": "private theorem UpperTheory.Reformulated.B.DoubleCosetSeparation.sep {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k]",
+      "end": "    exact (Valuation.vlt_one_iff (valuation _)).1 ((Valuation.vlt_one_iff Valued.v).2 h1)"
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/TraceFormula/GlobalTraceComparison/TraceAsymptotics/ExistsUnitOrdLEqOne.lean#L19-L25": {
+      "start": "theorem UpperTheory.V.Z.Tf.GlobalTraceComparison.Asm.regFn :",
+      "end": "  exact ⟨_, hL, htr, hS⟩"
+    },
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ArtinReesSubobjectStatement.lean#L7-L8": {
+      "start": "theorem _root_.GlobalTheory.T.artin_rees_subobject : ∀ {A : Type} [CommRing A] [IsNoetherianRing A] (I : Ideal A) {X : Scheme.{0}} [X.Over (Spec (.of A))] [IsLocallyNoetherian X] [CompactSpace X] {E : X.Modules}, IsCoherent E → ∀ D : Subobject E, (D : X.Modules).IsQuasicoherent → ∃ k : ℕ, ∀ n : ℕ, D ⊓ powSub I E (n + k) ≤ (Subobject.map D.arrow).obj (powSub I (D : X.Modules) n) := by",
+      "end": "  first | exact @GlobalTheory.CompanionTheory.GE.artinRees_uniform | exact GlobalTheory.CompanionTheory.GE.artinRees_uniform | (intros; apply GlobalTheory.CompanionTheory.GE.artinRees_uniform <;> assumption)"
+    },
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ArtinReesClosedSystem.lean#L185-L255": {
+      "start": "lemma sys_anti (hS : ClosedSys I E S) : Antitone S :=",
+      "end": "  succ := restrict_succ hS hE hD hc ar"
+    },
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ArtinReesClosedSystem.lean#L257-L296": {
+      "start": "lemma secs_sys_univ (hS : ClosedSys I E S) (hE : E.IsQuasicoherent) {U : X.Opens} (hU : IsAffineOpen U)",
+      "end": "  trivial"
+    },
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ArtinReesClosedSystem.lean#L298-L340": {
+      "start": "lemma alg_of (hS : ClosedSys I E S) (hE : E.IsQuasicoherent) (hD : QC D)",
+      "end": "    fun halg hPD => alg_of hS hE.1 hD hc (fun T₁ T₂ => GlobalTheory.T.proper_inf_ideal_sheaves _ T₁ T₂) halg hPD⟩"
+    },
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/GrothendieckExistenceClosed.lean#L22-L45": {
+      "start": "theorem step_integral {A : Type} [CommRing A] [IsNoetherianRing A] (I : Ideal A) (hI : IsAdicComplete I A)",
+      "end": "  exact halg (IH J' hJ _ (GlobalTheory.T.coherent_subobject_coherent hE D hDq) _ hS' (GlobalTheory.T.restricted_system_killed_by_ideal I J' D S c' hkill) hP') hDP"
+    },
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/FormalExistenceProductIdeal.lean#L77-L112": {
+      "start": "theorem statement_of_mul_mem : ∀ {A : Type} [CommRing A] [IsNoetherianRing A] (I : Ideal A)",
+      "end": "    have hx' := (GlobalTheory.T.subobject_le_iff_affine_sections _ _).1 hle U hx"
+    },
+    "Development/WeilBound/CoreStatements/TemperedRepresentationTheory/FormalAlgebraisation/Development.lean#L17-L22": {
+      "start": "theorem formalAlgebraisation : GlobalTheory.Published.FormalAlgebraisation := by",
+      "end": "  exact GlobalTheory.T.formal_morphism_uniqueness R I hI X Z hX hZs Y b hb g' g (fun e => (hg' e).trans (hg e).symm)"
+    },
+    "GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/Statements.lean#L25-L30": {
+      "start": "structure IsFiniteProjection (J : Ideal (MvPolynomial (Fin n) ℂ)) (A : Matrix (Fin d) (Fin n) ℂ) :",
+      "end": "  finite : (projHom J A).toRingHom.Finite"
+    },
+    "GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/StLinearNoetherNormalization.lean#L11-L14": {
+      "start": "def LinearNoetherNormalization.Statement : Prop :=",
+      "end": "      ∃ A : Matrix (Fin d) (Fin n) ℂ, IsFiniteProjection J A"
+    },
+    "GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PLinearNoetherNormalization.lean#L60-L145": {
+      "start": "theorem LinearNoetherNormalization.proof : LinearNoetherNormalization.Statement := by",
+      "end": "      rw [hc]"
+    },
+    "GroundTheory/HeightsAndTheta/Heights/ComplexAnalyticSets/PVarietyLelongMono.lean#L34-L73": {
+      "start": "theorem VarietyLelongMono.proof (hN : ComplexSets.LinearNoetherNormalization.Statement)",
+      "end": "          (fun _ => euclPot) y) := by ring"
+    },
+    "Development/AutomorphicSpectrum/Proofs/BlockDecomposition/SheetIdentityAll.lean#L397-L413": {
+      "start": "theorem regMassNearSmall : RegMassNearSmall.Statement :=",
+      "end": "      HilbertSamuel.Closed.MassFinite)))"
+    }
+  },
+  "all_export_paths": {
+    "A01>1022210": {
+      "path": [
+        519467,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A08>1022210": {
+      "path": [
+        519470,
+        519483,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "R01>1022210": {
+      "path": [
+        773447,
+        773448,
+        773449,
+        769881,
+        29491,
+        29512,
+        34562,
+        34565,
+        36753,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B01>1022210": {
+      "path": [
+        549459,
+        547605,
+        547607,
+        503330,
+        503373,
+        495745,
+        495744,
+        500576,
+        500064,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B02>1022210": {
+      "path": [
+        567850,
+        567851,
+        582827,
+        582828,
+        582829,
+        582833,
+        674788,
+        556383,
+        556495,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B03>1022210": {
+      "path": [
+        971786,
+        601340,
+        675143,
+        556318,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A01>1022211": {
+      "path": [
+        519467,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A08>1022211": {
+      "path": [
+        519470,
+        519483,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "R01>1022211": {
+      "path": [
+        773447,
+        773448,
+        773449,
+        769881,
+        29491,
+        29512,
+        34562,
+        34565,
+        36753,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B01>1022211": {
+      "path": [
+        549459,
+        547605,
+        547607,
+        503330,
+        503373,
+        495745,
+        495744,
+        500576,
+        500064,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B02>1022211": {
+      "path": [
+        567850,
+        567851,
+        582827,
+        582828,
+        582829,
+        582833,
+        674788,
+        556383,
+        556495,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B03>1022211": {
+      "path": [
+        971786,
+        601340,
+        675143,
+        556318,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A01>1022212": {
+      "path": [
+        519467,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A08>1022212": {
+      "path": [
+        519470,
+        519483,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "R01>1022212": {
+      "path": [
+        773447,
+        773448,
+        773449,
+        769881,
+        29491,
+        29512,
+        34562,
+        34565,
+        36753,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B01>1022212": {
+      "path": [
+        549459,
+        547605,
+        547607,
+        503330,
+        503373,
+        495745,
+        495744,
+        500576,
+        500064,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B02>1022212": {
+      "path": [
+        567850,
+        567851,
+        582827,
+        582828,
+        582829,
+        582833,
+        674788,
+        556383,
+        556495,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B03>1022212": {
+      "path": [
+        971786,
+        601340,
+        675143,
+        556318,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A01>1022213": {
+      "path": [
+        519467,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A08>1022213": {
+      "path": [
+        519470,
+        519483,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "R01>1022213": {
+      "path": [
+        773447,
+        773448,
+        773449,
+        769881,
+        29491,
+        29512,
+        34562,
+        34565,
+        36753,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B01>1022213": {
+      "path": [
+        549459,
+        547605,
+        547607,
+        503330,
+        503373,
+        495745,
+        495744,
+        500576,
+        500064,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B02>1022213": {
+      "path": [
+        567850,
+        567851,
+        582827,
+        582828,
+        582829,
+        582833,
+        674788,
+        556383,
+        556495,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B03>1022213": {
+      "path": [
+        971786,
+        601340,
+        675143,
+        556318,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A01>1022214": {
+      "path": [
+        519467,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "A08>1022214": {
+      "path": [
+        519470,
+        519483,
+        519471,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "R01>1022214": {
+      "path": [
+        773447,
+        773448,
+        773449,
+        769881,
+        29491,
+        29512,
+        34562,
+        34565,
+        36753,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B01>1022214": {
+      "path": [
+        549459,
+        547605,
+        547607,
+        503330,
+        503373,
+        495745,
+        495744,
+        500576,
+        500064,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B02>1022214": {
+      "path": [
+        567850,
+        567851,
+        582827,
+        582828,
+        582829,
+        582833,
+        674788,
+        556383,
+        556495,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "B03>1022214": {
+      "path": [
+        971786,
+        601340,
+        675143,
+        556318,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ],
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "sha256": {
+    "pilot-anchors.csv": "6d845dbabc4a910472f4d654cdd8d6e9b6b85e6f015532843354e30b55f593d0",
+    "pilot-operations.csv": "5a19bf6d2bf918176f10c042f3cfe98d7cdc413590b83c8024f5b41b0358a8a9",
+    "pilot-original.md": "29a0a1d4d53defa15c2230eee724fdea48e27314e7149291b1a7a6e00cd2e495"
+  }
+}
