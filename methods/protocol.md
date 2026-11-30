@@ -9,6 +9,17 @@ Pin the release, exact theorem statements, formal library and date. Fix the abst
 5. For an indirect resolution give a derivation from earlier techniques through the actual downstream contract. A matched constituent is sufficient for an ingredient claim. Each nontrivial compatibility condition is itself an obligation for a full reconstruction.
 6. Publish distinct coverage, precedent and reconstruction counts. Freeze each inventory, save rejected comparisons, and permit external recoding.
 
+## Applying the protocol to another proof
+
+| Stage | Adapt to the new proof | Keep for the reader |
+| --- | --- | --- |
+| Fix the corpus | Pin the release, target statements, external library boundary and historical cutoff. Export stable declaration IDs, source spans and directed dependencies. Identify signature and proof-body references where the source format allows it. | A manifest and a graph whose edge direction and coverage are explicit. |
+| Choose what to read | Construct premise and consumer profiles. Compare partitions on the same eligible declarations, examine overlapping families, and inspect isolated declarations and edges crossing clusters. Select the number of clusters using the new corpus and record the criterion. | A table linking candidate groups to passages, with model settings, excluded populations and a sensitivity comparison. |
+| Name and check the moves | Read a producer and its consumer side by side. Record what stays fixed, what varies, and the inference that connects them. Split a proposed group whenever those conditions change. Look for dated historical passages and test whether they supply the whole operation or a constituent. | A record for each operation, the source locator, the comparison and its scope. |
+| Write the map | Choose an object the reader can follow across the proof. Link each change of object or estimate to the exact step that justifies it. Give another reader one inference to trace back to the formal source and one historical match to challenge. | An illustrated reading route, a reproducible ledger and a dated record of corrections. |
+
+The RH implementation uses release-specific graph formats, target IDs and historical tables. For another formal library, adapt the extractor and rerun model selection. Record the new proof’s outcomes under its own denominator. [RH implementation and replication commands](../REPRODUCING.md) · [Worked operation record](../manuscript/reading-map.md#a-window-a-reader-can-test)
+
 ### Example of a failed batch
 
 A01 requires a bound for all points of a sufficiently late interval for one fixed observable. C01 selects a favorable auxiliary point and changes one component of the data before using an inequality. A similarity classifier can assign both to “windows.” The proof reader should separate the two contracts and record their common interval-selection ingredient.

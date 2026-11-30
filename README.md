@@ -1,38 +1,30 @@
 # A human-centric analysis of the Alpöge–Claude proof of the Riemann hypothesis
 
-The project began with a question about reading mathematics. In a proof spanning 17,374,215 lines of Lean, how can a reader follow **one fixed Dirichlet character** while the arithmetic objects used to study it keep changing? The first place to see the difficulty is a window estimate. An upper bound at one point tells us little about the rest of the interval. An upper bound throughout the interval can rule out the positive excursion that a hypothetical zero would force. [Follow the argument](manuscript/reading-map.md#a-window-a-reader-can-test) · [Read the five precise conclusions](manuscript/reading-map.md#read-the-five-conclusions-without-changing-their-hypotheses)
+How can a mathematician follow one fixed Dirichlet character through **17,374,215 lines of Lean** while the arithmetic objects used to study it keep changing? We used dependency graphs and statistical clustering to choose passages to read together, then traced what each passage proves and where its conclusion is used. The result is a reading map that connects a mathematical idea to its Lean statement, the step that needs it, and its history. [Follow the fixed character through the proof](manuscript/reading-map.md)
 
-## From reading the proof to recognizing its methods
+**All 58 operations in the historical inventory have a mathematical ingredient documented before the proof’s release on 20 November 2026.** In 48 cases, earlier authors used the assembled operation in a comparable mathematical role. In the other ten, we traced constituent techniques. The inventory makes mathematical reuse visible at the level of a particular inference. It also gives credit for choices made in this proof. Alpöge attributes the proposed length of the chain of theta lifts to Claude. [Historical evidence](data/historical-evidence.csv) · [Matching criteria](methods/protocol.md) · [Alpöge’s account, p. 1](https://alpo.ge/remark.pdf)
 
-We used Lean dependencies and clustering to select passages for close reading. For each passage we recorded the hypotheses, the mathematical operation, and the conclusion needed by the next step. That description made a historical question testable. Where had an earlier author used the same operation, and which hypotheses made the comparison work? [Research guide](RESEARCH.md) · [Historical coding rules](methods/protocol.md)
+## How data science helps a reader
 
-**All 58 operations in the original historical inventory have a mathematical ingredient documented before the proof’s release on 20 November 2026.** For 48, the literature contains an earlier use of the assembled operation in a comparable role. For the other ten, we identified earlier constituents and derived seven of the ten combinations locally at the stated inputs. The five endpoint deductions in our historical reconstruction still share a prime-sum estimate whose independent derivation remains open. [Historical evidence](data/historical-evidence.csv) · [Audit findings](backwards-audit/results.md)
+- **Find the relevant part of the proof.** Starting at the five published conclusions and tracing dependencies backwards reaches 807,003 declarations. A reader can start at a conclusion and follow the premises that support it. [Graph scope](backwards-audit/scope.md) · [Five precise statements](manuscript/reading-map.md#read-the-five-conclusions-without-changing-their-hypotheses)
+- **Find passages worth reading together.** In a separate release-wide analysis, 798,081 theorems and lemmas had usable proof-dependency profiles. We clustered them by the premises they use and the later results that use them, compared alternative partitions, and identified overlapping families. These comparisons suggest which distant passages may perform the same job. [Clustering methods and results](RESEARCH.md#how-the-analysis-was-made)
+- **Test the proposed connection.** A bound somewhere on an interval and a bound throughout that interval can both look like “window” arguments. Only the latter rules out a sufficiently large positive excursion anywhere in the window. Reading the quantifiers explains the difference and gives a criterion for judging a historical match. [Worked comparison with the earlier literature](manuscript/reading-map.md#a-window-a-reader-can-test)
 
-This result documents how much of one AI-assisted proof a reader can understand through earlier mathematics. Choosing how to combine those techniques can itself be a mathematical contribution. For example, Alpöge credits Claude with suggesting the length of the chain of theta lifts. The precedent counts measure historical coverage at the resolution of our inventory. Assessing model originality across proofs would require evidence about the discovery process and a comparison across cases. [Alpöge’s account, p. 1](https://alpo.ge/remark.pdf)
+On the same 798,081 declarations, the reference grouping agreed more closely with the Ward partition (adjusted Rand index 0.841) than with the partition that gave extra weight to frequently used results (0.664). This sensitivity check helps readers choose which groupings to inspect. [Underlying scores](data/cluster-agreement.csv)
 
-| Evidence in the frozen 58 | Locally derived | Open at audited interface | Scope corrected | Total |
-| --- | ---: | ---: | ---: | ---: |
-| Two or more earlier whole-operation uses | 32 | 1 | 1 | 34 |
-| One earlier whole-operation use | 13 | 1 | 0 | 14 |
-| Earlier constituents | 7 | 3 | 0 | 10 |
+![Agreement between alternative partitions, with the number of declarations compared](figures/cluster-agreement.png)
 
 ## Read and check the argument
 
-The [reading map](manuscript/reading-map.md) leads from the fixed character to the five exports. The [three small Lean proofs](lean/ReadingExamples.lean) isolate the logic of the window and the common auxiliary object. The [59-page illustrated companion](manuscript/prime-sum-windows-reader.pdf) develops the mathematics in the earlier fifth-edition exposition.
+The [three small Lean proofs](lean/ReadingExamples.lean) isolate the logic of the window and the common auxiliary object. The [59-page illustrated companion](manuscript/prime-sum-windows-reader.pdf) develops the mathematics in the earlier fifth-edition exposition.
 
 - **Find a technique.** Open the [offline atlas](figures/atlas.html) locally. Each operation points to the junctions that use it and the cited mathematical passages. The tables contain [78 edition-labeled operations](data/operations.csv), [34 junctions](data/junctions.csv), and [133 evidence entries](data/historical-evidence.csv), including grouped notes. [Data dictionary](data/README.md)
 - **Follow the formal proof.** The [original release](lean/original) is the subject of the 58-operation inventory. [Sernau’s readable and compact rewrites](lean/shorter-editions) supply the later comparison. Both repositories are pinned submodules. Clone this repository and run `git submodule update --init --depth 1` to populate them. GitHub’s source ZIP omits submodule contents. [Editions and community guides](RESEARCH.md#companion-projects-and-how-to-read-them) · [Lean versions](lean/README.md)
 - **Reproduce the analysis.** With Python 3.11 or newer, run `python scripts/verify.py` from the root. It checks the public ledgers, atlas, frozen clustering inputs, 807,003 declaration records and five published axiom lists offline. [Full replication instructions](REPRODUCING.md)
 - **Audit the interpretation.** Read the [source-first backwards audit](backwards-audit/results.md), its [junction review](backwards-audit/junction-review.md), or the [research index](RESEARCH.md) for the earlier reconstructions, clustering models, counterexamples, field maps and proof-comprehension studies.
 
-## Where the five conclusions stand
+## Apply the method to another large proof
 
-The release exports classical RH in two formulations and three Dirichlet L-function statements. Independent kernel and statement checks of the original are recorded by Andrew Sutherland. The expanded original 66-row ledger contains 60 local derivations, five open operations and one scope correction. Of 34 junctions, 28 are locally derived and six remain open. Three additional original-source pilot operations and nine comparisons with a later rewrite are recorded separately. Seven of the nine rewrite comparisons now have a local argument at the stated inputs. [Formal verification record](https://math.mit.edu/~drew/grh/) · [Historical audit and remaining obligations](backwards-audit/results.md)
+Start with a versioned proof and its target statements. Build the dependency graph, compare candidate groupings, and give each mathematical operation a record linking premises, conclusion, source lines and earlier uses. The outputs are a reader’s map and an evidence table another mathematician can check. The protocol identifies which inputs and modeling choices to replace for a new corpus. [Reusable study protocol](methods/protocol.md#applying-the-protocol-to-another-proof) · [Reproduce the RH case](REPRODUCING.md)
 
-The dependency census covers the complete backwards-reachable part of the stated source-owned graph. The audit still had 803,528 declarations without an operation assignment and 8,195,353 dependency pairs without a pair-level review. Neither number counts distinct missing techniques. An exhaustive historical reconstruction requires a justified treatment of those occurrences and all essential interfaces. [Graph scope and counting rules](backwards-audit/scope.md)
-
-![Earlier whole-operation uses crossed with local reconstruction status](figures/historical-reconstruction.png)
-
-![Agreement between alternative clustering specifications and the populations compared](figures/cluster-agreement.png)
-
-[Citing and credit](CITING.md) · [Reproduction and verification](REPRODUCING.md) · [Research index](RESEARCH.md) · [Reporting a correction](CONTRIBUTING.md)
+[Citing and credit](CITING.md) · [Research index](RESEARCH.md) · [Reporting a correction](CONTRIBUTING.md)
