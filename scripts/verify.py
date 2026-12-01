@@ -41,6 +41,8 @@ def main():
                 raise ValueError(f"Published input hash differs: {name}")
     run("scripts/export_atlas.py", "--check")
     run("scripts/review.py")
+    for script in ("replay.py", "check-coding.py", "check-partitions.py"):
+        run(f"manuscript/v1/anc/{script}")
     parser = AtlasLinks()
     parser.feed((ROOT / "figures/atlas.html").read_text(encoding="utf-8"))
     if set(parser.links) - parser.anchors or (len(parser.anchors), len(parser.links)) != (112, 213):

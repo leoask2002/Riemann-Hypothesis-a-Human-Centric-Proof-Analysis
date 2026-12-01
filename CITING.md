@@ -1,6 +1,8 @@
 # Citation, credit and reuse
 
-Cite this **analysis** by repository title, URL, and the full commit hash used. GitHub’s “Cite this repository” reads [CITATION.cff](CITATION.cff). The repository account identifies the artifact steward. No journal article, DOI or final manuscript author list is assigned here.
+Cite this **analysis** by repository title, URL, and the full commit hash used. GitHub’s “Cite this repository” reads [CITATION.cff](CITATION.cff). The repository account identifies the artifact steward.
+
+To cite the first manuscript version, use Leonidas Askianakis, *Tracing earlier techniques in the Alpöge–Claude proof of the Riemann hypothesis*, manuscript v1 (2026). Its subtitle is *A historical case study of 58 selected proof steps*. When citing its data, specify the [frozen atlas](https://github.com/leoask2002/Riemann-Hypothesis-a-Human-Centric-Proof-Analysis/tree/5368c189c53ad0b3e8dde49133a58ae754a31fa1) or the [v1 companion](manuscript/v1/) and the operation or table used.
 
 | Contribution | Primary reference |
 | --- | --- |

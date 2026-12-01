@@ -4,6 +4,8 @@ Run commands from the repository root. The offline audit requires Python 3.11 or
 
 ## Check the shipped evidence offline
 
+The [v1 manuscript companion](manuscript/v1/) gives the inputs and commands for the paper’s paired comparison of coding rules, partition tables and worked historical comparisons. The root verification command below also runs the three compact manuscript replays.
+
 ```sh
 python scripts/verify.py
 ```
