@@ -1,0 +1,52 @@
+{
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "roots": [
+    [
+      1022210,
+      "riemannHypothesis",
+      "Main.lean",
+      4
+    ],
+    [
+      1022211,
+      "riemannZeta_eq_zero_re",
+      "Main.lean",
+      6
+    ],
+    [
+      1022212,
+      "LFunction_ne_zero_of_half_lt_re",
+      "Main.lean",
+      8
+    ],
+    [
+      1022213,
+      "LFunction_eq_zero_re",
+      "Main.lean",
+      10
+    ],
+    [
+      1022214,
+      "LFunction_eq_zero_re_of_isPrimitive",
+      "Main.lean",
+      12
+    ]
+  ],
+  "external_boundary": "Mathlib and Lean core excluded in project projection",
+  "release_nodes": 1063440,
+  "release_pairs": 10944946,
+  "union_nodes": 807003,
+  "union_pairs": 8197645,
+  "all_five_nodes": 806978,
+  "body_only_reachable": 801901,
+  "lost_in_body_only": 5102,
+  "after_historical_cut": 464354,
+  "cut_pair_count": 56,
+  "cut_card_count": 58,
+  "declarations_unassigned_to_operations": 803528,
+  "pairs_without_pair_level_review": 8195353,
+  "discrepancies": {
+    "mask": 0,
+    "distance": 0
+  }
+}

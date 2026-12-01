@@ -1,0 +1,205 @@
+[
+  [
+    "G02",
+    "open",
+    "Taylor–Wiles (1995), §4, auxiliary sets Qₙ in the proof of the main theorem.",
+    "Fix M, ε, A. Obtain the pair threshold at (ε, ε/2, A, 8M), the auxiliary growth threshold and exp(1+log(8M)), then take their maximum. At every eligible Y insert Yᴬ and Y^(ε/5)(log Y)² in pair_exists. The same q,d satisfy the congruences, coprimality and twist estimates in PairGood. WinPairs needs the estimates at the pair it passes to VWin.",
+    "Congruence selection and the required zero-free boxes for the same q,d follow by Chinese remaindering, effective Chebotarev and a zero-density count. The outstanding estimate is the progression-normalized second moment for each subfamily, its continuum-y supremum and tail or logarithmic-derivative control. An all-squarefree quadratic large sieve has a larger averaging population. See the G03/G02 supplement."
+  ],
+  [
+    "G03",
+    "closed",
+    "Thorner–Zaman (2018 preprint, 2019 journal), Theorems 1.4 and 3.3. Xylouris (2011), Theorem 1.1.",
+    "Use the identity class of the ray class field of ℚ(√−d) modulo M. With B=4dM², Chebotarev's parameter is ≤B, degree over the base is ≪B, and a possible exceptional zero has 1−β≫B⁻³. Subtract estimates at X and X(1+h), remove degree-two and ramified ideals, then select a generator equal to 1 modulo M. Writing 2α=a+b√−d gives 4p=a²+db², M∣b and 2M∣a−2−b, with ≫hX/(B⁴log X) primes. Linnik supplies the separate small progression prime. The supplement checks the absolute thresholds and the two Lean calls.",
+    "The mathematical transfer closes for both prime estimates. G02's weighted twist requirements and G17's common design are audited separately."
+  ],
+  [
+    "G04",
+    "open",
+    "Labesse (pre-2010 manuscript), §5, Théorème 5.1, Remarque 5.2 and the subsequent packet and descent arguments.",
+    "For a regular polarized cusp representation, splitting gives unramifiedness there. The assumptions on the nonsplit places give the other cases and local data, and polarization gives conjugate self-duality after the norm-character computation. Weak descent selects one U. Strong descent further invokes factor uniqueness, rigidity and multiplicity one on that U.",
+    "The original trace comparison imposes a degree hypothesis and packet conditions. The tests with Mok's quasi-split classification and weak base change leave the specified inner form and exceptional components to establish."
+  ],
+  [
+    "G05",
+    "open",
+    "Shin (2011), Theorem 1.2 and Corollary 1.3. Barnet-Lamb–Gee–Geraghty–Taylor (2011 preprint), Local-global compatibility for l=p II, main theorem.",
+    "Fix π, ℓ and ι. The same continuous semisimple r must meet every away-from-ℓ compatibility in PropsB, the shifted infinite weights and their conjugation identity, and the above-ℓ comparison under LocTied. Assemble the clauses into Row0b only after identifying the representation and normalizations.",
+    "Shin's CM and regularity hypotheses, including the even-rank restriction in his theorem, and the hypotheses of the above-ℓ result require transfer to the release's full input range. Comparing two unrelated semisimplifications loses the required same r."
+  ],
+  [
+    "G06",
+    "open",
+    "Hida (1986), Iwasawa modules attached to congruences of cusp forms, §§1–3, pp. 231–273.",
+    "coreAll_of requires SeedFinOdd, CongFinOdd and TLiftK. Form limFinOdd from the first two, then use closed traces, descent off T and the theta lift before deriving the row and its local compatibility. Integral congruence alone supplies only part of the construction.",
+    "Hida's ordinary families of modular forms do not identify the odd-rank seed with the limiting representation on the needed unitary groups. A stable lattice supplies a reduction, but gives no lift with the required local type."
+  ],
+  [
+    "G07",
+    "scope",
+    "Serre (1972), Théorème 2, and Hui–Larsen (2017) were the frozen historical comparisons. The actual row is compared in G05 with Shin, Theorem 1.2.",
+"The single field of OpenImageCondition is RowT. VwinOfRow passes h twice, once as OpenImageCondition.mk h and again directly. RowT requires a continuous semisimple representation, weights and placewise compatibility. Its local IsQpBig(w,n) condition requires E_w ≃ ℚ_p and either n=1 or p>16n², where p is the residue characteristic at w. The cited edge carries no open-subgroup conclusion. Review of the window proof found a separate Burnside spanning argument in a different coefficient-prime branch, now R05.",
+    "The frozen label conflated openness with representation compatibility. Retain the row for replication and reassign its genuine content to G05 and the window junction. R05 has its own source, conclusion and historical evidence."
+  ],
+  [
+    "G08",
+    "open",
+    "Geisser–Schmidt (2017), Poitou–Tate duality for arithmetic schemes, Theorems A and B.",
+    "For finite ℓ-primary modules, prescribed continuous action and local data, form the normalized nine-term sequence. Kernels of localization are paired with dual kernels. Finiteness and the product of local factors can then bound a global kernel after the local terms and chosen twist are identified. At ℓ=2 the real places require the specified treatment or totally complex base.",
+    "The exact sequence and duality have historical inputs. A duality pairing alone leaves the sizes of the dual and local kernels uncontrolled. The remaining inference is the particular negative-twist inequality uniformly over the fields of the arithmetic window."
+  ],
+  [
+    "G09",
+    "closed",
+    "Ferrero–Washington (1979), main theorem, pp. 377–395. Iwasawa (1970 ICM), On Zℓ-extensions of algebraic number fields, pp. 391–394.",
+    "In the cyclotomic ℤℓ-tower over the abelian field K take X=lim Cl(Kₙ)[ℓ∞] under norm. The structure theorem and μ=0 make X finitely generated over ℤℓ. Beyond a finite layer, a prime over ℓ is totally ramified, so the next layer is disjoint from the Hilbert ℓ-class field. Reciprocity makes its class norm onto. Projection from X is then onto every sufficiently late class group. Thus dim over 𝔽ℓ of Cl(Kₙ)/ℓ is at most dim X/ℓX. Enlarge r for the finitely many earlier layers. Cardinality is at most ℓʳ. The specified roots, including i at 2, put K(μ_{ℓⁿ}) in the cyclotomic tower.",
+    "The uniform exponent is a rank bound. The full class number may grow. This derivation supplies the tower-rank ingredient only; the conversion to ABound requires additional cohomology."
+  ],
+  [
+    "G11",
+    "closed",
+    "Böhm–Decker–Fieker–Pfister (2012), Lemma 4.2, bounded modular cross-differences.",
+    "Let a=⌊logℓ Z⌋ for Z≥1. If two distinct integers in [1,Z] are within the strict ball of radius ℓ⁻ᵃ about the same center, their difference is divisible by ℓ^(a+1)>Z, impossible. The union over R centers has at most R integers. Outside it every distance is at least ℓ⁻ᵃ, so substitution in ABound yields the FirstBound used by partA. Empty intervals and repeated centers only reduce the count.",
+    "ABound and its centers are the input. Replacing < by ≤ in the ball would lose the extra power of ℓ."
+  ],
+  [
+    "G13",
+    "open",
+    "Salberger (published 2023), proof of Theorem 2.2, determinant factor estimate following (1.15).",
+    "Choose the finite orbit of characters with given kernel H. Complex automorphisms preserve the kernel and permute the orbit. hC yields N≠0, a size bound and local divisibility before ℓ is quantified. Therefore Σℓ∈P vℓ(N)logℓ ≤ log|N| for every finite P, by factorization. The count consumer needs valuations controlling the cohomology lengths on this very orbit.",
+    "The determinant precedent already aggregates valuations of one integer. The orbit-specific nonzero integer with size and local length bounds still needs the Kato, rigidity and automorphic hypotheses in CountI; separate nonzero integers for each ℓ are insufficient."
+  ],
+  [
+    "G15",
+    "closed",
+    "Bourgain–Demeter (2015), §4, Proposition 4.1, simultaneous rescaling of cap and physical scale.",
+    "With c≥1 and ν=2+8ε put κ=c^(1/ν)≥1, M≥max(1,y,Y₁,κ³,κ⁴⁰⁰), and X≥max(X₀,Mᴶ). Choose the pair at X^(1/J) first and receive W for that pair. Set Z=κW. For Z≤x≤Z^(3/2) put z=x/κ. Because W≥κ³, (κW)^(3/2)≤W². Thus W≤z≤W². Because z≥κ⁴⁰⁰, x⁴⁰⁰≤z⁴⁰¹. Since x≥z the exponential allowance increases, and x^ν=cz^ν aligns the frame order. These facts establish the monotone VVle transport for the same E.",
+    "This is the local rescaling deduction from VWin and PairEx. Their production is separately recorded."
+  ],
+  [
+    "G16",
+    "closed",
+    "Behrend (1946), pp. 331–332, sphere and positional encoding. Elkin (2008 preprint), §3, reconstruction of Behrend’s argument.",
+    "For digits 0≤vᵢ<d use base B=4Ld. A forbidden relation j(b₂−b₁)=i(b₃−b₁) with 0<|i|,|j|≤L has digit coefficients of size <B. Reduction mod B and division, iterated, force the corresponding vector relation. On a common sphere, writing λ=i/j gives λ(λ−1)‖v₃−v₁‖²=0, contradicting distinctness. Pigeonhole among at most S(d−1)²+1 squared radii gives ≥dˢ/(S(d−1)²+1) encoded vectors. The range choice and translation of this density into frame data use the finite bounds in the source.",
+    "Credit is recorded for the sphere idea. The coefficient-dependent base follows from the displayed estimate; the existence of an arithmetic host on this frame is G17."
+  ],
+  [
+    "G18",
+    "closed",
+    "Tate (1950 dissertation), Fourier analysis in number fields, Chapter II, local theory.",
+    "At a finite place P of a number field, completion is a finite extension of ℚₚ. Its valuation ring is compact from its inverse system of finite residue quotients. This gives local compactness, the discrete valuation gives a nontrivial nonarchimedean topology, and the completion is complete. Its valuation agrees on the original field. recTExists uses this same completion as the input local field to local Langlands.",
+    "The local-field assertion is obtained here; the existence and normalization of the local correspondence is a separate imported theorem."
+  ],
+  [
+    "G19",
+    "open",
+    "Harris–Kudla (preprint 2001), On a conjecture of Jacquet, (0.1), §5, (5.17).",
+    "For a fixed Weil representation and Schwartz vector, evaluate the theta sum over rational vectors inside the adele space. Integrate over the prescribed rational quotient with its measure. A seesaw argument can exchange the two periods if both are integrable and their kernels and normalizations agree. The recorded graph edge goes from the theta sum to the definition of theta, prior to the period comparison.",
+    "Harris–Kudla's triple product and its quaternion algebra fix the local sign conditions. The two release models also require the common test-vector matching and scalar from G20–G22. Substituting a coincident kernel name would presuppose the identity."
+  ],
+  [
+    "G20",
+    "open",
+    "Du–Yang (2012 preprint), §§2–3, especially Proposition 3.1 at a finite prime.",
+    "Given two onto maps from Schwartz spaces to one local representation Πᵥ, matching means equality of their images. Kill the two augmentation subspaces, use simultaneous equivariance, and match spherical vectors off T. At each finite place onto ensures an opposite representative exists. At the exceptional archimedean place and in passing to the global tensor, further approximation and convergence enter.",
+    "The explicit finite-place quaternionic matching in Du–Yang establishes the mechanism. It does not furnish the two release maps, their kernels and the required archimedean matching for all admissible signatures."
+  ],
+  [
+    "G23",
+    "open",
+    "Yamana (2011), §§1.1–1.3 and Theorems 2.1–2.2; Yamana (2013), Theorem 2 and §3. Gan–Qiu–Takeda (2012), second-term identity.",
+    "The Lean interface fixes the Hermitian/skew-Hermitian pair, min(r,s)=0, Hecke character restriction, frame, height, Haar measure and fundamental domain. A K-finite Schwartz vector produces an Eisenstein value at (m−n)/2 equal to the normalized theta average times 1 if n<m and 2 otherwise. The consumer requires that scalar on these measures.",
+    "Yamana's standard definite unitary model gives E=2I for m≤n including m=n, E=I for m>n, with quotient probability measure. The remaining gate is transport of the two Weil splittings, rational Darboux coordinates, and distinguished functional to the release’s arbitrary IsDbl model on the same theta kernel. See the G23/G24 supplement."
+  ],
+  [
+    "G24",
+    "closed",
+    "Bernstein–Lapid (2019 preprint; journal version), §2.3(1), (2.1), §§3.1 and 7.1.",
+    "The flat family's inducing module agrees with the pinned determinant character. Pass to a common compact at infinity and finitely many compact-open levels at finite places. Each summand is a standard flat section times an entire scalar. A rational hyperbolic flag and exterior powers bound the absolute determinant and its inverse on a j-block by Cⱼ ht₂(g)^(2j). Every exponential weight in a fixed Bernstein–Lapid stage is therefore dominated by an integer power of ht₂. A Lean growth test is continuous on the resulting stage. After clearing a common polar order, composition with this test is holomorphic; the right-half-plane series supplies the required initial family.",
+    "This proves meromorphic continuation and weak holomorphy under the specified tests. Identifying a particular special value is the separate G23 comparison."
+  ],
+  [
+    "G25",
+    "open",
+    "Armana–Wei (2022), Theorem 0.4 and Corollary 0.6, finite coefficient tests.",
+    "Take C=max(CF₀,CF₁). Its two inequalities put evaluation, open parameters and the compatible extensions on GridA(C). Rate and row functionals are then supplied to linked_bundles_l3, and hypotheses_nonempty constructs the same bundle. The maximum works because both estimates hold for every larger threshold.",
+    "A Sturm bound distinguishes forms in a specified function-field modular space. Testing it here leaves separation by this row's functionals, the unramified exponents, and the covolume and open-extension compatibility unproved."
+  ],
+  [
+    "G26",
+    "closed",
+    "Bost–Gillet–Soulé (1994), Theorem 4.3.2(i), (4.3.5), (4.3.12), Proposition 3.2.1.",
+    "For the stated integral model and full lattice, pull a Fubini–Study bundle back to the model of the image. Generically generating ratios give degree one on function fields. Bost–Gillet–Soulé's finite content and archimedean sphere formula yields the normalized Chow height. Projecting each of D+1 sphere blocks changes the integral by the difference of harmonic sums that occurs in the Chow correction. The constant metric shift contributes (D+1)d′t. The comparison supplies the requested bound with the factor [K:ℚ].",
+    "Full calculation and hypotheses are in the G26/G27 supplement. Model existence, generic generation, positivity and the metric data are inputs; they are used again in the grid and volume joins."
+  ],
+  [
+    "G27",
+    "open",
+    "Chinburg–Guignard–Soulé (2021 version), §3, especially §3.3, Petersson norms and integral cusp forms.",
+    "No base point at the generic point supplies a nonvanishing section and hence a denominator for ratios on a chart. Generic generation and the model identify sections and show the map on integral lattice elements is injective. The metric estimates put the image of each small element into small sections of (L shifted by t)^(8i) for i≥1. An injection gives the required inequality of extended cardinalities.",
+    "Counting small sections presupposes this integral injection and its norm bound for the chosen weight and component. The historical cusp-form calculation does not yield that compatibility on the given model."
+  ],
+  [
+    "G29",
+    "closed",
+    "Heath-Brown (2002/2004 version), The density of rational points on curves and surfaces, determinant construction. Salberger, proof of Theorem 2.2.",
+    "In A/(w), from w²=p we get p=0. Every nonzero-index entry of u,u′ vanishes and M₀ₐ^(pᵉ)=N′₀ₐ. Writing Uₐ=ΣuᵦMᵦₐ and Vₐ=Σu′ᵦN′ᵦₐ gives V𝑐U₀^(pᵉ)=V₀U𝑐^(pᵉ) in the quotient, by commutativity. Hence w divides their difference. kW_ord uses precisely the divisibility of this minor.",
+    "This gives one local factor. Repeating the calculation does not prove compatibility of denominators and places along the chain."
+  ],
+  [
+    "G30",
+    "closed",
+    "Bost (2006 ICM), Algebraization, transcendence and D-group schemes, evaluation-map slope argument, §§2–4.",
+    "An integral injective map sends a rank-r nonzero lattice L isomorphically to its image N⊆M. A norm bound C on L extends to its real span by integer dilation, rational homogeneity and continuity. The r-fold determinant norm is at most Cʳ, so covol(N)≤Cʳ covol(L). Thus μ(L)≤μ(N)+log C≤μmax(M)+log C. Nonzero L and injectivity force C>0.",
+    "The numerical bound on the operator along the particular chain belongs to G31. The general lattice inequality follows without that estimate."
+  ],
+  [
+    "G32",
+    "closed",
+    "Du–Yang (2012), Theorems 1.1–1.3, comparison of arithmetic and geometric coefficients.",
+    "Fix the equivalences Top≃TT and Fin f≃Φ, and the equalities in IdentU. They give f=|Φ|, identify each logarithmic weight and test value, and transport the finite sums. Interchange t,j,ρ, then take real parts, obtaining D.Main(u)=Σt,j Re MAIN. The analogous ASK expansion uses Λ(n) and the positive part cut off at N≥a/w. Subtract on the same translation u to get the exact gap in ch_top.",
+    "The identity follows from explicitly listed identification hypotheses. The geometric estimate on this gap is separately tested in G31; historical matching of coefficients is not a bound."
+  ],
+  [
+    "G33",
+    "closed",
+    "Lagarias–Odlyzko (1977), §3, equation (3.6) and treatment of ramified primes.",
+    "For finite abelian A and inertia I, a primitive character value at pʲ is the mean over jfₚ+I by the inertia rule. Character orthogonality gives |A| when g equals the summation class and zero otherwise. Dividing by |Φ|=|A|/2 and |I| yields 2/|I| on that coset. Trivial inertia gives a mass of two at one point. Insert this termwise only for prime powers; Λ vanishes elsewhere. The resulting real weighted sum is consumed by ch_balance.",
+    "The group calculation requires the Artin local-value identification for the host. That identification is a separately named source hypothesis."
+  ],
+  [
+    "G34",
+    "closed",
+    "Thorner–Zaman (2017), §9B, Lemmas 9.2–9.3 and the following estimates.",
+    "Averaging over the subgroup cancels each character that is nontrivial there. On the surplus in its annihilator, PrimRead identifies GPsi with that host’s primitive gχ. Apply EAtH.bdG at this same x. The annihilator has size 4o from the quotient decomposition; at most 4o terms each cost x^(1/2+ε). Thus the correction is at most 4o x^(1/2+ε). Take 1+4o≤x^ε for fixed level o.",
+    "G02 and G17 carry the upstream estimate for the selected host. The projection, character count and readback at the G34 boundary close without an additional assumption."
+  ],
+  [
+    "G35",
+    "closed",
+    "Bourgain–Demeter (2015), §4 and scale induction; historical comparison for loss bookkeeping. Exact powers are calculated in the G31 writeup.",
+    "For Q=|TT|mb divide the four terms by Q, applying the frame and density bounds. Their total is ≤10 x^(1/2+13ε/8). After multiplying by x^(Cε) and using inverse density ≤x^ε, the coefficient is at most 26 at exponent 1/2+(C+21/8)ε. Demand x^(3ε/8)≥26 and absorb. The 4o extra survivors cost one more ε for 1+4o≤x^ε. C=eD+eL+3=5 yields 1/2+9ε.",
+    "This is the scalar implication from explicit size, density, comparison and survivor inputs. The proofs producing them, including the per-index geometric bound, are tested separately."
+  ],
+  [
+    "G49",
+    "open",
+    "Bloch–Kato (1990), §5, Definition 5.5 and subsequent Tamagawa construction.",
+    "A single dependent record D7 carries ranks R, host over those ranks, spaces over that host, positive volumes and row data. Specializing small-sections inequalities at D uses those projections, so a lattice and a period from different hosts cannot be interchanged. Existence of this compatible object enters the bundle and design supplier.",
+    "The motivic-pair construction unifies real and local realizations but does not construct the release's admissible data with matching valuations, weights and periods. Forming a tuple of individually available objects would leave its compatibility fields unproved."
+  ],
+  [
+    "G50",
+    "closed",
+    "Xiong (2012 preprint), Introduction, weak second-term identity in the range r+1≤n≤2r−1. The exact frame arithmetic is in the G31 writeup.",
+    "Ranks extends the given frame with k,m even, t odd, m≥2, m+3≤k, k+m−1+5≤t, 3m<t, m≤2ord≤k and m²≤k+m(t+1). The rank construction chooses even integers inside the scale bounds and t with the prescribed frame identity. Transport H₀ across R.toFrame=φ before applying the host-admission theorem. This preserves the original frame and the rank value.",
+    "This verdict concerns the integer and parity schedule. Existence of the geometric objects at those ranks belongs to G17/G31; an admissible dual-pair range by itself gives no chain."
+  ],
+  [
+    "G51",
+    "open",
+    "Labesse, §5, Théorème 5.1 and packet separation following it. Arthur–Clozel (1989), Simple Algebras, Base Change, and the Advanced Theory of the Trace Formula, cyclic base change.",
+    "weakAll uses split rigidity, trace-formula norm and unit data. Strengthening it to desc appends Speh, component uniqueness, one-factor and multiplicity inputs before descending away from T. vwin_of_row also calls baseChangeN. The same row and off-T local identities must persist through this use.",
+    "Cyclic GL transfer and the CM trace comparison yield established precedents. Their group, inner form, local exceptional sets and packet hypotheses have not been translated for every row in the specialized descent. Weak agreement away from finitely many places does not fix an exceptional local component."
+  ]
+]

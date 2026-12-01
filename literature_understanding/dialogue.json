@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Why peer discussion improves student performance on in-class concept questions",
+    "authors": "Michelle K. Smith et al.",
+    "year": 2009,
+    "url": "https://doi.org/10.1126/science.1165919",
+    "design": "Classroom sequence of individual vote, discussion, revote and individual solution of a new isomorphic question",
+    "population": "Introductory university genetics, 350 students represented across 16 paired questions",
+    "finding": "Individual answers to the related question improved over the initial vote, including on difficult question pairs. Students had not yet received the instructor’s answer.",
+    "limit": "The second question tested immediate near transfer. The inference about groups where nobody initially knew the answer relied on group size and assumptions about student distribution, rather than complete transcripts and group rosters.",
+    "open": "https://www.sfsusepal.org/wp-content/uploads/2013/05/2009-Smith-and-Wood-Peer-Discussion.pdf"
+  },
+  {
+    "title": "ConcepTests in Undergraduate Real Analysis: Comparing Peer Discussion and Instructional Explanation Settings",
+    "authors": "Thomas Bauer, Rolf Biehler & Elisa Lankeit",
+    "year": 2023,
+    "url": "https://doi.org/10.1007/s40753-022-00167-y",
+    "design": "Randomized university tutorial conditions, comparing peer discussion and tutor explanation across two semesters",
+    "population": "German undergraduate Analysis I and II. The first end-of-term exam comparison included 48 students in the discussion group and 39 in the tutor-explanation group.",
+    "finding": "Final-exam performance showed no significant difference between discussing the conceptual questions with peers and receiving a tutor’s explanation after an individual vote.",
+    "limit": "Both conditions used conceptual questions and feedback. This comparison cannot establish equivalence or rule out other effects on how students articulate arguments. First published online in 2022.",
+    "open": "https://link.springer.com/article/10.1007/s40753-022-00167-y"
+  },
+  {
+    "title": "The impact of collaboration on the outcomes of scientific argumentation",
+    "authors": "Victor Sampson & Douglas Clark",
+    "year": 2009,
+    "url": "https://doi.org/10.1002/sce.20306",
+    "design": "Matched-pair random assignment to collaborative or individual scientific argumentation, followed by individual mastery and transfer problems",
+    "population": "168 high-school chemistry students",
+    "finding": "The groups did not initially produce better arguments than students working alone, but students assigned to collaborate performed better on later individual mastery and transfer questions.",
+    "limit": "One type of chemistry explanation and its tests. Published in 2009, online in 2008. Study design and findings were verified against the authors’ published abstract."
+  },
+  {
+    "title": "When Smart Groups Fail",
+    "authors": "Brigid Barron",
+    "year": 2003,
+    "url": "https://doi.org/10.1207/S15327809JLS1203_1",
+    "design": "Video and transcript comparisons of sixth-grade triads working a mathematical planning problem, followed by independent problems",
+    "population": "Twelve triads of high-achieving sixth graders",
+    "finding": "More successful groups discussed or recorded correct proposals. Less successful groups often ignored them or rejected them without a reason. Members of more successful groups later did better working alone.",
+    "limit": "Triads were formed by random assignment, but conversation styles were observed. A causal effect of a specific kind of conversational move remains unestablished.",
+    "open": "https://www.academia.edu/2010823/When_smart_groups_fail"
+  },
+  {
+    "title": "Why does peer instruction benefit student learning?",
+    "authors": "Jonathan G. Tullis & Robert L. Goldstone",
+    "year": 2020,
+    "url": "https://doi.org/10.1186/s41235-020-00218-5",
+    "design": "Repeated individual answers and confidence ratings before and after partner discussion",
+    "population": "208 undergraduate students in six psychology classes, across 86 course questions",
+    "finding": "Accuracy improved overall. Incorrect-to-correct switches outnumbered correct-to-incorrect switches. Accuracy after discussion averaged 72%, below the 80% benchmark for always choosing a correct initial partner response when one existed.",
+    "limit": "Same-item revoting does not establish delayed individual mastery. The 80% figure is a counterfactual benchmark, and an initially correct guess need not come with a sound explanation.",
+    "open": "https://link.springer.com/article/10.1186/s41235-020-00218-5"
+  },
+  {
+    "title": "Task complexity as a driver for collaborative learning efficiency: The collective working-memory effect",
+    "authors": "Femke Kirschner, Fred Paas & Paul A. Kirschner",
+    "year": 2011,
+    "url": "https://doi.org/10.1002/acp.1730",
+    "design": "Random assignment to individual or group learning and low/high complexity biology problems, followed by individual transfer tests",
+    "population": "83 Dutch secondary-school students learning about heredity",
+    "finding": "Individual transfer accuracy was similar. After complex practice, group-trained learners reported less mental effort; after simpler practice, individually trained learners reported less. Efficiency combined performance with effort.",
+    "limit": "Self-rated effort is an indirect measure. The findings concern task complexity in one novice population, without an independent manipulation of participants’ expertise.",
+    "open": "https://research.ou.nl/ws/files/1022572/Task%20Complexity%20as%20a%20Driver%20for%20Collaborative%20Learning%20Efficiency.pdf"
+  },
+  {
+    "title": "Learning by writing explanations: Is explaining to a fictitious student more effective than self-explaining?",
+    "authors": "Andreas Lachner et al.",
+    "year": 2021,
+    "url": "https://doi.org/10.1016/j.learninstruc.2020.101438",
+    "design": "Between-participant laboratory experiment and within-participant course experiment comparing written explanations, recall and control work",
+    "population": "147 non-medical German university students in the laboratory and 50 pre-service teachers in the course",
+    "finding": "The first experiment detected no learning benefit of explaining. In the second, writing self-explanations improved transfer relative to the controls and outperformed writing to an imagined student.",
+    "limit": "These conditions involved writing to a fictitious recipient. A live learner asking for reasons or challenging an answer introduces a different intervention. First published online in 2020.",
+    "open": "https://dspace.library.uu.nl/bitstream/handle/1874/413782/1_s2.0_S0959475220307337_main.pdf?sequence=1"
+  }
+]
+

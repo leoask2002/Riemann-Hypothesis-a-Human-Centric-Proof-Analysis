@@ -1,0 +1,1791 @@
+{
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "source_files": 139,
+  "distinct_citations": 214,
+  "anchors": [
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/DefiningCoordinates.lean",
+      "first_line": "18",
+      "last_line": "18",
+      "reports": [
+        "r02-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/VpBounds.lean",
+      "first_line": "37",
+      "last_line": "37",
+      "reports": [
+        "r02-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "102",
+      "last_line": "102",
+      "reports": [
+        "r06-split.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "119",
+      "last_line": "119",
+      "reports": [
+        "r06-orbit-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "136",
+      "last_line": "136",
+      "reports": [
+        "theta-discrete.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "175",
+      "last_line": "175",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "182",
+      "last_line": "182",
+      "reports": [
+        "theta-matching.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "231",
+      "last_line": "231",
+      "reports": [
+        "r06-unfolding.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "235",
+      "last_line": "235",
+      "reports": [
+        "theta-discrete.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "245",
+      "last_line": "245",
+      "reports": [
+        "r06-orbit-review.md",
+        "theta-matching.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "247",
+      "last_line": "247",
+      "reports": [
+        "theta-real-discrete-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "257",
+      "last_line": "257",
+      "reports": [
+        "r06-orbit-review.md",
+        "r06-split.md",
+        "theta-decay.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "270",
+      "last_line": "270",
+      "reports": [
+        "r06-unfolding.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "271",
+      "last_line": "271",
+      "reports": [
+        "g19-norm-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "286",
+      "last_line": "286",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "332",
+      "last_line": "332",
+      "reports": [
+        "theta-matching.md",
+        "theta-spectral.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "350",
+      "last_line": "350",
+      "reports": [
+        "g20-review.md",
+        "theta-discrete.md",
+        "theta-inert-line.md",
+        "theta-matching.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "374",
+      "last_line": "374",
+      "reports": [
+        "r06-orbit-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "425",
+      "last_line": "425",
+      "reports": [
+        "theta-matching.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "448",
+      "last_line": "448",
+      "reports": [
+        "g20-review.md",
+        "r06-orbit-review.md",
+        "r06-unfolding.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "458",
+      "last_line": "458",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "474",
+      "last_line": "474",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "480",
+      "last_line": "480",
+      "reports": [
+        "theta-discrete.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "483",
+      "last_line": "483",
+      "reports": [
+        "theta-real-discrete-review.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "491",
+      "last_line": "491",
+      "reports": [
+        "g19-norm-review.md",
+        "theta-discrete.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "493",
+      "last_line": "493",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "496",
+      "last_line": "496",
+      "reports": [
+        "theta-global.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "498",
+      "last_line": "498",
+      "reports": [
+        "theta-decay.md",
+        "theta-discrete.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "532",
+      "last_line": "532",
+      "reports": [
+        "r06-split.md",
+        "r06-unfolding.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "544",
+      "last_line": "544",
+      "reports": [
+        "r06-orbit-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "552",
+      "last_line": "552",
+      "reports": [
+        "r06-adjacent.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "559",
+      "last_line": "559",
+      "reports": [
+        "r06-adjacent.md",
+        "r06-orbit-review.md",
+        "r06-unfolding.md",
+        "theta-line.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+      "first_line": "98",
+      "last_line": "98",
+      "reports": [
+        "g20-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/HeightDefect/WordDerivatives.lean",
+      "first_line": "82",
+      "last_line": "82",
+      "reports": [
+        "theta-decay.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/BlockTheory/TwistedDiscreteSeries/MatchingAdjoints.lean",
+      "first_line": "74",
+      "last_line": "74",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/AssembleLattice.lean",
+      "first_line": "13",
+      "last_line": "13",
+      "reports": [
+        "host-realization.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/FiniteDimensionalWdSpace.lean",
+      "first_line": "182",
+      "last_line": "182",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/LocalPrimeGaloisActionPeriodT.lean",
+      "first_line": "187",
+      "last_line": "187",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/CTSmallCone.lean",
+      "first_line": "42",
+      "last_line": "42",
+      "reports": [
+        "r06-split.md",
+        "theta-real-line.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/CTSmallCone.lean",
+      "first_line": "48",
+      "last_line": "48",
+      "reports": [
+        "r06-unfolding.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean",
+      "first_line": "138",
+      "last_line": "138",
+      "reports": [
+        "chain-covolume.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean",
+      "first_line": "107",
+      "last_line": "107",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean",
+      "first_line": "326",
+      "last_line": "326",
+      "reports": [
+        "r06-orbit-review.md",
+        "r06-split.md",
+        "r06-unfolding.md",
+        "theta-matching.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean",
+      "first_line": "362",
+      "last_line": "362",
+      "reports": [
+        "theta-matching.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean",
+      "first_line": "425",
+      "last_line": "425",
+      "reports": [
+        "g20-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/JetAnalytic.lean",
+      "first_line": "239",
+      "last_line": "239",
+      "reports": [
+        "r02-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/LineOppositeParabolicUnitaryLeviSectionEq.lean",
+      "first_line": "870",
+      "last_line": "870",
+      "reports": [
+        "galois-descent.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/RankEqCardIffExistsFrameMatrixFirstColumnBlock.lean",
+      "first_line": "193",
+      "last_line": "193",
+      "reports": [
+        "r06-orbit-review.md",
+        "r06-split.md",
+        "theta-matching.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/RankEqCardIffExistsFrameMatrixFirstColumnBlock.lean",
+      "first_line": "684",
+      "last_line": "684",
+      "reports": [
+        "theta-matching.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/RankEqCardIffExistsFrameMatrixFirstColumnBlock.lean",
+      "first_line": "702",
+      "last_line": "702",
+      "reports": [
+        "g20-review.md",
+        "r06-split.md",
+        "theta-matching.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Foundations/NotIsSplitOfIsInertAt.lean",
+      "first_line": "355",
+      "last_line": "355",
+      "reports": [
+        "r06-adjacent.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/DualIsConjByOne.lean",
+      "first_line": "46",
+      "last_line": "46",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/HasLevelOffOf.lean",
+      "first_line": "51",
+      "last_line": "51",
+      "reports": [
+        "g06-finite-powers.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/LimWU4OfLimWU3.lean",
+      "first_line": "15",
+      "last_line": "15",
+      "reports": [
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/LimWU4OfLimWU3.lean",
+      "first_line": "37",
+      "last_line": "37",
+      "reports": [
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/LimWU4OfLimWU3.lean",
+      "first_line": "46",
+      "last_line": "46",
+      "reports": [
+        "g06-finite-powers.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GaloisGeometry/PolyApproxZeroPadic.lean",
+      "first_line": "10",
+      "last_line": "10",
+      "reports": [
+        "g06-finite-powers.md",
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/OffQOfSizeRows.lean",
+      "first_line": "119",
+      "last_line": "119",
+      "reports": [
+        "g25-ggp.md",
+        "g25-supplement.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/OffQOfSizeRows.lean",
+      "first_line": "81",
+      "last_line": "81",
+      "reports": [
+        "g25-ggp.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/OffQOfSizeRows.lean",
+      "first_line": "92",
+      "last_line": "92",
+      "reports": [
+        "g25-ggp.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/ProjExists.lean",
+      "first_line": "52",
+      "last_line": "52",
+      "reports": [
+        "g25-ggp.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsModelOf.lean",
+      "first_line": "21",
+      "last_line": "21",
+      "reports": [
+        "host-realization.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PowerValuationLowerBoundSumPowTwelveStatement.lean",
+      "first_line": "6",
+      "last_line": "6",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricDenominatorOfZetaDenominators.lean",
+      "first_line": "39",
+      "last_line": "39",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatements.lean",
+      "first_line": "21",
+      "last_line": "21",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsArchEquivEq.lean",
+      "first_line": "35",
+      "last_line": "35",
+      "reports": [
+        "theta-decay.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean",
+      "first_line": "103",
+      "last_line": "103",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean",
+      "first_line": "116",
+      "last_line": "116",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean",
+      "first_line": "93",
+      "last_line": "93",
+      "reports": [
+        "theta-decay.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean",
+      "first_line": "99",
+      "last_line": "99",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ThetaEqB.lean",
+      "first_line": "77",
+      "last_line": "77",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/PublishedTheorems/AutomorphicForms\u2082/HasExponentZeroIff.lean",
+      "first_line": "145",
+      "last_line": "145",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/PublishedTheorems/TwistedTraceFormula/BesselFormsTrivialNeBot.lean",
+      "first_line": "45",
+      "last_line": "45",
+      "reports": [
+        "g25-supplement.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Statements/EllipticCurveLevels/ClosedAtLConclusionOfMem.lean",
+      "first_line": "45",
+      "last_line": "45",
+      "reports": [
+        "galois-descent.md"
+      ]
+    },
+    {
+      "file": "src/Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean",
+      "first_line": "36",
+      "last_line": "36",
+      "reports": [
+        "g19-multiplicity-review.md",
+        "residual-decisions.md",
+        "theta-decay-review.md",
+        "theta-decay.md",
+        "theta-discrete.md",
+        "theta-spectral.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean",
+      "first_line": "66",
+      "last_line": "66",
+      "reports": [
+        "host-fitting.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/CongruenceNumberRankThree.lean",
+      "first_line": "121",
+      "last_line": "121",
+      "reports": [
+        "host-fitting.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/Newform.lean",
+      "first_line": "41",
+      "last_line": "41",
+      "reports": [
+        "host-fitting.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean",
+      "first_line": "41",
+      "last_line": "41",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean",
+      "first_line": "91",
+      "last_line": "91",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/minusle.lean",
+      "first_line": "6",
+      "last_line": "6",
+      "reports": [
+        "host-parity.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/GeneratorCountTuples/LemmaK.lean",
+      "first_line": "9",
+      "last_line": "9",
+      "reports": [
+        "host-small-primes.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean",
+      "first_line": "86",
+      "last_line": "86",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean",
+      "first_line": "16",
+      "last_line": "16",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean",
+      "first_line": "22",
+      "last_line": "22",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean",
+      "first_line": "50",
+      "last_line": "50",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean",
+      "first_line": "70",
+      "last_line": "70",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean",
+      "first_line": "24",
+      "last_line": "24",
+      "reports": [
+        "host-dyadic.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartB.lean",
+      "first_line": "50",
+      "last_line": "50",
+      "reports": [
+        "host-dyadic.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Point2.lean",
+      "first_line": "8",
+      "last_line": "8",
+      "reports": [
+        "host-dyadic.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/SecondBound.lean",
+      "first_line": "11",
+      "last_line": "11",
+      "reports": [
+        "host-dyadic.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/SecondBound.lean",
+      "first_line": "13",
+      "last_line": "13",
+      "reports": [
+        "host-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LengthEqAddEigen.lean",
+      "first_line": "64",
+      "last_line": "64",
+      "reports": [
+        "host-parity.md",
+        "host-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/AutomorphyDescent/AutNewformW.lean",
+      "first_line": "14",
+      "last_line": "14",
+      "reports": [
+        "host-fitting.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AfStmt.lean",
+      "first_line": "29",
+      "last_line": "29",
+      "reports": [
+        "host-fitting.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean",
+      "first_line": "110",
+      "last_line": "110",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean",
+      "first_line": "49",
+      "last_line": "49",
+      "reports": [
+        "host.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean",
+      "first_line": "55",
+      "last_line": "55",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean",
+      "first_line": "30",
+      "last_line": "30",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean",
+      "first_line": "32",
+      "last_line": "32",
+      "reports": [
+        "host-fitting.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean",
+      "first_line": "71",
+      "last_line": "71",
+      "reports": [
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean",
+      "first_line": "4",
+      "last_line": "4",
+      "reports": [
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/PartsConj.lean",
+      "first_line": "143",
+      "last_line": "143",
+      "reports": [
+        "host-parity.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/QuadraticExtensions/CompIndex.lean",
+      "first_line": "143",
+      "last_line": "143",
+      "reports": [
+        "host-dyadic.md",
+        "host-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/QuadraticExtensions/IsAlgClosureRat.lean",
+      "first_line": "87",
+      "last_line": "87",
+      "reports": [
+        "host-dyadic.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean",
+      "first_line": "11",
+      "last_line": "11",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "first_line": "12",
+      "last_line": "12",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "first_line": "27",
+      "last_line": "27",
+      "reports": [
+        "host-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean",
+      "first_line": "17",
+      "last_line": "17",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "first_line": "10",
+      "last_line": "10",
+      "reports": [
+        "frontier.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "first_line": "7",
+      "last_line": "7",
+      "reports": [
+        "galois-parameters.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/PairGood.lean",
+      "first_line": "18",
+      "last_line": "18",
+      "reports": [
+        "host-pairs.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/PairGood.lean",
+      "first_line": "9",
+      "last_line": "9",
+      "reports": [
+        "host-pairs.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+      "first_line": "27",
+      "last_line": "27",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+      "first_line": "5",
+      "last_line": "5",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+      "first_line": "63",
+      "last_line": "63",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/DedekindLFunctions/CharFamily.lean",
+      "first_line": "10",
+      "last_line": "10",
+      "reports": [
+        "direct-window.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/DedekindLFunctions/CharFamily.lean",
+      "first_line": "41",
+      "last_line": "41",
+      "reports": [
+        "direct-window.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean",
+      "first_line": "27",
+      "last_line": "27",
+      "reports": [
+        "direct-window.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean",
+      "first_line": "11",
+      "last_line": "11",
+      "reports": [
+        "frontier.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean",
+      "first_line": "335",
+      "last_line": "335",
+      "reports": [
+        "direct-window.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean",
+      "first_line": "26",
+      "last_line": "26",
+      "reports": [
+        "galois-descent.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean",
+      "first_line": "28",
+      "last_line": "28",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean",
+      "first_line": "127",
+      "last_line": "127",
+      "reports": [
+        "galois-descent.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "first_line": "18",
+      "last_line": "18",
+      "reports": [
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "first_line": "20",
+      "last_line": "20",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "first_line": "27",
+      "last_line": "27",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean",
+      "first_line": "6",
+      "last_line": "6",
+      "reports": [
+        "galois-parameters.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/HalfIndexLattices/TLiftK.lean",
+      "first_line": "12",
+      "last_line": "12",
+      "reports": [
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/SchurStep.lean",
+      "first_line": "93",
+      "last_line": "93",
+      "reports": [
+        "galois-congruences.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjAlt.lean",
+      "first_line": "27",
+      "last_line": "27",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean",
+      "first_line": "26",
+      "last_line": "26",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean",
+      "first_line": "54",
+      "last_line": "54",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean",
+      "first_line": "69",
+      "last_line": "69",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/IsRecTOfIsRec.lean",
+      "first_line": "35",
+      "last_line": "35",
+      "reports": [
+        "galois-parameters.md",
+        "galois-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/RecTExists.lean",
+      "first_line": "20",
+      "last_line": "20",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/MeanSquareBounds/BadShare.lean",
+      "first_line": "146",
+      "last_line": "146",
+      "reports": [
+        "host-pairs.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/MeanSquareBounds/BoxOfS.lean",
+      "first_line": "41",
+      "last_line": "41",
+      "reports": [
+        "host-pairs.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean",
+      "first_line": "112",
+      "last_line": "112",
+      "reports": [
+        "host-pairs.md",
+        "host.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/MeanSquareBounds/twistK.lean",
+      "first_line": "225",
+      "last_line": "225",
+      "reports": [
+        "host-pairs.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean",
+      "first_line": "17",
+      "last_line": "17",
+      "reports": [
+        "frontier.md",
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean",
+      "first_line": "159",
+      "last_line": "159",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+      "first_line": "125",
+      "last_line": "125",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+      "first_line": "13",
+      "last_line": "13",
+      "reports": [
+        "frontier.md",
+        "host-pairs.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+      "first_line": "93",
+      "last_line": "93",
+      "reports": [
+        "host.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/BesselModels/SepGap.lean",
+      "first_line": "128",
+      "last_line": "128",
+      "reports": [
+        "g25-supplement.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/BesselModels/SepGap.lean",
+      "first_line": "170",
+      "last_line": "170",
+      "reports": [
+        "g25-supplement.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchDefs.lean",
+      "first_line": "11",
+      "last_line": "11",
+      "reports": [
+        "g25-ggp.md",
+        "g25-supplement.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ExistsNefModelOfImage.lean",
+      "first_line": "26",
+      "last_line": "26",
+      "reports": [
+        "host-realization.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/LocalUnitMapSurjective.lean",
+      "first_line": "8",
+      "last_line": "8",
+      "reports": [
+        "g27-frame-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean",
+      "first_line": "13",
+      "last_line": "13",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean",
+      "first_line": "20",
+      "last_line": "20",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean",
+      "first_line": "54",
+      "last_line": "54",
+      "reports": [
+        "g27-specialization.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean",
+      "first_line": "10",
+      "last_line": "10",
+      "reports": [
+        "frontier.md",
+        "host-realization.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/WeilHeightArchimedeanContribution.lean",
+      "first_line": "39",
+      "last_line": "39",
+      "reports": [
+        "g27-frame-review.md",
+        "g27-specialization.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SeesawFirstReductionLevel.lean",
+      "first_line": "41",
+      "last_line": "41",
+      "reports": [
+        "r06-adjacent.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean",
+      "first_line": "189",
+      "last_line": "189",
+      "reports": [
+        "residual-decisions.md",
+        "theta-global.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean",
+      "first_line": "196",
+      "last_line": "196",
+      "reports": [
+        "theta-review.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean",
+      "first_line": "79",
+      "last_line": "79",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean",
+      "first_line": "17",
+      "last_line": "17",
+      "reports": [
+        "residual-decisions.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean",
+      "first_line": "19",
+      "last_line": "19",
+      "reports": [
+        "theta-discrete.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean",
+      "first_line": "76",
+      "last_line": "76",
+      "reports": [
+        "r06-adjacent.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "first_line": "810",
+      "last_line": "810",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsDegreeParametersBound.lean",
+      "first_line": "34",
+      "last_line": "34",
+      "reports": [
+        "chain-covolume.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HilbertSamuelLowerBoundOfComponents.lean",
+      "first_line": "80",
+      "last_line": "80",
+      "reports": [
+        "chain-covolume.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LiftLambdaBound.lean",
+      "first_line": "18",
+      "last_line": "18",
+      "reports": [
+        "chain-covolume.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+      "first_line": "34",
+      "last_line": "34",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "first_line": "44",
+      "last_line": "44",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "first_line": "69",
+      "last_line": "69",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolG.lean",
+      "first_line": "54",
+      "last_line": "54",
+      "reports": [
+        "chain-covolume.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicArithmetic/UnitTensorPairings/CuspSectionsOverCoefficientExtension.lean",
+      "first_line": "38",
+      "last_line": "38",
+      "reports": [
+        "host-realization.md"
+      ]
+    },
+    {
+      "file": "src/Development/AutomorphicSpectrum/Definitions/GlobalGeometry/ExistsVanBdOfMemExtVanZ.lean",
+      "first_line": "39",
+      "last_line": "39",
+      "reports": [
+        "g27-specialization.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean",
+      "first_line": "8",
+      "last_line": "8",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/CoreStatements/MinimalPrimeDimensions/CdvrPoint.lean",
+      "first_line": "297",
+      "last_line": "297",
+      "reports": [
+        "g27-specialization.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/CoreStatements/MinimalPrimeDimensions/CdvrPoint.lean",
+      "first_line": "384",
+      "last_line": "384",
+      "reports": [
+        "g27-specialization.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/CoreStatements/MinimalPrimeDimensions/WeightSectionsHeightEstimate.lean",
+      "first_line": "17",
+      "last_line": "17",
+      "reports": [
+        "g27-specialization.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean",
+      "first_line": "13",
+      "last_line": "13",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean",
+      "first_line": "18",
+      "last_line": "18",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/BaseChangeIsobaricNOf.lean",
+      "first_line": "18",
+      "last_line": "18",
+      "reports": [
+        "galois-descent.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean",
+      "first_line": "101",
+      "last_line": "101",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/RepresentationTheoryGL/ResidualSpectrum/SliceTensors/IsSliceMap.lean",
+      "first_line": "50",
+      "last_line": "50",
+      "reports": [
+        "galois-descent.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean",
+      "first_line": "88",
+      "last_line": "88",
+      "reports": [
+        "theta-line.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/ThetaLifts/LatticeBasics/Hypotheses2.lean",
+      "first_line": "44",
+      "last_line": "44",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/ThetaLifts/LatticeBasics/Hypotheses2.lean",
+      "first_line": "62",
+      "last_line": "62",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean",
+      "first_line": "17",
+      "last_line": "17",
+      "reports": [
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean",
+      "first_line": "11",
+      "last_line": "11",
+      "reports": [
+        "residual-decisions.md",
+        "theta-review.md",
+        "theta.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean",
+      "first_line": "26",
+      "last_line": "26",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Development/WeilBound/ThetaLifts/SmallCones/HodgeTateFromSandwich.lean",
+      "first_line": "22",
+      "last_line": "22",
+      "reports": [
+        "r06-unfolding.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/GL3MeanSquares/SecondEstimateOfIntervalHypothesis.lean",
+      "first_line": "14",
+      "last_line": "14",
+      "reports": [
+        "host-pairs.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalRingCardinality/AdicCompletionLocal/InstIsAdicCompleteOCSpanSingletonSetCast.lean",
+      "first_line": "75",
+      "last_line": "75",
+      "reports": [
+        "galois-review.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalRingCardinality/AdicCompletionLocal/LocTied.lean",
+      "first_line": "11",
+      "last_line": "11",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalRingCardinality/AdicCompletionLocal/LocTied.lean",
+      "first_line": "13",
+      "last_line": "13",
+      "reports": [
+        "galois-review.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean",
+      "first_line": "76",
+      "last_line": "76",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalToGlobal/IndefiniteForms/IndefSide.lean",
+      "first_line": "315",
+      "last_line": "315",
+      "reports": [
+        "chain-covolume.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalToGlobal/IndefiniteReal/LocalNewformFunction.lean",
+      "first_line": "40",
+      "last_line": "40",
+      "reports": [
+        "theta-decay.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalToGlobal/ProjectiveLattices/PetersonNormSubspace.lean",
+      "first_line": "60",
+      "last_line": "60",
+      "reports": [
+        "g27-frame-review.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/LocalToGlobal/ProjectiveLattices/VAtVNeBot.lean",
+      "first_line": "53",
+      "last_line": "53",
+      "reports": [
+        "g27-frame-review.md",
+        "g27-specialization.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SharpRestriction/FamCore.lean",
+      "first_line": "155",
+      "last_line": "155",
+      "reports": [
+        "direct-window.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean",
+      "first_line": "97",
+      "last_line": "97",
+      "reports": [
+        "frontier.md",
+        "host-realization.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean",
+      "first_line": "132",
+      "last_line": "132",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SharpRestriction/LevelLetterCocycles/DataNLoc.lean",
+      "first_line": "574",
+      "last_line": "574",
+      "reports": [
+        "galois-parameters.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SharpRestriction/ParamsHeightRankConstant.lean",
+      "first_line": "159",
+      "last_line": "159",
+      "reports": [
+        "chain-covolume.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/Analytic.lean",
+      "first_line": "26",
+      "last_line": "26",
+      "reports": [
+        "host-review.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "first_line": "26",
+      "last_line": "26",
+      "reports": [
+        "direct-window.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean",
+      "first_line": "507",
+      "last_line": "507",
+      "reports": [
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Formalism/SizeWindowBrackets/SChain.lean",
+      "first_line": "17",
+      "last_line": "17",
+      "reports": [
+        "frontier.md",
+        "residual-decisions.md"
+      ]
+    },
+    {
+      "file": "src/Main.lean",
+      "first_line": "10",
+      "last_line": "10",
+      "reports": [
+        "frontier.md"
+      ]
+    },
+    {
+      "file": "src/Main.lean",
+      "first_line": "12",
+      "last_line": "12",
+      "reports": [
+        "frontier.md"
+      ]
+    },
+    {
+      "file": "src/Main.lean",
+      "first_line": "4",
+      "last_line": "4",
+      "reports": [
+        "frontier.md",
+        "results.md"
+      ]
+    },
+    {
+      "file": "src/Main.lean",
+      "first_line": "6",
+      "last_line": "6",
+      "reports": [
+        "frontier.md"
+      ]
+    },
+    {
+      "file": "src/Main.lean",
+      "first_line": "8",
+      "last_line": "8",
+      "reports": [
+        "frontier.md"
+      ]
+    },
+    {
+      "file": "src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/BirationalGeometry/ToroidalCompactification/TwoWeightEqOneAddRoot.lean",
+      "first_line": "72",
+      "last_line": "72",
+      "reports": [
+        "g27-frame-review.md"
+      ]
+    },
+    {
+      "file": "src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/FundamentalDomains/ModerateCoefficientPositivity.lean",
+      "first_line": "35",
+      "last_line": "35",
+      "reports": [
+        "g27-frame-review.md"
+      ]
+    },
+    {
+      "file": "src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/FundamentalDomains/Signature.lean",
+      "first_line": "120",
+      "last_line": "120",
+      "reports": [
+        "g27-frame-review.md"
+      ]
+    }
+  ]
+}

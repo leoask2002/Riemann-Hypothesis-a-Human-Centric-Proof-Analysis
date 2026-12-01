@@ -1,0 +1,213 @@
+{
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "repository": "leanprover-community/riemann-hypothesis",
+  "scope": "all GitHub Lean links in all Markdown files under the manuscript directory",
+  "archive_helper_sha256": "d1c04c3400a45d4638b3a14a0a52070396cf76ebcd68454f4b4f3dfd42e97ecc",
+  "verifier_sha256": "49488aee21c71edfc7d62d5d4b66ba920470dac603f2bb963f600157f460baca",
+  "documents": {
+    "chapters/00-the-argument.md": {
+      "sha256": "ed2a2afdac4e190139871f51f90285b81898bfd29c54d605930387951167efcc",
+      "lean_link_occurrences": 18
+    },
+    "chapters/01-endpoints.md": {
+      "sha256": "26b1a53708c00191a849a90b7b7831af83961ecd6c56c6890fa0388356f3e3b2",
+      "lean_link_occurrences": 16
+    },
+    "chapters/02-analytic-engine.md": {
+      "sha256": "dc9b37023fcac5ad9d21ca0b8acd155e4e23f644da8c1f8c671bd9ec72fbe599",
+      "lean_link_occurrences": 32
+    },
+    "chapters/03-geometric-estimate.md": {
+      "sha256": "ac53bee24e44bb6ffea5059353a3271472e9f4734674a2f55252ac175d5c8f89",
+      "lean_link_occurrences": 31
+    },
+    "chapters/03a-common-family-and-error-budget.md": {
+      "sha256": "c0488a6d901021c3d6d5a4e79fce2e1a43f7fcd472c14a72044010bcc97ea9f3",
+      "lean_link_occurrences": 36
+    },
+    "chapters/04-arithmetic-supply.md": {
+      "sha256": "1c05d9ac6f09d633c6e9119dd1c296660dc0fa02fff04425a338faa94f76839e",
+      "lean_link_occurrences": 42
+    },
+    "chapters/04a-cohomological-window.md": {
+      "sha256": "484325df6462d88d47e149f176b33308117e75c6ed1a791c5a1c040645c37971",
+      "lean_link_occurrences": 30
+    },
+    "chapters/05-theta-period-comparison.md": {
+      "sha256": "8e1ed137208cd6ccbd3c4fe1197f0cae57fac181cea08d97957673d4166de1be",
+      "lean_link_occurrences": 35
+    },
+    "chapters/06-specialist-inputs.md": {
+      "sha256": "28122e31749a3d203a53a5a888a38bbf5fab8acf07a887f3061a1108b2ab8879",
+      "lean_link_occurrences": 31
+    },
+    "checks/independent-reading.md": {
+      "sha256": "ec7acc812482cdaea559fa3c193215fb0ef640c067a5c41ad0f5d9a96fdacf76",
+      "lean_link_occurrences": 11
+    },
+    "course/answer-key.md": {
+      "sha256": "a7cae8c696ae6b8935b55796c3e0699b5b3d3e368a9f597c5568d726b59526f7",
+      "lean_link_occurrences": 29
+    },
+    "course/choosing-a-route.md": {
+      "sha256": "f69c990eb23bdf27ce6bde09f53e53d4ed8500de994cd6a1ea9de96546118074",
+      "lean_link_occurrences": 0
+    },
+    "course/defense.md": {
+      "sha256": "be78a82b5548f3530b9dde96ea597a1ea2a78118da55b85a03c0b3aaaadfb12c",
+      "lean_link_occurrences": 6
+    },
+    "course/two-weeks.md": {
+      "sha256": "89b3d196a3366c3757ae014003b31a0e408250ae03e372add02cb563b55a7bd9",
+      "lean_link_occurrences": 0
+    },
+    "methods/clustering-in-practice.md": {
+      "sha256": "97eae77d58e5e8f52a6463ab2e5807216d8f98177a44586095401f2abeb46ad5",
+      "lean_link_occurrences": 3
+    },
+    "methods/cognitive-decisions.md": {
+      "sha256": "e21fc22f436933baf236dcfc6f0457a0cbb9d51e58dcb7284e272531640839ad",
+      "lean_link_occurrences": 0
+    },
+    "methods/learning-evidence.md": {
+      "sha256": "c9fbdfdaf618944658ac914df88063641ed9fc5cfccf6780421c446948653bcf",
+      "lean_link_occurrences": 0
+    },
+    "methods/mathematical-practices.md": {
+      "sha256": "869bf4648750897aa1248aba397694dca21df8fe358484eb10633bf877aacee8",
+      "lean_link_occurrences": 1
+    },
+    "methods/practice-decisions.md": {
+      "sha256": "c49424c063081802f8ee54c7df2f1bfb4ccca74d06d3f91bdf50dbefdb1d1f01",
+      "lean_link_occurrences": 0
+    },
+    "methods/reading-decisions.md": {
+      "sha256": "e3a20e28b40fed7e8435dc1bf10f10661bc5880c1768b5ba4ed9ef8d2206ddb8",
+      "lean_link_occurrences": 0
+    },
+    "README.md": {
+      "sha256": "3fec37e9ab44a9f69fd788e11fd491439ba4e0b627dd4b0fa1f0ff8d6052d49c",
+      "lean_link_occurrences": 0
+    },
+    "review/editorial-passes.md": {
+      "sha256": "2e718f9b100246e3df76c55b03aa2e8a6e3bc3d600c8af7504b7431f2eb1251e",
+      "lean_link_occurrences": 0
+    }
+  },
+  "document_count": 22,
+  "chapter_count": 9,
+  "lean_url_occurrences": 321,
+  "unique_requested_files": 128,
+  "matched_unique_files": 128,
+  "unique_requested_path_line_pairs": 223,
+  "verified_path_line_pairs": 223,
+  "archive_parts": [
+    {
+      "file": "lean.tar.gz.part01",
+      "bytes": 18000000,
+      "sha256": "86974b1c242ca7b6748f3299df4fc64ee0f6e06c776ac964fb64888101a3de77"
+    },
+    {
+      "file": "lean.tar.gz.part02",
+      "bytes": 18000000,
+      "sha256": "1c2a2477354a9dfa97ff1ce54861e96ed885bd456fffbaaabc2028314a229c42"
+    },
+    {
+      "file": "lean.tar.gz.part03",
+      "bytes": 18000000,
+      "sha256": "1465a23b1b579a881e24e5ffaf7c4c3727af28ea24741f1ec80e1d67947530a3"
+    },
+    {
+      "file": "lean.tar.gz.part04",
+      "bytes": 18000000,
+      "sha256": "3929e327eecb4e2c5c7cae30e104e6a4a52fa6b82d28325bcda8e9da1c86893b"
+    },
+    {
+      "file": "lean.tar.gz.part05",
+      "bytes": 18000000,
+      "sha256": "f25d7e80f7c4ad6d674aa18b323ca760f848857c8755501c149317c38a66c75d"
+    },
+    {
+      "file": "lean.tar.gz.part06",
+      "bytes": 18000000,
+      "sha256": "a8c651a68327811b37dce3cca8eda5e0b2102fa227c0d395cbb7553e4dd69939"
+    },
+    {
+      "file": "lean.tar.gz.part07",
+      "bytes": 18000000,
+      "sha256": "65c7e502a9b236a0f68d9e0aa6e089d4c09b9fc7a0960a149384063ccbe5e869"
+    },
+    {
+      "file": "lean.tar.gz.part08",
+      "bytes": 18000000,
+      "sha256": "71b027ad6e4179c3a50ce72921e3fec0a2dd751ec7472ac2c644ad145a50ec7e"
+    },
+    {
+      "file": "lean.tar.gz.part09",
+      "bytes": 18000000,
+      "sha256": "47718977ebaa8613f1647e93134479780db9320c5fa911463fd312a6257b796f"
+    },
+    {
+      "file": "lean.tar.gz.part10",
+      "bytes": 18000000,
+      "sha256": "1d85ece78e0779cec26b0cce29c6462d9f90180e56d78120b152df101715240b"
+    },
+    {
+      "file": "lean.tar.gz.part11",
+      "bytes": 18000000,
+      "sha256": "cf83a159d1a9540012229c376562587dd966da10cd657cbcef53acfd03232448"
+    },
+    {
+      "file": "lean.tar.gz.part12",
+      "bytes": 18000000,
+      "sha256": "1aa5415bd2db83b2689afeeb946419303b3c4f599ae790ad74d38465f768b502"
+    },
+    {
+      "file": "lean.tar.gz.part13",
+      "bytes": 18000000,
+      "sha256": "2de4edbce8ebdbfd0b94bc89bab518c7294209f408ec5b14a7be9e4832d9da81"
+    },
+    {
+      "file": "lean.tar.gz.part14",
+      "bytes": 5275554,
+      "sha256": "53f8ea43a9b5dcab97b84a52f3ac2848711c844a5420a4c56418093bacb3c6f6"
+    }
+  ],
+  "archive_bytes": 239275554,
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "published_parts_source": "https://github.com/tamnd/riemann-lean/blob/af705e0d9a5904326eb0693310e36d9484df7f8f/manifests/parts.sha256",
+  "regular_archive_members_hashed": 175190,
+  "recreated_manifest_git_blob": "04ad69b8e29fc19c3ceac6a2abd292df9f49f3c7",
+  "published_manifest_git_blob": "04ad69b8e29fc19c3ceac6a2abd292df9f49f3c7",
+  "published_manifest_source": "https://github.com/tamnd/riemann-lean/blob/af705e0d9a5904326eb0693310e36d9484df7f8f/manifests/files.sha256",
+  "historical_files_tsv_sha256": "aab513080c72260bf05a5bf89192d3c10bf62b9c45bfb08ab09d754f1cb82639",
+  "cited_files_matching_historical_sha256": 128,
+  "mirror_sample_expected_git_blobs": {
+    "Main.lean": "dbd5db70bc11b35f18fa5751216ab335321e7bfc",
+    "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean": "3ba7a590e84c5993882ea6c5dcf9fdbed5f07d4d",
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean": "dde1c159371538875c28374574ca7e452b0450d9",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean": "f769999ac5e49241993e5efbf81e4d2cded18acd",
+    "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean": "4670fec488d1eb59a3cc52dffc8d0eab16e16b0b",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/LengthEqAddEigen.lean": "0ab757164d73378933cd4c261b4bf0f670f2461e",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean": "3f791ca182db235c4a8ff582d3f038019320d5cd",
+    "Development/AbelianVarietyTheory/Statements/EllipticCurveLevels/ClosedAtLConclusionOfMem.lean": "965f8edd497289186739a8086a6f656e0c512dea",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/EvaluationGridOfJoin.lean": "29e98a7965e2c497a7ff421f7160ae042eb2cae1"
+  },
+  "mirror_sample_archive_git_blobs": {
+    "Development/AbelianVarietyTheory/Statements/EllipticCurveLevels/ClosedAtLConclusionOfMem.lean": "965f8edd497289186739a8086a6f656e0c512dea",
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/LengthEqAddEigen.lean": "0ab757164d73378933cd4c261b4bf0f670f2461e",
+    "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean": "4670fec488d1eb59a3cc52dffc8d0eab16e16b0b",
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean": "dde1c159371538875c28374574ca7e452b0450d9",
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean": "f769999ac5e49241993e5efbf81e4d2cded18acd",
+    "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean": "3ba7a590e84c5993882ea6c5dcf9fdbed5f07d4d",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/EvaluationGridOfJoin.lean": "29e98a7965e2c497a7ff421f7160ae042eb2cae1",
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean": "3f791ca182db235c4a8ff582d3f038019320d5cd",
+    "Main.lean": "dbd5db70bc11b35f18fa5751216ab335321e7bfc"
+  },
+  "pinned_mirror_sample_matches": 9,
+  "anchors_tsv_sha256": "6deae1f0daa0ce6f96308f34b635f2f9742105bd1e89d46d4e111618c7860471",
+  "blank_or_import_line_anchors": [],
+  "failure_count": 0,
+  "failures": [],
+  "interpretation": "Checks archive identity, file bytes and cited physical lines. Mathematical interpretation and kernel replay are separate checks."
+}

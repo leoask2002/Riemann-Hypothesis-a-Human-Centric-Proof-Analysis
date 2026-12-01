@@ -1,0 +1,14 @@
+{
+  "sha256": "d20bf67cb788828d17b230bfe3e67057930613c81c98c7921385a816aa0be9a0",
+  "bytes": 1206312,
+  "edition_files": 55,
+  "frozen_files": 152,
+  "v31_controls": "{\"fourth_power_pairs\": 500, \"dimension_checks\": 500, \"cyclic_weights\": 500, \"cubic_discriminant\": 473, \"torsion_stopping_controls\": 6, \"mixed_multiplicities\": 324}\nVersion 3 open rows, classified in this supplement: {'derived': 1, 'open': 13}",
+  "v3_negative_controls": {
+    "changed_frozen_field": "rejected",
+    "missing_row": "rejected",
+    "changed_pinned_endpoint": "rejected",
+    "false_promotion": "rejected"
+  },
+  "sample_receipt_identical": true
+}

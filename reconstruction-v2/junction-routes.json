@@ -1,0 +1,1228 @@
+[
+  {
+    "junction": "Target",
+    "obligation": "Its cyclic level supplies an analytic character family with positive weights.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean#L26",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean#L41",
+    "all_original_ids_json": "[\"A06\",\"A07\",\"G01\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+      "line": 26,
+      "header": "theorem zeroFreeAll_of_topG {la : ℝ} (hla : 1 < la) (h : TopG) (hS : ∀ ψ : PChar, HostExW la (GChi ψ).req) : ZeroFreeAll := by",
+      "ties": [
+        [
+          26,
+          514708,
+          "UpperTheory.Top.zeroFreeAll_of_topG"
+        ]
+      ],
+      "id": 514708,
+      "name": "UpperTheory.Top.zeroFreeAll_of_topG"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean",
+      "line": 41,
+      "header": "theorem UpperTheory.Comparison₂.level_family :",
+      "ties": [
+        [
+          41,
+          552460,
+          "UpperTheory.Comparison₂.level_family"
+        ]
+      ],
+      "id": 552460,
+      "name": "UpperTheory.Comparison₂.level_family"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [
+        552460,
+        552455,
+        514708
+      ],
+      "masks": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "junction": "Slack",
+    "obligation": "Choose θ below β, then ε below the construction ceiling and the available gap.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L68",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean#L50",
+    "all_original_ids_json": "[\"A02\",\"G35\"]",
+    "left": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 68,
+      "header": "theorem level_of_tiedWin {Λ : Level} {la : ℝ} (h112 : ChebyshevInequalityOnWindows @core @Tied Λ) (hB : Λ.FormBAt la)",
+      "ties": [
+        [
+          68,
+          933521,
+          "Formalism.HC.level_of_tiedWin"
+        ]
+      ],
+      "id": 933521,
+      "name": "Formalism.HC.level_of_tiedWin"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean",
+      "line": 50,
+      "header": "theorem UpperTheory.Top.shape_closed_link_n_of_green : GlobalTheory.GLq.Green → _root_.GlobalTheory.Fc.TopShapeAlt True True (fun 𝒞 => Closed 𝒞 fun Fm _ => LinkN Fm) UpperTheory.Top.TopG := by",
+      "ties": [
+        [
+          33,
+          559334,
+          "UpperTheory.Top.shape_closed_link_n_of_green"
+        ]
+      ],
+      "id": 559334,
+      "name": "UpperTheory.Top.shape_closed_link_n_of_green"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Analytic boundary",
+    "obligation": "Use established nonvanishing for admissible characters in that branch.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L18",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L13",
+    "all_original_ids_json": "[\"A16\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean",
+      "line": 18,
+      "header": "theorem lemmaL (F : CharFamily) {θ δ : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ) (h : WindowHyp F θ δ) :",
+      "ties": [
+        [
+          13,
+          519483,
+          "Deduction.lemmaL"
+        ]
+      ],
+      "id": 519483,
+      "name": "Deduction.lemmaL"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean",
+      "line": 13,
+      "header": "theorem lemmaL (F : CharFamily) {θ δ : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ) (h : WindowHyp F θ δ) :",
+      "ties": [
+        [
+          13,
+          519483,
+          "Deduction.lemmaL"
+        ]
+      ],
+      "id": 519483,
+      "name": "Deduction.lemmaL"
+    },
+    "forward": {
+      "ids": [
+        519483
+      ],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [
+        519483
+      ],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Transform",
+    "obligation": "The ramp has transform n\\^(−s)/\\[s(s−1)\\] and the log derivative detects zeros.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean#L116",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#L248",
+    "all_original_ids_json": "[\"A03\",\"A04\",\"A05\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean",
+      "line": 116,
+      "header": "theorem mellin_Gchi_of_ne_one {N : ℕ} [NeZero N] (χ : DirichletCharacter ℂ N) (hχ : χ ≠ 1) (s : ℂ) (hs : 1 < s.re) :",
+      "ties": [
+        [
+          116,
+          519498,
+          "Deduction.mellin_Gchi_of_ne_one"
+        ]
+      ],
+      "id": 519498,
+      "name": "Deduction.mellin_Gchi_of_ne_one"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean",
+      "line": 248,
+      "header": "theorem poleData (F : CharFamily) : ∃ Φ : ℂ → ℂ, PoleData (gm F) Φ (zeroSet F) := by",
+      "ties": [
+        [
+          248,
+          519510,
+          "Deduction.poleData"
+        ]
+      ],
+      "id": 519510,
+      "name": "Deduction.poleData"
+    },
+    "forward": {
+      "ids": [
+        519498,
+        519508,
+        519510
+      ],
+      "masks": [
+        2,
+        2
+      ]
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Signed moment",
+    "obligation": "Combine the off-axis modulus and on-axis signed moment.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean#L10",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean#L27",
+    "all_original_ids_json": "[\"A11\",\"A14\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean",
+      "line": 10,
+      "header": "theorem landau_coeff {g : ℝ → ℝ} {Φ : ℂ → ℂ} {Z : Set ℂ} (hP : PoleData g Φ Z) (k : ℕ) {s : ℂ} (hs : 2 < s.re) :",
+      "ties": [
+        [
+          10,
+          519452,
+          "Deduction.landau_coeff"
+        ]
+      ],
+      "id": 519452,
+      "name": "Deduction.landau_coeff"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean",
+      "line": 27,
+      "header": "theorem landau_window_ineq {g R : ℝ → ℝ} (hg : Measurable g) {C₀ : ℝ}",
+      "ties": [
+        [
+          27,
+          519482,
+          "Deduction.landau_window_ineq"
+        ]
+      ],
+      "id": 519482,
+      "name": "Deduction.landau_window_ineq"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Tails",
+    "obligation": "Use a width-dependent σ, the exponential majorant inside and tilted tails outside.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean#L33",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean#L80",
+    "all_original_ids_json": "[\"A09\",\"A10\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean",
+      "line": 33,
+      "header": "theorem windowHyp_of_rpow (F : CharFamily) {θ δ C : ℝ} (hδ : 0 < δ)",
+      "ties": [
+        [
+          27,
+          519467,
+          "Deduction.windowHyp_of_rpow"
+        ]
+      ],
+      "id": 519467,
+      "name": "Deduction.windowHyp_of_rpow"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean",
+      "line": 80,
+      "header": "theorem landau_tails {δ : ℝ} (hδ : 0 < δ) :",
+      "ties": [
+        [
+          80,
+          519476,
+          "Deduction.landau_tails"
+        ]
+      ],
+      "id": 519476,
+      "name": "Deduction.landau_tails"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Isolated pole",
+    "obligation": "Fix a center and a separated pole. In the real case use its sign.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean#L24",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean#L19",
+    "all_original_ids_json": "[\"A12\",\"A13\",\"A14\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean",
+      "line": 24,
+      "header": "theorem landau_dichotomy {Z : Set ℂ} (hiso : ∀ z : ℂ, 0 < z.re → ∀ᶠ w in 𝓝[≠] z, w ∉ Z) {σ θ : ℝ}",
+      "ties": [
+        [
+          24,
+          519454,
+          "Deduction.landau_dichotomy"
+        ]
+      ],
+      "id": 519454,
+      "name": "Deduction.landau_dichotomy"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean",
+      "line": 19,
+      "header": "theorem landau_pole_asym {Φ : ℂ → ℂ} {z ρ c : ℂ} {r r' : ℝ} (hρ : ρ ∈ Metric.ball z r) (hne : ρ ≠ z)",
+      "ties": [
+        [
+          19,
+          519461,
+          "Deduction.landau_pole_asym"
+        ]
+      ],
+      "id": 519461,
+      "name": "Deduction.landau_pole_asym"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Rates",
+    "obligation": "Compare (r/d)\\^k with exp(ηU) for η below log(r/d) and k≥U.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean#L9",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L13",
+    "all_original_ids_json": "[\"A15\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean",
+      "line": 9,
+      "header": "theorem landau_growth_contra {c d e C : ℝ} (hc : 0 < c) (hd : 0 < d) (hde : d < e) :",
+      "ties": [
+        [
+          9,
+          519456,
+          "Deduction.landau_growth_contra"
+        ]
+      ],
+      "id": 519456,
+      "name": "Deduction.landau_growth_contra"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean",
+      "line": 13,
+      "header": "theorem lemmaL (F : CharFamily) {θ δ : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ) (h : WindowHyp F θ δ) :",
+      "ties": [
+        [
+          13,
+          519483,
+          "Deduction.lemmaL"
+        ]
+      ],
+      "id": 519483,
+      "name": "Deduction.lemmaL"
+    },
+    "forward": {
+      "ids": [
+        519456,
+        519477,
+        519480,
+        519483
+      ],
+      "masks": [
+        2,
+        2,
+        2
+      ]
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Galois row",
+    "obligation": "Construct the row with its local conditions, it supplies both package data and the window implication.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L20",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L7",
+    "all_original_ids_json": "[\"G04\",\"G05\",\"G07\",\"G51\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "line": 20,
+      "header": "theorem coreAll_of (seed : SeedFinOdd) (cong : CongFinOdd) (up : UpperTheory.TP.TLiftK) : GlobalTheory.RoadU.CoreAll :=",
+      "ties": [
+        [
+          20,
+          532846,
+          "UpperTheory.Gal.Int.coreAll_of"
+        ]
+      ],
+      "id": 532846,
+      "name": "UpperTheory.Gal.Int.coreAll_of"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "header": "theorem UpperTheory.FinalTheorems.everyCharacter_of_row (h : UpperTheory.GalStar.Row0b fun h rc => UpperTheory.Zero.LLC.IsRecT h rc) : UpperTheory.EveryCharacter :=",
+      "ties": [
+        [
+          7,
+          514632,
+          "UpperTheory.FinalTheorems.everyCharacter_of_row"
+        ]
+      ],
+      "id": 514632,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Target membership",
+    "obligation": "The field definition preserves a fixed kernel condition. Use retained-character data to recover ψ itself.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean#L20",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L93",
+    "all_original_ids_json": "[\"G01\",\"A07\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean",
+      "line": 20,
+      "header": "theorem UpperTheory.Top.fieldChi :",
+      "ties": [
+        [
+          20,
+          514612,
+          "UpperTheory.Top.fieldChi"
+        ]
+      ],
+      "id": 514612,
+      "name": "UpperTheory.Top.fieldChi"
+    },
+    "right": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 93,
+      "header": "theorem zeroFreeOn_of_tiedWin_cyc {Q : PChar → Prop} {la : ℝ} (hla : 1 < la)",
+      "ties": [
+        [
+          90,
+          933523,
+          "Formalism.HC.zeroFreeOn_of_tiedWin_cyc"
+        ]
+      ],
+      "id": 933523,
+      "name": "Formalism.HC.zeroFreeOn_of_tiedWin_cyc"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Auxiliary primes",
+    "obligation": "Choose admissible q,d at the scale determined by J, then use their stronger twist estimates.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean#L112",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L27",
+    "all_original_ids_json": "[\"G02\",\"G03\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean",
+      "line": 112,
+      "header": "theorem pairEx :",
+      "ties": [
+        [
+          112,
+          551907,
+          "QH.pairEx"
+        ]
+      ],
+      "id": 551907,
+      "name": "QH.pairEx"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+      "line": 27,
+      "header": "theorem UpperTheory.Top.winPairs :",
+      "ties": [
+        [
+          5,
+          514704,
+          "UpperTheory.Top.winPairs"
+        ]
+      ],
+      "id": 514704,
+      "name": "UpperTheory.Top.winPairs"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Obstructions",
+    "obligation": "Prove finiteness for each obstruction and a joint bound for every finite prime set.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean#L12",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L129",
+    "all_original_ids_json": "[\"G08\",\"G09\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "line": 12,
+      "header": "def VVle (E : Type) [Field E] [NumberField E] (t : ℕ) (B : ℝ) : Prop :=",
+      "ties": [
+        [
+          12,
+          514602,
+          "UpperTheory.Top.VVle"
+        ]
+      ],
+      "id": 514602,
+      "name": "UpperTheory.Top.VVle"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+      "line": 129,
+      "header": "theorem UpperTheory.T3.supplyOfAdmOf :",
+      "ties": [
+        [
+          13,
+          552922,
+          "UpperTheory.T3.supplyOfAdmOf"
+        ]
+      ],
+      "id": 552922,
+      "name": "UpperTheory.T3.supplyOfAdmOf"
+    },
+    "forward": {
+      "ids": [
+        514602,
+        552922
+      ],
+      "masks": [
+        3
+      ]
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Common interval",
+    "obligation": "Separate strict ultrametric balls and avoid all exceptional twists on one interval.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean#L14",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean#L20",
+    "all_original_ids_json": "[\"G11\",\"G12\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean",
+      "line": 14,
+      "header": "theorem UpperTheory.V.Win.exc :",
+      "ties": [
+        [
+          7,
+          484240,
+          "UpperTheory.V.Win.exc"
+        ]
+      ],
+      "id": 484240,
+      "name": "UpperTheory.V.Win.exc"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean",
+      "line": 20,
+      "header": "theorem UpperTheory.V.Win.window1 :",
+      "ties": [
+        [
+          6,
+          484278,
+          "UpperTheory.V.Win.window1"
+        ]
+      ],
+      "id": 484278,
+      "name": "UpperTheory.V.Win.window1"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Prime budget",
+    "obligation": "Bound the collective exterior case, count complementary primes and add the two-adic, plus and minus contributions.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean#L73",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean#L110",
+    "all_original_ids_json": "[\"G10\",\"G13\",\"G14\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean",
+      "line": 73,
+      "header": "theorem UpperTheory.V.HV.sumOut :",
+      "ties": [
+        [
+          50,
+          482731,
+          "UpperTheory.V.HV.sumOut"
+        ]
+      ],
+      "id": 482731,
+      "name": "UpperTheory.V.HV.sumOut"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean",
+      "line": 110,
+      "header": "theorem vwinAt_of_joint {Ct : ℝ} (hC : 1 ≤ Ct) (hJ : JointWin Ct) (hc : ThmBc Ct) (ψ : PChar) : VWinAt ψ Ct := by",
+      "ties": [
+        [
+          41,
+          474831,
+          "UpperTheory.V.vwinAt_of_joint"
+        ]
+      ],
+      "id": 474831,
+      "name": "UpperTheory.V.vwinAt_of_joint"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Change of scale",
+    "obligation": "Choose k to align the frame order, enlarge W so x⁴⁰⁰≤z⁴⁰¹ for z=x/k.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L58",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L74",
+    "all_original_ids_json": "[\"G15\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+      "line": 58,
+      "header": "theorem UpperTheory.Top.winPairs :",
+      "ties": [
+        [
+          5,
+          514704,
+          "UpperTheory.Top.winPairs"
+        ]
+      ],
+      "id": 514704,
+      "name": "UpperTheory.Top.winPairs"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+      "line": 74,
+      "header": "theorem UpperTheory.Top.winPairs :",
+      "ties": [
+        [
+          5,
+          514704,
+          "UpperTheory.Top.winPairs"
+        ]
+      ],
+      "id": 514704,
+      "name": "UpperTheory.Top.winPairs"
+    },
+    "forward": {
+      "ids": [
+        514704
+      ],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [
+        514704
+      ],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Host existence",
+    "obligation": "Supply the thick-set and host extension inputs on the chosen frame.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean#L173",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L110",
+    "all_original_ids_json": "[\"G16\",\"G17\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean",
+      "line": 173,
+      "header": "theorem UpperTheory.T3.hostOfFieldOf :",
+      "ties": [
+        [
+          159,
+          552913,
+          "UpperTheory.T3.hostOfFieldOf"
+        ]
+      ],
+      "id": 552913,
+      "name": "UpperTheory.T3.hostOfFieldOf"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+      "line": 110,
+      "header": "theorem UpperTheory.T3.supplyOfAdmOf :",
+      "ties": [
+        [
+          13,
+          552922,
+          "UpperTheory.T3.supplyOfAdmOf"
+        ]
+      ],
+      "id": 552922,
+      "name": "UpperTheory.T3.supplyOfAdmOf"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Uniform scalar",
+    "obligation": "Choose a convergent representative on B, and use common-quotient matching and the nonzero scalar.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean#L36",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean#L35",
+    "all_original_ids_json": "[\"G19\",\"G20\",\"G21\",\"G22\"]",
+    "left": {
+      "file": "Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean",
+      "line": 36,
+      "header": "def ThetaIntegralsAgree : Prop :=",
+      "ties": [
+        [
+          36,
+          468538,
+          "GlobalTheory.SquareSt.ThetaIntegralsAgree"
+        ]
+      ],
+      "id": 468538,
+      "name": "GlobalTheory.SquareSt.ThetaIntegralsAgree"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean",
+      "line": 35,
+      "header": "theorem twisted_theta_integrals_agree : _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching →",
+      "ties": [
+        [
+          17,
+          555481,
+          "GlobalTheory.SquareAgree.twisted_theta_integrals_agree"
+        ]
+      ],
+      "id": 555481,
+      "name": "GlobalTheory.SquareAgree.twisted_theta_integrals_agree"
+    },
+    "forward": {
+      "ids": [
+        468538,
+        555481
+      ],
+      "masks": [
+        1
+      ]
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Grid and existence",
+    "obligation": "Pass to the maximum grid threshold, synchronize selections and obtain linked-bundle existence.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L57",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean#L43",
+    "all_original_ids_json": "[\"G25\",\"G26\",\"G27\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 57,
+      "header": "theorem nonempty_hyps_definite_side_of_closed_bound : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.CovTop.CovolumeBoundOfX → ∀ (hL : _root_.UpperTheory.Zero.LLC.RecTExists), (∀ cDep : ℝ, _root_.GlobalTheory.Fc.RL.LinkedAt (_root_.GlobalTheory.Mem.Top.Bl.parametersOfDependence hL cDep) (fun Q L => _root_.GlobalTheory.Fc.R1.SlotNormCondition Q L fun 𝒞 => Formalism.MainNotions.Closed 𝒞 fun Fm _ => _root_.GlobalTheory.NLink.BoundAtTwoThreeFamilyFonAlt Fm)) → Nonempty (_root_.GlobalTheory.Fc.HypsAlt S0.NL _root_.GlobalTheory.Fc.DefiniteSideCondition) := by",
+      "ties": [
+        [
+          44,
+          559048,
+          "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound"
+        ]
+      ],
+      "id": 559048,
+      "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+      "line": 43,
+      "header": "theorem member_bundles_large_unramified_exponents_alt : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses → S0.RowRat →",
+      "ties": [
+        [
+          34,
+          557958,
+          "GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt"
+        ]
+      ],
+      "id": 557958,
+      "name": "GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [
+        557958,
+        557959,
+        557127,
+        559048
+      ],
+      "masks": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "junction": "Common witness",
+    "obligation": "Choose one family and its data after ε. At each x apply both predicates at the selected i.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean#L23",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean#L20",
+    "all_original_ids_json": "[\"G17\",\"G25\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean",
+      "line": 23,
+      "header": "theorem topDesWin (𝒞 𝒞' ℰ : FamClass) (Cabs C0 eD eL : ℝ) (hEx : DesignExists (WithTw (WithSm 𝒞')) C0)",
+      "ties": [
+        [
+          11,
+          514589,
+          "UpperTheory.Top.topDesWin"
+        ]
+      ],
+      "id": 514589,
+      "name": "UpperTheory.Top.topDesWin"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean",
+      "line": 20,
+      "header": "theorem windowInequality_of_artinInputs",
+      "ties": [
+        [
+          17,
+          552487,
+          "UpperTheory.Comparison₂.windowInequality_of_artinInputs"
+        ]
+      ],
+      "id": 552487,
+      "name": "UpperTheory.Comparison₂.windowInequality_of_artinInputs"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Chain costs",
+    "obligation": "Keep rank, denominator and volume controls, the normalized bracket contains competing x/m and m scales.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean#L132",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean#L507",
+    "all_original_ids_json": "[\"G28\",\"G30\",\"G31\"]",
+    "left": {
+      "file": "Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean",
+      "line": 132,
+      "header": "theorem key_minor_dvd {A : Type} [CommRing A] (p : ℕ) (hp : p.Prime) (w : A) (hw : w ^ 2 = (p : A)) (k e : ℕ)",
+      "ties": [
+        [
+          132,
+          906884,
+          "Formalism.MainNotions.ColumnSystems.Pf.key_minor_dvd"
+        ]
+      ],
+      "id": 906884,
+      "name": "Formalism.MainNotions.ColumnSystems.Pf.key_minor_dvd"
+    },
+    "right": {
+      "file": "Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean",
+      "line": 507,
+      "header": "theorem proposition_size_bound : GrowthSizeBound := by",
+      "ties": [
+        [
+          507,
+          935564,
+          "Formalism.LFunctionChainParameters.ThickSetMeanBounds.proposition_size_bound"
+        ]
+      ],
+      "id": 935564,
+      "name": "Formalism.LFunctionChainParameters.ThickSetMeanBounds.proposition_size_bound"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Main terms",
+    "obligation": "Reindex exactly, then average the common difference on the translation subgroup.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean#L11",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean#L56",
+    "all_original_ids_json": "[\"G32\",\"G33\",\"G34\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean",
+      "line": 11,
+      "header": "lemma ch_top_main_eq {H : Type} [AddCommGroup H] [Fintype H] [DecidableEq H] {U0 : Type} [Fintype U0] {W : U0 → Type}",
+      "ties": [
+        [
+          11,
+          519428,
+          "Deduction.ch_top_main_eq"
+        ]
+      ],
+      "id": 519428,
+      "name": "Deduction.ch_top_main_eq"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean",
+      "line": 56,
+      "header": "lemma sum_Th (A0 : AddSubgroup H) [Fintype A0] (D : ArithData H) (ell : AddChar (E0 × H) ℂ → ℂ) (T2 : Finset H)",
+      "ties": [
+        [
+          56,
+          519419,
+          "Deduction.CharacterBalanceMoves.sum_Th"
+        ]
+      ],
+      "id": 519419,
+      "name": "Deduction.CharacterBalanceMoves.sum_Th"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Discarded survivors",
+    "obligation": "Control its contribution by the separate host bound and count the possible survivors.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean#L38",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean#L61",
+    "all_original_ids_json": "[\"G34\",\"G35\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean",
+      "line": 38,
+      "header": "theorem UpperTheory.Comparison₂.sigA_le :",
+      "ties": [
+        [
+          38,
+          552477,
+          "UpperTheory.Comparison₂.sigA_le"
+        ]
+      ],
+      "id": 552477,
+      "name": "UpperTheory.Comparison₂.sigA_le"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean",
+      "line": 61,
+      "header": "theorem UpperTheory.Comparison₂.core_gm :",
+      "ties": [
+        [
+          12,
+          552448,
+          "UpperTheory.Comparison₂.core_gm"
+        ]
+      ],
+      "id": 552448,
+      "name": "UpperTheory.Comparison₂.core_gm"
+    },
+    "forward": {
+      "ids": [
+        552477,
+        552448
+      ],
+      "masks": [
+        2
+      ]
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Full window",
+    "obligation": "Take a common threshold and apply the pointwise join for every x in the supplied late window.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean#L17",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean#L11",
+    "all_original_ids_json": "[\"A01\",\"G17\",\"G35\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean",
+      "line": 17,
+      "header": "theorem windowInequality_of_artinInputs",
+      "ties": [
+        [
+          17,
+          552487,
+          "UpperTheory.Comparison₂.windowInequality_of_artinInputs"
+        ]
+      ],
+      "id": 552487,
+      "name": "UpperTheory.Comparison₂.windowInequality_of_artinInputs"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean",
+      "line": 11,
+      "header": "theorem zeroFree_of_rpow_window (F : CharFamily) {θ δ C : ℝ} (hθ : 0 < θ) (hθ1 : θ < 1) (hδ : 0 < δ)",
+      "ties": [
+        [
+          11,
+          519471,
+          "Deduction.zeroFree_of_rpow_window"
+        ]
+      ],
+      "id": 519471,
+      "name": "Deduction.zeroFree_of_rpow_window"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "All characters",
+    "obligation": "The change-of-level identity has nonzero finite factors in positive real part.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L12",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean#L5",
+    "all_original_ids_json": "[\"A17\",\"A21\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+      "line": 12,
+      "header": "theorem factor_ne_zero {M : ℕ} (ψ : DirichletCharacter ℂ M) {s : ℂ} (hs : 0 < s.re) (p : ℕ)",
+      "ties": [
+        [
+          7,
+          514581,
+          "Claim.factor_ne_zero"
+        ]
+      ],
+      "id": 514581,
+      "name": "Claim.factor_ne_zero"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean",
+      "line": 5,
+      "header": "theorem UpperTheory.Top.imprimitive :",
+      "ties": [
+        [
+          5,
+          514623,
+          "UpperTheory.Top.imprimitive"
+        ]
+      ],
+      "id": 514623,
+      "name": "UpperTheory.Top.imprimitive"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "Left-hand strip",
+    "obligation": "Pass to the conductor, complete and reflect for the inverse primitive character.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L23",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L67",
+    "all_original_ids_json": "[\"A17\",\"A18\",\"A19\"]",
+    "left": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+      "line": 23,
+      "header": "theorem prim_zero {N : ℕ} [NeZero N] (χ : DirichletCharacter ℂ N) [NeZero χ.conductor] {s : ℂ}",
+      "ties": [
+        [
+          23,
+          514582,
+          "Claim.prim_zero"
+        ]
+      ],
+      "id": 514582,
+      "name": "Claim.prim_zero"
+    },
+    "right": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+      "line": 67,
+      "header": "theorem strip (h : HalfPlane) : Strip := by",
+      "ties": [
+        [
+          59,
+          514585,
+          "Claim.strip"
+        ]
+      ],
+      "id": 514585,
+      "name": "Claim.strip"
+    },
+    "forward": {
+      "ids": [
+        514582,
+        514585
+      ],
+      "masks": [
+        2
+      ]
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  },
+  {
+    "junction": "ζ outside the strip",
+    "obligation": "At modulus one apply the functional equation, ζ(0) and the trivial-zero exclusions.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/GammaFactorNonvanishing/CritLine.lean#L29",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/GammaFactorNonvanishing/RhOfRight.lean#L5",
+    "all_original_ids_json": "[\"A19\",\"A20\"]",
+    "left": {
+      "file": "Formalism/GammaFactorNonvanishing/CritLine.lean",
+      "line": 29,
+      "header": "theorem Formalism.VW.rh_of_every (h : UpperTheory.EveryCharacter) : RiemannHypothesis :=",
+      "ties": [
+        [
+          29,
+          719873,
+          "Formalism.VW.rh_of_every"
+        ]
+      ],
+      "id": 719873,
+      "name": "Formalism.VW.rh_of_every"
+    },
+    "right": {
+      "file": "Formalism/GammaFactorNonvanishing/RhOfRight.lean",
+      "line": 5,
+      "header": "theorem Formalism.VW.rh_of_right (hz : ∀ s : ℂ, 1 / 2 < s.re → s ≠ 1 → riemannZeta s ≠ 0) : RiemannHypothesis := by",
+      "ties": [
+        [
+          5,
+          719874,
+          "Formalism.VW.rh_of_right"
+        ]
+      ],
+      "id": 719874,
+      "name": "Formalism.VW.rh_of_right"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [
+        719874,
+        719873
+      ],
+      "masks": [
+        2
+      ]
+    }
+  },
+  {
+    "junction": "Exports",
+    "obligation": "Trace the shared half-plane input, primitive and general strip results, and both ζ proof terms.",
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L4",
+    "consumer_or_second_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Statements.lean#L10",
+    "all_original_ids_json": "[\"A21\"]",
+    "left": {
+      "file": "Main.lean",
+      "line": 4,
+      "header": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll",
+      "ties": [
+        [
+          4,
+          1022210,
+          "riemannHypothesis"
+        ]
+      ],
+      "id": 1022210,
+      "name": "riemannHypothesis"
+    },
+    "right": {
+      "file": "Statements.lean",
+      "line": 10,
+      "header": "def DirichletLZerosOnLine : Prop :=",
+      "ties": [
+        [
+          10,
+          1063434,
+          "DirichletLZerosOnLine"
+        ]
+      ],
+      "id": 1063434,
+      "name": "DirichletLZerosOnLine"
+    },
+    "forward": {
+      "ids": [],
+      "masks": []
+    },
+    "reverse": {
+      "ids": [],
+      "masks": []
+    }
+  }
+]

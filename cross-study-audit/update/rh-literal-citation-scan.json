@@ -1,0 +1,119 @@
+{
+  "files": 175187,
+  "rows": 93,
+  "unique_urls": 135,
+  "hits": [],
+  "representative_modules": {
+    "lean/src/CompanionTheory/AutomorphicTheory/HeckeStandardModules/ExistsCen.lean": {
+      "rows": [
+        "C04"
+      ],
+      "signals": []
+    },
+    "lean/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/GrothendieckRingPolynomial/ClassProductIrreducibleCast.lean": {
+      "rows": [
+        "C13"
+      ],
+      "signals": []
+    },
+    "lean/src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/DiscreteSeriesSU/GapInv.lean": {
+      "rows": [
+        "C09"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/GroupHomPullback.lean": {
+      "rows": [
+        "C01",
+        "C02"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/IsEqnIffGeneratesAtInv.lean": {
+      "rows": [
+        "C07"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AbelianVarietyTheory/Definitions/Divisors/IsCorrOpOfAvg.lean": {
+      "rows": [
+        "C14"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsUpUniMulAlt.lean": {
+      "rows": [
+        "C03"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/Main.lean": {
+      "rows": [
+        "C06"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AbelianVarietyTheory/Statements/CuspFrameWeights/DiscreteSpectrumKFiniteDecomposition.lean": {
+      "rows": [
+        "C09"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AutomorphicArithmetic/OrbitLabellings/FInertSubEatILeOrbitAverageSubErrors.lean": {
+      "rows": [
+        "C08"
+      ],
+      "signals": []
+    },
+    "lean/src/Development/AutomorphicSpectrum/Definitions/CommutativeAlgebra/DualTopTwoNeTop.lean": {
+      "rows": [
+        "C05"
+      ],
+      "signals": []
+    },
+    "lean/src/Formalism/HermitianCurvature/HeisenbergConjugationMeasurePreserving.lean": {
+      "rows": [
+        "C10"
+      ],
+      "signals": [
+        "theorem iwahori_index_formula : Formalism.FourierDecayAlt.S3.IndexJH := Formalism.FourierDecayAlt.P.jordan_holder_index"
+      ]
+    },
+    "lean/src/Formalism/HermitianCurvature/PrimeToDifferent.lean": {
+      "rows": [
+        "C10"
+      ],
+      "signals": []
+    },
+    "lean/src/GroundTheory/AutomorphicForms/AdelicDixmierMalliavinProduct.lean": {
+      "rows": [
+        "C15"
+      ],
+      "signals": []
+    },
+    "lean/src/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean": {
+      "rows": [
+        "C11"
+      ],
+      "signals": []
+    },
+    "lean/src/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/C2ConvergenceHypothesesNonempty.lean": {
+      "rows": [
+        "C11"
+      ],
+      "signals": []
+    },
+    "lean/src/GroundTheory/ProfiniteCohomology/AdditiveHilbert.lean": {
+      "rows": [
+        "C16"
+      ],
+      "signals": []
+    },
+    "lean/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ArakelovVolumes/UpperBounds/DivStatementPfLC.lean": {
+      "rows": [
+        "C12"
+      ],
+      "signals": []
+    }
+  }
+}

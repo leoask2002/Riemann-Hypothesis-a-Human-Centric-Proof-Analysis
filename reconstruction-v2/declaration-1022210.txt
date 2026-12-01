@@ -1,0 +1,12 @@
+1 import Statements
+2 import Supplements.Kernels.MainTheoremsAll
+3 
+4 theorem riemannHypothesis : RiemannHypothesis := rhOfAll
+5 
+6 theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := rhOfAll
+7 
+8 theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := allChi
+9 
+10 theorem LFunction_eq_zero_re : DirichletLZerosOnLine := claimAll.2.1
+11 
+12 theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := critAll

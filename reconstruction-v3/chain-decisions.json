@@ -1,0 +1,148 @@
+{
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "version": 3,
+  "cutoff": "2026-11-20",
+  "writeup": "chain.md",
+  "policy": "Each row retains its expanded-v2 identity. Status after is the author's mathematical adjudication; verification of the parent scoreboard is separate.",
+  "rows": [
+    {
+      "id": "G25",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "fixed simultaneous row test: one pair for all nonzero t, convergence, thresholds before D7",
+      "derived": "span-to-single reduction and ≤dim selection for already separated fixed space",
+      "first_unverified": "separation of the twisted row by one (ρ,ξ) with convergence",
+      "alternate": "finite Fourier checks on a fixed Drinfeld modular space depend on weight/level"
+    },
+    {
+      "id": "G27",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "finite valuation/archimedean bounds on same component and cusp model",
+      "derived": "divisor-trivialization equivalence and Bergman extremum for the same tested space",
+      "first_unverified": "specialization detecting every admissible valuation and cusp/holomorphic matching on the selected flag",
+      "alternate": "Koecher addresses canonical extension; boundary restriction and cusp equality still require the actual data"
+    },
+    {
+      "id": "G31",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "uniform DIV/height and both quotient slopes on all words of one admissible chain",
+      "derived": "determinant losses compose along a prescribed flag; mean comparators and integer rank/error scalar calculations retained",
+      "first_unverified": "produce shared period/height and slope maps with the exact translating-word uniformity",
+      "alternate": "Stepanov and Bost/CDT realize gain/balancing and filtered heights; Bruinier–Howard computes a fixed intersection volume"
+    },
+    {
+      "id": "G49",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "one common rational family realizing the columns, period maps, lattices and metrics",
+      "derived": "patching finitely modified adelic lattices and maps already rational",
+      "first_unverified": "same-object compatible integral period maps with positive volume and common endpoints",
+      "alternate": "Beauville–Laszlo requires given gluing isomorphism"
+    },
+    {
+      "id": "R02",
+      "before": "open",
+      "after": "derived",
+      "exact_implication": "same z,ℓ,κ,Q and model give the normalized twelfth-power bound",
+      "derived": "both scalars and elliptic correction; normalized two-ideal Fourier series for every twist from Goren with the same ordinary ideal class; inverse different, all-cusp evaluation and exact cancellation of all scale losses",
+      "first_unverified": null,
+      "alternate": "Goren's two-ideal formula avoids a choice of adelic test function; pointwise identity of continued sums avoids a stronger uniform continuation bundle at weight two.",
+      "final_derivation": "chain-r02-closure.md"
+    },
+    {
+      "id": "J18",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "same gkey, field, grid and linked bundle after threshold selection",
+      "derived": "threshold max and fixed-space finite testing after same-pair kernel property",
+      "first_unverified": "simultaneous evaluation, extension and volumes at the same levels and keys",
+      "alternate": "fixed-space separation cannot justify moving quantifiers"
+    },
+    {
+      "id": "J20",
+      "before": "open",
+      "after": "open",
+      "exact_implication": "divisibility and archimedean loss link to aggregate slopes on same word",
+      "derived": "DVR lengths add and exterior power operator bounds compose on compatible maps",
+      "first_unverified": "same-chain height, quantitative divisibility and saturation estimates on that chain",
+      "alternate": "equality of covolumes leaves maximal slopes unbounded"
+    },
+    {
+      "id": "J-toric",
+      "before": "open",
+      "after": "derived",
+      "exact_implication": "uniform valuation in the common lattice and prime/chain budget",
+      "derived": "R02 supplies single-lattice valuation uniformly in Q, κ and ℓ, passed through the twelfth-power threshold to the actual toric denominator projection.",
+      "first_unverified": null,
+      "alternate": "Ordinary split or localized integral-value results were insufficient; classical CM isogeny and Hilbert Eisenstein Fourier arguments recover the bad primes.",
+      "final_derivation": "chain-r02-closure.md"
+    }
+  ],
+  "verified_compiled_paths": [
+    [
+      197355,
+      197356,
+      200011,
+      226220,
+      226221,
+      249790,
+      137893,
+      141619
+    ],
+    [
+      199998,
+      137892,
+      137893,
+      141619
+    ],
+    [
+      249792,
+      226220,
+      226221,
+      249790
+    ],
+    [
+      213201,
+      213202,
+      254346
+    ],
+    [
+      213222,
+      213223,
+      254346
+    ],
+    [
+      232335,
+      254339,
+      254347,
+      254348,
+      254346
+    ],
+    [
+      554567,
+      559048,
+      559049
+    ],
+    [
+      554717,
+      559048,
+      559049
+    ],
+    [
+      554289,
+      554288
+    ],
+    [
+      761091,
+      554318
+    ],
+    [
+      936646,
+      904346,
+      904347
+    ]
+  ],
+  "scope": "D7 to SmallSectionsInject is a body reference in the definition of a predicate, not evidence of construction. Numerical IDs and full export paths see route-evidence.json. Historical re-derivations are manual, not Lean-verified."
+}

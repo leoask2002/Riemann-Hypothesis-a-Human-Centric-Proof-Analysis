@@ -1,0 +1,11 @@
+{
+  "identical_full_outputs": {
+    "raw-g1.i32": "08df063fa189a11c88fa9f744cf36d9845660ea9869c5fa43d04af56ef0fba4e",
+    "raw-g2.i32": "b23821cc8a54a71bc23fa2ebf37873ee733189a11f85c5fa3e27f28862903104",
+    "connected-g1.i32": "2122013dbefa6f69e6162e22cb64263ee6471946326ddebe2ba7a7bb790a1514",
+    "connected-g2.i32": "1a502d614e051a13d4358c6a2a409ffc2605df48325ce630cf864b8bbee7ebbe",
+    "levels-g1.csv": "1233bfc8061ee9647c052471715e4cef1e773063cf44a0f76daa4b83f7862e2b",
+    "levels-g2.csv": "ef8e9074360a9df70e0ea7c81dce19921a87a74e9d6ce14fdeaf4dc9a1f13c6e"
+  },
+  "two_triangles_both_resolutions": "passed"
+}

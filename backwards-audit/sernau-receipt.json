@@ -1,0 +1,219 @@
+{
+  "pin": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "source_files": {
+    "grh-compact/src/Main.lean": {
+      "sha256": "e831c518e29e2f1bc06965cda6fed7a8ea77740915c64fdbb96639126ff1c013",
+      "lines": 13,
+      "anchors": {
+        "theorem riemannHypothesis :": 4,
+        "theorem riemannZeta_eq_zero_re :": 6,
+        "theorem LFunction_ne_zero_of_half_lt_re :": 8,
+        "theorem LFunction_eq_zero_re :": 10,
+        "theorem LFunction_eq_zero_re_of_isPrimitive :": 12
+      }
+    },
+    "grh/src/Main.lean": {
+      "sha256": "40da180aea415129d3f2c2f374c6ba4606be91a199871efc84a1d19a67a17c6d",
+      "lines": 22,
+      "anchors": {
+        "theorem riemannHypothesis :": 5,
+        "theorem riemannZeta_eq_zero_re :": 8,
+        "theorem LFunction_ne_zero_of_half_lt_re :": 13,
+        "theorem LFunction_eq_zero_re :": 17,
+        "theorem LFunction_eq_zero_re_of_isPrimitive :": 21
+      }
+    },
+    "grh-compact/src/Statements.lean": {
+      "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf",
+      "lines": 16,
+      "anchors": {}
+    },
+    "grh/src/Statements.lean": {
+      "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf",
+      "lines": 16,
+      "anchors": {}
+    },
+    "grh-compact/src/New/Main.lean": {
+      "sha256": "b6b285737cc0c306f380442eae279fd3127693c1074e7978d80f8ffd14f4078e",
+      "lines": 204,
+      "anchors": {
+        "lemma star_inequality": 121,
+        "lemma eventually_primeError_le_rpow": 149,
+        "let D' := {D with logX₁ := u": 159,
+        "lemma New.grh": 174,
+        "lemma New.zeta_zeros_on_line": 200
+      }
+    },
+    "grh-compact/src/New/Data/DataExist.lean": {
+      "sha256": "2bec9ae60fca331a0f6de1181a3d0f8bd2910cda0d8bad79a70dad3eaf02fc1f",
+      "lines": 108,
+      "anchors": {
+        "lemma exists_data": 49
+      }
+    },
+    "grh-compact/src/New/Endgame/OneSidedCriterion.lean": {
+      "sha256": "a36c9c112b0455f6e4d16a3b2c115cd33e2860b9bba5543082b91c0364ccb502",
+      "lines": 99,
+      "anchors": {
+        "lemma entireL_ne_zero_of_primeError_le": 28,
+        "lemma IsPolar.eventually_moment_le": 41,
+        "lemma IsPolar.exists_window_sub_mul_le": 73,
+        "let k := ⌈t ^ 2 / 9⌉₊": 80
+      }
+    },
+    "grh-compact/src/New/Endgame/PrimeError.lean": {
+      "sha256": "2c82bf09ecc6ab9810f456a8e6ab15c79460c19d31c33abec2612d8667240ec5",
+      "lines": 111,
+      "anchors": {
+        "lemma isPolar_primeError": 69
+      }
+    },
+    "grh-compact/src/New/Endgame/ShortAndEnough.lean": {
+      "sha256": "eb7eaf3c1a7a7d91978d4c85e4be3e44526250f69aabf5507b8b0281eff7d6d3",
+      "lines": 178,
+      "anchors": {
+        "lemma Data.remainder_eq": 86,
+        "lemma Data.short_forms": 138,
+        "lemma Data.enough_forms": 173
+      }
+    },
+    "grh-compact/src/New/Endgame/LongForms.lean": {
+      "sha256": "4e40251f0b3ffa1dc4d2f90cbb212d9dc0ed5f6fdf8a0d21d49f157cce04005c",
+      "lines": 92,
+      "anchors": {
+        "lemma Data.integral_forms_long": 63,
+        "lemma Data.exists_family_covolumeSq_le": 78
+      }
+    },
+    "grh-compact/src/Lib/Analytic/Landau/PolarLandau.lean": {
+      "sha256": "e35bde1b697d2574c802a39830eef54e6bddc34d44ecd644aebc0cc99d83107e",
+      "lines": 136,
+      "anchors": {
+        "def IsPolar": 34,
+        "lemma laplace_pow": 47
+      }
+    },
+    "grh/src/New/Reduction/OneSidedBound.lean": {
+      "sha256": "125f8fca0ff5e6e10da9a61c4ce0ad00b8ab42d7ebbafb9853ab4e6c22ba1004",
+      "lines": 269,
+      "anchors": {
+        "lemma eventually_abs_primeRemainder_exp_le": 95,
+        "lemma eventually_primeRemainder_natCast_le": 125,
+        "theorem eventually_primeRemainder_le_rpow": 200,
+        "theorem grh": 239
+      }
+    },
+    "grh/src/New/Reduction/Zeros/PrimeNumberTheorem.lean": {
+      "sha256": "902e123991872b86ebadbb28a5bf95b4bf41981745da05ae13fd34d7581b6703",
+      "lines": 239,
+      "anchors": {
+        "theorem eventually_abs_primeRemainder_le": 217
+      }
+    },
+    "grh/src/New/Reduction/ShortAndEnough.lean": {
+      "sha256": "d80420854c84f3916c4f580e1b374f53c5e898e2eb46b3f3fa27b714d606c59c",
+      "lines": 457,
+      "anchors": {
+        "theorem span_short_integralRamified_eq_top": 254,
+        "theorem indexLe_normalizedPoincare": 373,
+        "theorem enough_forms": 448
+      }
+    },
+    "grh/src/New/Determinant/Twist/LongForms.lean": {
+      "sha256": "5362af78145743ae817599d98ecd64fe8de952c6493b255ddb17385bbed9d55a",
+      "lines": 250,
+      "anchors": {
+        "theorem integral_forms_long": 214,
+        "    TwistedLattice.covolume_add_index_nonneg": 241
+      }
+    },
+    "grh/src/New/Reduction/MainInequality.lean": {
+      "sha256": "521a8a669cc7f6d35b74ffe1e1bbec432c9012285a927b01e7047c4c161ea452",
+      "lines": 158,
+      "anchors": {
+        "theorem star_inequality": 87,
+        "add_nonneg D.mainAmount_nonneg h_loss_pos.le": 137
+      }
+    },
+    "grh/src/New/Reduction/Zeros/Criterion.lean": {
+      "sha256": "0a140e16b7f7a778ffdd6d5ae2eaecb87b570d06abe809e5b64abb65d6f7b8f6",
+      "lines": 91,
+      "anchors": {
+        "theorem New.LFunction_ne_zero_of_primeRemainder_le": 37,
+        "exists_entireL_quadTwist_ne_zero": 55
+      }
+    },
+    "grh-compact/src/New/Heights/OneDeterminant.lean": {
+      "sha256": "f639f87dd549954a36f7723b31c108b4dae9e0106dbd0b7969f0c14c78b386b7",
+      "lines": 149,
+      "anchors": {
+        "def IsSpread": 90,
+        "lemma exists_few_translates": 97
+      }
+    },
+    "grh-compact/src/New/Filling/FillingTheorem.lean": {
+      "sha256": "03a0afc3fbedd7d4618cf8f4efbc5f0fb27028538ebc7cf2fecb7a91b4c49b5a",
+      "lines": 47,
+      "anchors": {
+        "lemma Data.ramifiedColumns_fill_rows": 22
+      }
+    },
+    "grh-compact/src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean": {
+      "sha256": "6813c98ba4f2072b5fe66a0e6dc206f040cd091ea8932707aa9eed1ce2dff91b",
+      "lines": 206,
+      "anchors": {
+        "lemma zero_density_quadTwist": 147,
+        "lemma exists_entireL_quadTwist_ne_zero": 193
+      }
+    }
+  },
+  "same_statements": true,
+  "numerical_selector_samples": [
+    {
+      "radius": 3.001,
+      "t": 297050,
+      "k": 9804300278,
+      "upper_logs": [
+        -891155.5306612989,
+        -77466686581.69843,
+        -2376404.4317157324
+      ]
+    },
+    {
+      "radius": 3.1,
+      "t": 3020,
+      "k": 1013378,
+      "upper_logs": [
+        -9068.517862539768,
+        -7998029.3775218,
+        -24167.38646042828
+      ]
+    },
+    {
+      "radius": 3.5,
+      "t": 643,
+      "k": 45939,
+      "upper_logs": [
+        -1937.682231264249,
+        -361049.751458587,
+        -5151.429468295753
+      ]
+    },
+    {
+      "radius": 3.9,
+      "t": 378,
+      "k": 15876,
+      "upper_logs": [
+        -1141.5574269503559,
+        -124307.33269281642,
+        -3030.1964503972204
+      ]
+    }
+  ],
+  "damped_sine_counterexample_checked_at": [
+    9,
+    36,
+    1000
+  ],
+  "scope": "Pinned source anchors, statement byte equality and numerical sanity checks only"
+}

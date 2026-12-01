@@ -1,0 +1,94 @@
+{
+  "release": "james-shore/rh-proof-dependencies v0.2.1",
+  "sha256_inputs": {
+    "constants.parquet": "ba43068ff85ee20b3e8aa11f9437dc7976233a0bf56937d0553e4fe487aa132a",
+    "edges.parquet": "423a8dfe2150b5a5937679a5822f1477b7d10f241702afc6abd254813203aaae"
+  },
+  "constants": 1484733,
+  "five_target_closure": 1484729,
+  "sources_by_origin": {
+    "project": 1270184,
+    "mathlib": 204488,
+    "core": 9796,
+    "batteries": 258,
+    "aesop": 3
+  },
+  "external_by_origin": {
+    "aesop": {
+      "closure_constants": 3,
+      "direct_frontier_constants": 1,
+      "project_consumers": 3,
+      "type": 0,
+      "value": 3,
+      "lit": 0,
+      "quot": 0,
+      "two_step_walks": 3,
+      "three_step_walks": 3
+    },
+    "batteries": {
+      "closure_constants": 258,
+      "direct_frontier_constants": 66,
+      "project_consumers": 29528,
+      "type": 2837,
+      "value": 28721,
+      "lit": 0,
+      "quot": 0,
+      "two_step_walks": 60422,
+      "three_step_walks": 150438
+    },
+    "core": {
+      "closure_constants": 9796,
+      "direct_frontier_constants": 3042,
+      "project_consumers": 28409672,
+      "type": 8833243,
+      "value": 27096935,
+      "lit": 773777,
+      "quot": 0,
+      "two_step_walks": 78773607,
+      "three_step_walks": 260653242
+    },
+    "mathlib": {
+      "closure_constants": 204488,
+      "direct_frontier_constants": 64874,
+      "project_consumers": 67420519,
+      "type": 29627264,
+      "value": 63299404,
+      "lit": 0,
+      "quot": 0,
+      "two_step_walks": 283311032,
+      "three_step_walks": 1141055402
+    }
+  },
+  "walk_scope": "one external-to-project crossing, then only project-to-project links",
+  "direct_projection": "type, value/recursor rules, literals and quotient edges, no implicit block links; self-pairs excluded from walks",
+  "input_rows": 160315873,
+  "distinct_all_pairs": 116951011,
+  "project_pairs": 14180138,
+  "frontier_pairs": 95859722,
+  "rooted_external_pairs": 6911025,
+  "all_self_pairs": 104,
+  "rows_in_cone": 160315846,
+  "out_of_cone_edges": 0,
+  "outputs": {
+    "external-kernel-constants.zip": {
+      "bytes": 3392700,
+      "sha256": "f6fe4781f0070d4388f24a5e465f103a7af9fdb7703939ec518bd8e5da670d97"
+    },
+    "areas.csv": {
+      "bytes": 1999,
+      "sha256": "21897ea31697a6baeb4a19f16d57ad1995bbf59dc876dfa5cd5f88aba3ec4e62"
+    },
+    "edge-origins.csv": {
+      "bytes": 884,
+      "sha256": "be3ba358d5b54fd410e0eae6ec3a1e281698be940af448ec58ae458693634e45"
+    },
+    "leaders.csv": {
+      "bytes": 26955,
+      "sha256": "11cd4044d373226a431954f337c671b3a6de61196fd092735b2a02e74a21d904"
+    },
+    "per-headline.csv": {
+      "bytes": 378,
+      "sha256": "420b551ba126a4d5c15c136a0a8d77841cb5fc7f65d77cca1d021410e9d0df35"
+    }
+  }
+}

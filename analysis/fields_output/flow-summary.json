@@ -1,0 +1,51 @@
+{
+  "node_denominators": {
+    "all": 1063440.0,
+    "rh": 806982.0,
+    "union": 807003.0,
+    "theorems": 818755.0,
+    "rh_theorems": 648283.0,
+    "union_theorems": 648297.0
+  },
+  "pair_denominators": {
+    "all": 10944946,
+    "theorem_consumers": 9208086,
+    "theorem_pairs": 1701180,
+    "rh": 8197610,
+    "rh_theorem_consumers": 7121250,
+    "union": 8197645,
+    "union_theorem_consumers": 7121280
+  },
+  "field_labels": [
+    "Algebraic geometry",
+    "Algebraic number theory",
+    "Analysis (general)",
+    "Analytic number theory",
+    "Arithmetic geometry",
+    "Combinatorics",
+    "Complex analysis",
+    "Differential and spectral geometry",
+    "Field theory and polynomials",
+    "Group theory",
+    "Homological algebra and cohomology",
+    "Lie and topological groups",
+    "Linear and multilinear algebra",
+    "Logic and foundations",
+    "Measure theory and integration",
+    "Modular and automorphic forms",
+    "Representation theory",
+    "Rings and commutative algebra",
+    "Unclassified"
+  ],
+  "scope_names": {
+    "all": "All declarations",
+    "theorem_consumers": "Theorem consumers",
+    "theorem_pairs": "Theorem \u2192 theorem",
+    "rh": "Ordinary RH cone",
+    "rh_theorem_consumers": "Ordinary RH cone \u00b7 theorem consumers",
+    "union": "Union of five target cones",
+    "union_theorem_consumers": "Five target cones \u00b7 theorem consumers"
+  },
+  "rank_database": "rankings.sqlite",
+  "field_units": "one half-weight slot twice per node; four quarter units per distinct pair"
+}

@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "A01",
+    "page_id": "42226b72ec87817cafa7caf11b02c0d1",
+    "what_appeared_earlier": "Signed oscillations in sufficiently late power intervals rule out an everywhere-small upper bound on those intervals.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Kaczorowski & Pintz, Oscillatory properties I (1986), Theorem 1, (2.2)–(2.3), Corollary 1 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Signed oscillations in sufficiently late power intervals rule out an everywhere-small upper bound on those intervals.",
+      "Historical evidence": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+      "Comparison limit": "A signed oscillation in each sufficiently late power interval contradicts an everywhere-small upper bound there. Kaczorowski–Pintz establish this implication under their own Mellin and real-axis assumptions. The construction that supplies favorable windows for the same arithmetic sum is separate.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Kaczorowski & Pintz, Oscillatory properties I (1986), Theorem 1, (2.2)–(2.3), Corollary 1 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A02",
+    "page_id": "42226b72ec878129affbe8875d6b1260",
+    "what_appeared_earlier": "Fix a candidate singularity first, then select an exponent loss small enough that its contribution exceeds the permitted growth.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Kaczorowski & Pintz, Oscillatory properties I (1986), Theorem 1 and proof (3.29)–(3.33) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Fix a candidate singularity first, then select an exponent loss small enough that its contribution exceeds the permitted growth.",
+      "Historical evidence": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+      "Comparison limit": "Choosing the allowable loss after fixing a hypothetical singularity appears in earlier oscillation proofs. The geometric admissibility ceiling and the numeric loss in this proof must still be checked.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Kaczorowski & Pintz, Oscillatory properties I (1986), Theorem 1 and proof (3.29)–(3.33) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A03",
+    "page_id": "42226b72ec87814b8fcfe02cc10249b6",
+    "what_appeared_earlier": "Apply a smoothing weight to a prime-power sum, then use the transformed weight in an explicit formula involving zeros.",
+    "credit_status": "Named in related context",
+    "credit_note": "In item 5 Alpöge names the centered ramp; he credits Guinand–Weil for the sign. The comparison with earlier smoothing papers is the audit’s.",
+    "evidence_url": "https://arxiv.org/abs/1806.04930",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Apply a smoothing weight to a prime-power sum, then use the transformed weight in an explicit formula involving zeros.",
+      "Historical evidence": "https://arxiv.org/abs/1806.04930",
+      "Comparison limit": "Smoothing a prime or prime-power sum and transforming its weight to expose zeros has comparable arithmetic uses. The particular linear ramp and its exact rational multiplier depend on this choice of weight.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "In item 5 Alpöge names the centered ramp; he credits Guinand–Weil for the sign. The comparison with earlier smoothing papers is the audit’s."
+    }
+  },
+  {
+    "id": "A04",
+    "page_id": "42226b72ec87815b9baed2031bb7660f",
+    "what_appeared_earlier": "Subtract residue-generated main terms from an arithmetic sum before studying the singularities of the remainder.",
+    "credit_status": "Named in related context",
+    "credit_note": "Discovery item 5 records the main terms subtracted and the Guinand–Weil sign observation. The named residue-comparison papers are historical parallels.",
+    "evidence_url": "https://arxiv.org/abs/1512.03144",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Subtract residue-generated main terms from an arithmetic sum before studying the singularities of the remainder.",
+      "Historical evidence": "https://arxiv.org/abs/1512.03144",
+      "Comparison limit": "Removing the residue terms from an arithmetic sum before studying its remaining transform is already a number-theoretic method. Each observable requires its own centering constants.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Discovery item 5 records the main terms subtracted and the Guinand–Weil sign observation. The named residue-comparison papers are historical parallels."
+    }
+  },
+  {
+    "id": "A05",
+    "page_id": "42226b72ec8781c188e6d2e7bf61a252",
+    "what_appeared_earlier": "Detect each L-function zero and its order through the simple pole of its logarithmic derivative.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Thorner & Zaman, Least prime ideal in Chebotarev (2017), §2B, Lemmas 2.1–2.2 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Detect each L-function zero and its order through the simple pole of its logarithmic derivative.",
+      "Historical evidence": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+      "Comparison limit": "The logarithmic derivative turns a zero of order m into a pole of residue m in previous zero-counting and explicit-formula arguments. The extra multiplier changes that residue in this application.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Thorner & Zaman, Least prime ideal in Chebotarev (2017), §2B, Lemmas 2.1–2.2 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A06",
+    "page_id": "42226b72ec8781a0a55aece7045c9d45",
+    "what_appeared_earlier": "Take a product of character L-functions so a shared zero contributes the sum of the positive multiplicities of its factors.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to McCurley, Explicit zero-free regions for Dirichlet L-functions (1984), Theorem 1 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Take a product of character L-functions so a shared zero contributes the sum of the positive multiplicities of its factors.",
+      "Historical evidence": "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+      "Comparison limit": "In a product of L-functions the log derivative adds zero multiplicities without cancellation at a shared interior zero. Using positive real weights extends the same arithmetic observation.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to McCurley, Explicit zero-free regions for Dirichlet L-functions (1984), Theorem 1 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A07",
+    "page_id": "42226b72ec878130b456ebe60208321b",
+    "what_appeared_earlier": "Use character orthogonality to extract the contribution associated with a fixed residue class or coset from a family.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Dirichlet, Primes in arithmetic progressions (1837), translation, proof of primes in a prescribed progression for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/0808.1408",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Use character orthogonality to extract the contribution associated with a fixed residue class or coset from a family.",
+      "Historical evidence": "https://arxiv.org/abs/0808.1408",
+      "Comparison limit": "Character-family filtering or taking a product that contains a chosen factor has direct antecedents. The cited applications do not keep a chosen character inside a changing geometric construction and identify its weighted sum with a single analytic observable at every scale.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Dirichlet, Primes in arithmetic progressions (1837), translation, proof of primes in a prescribed progression for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A08",
+    "page_id": "42226b72ec8781f090abed9089e84dd3",
+    "what_appeared_earlier": "Pass from a multiplicative variable to logarithmic coordinates in a transform and use derivatives to generate logarithmic weights.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Flajolet, Gourdon & Dumas, Mellin transforms and asymptotics (1995), introduction, (1), and harmonic-sum factorization for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Pass from a multiplicative variable to logarithmic coordinates in a transform and use derivatives to generate logarithmic weights.",
+      "Historical evidence": "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+      "Comparison limit": "Mellin-to-Laplace reparametrization and high derivatives recast an arithmetic observable as a log-weighted sum. The effect of the ramp and the chosen physical window is additional.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Flajolet, Gourdon & Dumas, Mellin transforms and asymptotics (1995), introduction, (1), and harmonic-sum factorization for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A09",
+    "page_id": "42226b72ec8781049b8ec6982b8d6541",
+    "what_appeared_earlier": "Choose the scale and order of a gamma-shaped moment kernel so that it concentrates at the prescribed location.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Draganov & Ivanov, Weighted approximations by Gamma and Post–Widder operators (2005), §1, definition of the Post–Widder operator for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Choose the scale and order of a gamma-shaped moment kernel so that it concentrates at the prescribed location.",
+      "Historical evidence": "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+      "Comparison limit": "Previous Laplace inversion methods tune gamma-shaped moment kernels to a prescribed location. Bounding both tails against this prime sum is a further estimate.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Draganov & Ivanov, Weighted approximations by Gamma and Post–Widder operators (2005), §1, definition of the Post–Widder operator for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A10",
+    "page_id": "42226b72ec878158b07bc213043aa961",
+    "what_appeared_earlier": "Split a localized prime-error integral into the main interval and its two tails, bounding each tail even when only weak global growth estimates are available.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Révész, Oscillation of the remainder term in Beurling’s PNT, §4, especially (33)–(37) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/2202.01837",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Split a localized prime-error integral into the main interval and its two tails, bounding each tail even when only weak global growth estimates are available.",
+      "Historical evidence": "https://arxiv.org/abs/2202.01837",
+      "Comparison limit": "Révész actually splits a localized prime-error calculation into a favorable region and two tails and controls those outside contributions. The present kernel and its growth allowance differ.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Révész, Oscillation of the remainder term in Beurling’s PNT, §4, especially (33)–(37) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A11",
+    "page_id": "42226b72ec878145bd93e8f10d17ca17",
+    "what_appeared_earlier": "Use positive and negative parts of an arithmetic error in a Mellin comparison to extract an excursion of a specified sign.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Mahatab & Mukhopadhyay, Measure-theoretic aspects of oscillations of error terms, §3.1, proof of Theorem 3, (11) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/1512.03144",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use positive and negative parts of an arithmetic error in a Mellin comparison to extract an excursion of a specified sign.",
+      "Historical evidence": "https://arxiv.org/abs/1512.03144",
+      "Comparison limit": "Comparing positive and negative parts of an arithmetic remainder through Mellin transforms is a prior use of the requisite one-sided reasoning. The proof’s particular moment combination and its window still need justification.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Mahatab & Mukhopadhyay, Measure-theoretic aspects of oscillations of error terms, §3.1, proof of Theorem 3, (11) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A12",
+    "page_id": "42226b72ec8781fe8191ca0186a20598",
+    "what_appeared_earlier": "Choose an evaluation point inside a pole’s Voronoi cell so one nearest pole dominates high derivatives.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bøgvad & Hägg (2017), A refinement for rational functions of Pólya’s method to construct Voronoi diagrams, pole cells and iterated derivatives for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://doi.org/10.1016/j.jmaa.2017.02.071",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Choose an evaluation point inside a pole’s Voronoi cell so one nearest pole dominates high derivatives.",
+      "Historical evidence": "https://doi.org/10.1016/j.jmaa.2017.02.071",
+      "Comparison limit": "For high derivatives of a rational function, restricting evaluation to the interior of a pole’s Voronoi cell isolates that pole. The allowed line of centers and the real-axis exceptions are additional restrictions here.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bøgvad & Hägg (2017), A refinement for rational functions of Pólya’s method to construct Voronoi diagrams, pole cells and iterated derivatives for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A13",
+    "page_id": "42226b72ec8781a59062d389d0130678",
+    "what_appeared_earlier": "Subtract a nearest pole and estimate the Taylor coefficients of the remainder on a larger contour.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Flajolet & Sedgewick, Analytic Combinatorics, Chapter IV, meromorphic asymptotics, Theorem IV.10, surjections for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://algo.inria.fr/flajolet/Publications/book.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Subtract a nearest pole and estimate the Taylor coefficients of the remainder on a larger contour.",
+      "Historical evidence": "https://algo.inria.fr/flajolet/Publications/book.pdf",
+      "Comparison limit": "Subtracting the closest pole and estimating the analytic remainder by a larger contour gives exponential separation of Taylor coefficients in earlier meromorphic asymptotics.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Flajolet & Sedgewick, Analytic Combinatorics, Chapter IV, meromorphic asymptotics, Theorem IV.10, surjections for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A14",
+    "page_id": "42226b72ec8781eead4be04dec5593cc",
+    "what_appeared_earlier": "Separate real-axis behavior from a nonreal singularity in an arithmetic oscillation argument and compare their transform limits.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Mahatab & Mukhopadhyay, Measure-theoretic aspects of oscillations of error terms, §3, Assumptions 2 and Theorem 3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/1512.03144",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Separate real-axis behavior from a nonreal singularity in an arithmetic oscillation argument and compare their transform limits.",
+      "Historical evidence": "https://arxiv.org/abs/1512.03144",
+      "Comparison limit": "Earlier arithmetic oscillation arguments already distinguish singularities on the real axis from nonreal ones and treat real-axis limits separately. The sign of this ramp’s real residue and the auxiliary disk do not transfer automatically.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Mahatab & Mukhopadhyay, Measure-theoretic aspects of oscillations of error terms, §3, Assumptions 2 and Theorem 3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A15",
+    "page_id": "42226b72ec8781d3adaef16189db28ec",
+    "what_appeared_earlier": "Apply a growth restriction to precisely the subsequence of orders where a putative off-line zero forces growth.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bombieri & Lagarias, Complements to Li’s criterion (1999), Theorem 1, proof of (c) ⇒ (a) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Apply a growth restriction to precisely the subsequence of orders where a putative off-line zero forces growth.",
+      "Historical evidence": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+      "Comparison limit": "Bombieri–Lagarias align an all-orders condition with the subsequence where an off-line point forces growth. The two estimates must meet at the same integer. The RH window chooses its order on the other side of the comparison.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bombieri & Lagarias, Complements to Li’s criterion (1999), Theorem 1, proof of (c) ⇒ (a) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A16",
+    "page_id": "42226b72ec8781a7beeec6492d2c7ee2",
+    "what_appeared_earlier": "Treat nonvanishing on the boundary line separately from the right half-plane where the Euler product converges.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Newman, Simple analytic proof of the prime number theorem (1980), opening facts and first proof of the prime number theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Treat nonvanishing on the boundary line separately from the right half-plane where the Euler product converges.",
+      "Historical evidence": "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf",
+      "Comparison limit": "Newman explicitly uses nonvanishing on the boundary line separately from the Euler-product half-plane. Dirichlet supplies an earlier character application at the boundary point 1.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Newman, Simple analytic proof of the prime number theorem (1980), opening facts and first proof of the prime number theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A17",
+    "page_id": "42226b72ec87815e9502f8d7197ac194",
+    "what_appeared_earlier": "Remove the additional finite Euler factors of an imprimitive character to compare its zero count with that of its primitive inducer.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to McCurley, Explicit estimates for primes in progressions (1984), §2, (2.1) and the definition of N(T,χ) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Remove the additional finite Euler factors of an imprimitive character to compare its zero count with that of its primitive inducer.",
+      "Historical evidence": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+      "Comparison limit": "Removing the finite Euler factors of an imprimitive character to preserve the zero count in the open strip is directly used by McCurley.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to McCurley, Explicit estimates for primes in progressions (1984), §2, (2.1) and the definition of N(T,χ) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A18",
+    "page_id": "42226b72ec8781a98602d3acf982395a",
+    "what_appeared_earlier": "Apply the functional equation while tracking the reflected point and the dual character.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to McCurley, Explicit estimates for primes in progressions (1984), §2, proof of Theorem 2.1, (2.5)–(2.7) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Apply the functional equation while tracking the reflected point and the dual character.",
+      "Historical evidence": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+      "Comparison limit": "The primitive functional equation moves a zero of one character to the point 1−s for its dual. It has earlier uses in zero counting and verification with the dual character tracked.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to McCurley, Explicit estimates for primes in progressions (1984), §2, proof of Theorem 2.1, (2.5)–(2.7) for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A19",
+    "page_id": "42226b72ec87812280cbc4e89931d6e4",
+    "what_appeared_earlier": "Choose parity-dependent gamma factors and check how completion affects zeros in the region being studied.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Platt, Numerical computations concerning the GRH, §1, definition of the completed function for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Choose parity-dependent gamma factors and check how completion affects zeros in the region being studied.",
+      "Historical evidence": "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf",
+      "Comparison limit": "Earlier rigorous zero computations use the correct parity-dependent archimedean completion and work where its factors preserve the zeros under consideration.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Platt, Numerical computations concerning the GRH, §1, definition of the completed function for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A20",
+    "page_id": "42226b72ec8781998ef1e410064bfc73",
+    "what_appeared_earlier": "Distinguish the pole and trivial zeros of the ordinary zeta function when applying its completed functional equation.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "The name Riemann identifies the mathematical problem. The four-page release note gives no citation to the particular historical treatment matched here.",
+    "evidence_url": "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Distinguish the pole and trivial zeros of the ordinary zeta function when applying its completed functional equation.",
+      "Historical evidence": "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf",
+      "Comparison limit": "Riemann and the Hecke explicit formula distinguish the ordinary zeta function, its pole and the extra zeros or orders accounted for by completion. The duplicate formal formulations are an artifact of the present challenge.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "The name Riemann identifies the mathematical problem. The four-page release note gives no citation to the particular historical treatment matched here."
+    }
+  },
+  {
+    "id": "A21",
+    "page_id": "42226b72ec87815ebb73f4dcd11c19ad",
+    "what_appeared_earlier": "Use symmetry of a zero multiset to pass from a half-plane exclusion to a line statement, then specialize to the Riemann zeta function.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bombieri & Lagarias, Complements to Li’s criterion (1999), Theorem 1, Corollary 1 and specialization to ζ zeros for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Use symmetry of a zero multiset to pass from a half-plane exclusion to a line statement, then specialize to the Riemann zeta function.",
+      "Historical evidence": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+      "Comparison limit": "An earlier half-plane-to-line argument uses symmetry and specializes to zeta. Neither supplied precedent assembles the specified set of primitive, imprimitive and ordinary-zeta conclusions from the one Dirichlet assertion.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bombieri & Lagarias, Complements to Li’s criterion (1999), Theorem 1, Corollary 1 and specialization to ζ zeros for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A22",
+    "page_id": "42226b72ec8781619179c4a70926c640",
+    "what_appeared_earlier": "Use positivity of a determinant of arithmetic or geometric data to control a counting problem.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "Item 4 explicitly identifies Stepanov when proposing a determinant method for the sign. The Hallouin–Perret and Connes–Consani applications are comparisons supplied by the audit.",
+    "evidence_url": "https://arxiv.org/abs/1409.2357",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use positivity of a determinant of arithmetic or geometric data to control a counting problem.",
+      "Historical evidence": "https://arxiv.org/abs/1409.2357",
+      "Comparison limit": "Using positivity of a determinant to constrain an arithmetic count appears in work on Frobenius correspondences. This is ancestry for the proposed discovery device. Its role in the final formal proof is a separate question.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "Item 4 explicitly identifies Stepanov when proposing a determinant method for the sign. The Hallouin–Perret and Connes–Consani applications are comparisons supplied by the audit."
+    }
+  },
+  {
+    "id": "A23",
+    "page_id": "42226b72ec87814bb6aee312e4f35ecc",
+    "what_appeared_earlier": "Compute the variance of prime counts by averaging across a character family.",
+    "credit_status": "Named in related context",
+    "credit_note": "The author’s chronology calls the proposed integral Mehta-like and explicitly considers variance and averaging. It does not identify the two listed papers as sources.",
+    "evidence_url": "https://www.math.tau.ac.il/~rudnick/papers/KeatingRudnickIMRNfinal.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Compute the variance of prime counts by averaging across a character family.",
+      "Historical evidence": "https://www.math.tau.ac.il/~rudnick/papers/KeatingRudnickIMRNfinal.pdf",
+      "Comparison limit": "Keating–Rudnick use character families to evaluate prime-counting variance. The 2026 chronology leaves its choice of averaging variable exploratory.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "The author’s chronology calls the proposed integral Mehta-like and explicitly considers variance and averaging. It does not identify the two listed papers as sources."
+    }
+  },
+  {
+    "id": "A24",
+    "page_id": "42226b72ec8781b6877be66cee220378",
+    "what_appeared_earlier": "Combine two decay scales in a positive test in a zero-free-region argument.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Kadiri (2011 preprint), Explicit zero-free regions for Dedekind zeta functions, §2, eq. (2.3), Lemma 2.1 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/1106.1868",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Combine two decay scales in a positive test in a zero-free-region argument.",
+      "Historical evidence": "https://arxiv.org/abs/1106.1868",
+      "Comparison limit": "Kadiri uses two distinct real shifts in a logarithmic-derivative test, with positivity in a zero-free-region argument. These give two decay rates on the log-prime variable. Alpöge's proposed pair of indicator lengths and exponent are different.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Kadiri (2011 preprint), Explicit zero-free regions for Dedekind zeta functions, §2, eq. (2.3), Lemma 2.1 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "A25",
+    "page_id": "42226b72ec878188b2d4e83c2b37d3de",
+    "what_appeared_earlier": "Choose a test in the Guinand–Weil explicit formula to relate the signs and sizes of zero statistics to arithmetic information.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "In discovery item 5 Alpöge explicitly attributes the sign insight to Guinand–Weil. This does not document use of the two later applications in the register.",
+    "evidence_url": "https://arxiv.org/abs/math/9901141",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Choose a test in the Guinand–Weil explicit formula to relate the signs and sizes of zero statistics to arithmetic information.",
+      "Historical evidence": "https://arxiv.org/abs/math/9901141",
+      "Comparison limit": "Earlier authors use chosen tests in the explicit formula to turn a zero statistic into prime-power information or an inequality. The precise choice and centering of this test remain case-specific.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "In discovery item 5 Alpöge explicitly attributes the sign insight to Guinand–Weil. This does not document use of the two later applications in the register."
+    }
+  },
+  {
+    "id": "A26",
+    "page_id": "42226b72ec8781a7913ee23e7a5c32ad",
+    "what_appeared_earlier": "Select a derivative or exponent in an allowed range using a power-sum inequality to prevent cancellation by zeros.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "Item 5 explicitly asks about a Turán or pigeonhole argument and its parameter. The two applied papers illustrate the idea.",
+    "evidence_url": "https://arxiv.org/pdf/1912.00853",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Select a derivative or exponent in an allowed range using a power-sum inequality to prevent cancellation by zeros.",
+      "Historical evidence": "https://arxiv.org/pdf/1912.00853",
+      "Comparison limit": "Choosing an order within a controlled range by a power-sum inequality is used in earlier zero-detection and prime-error arguments. The choice recorded in the chronology is exploratory.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "Item 5 explicitly asks about a Turán or pigeonhole argument and its parameter. The two applied papers illustrate the idea."
+    }
+  },
+  {
+    "id": "G01",
+    "page_id": "42226b72ec87814fa478ee7191f6e54f",
+    "what_appeared_earlier": "Keep a character eigenspace fixed in an arithmetic construction, or keep a form fixed while varying twists subject to local restrictions.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Ribet, introduction and main theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Keep a character eigenspace fixed in an arithmetic construction, or keep a form fixed while varying twists subject to local restrictions.",
+      "Historical evidence": "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf",
+      "Comparison limit": "Fixed eigenspaces in varying representation problems and varying twists with local restrictions both predate the proof. The supplied examples do not keep the specified character through the changing host and its four simultaneous kernel conditions.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Ribet, introduction and main theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G02",
+    "page_id": "42226b72ec87810c879debed74f90d54",
+    "what_appeared_earlier": "Choose auxiliary primes meeting several prescribed congruence and local-representation conditions simultaneously.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Taylor–Wiles, auxiliary sets Q for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Choose auxiliary primes meeting several prescribed congruence and local-representation conditions simultaneously.",
+      "Historical evidence": "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf",
+      "Comparison limit": "Taylor–Wiles choose auxiliary primes meeting several local conditions simultaneously. The analytic estimates and common cohomological window here add other requirements.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Taylor–Wiles, auxiliary sets Q for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G03",
+    "page_id": "42226b72ec878192a52beb17df699353",
+    "what_appeared_earlier": "Estimate the number of primes with a specified splitting condition inside a restricted interval.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Thorner, main theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Estimate the number of primes with a specified splitting condition inside a restricted interval.",
+      "Historical evidence": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C",
+      "Comparison limit": "Short-interval Chebotarev estimates already count prime norms under splitting conditions with a limited interval length. The range and uniformity in the actual field parameters require separate estimates.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Thorner, main theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G04",
+    "page_id": "42226b72ec8781b7bde7d38761f029f8",
+    "what_appeared_earlier": "Realize compatible local automorphic data together in a global representation on a unitary group.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Labesse, §§5–6 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Realize compatible local automorphic data together in a global representation on a unitary group.",
+      "Historical evidence": "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf",
+      "Comparison limit": "The local-to-global realization method already appears in unitary-group base change and packet classification. The inner form and exceptional local data demanded here have to satisfy those theorems’ hypotheses.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Labesse, §§5–6 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G05",
+    "page_id": "42226b72ec87812f9c2ce9661cf72930",
+    "what_appeared_earlier": "Attach a Galois representation over a CM field to automorphic data and compare its local components with the local parameters.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Shin, Theorem 1.2 and Corollary 1.3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://math.berkeley.edu/~swshin/StableGal.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Attach a Galois representation over a CM field to automorphic data and compare its local components with the local parameters.",
+      "Historical evidence": "https://math.berkeley.edu/~swshin/StableGal.pdf",
+      "Comparison limit": "Attaching Galois representations to automorphic representations and checking local parameters is an earlier construction for CM fields. The different places and crystallinity clauses retain their original hypotheses.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Shin, Theorem 1.2 and Corollary 1.3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G06",
+    "page_id": "42226b72ec8781189f6cdf4edd807b3a",
+    "what_appeared_earlier": "Put forms of varying modular weights into integral p-adic families and study their congruences.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Hida (1986), Iwasawa modules attached to congruences of cusp forms for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Put forms of varying modular weights into integral p-adic families and study their congruences.",
+      "Historical evidence": "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/",
+      "Comparison limit": "Integral p-adic variation across modular weights and reduction/lifting of residual representations are earlier automorphic methods. The specific odd-rank seed, limiting step and theta lift form a more restrictive sequence here.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Hida (1986), Iwasawa modules attached to congruences of cusp forms for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G07",
+    "page_id": "42226b72ec87817e9f5fe75b2d6d14ba",
+    "what_appeared_earlier": "Use monodromy or an open-image theorem to deduce constraints on the images of local coefficient representations.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Serre, Théorème 2 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.college-de-france.fr/media/jean-pierre-serre/UPL5874918517843398173_Serre_proprie_te_s_galoisiennes_des_courbes_elliptiques.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use monodromy or an open-image theorem to deduce constraints on the images of local coefficient representations.",
+      "Historical evidence": "https://www.college-de-france.fr/media/jean-pierre-serre/UPL5874918517843398173_Serre_proprie_te_s_galoisiennes_des_courbes_elliptiques.pdf",
+      "Comparison limit": "Earlier large-image theorems already extract useful information at individual coefficient primes from global monodromy. Producing the cohomological window is a downstream step.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Serre, Théorème 2 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G08",
+    "page_id": "42226b72ec8781c196f9cbc0a5b93d67",
+    "what_appeared_earlier": "Combine global duality with local restrictions to bound a Selmer-type global obstruction.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Mazur–Rubin, §§1–2 and dual Selmer group for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.numdam.org/item/10.5802/jtnb.933.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Combine global duality with local restrictions to bound a Selmer-type global obstruction.",
+      "Historical evidence": "https://www.numdam.org/item/10.5802/jtnb.933.pdf",
+      "Comparison limit": "Selmer bounds obtained by Poitou–Tate duality and local conditions provide a comparable arithmetic application. The particular negative twist and uniformity across fields remain specific.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Mazur–Rubin, §§1–2 and dual Selmer group for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G09",
+    "page_id": "42226b72ec8781cf8934cab3a3c16869",
+    "what_appeared_earlier": "Use Iwasawa invariants to control class-group behavior across layers of a cyclotomic tower.",
+    "credit_status": "Named in related context",
+    "credit_note": "Discovery item 11 names an Iwasawa tower and a function-field pigeonhole analogy. It does not establish that every tower reference below influenced discovery.",
+    "evidence_url": "https://annals.math.princeton.edu/1979/190-2/p05",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use Iwasawa invariants to control class-group behavior across layers of a cyclotomic tower.",
+      "Historical evidence": "https://annals.math.princeton.edu/1979/190-2/p05",
+      "Comparison limit": "Cyclotomic Iwasawa theory already controls class-group behavior across a tower. The precise assertion used here is a rank bound, which permits growth in the full class number.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Discovery item 11 names an Iwasawa tower and a function-field pigeonhole analogy. It does not establish that every tower reference below influenced discovery."
+    }
+  },
+  {
+    "id": "G10",
+    "page_id": "42226b72ec87812999fcd95c0e3d834b",
+    "what_appeared_earlier": "Decompose odd-primary class groups into character components. Separate earlier dyadic calculations use norm maps in 2-adic towers.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Ribet, character components for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Decompose odd-primary class groups into character components. Separate earlier dyadic calculations use norm maps in 2-adic towers.",
+      "Historical evidence": "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf",
+      "Comparison limit": "Decomposing odd-primary modules using conjugation eigenspaces and separate dyadic arithmetic are individually documented. The two sources considered separately do not establish an earlier combined parity-and-dyadic obstruction estimate for one arithmetic host.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Ribet, character components for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G11",
+    "page_id": "42226b72ec878108a6ddf9f26a14978f",
+    "what_appeared_earlier": "Prove uniqueness of bounded modular reconstruction by comparing a difference’s required divisibility with its possible archimedean size.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Böhm–Decker–Fieker–Pfister, rational reconstruction for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/1207.1651",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Prove uniqueness of bounded modular reconstruction by comparing a difference’s required divisibility with its possible archimedean size.",
+      "Historical evidence": "https://arxiv.org/abs/1207.1651",
+      "Comparison limit": "Rational reconstruction proves uniqueness by making a bounded integer difference divisible by a modulus larger than its absolute value. This is the same local-to-global uniqueness test with a different parametrization.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Böhm–Decker–Fieker–Pfister, rational reconstruction for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G12",
+    "page_id": "42226b72ec8781658511df39464fad98",
+    "what_appeared_earlier": "Choose nested admissible subintervals avoiding dangerous approximants in a Diophantine construction.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Schmidt, badly approximable numbers and games for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://people.brandeis.edu/~kleinboc/47a/SchmidtGames.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Choose nested admissible subintervals avoiding dangerous approximants in a Diophantine construction.",
+      "Historical evidence": "https://people.brandeis.edu/~kleinboc/47a/SchmidtGames.pdf",
+      "Comparison limit": "The cited avoidance games repeatedly select safe subintervals so a surviving point has a Diophantine property. They do not establish the long, entirely safe late interval with a quantitative starting point demanded here.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Schmidt, badly approximable numbers and games for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G13",
+    "page_id": "42226b72ec8781bb9b4bcd43c56b0c40",
+    "what_appeared_earlier": "Bound simultaneous local divisibility information using the size of a single nonzero global determinant.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Salberger, global determinant method for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Bound simultaneous local divisibility information using the size of a single nonzero global determinant.",
+      "Historical evidence": "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf",
+      "Comparison limit": "Global determinant methods already charge local divisibility at many primes against one fixed nonzero integer. The connection from that integer to this cohomology length is additional.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Salberger, global determinant method for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G14",
+    "page_id": "42226b72ec8781cfbd46d1e495794cbe",
+    "what_appeared_earlier": "Index-dependent congruences identify exceptional primes. Separately, Euler-system classes bound arithmetic obstructions.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "The note mentions Katz in connection with finite-field character sums. I found no citation there to Katz’s Bernoulli–Hurwitz congruence paper for this prime partition.",
+    "evidence_url": "https://web.math.princeton.edu/~nmk/old/congKlvS.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Index-dependent congruences identify exceptional primes. Separately, Euler-system classes bound arithmetic obstructions.",
+      "Historical evidence": "https://web.math.princeton.edu/~nmk/old/congKlvS.pdf",
+      "Comparison limit": "Earlier congruences bound exceptional primes by a condition on the index, and Euler systems control complementary obstructions. The evidence does not show a prior use combining all the required cases for one common sum.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "The note mentions Katz in connection with finite-field character sums. I found no citation there to Katz’s Bernoulli–Hurwitz congruence paper for this prime partition."
+    }
+  },
+  {
+    "id": "G15",
+    "page_id": "42226b72ec87810ca78cfa5d8d3566d6",
+    "what_appeared_earlier": "Transport several size and admissibility restrictions together when rescaling a geometric or analytic estimate.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bombieri–Pila, determinant argument on short arcs for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://people.maths.ox.ac.uk/pila/Ovals.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Transport several size and admissibility restrictions together when rescaling a geometric or analytic estimate.",
+      "Historical evidence": "https://people.maths.ox.ac.uk/pila/Ovals.pdf",
+      "Comparison limit": "Earlier determinant estimates and decoupling proofs explicitly rescale several restrictions together before reusing an estimate. The specific simultaneous rank and conductor thresholds here do not recur.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bombieri–Pila, determinant argument on short arcs for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G16",
+    "page_id": "42226b72ec8781b6ae9ed1b3c0e2850c",
+    "what_appeared_earlier": "Encode lattice points on a sphere by digits without carries to obtain a dense progression-free set.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "Item 19 explicitly names Behrend for the selection of the tower. Elkin is an additional historical comparison.",
+    "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Encode lattice points on a sphere by digits without carries to obtain a dense progression-free set.",
+      "Historical evidence": "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+      "Comparison limit": "Behrend's sphere encoding and its refinements are direct predecessors of the no-carry construction of dense progression-free sets. The present coefficient range determines an extra choice of base.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "Item 19 explicitly names Behrend for the selection of the tower. Elkin is an additional historical comparison."
+    }
+  },
+  {
+    "id": "G17",
+    "page_id": "42226b72ec8781a9adcafe9321ee8a9e",
+    "what_appeared_earlier": "Use the same auxiliary level for deformation and Hecke data, or use compatible period and transfer data for the same automorphic representations.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Taylor–Wiles, simultaneous auxiliary level for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Use the same auxiliary level for deformation and Hecke data, or use compatible period and transfer data for the same automorphic representations.",
+      "Historical evidence": "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf",
+      "Comparison limit": "Auxiliary primes chosen for both Hecke and deformation data and periods on compatible quaternion algebras are serious arithmetic parallels. They do not establish a common indexed field for the independent geometric and cohomological estimates throughout this window.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Taylor–Wiles, simultaneous auxiliary level for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G18",
+    "page_id": "42226b72ec878181bb75ef6d5c324a68",
+    "what_appeared_earlier": "Work on the completion at a place as a locally compact field in local harmonic analysis.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Tate's thesis, local theory for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Work on the completion at a place as a locally compact field in local harmonic analysis.",
+      "Historical evidence": "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf",
+      "Comparison limit": "Tate’s global-to-local construction actually uses completions of number fields as local fields for harmonic analysis. This is a reusable foundation for local calculations.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Tate's thesis, local theory for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G19",
+    "page_id": "42226b72ec878192ac9fcdcf45b009b4",
+    "what_appeared_earlier": "Use a theta kernel and a seesaw identity to identify a period with an integral on the other member of a dual pair.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "In item 12 Alpöge explicitly names the seesaw and Rallis for identifying the period of the iterated lift. This credits the mathematical route. The separate Harris–Kudla and Gan–Ichino comparisons are the audit’s.",
+    "evidence_url": "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use a theta kernel and a seesaw identity to identify a period with an integral on the other member of a dual pair.",
+      "Historical evidence": "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf",
+      "Comparison limit": "Theta seesaw comparisons of two periods have earlier automorphic applications. Chaining the comparisons requires further compatibility.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "In item 12 Alpöge explicitly names the seesaw and Rallis for identifying the period of the iterated lift. This credits the mathematical route. The separate Harris–Kudla and Gan–Ichino comparisons are the audit’s."
+    }
+  },
+  {
+    "id": "G20",
+    "page_id": "42226b72ec878183b09cf4e99116a33f",
+    "what_appeared_earlier": "Match local Schwartz functions through a common induced representation before comparing the global arithmetic results.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Du–Yang, §§2–5 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Match local Schwartz functions through a common induced representation before comparing the global arithmetic results.",
+      "Historical evidence": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+      "Comparison limit": "Du–Yang match local Schwartz data by mapping both choices to a common induced representation; the global matching then has arithmetic consequences. The target’s archimedean approximation is extra.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Du–Yang, §§2–5 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G21",
+    "page_id": "42226b72ec8781b9918bdca4b7fc05d6",
+    "what_appeared_earlier": "Apply operators to regularize divergent theta integrals while retaining information needed for a period or inner-product formula.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Gan–Qiu–Takeda, regularized theta integral for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/pdf/1207.4709",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Apply operators to regularize divergent theta integrals while retaining information needed for a period or inner-product formula.",
+      "Historical evidence": "https://arxiv.org/pdf/1207.4709",
+      "Comparison limit": "Regularized theta integrals using local operators are an established method. The located examples do not establish replacement by a decaying vector in the very same coinvariant class while preserving all the tested data required here.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Gan–Qiu–Takeda, regularized theta integral for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G22",
+    "page_id": "42226b72ec87814ab40af085dbbfd034",
+    "what_appeared_earlier": "Deduce that an equivariant endomorphism of a suitable irreducible representation acts by a single scalar.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Etingof, Lemma 7.2 and Corollary 7.3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://ocw.mit.edu/courses/18-757-representations-of-lie-groups-fall-2023/mit18_757_f23_lec07.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Deduce that an equivariant endomorphism of a suitable irreducible representation acts by a single scalar.",
+      "Historical evidence": "https://ocw.mit.edu/courses/18-757-representations-of-lie-groups-fall-2023/mit18_757_f23_lec07.pdf",
+      "Comparison limit": "Dixmier’s lemma gives the common scalar once the irreducible representation and an equivariant endomorphism are available. The sources do not show the particular two-sided matching graph produces such a nonzero endomorphism.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Etingof, Lemma 7.2 and Corollary 7.3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G23",
+    "page_id": "42226b72ec87810e848ac6f568039fc8",
+    "what_appeared_earlier": "Identify a normalized theta integral with an Eisenstein value or Laurent coefficient via a Siegel–Weil or Rallis formula.",
+    "credit_status": "Named in related context",
+    "credit_note": "Discovery item 12 explicitly mentions Rallis. The comparable normalized theta-integral formulas below supply evidence of historical use.",
+    "evidence_url": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Identify a normalized theta integral with an Eisenstein value or Laurent coefficient via a Siegel–Weil or Rallis formula.",
+      "Historical evidence": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+      "Comparison limit": "The Siegel–Weil and Rallis formulas already evaluate normalized theta integrals via Eisenstein values or Laurent coefficients. The model-change scalar, measures and boundary multiplier have to be tracked anew.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Discovery item 12 explicitly mentions Rallis. The comparable normalized theta-integral formulas below supply evidence of historical use."
+    }
+  },
+  {
+    "id": "G24",
+    "page_id": "42226b72ec878177afebf7aa31572ca3",
+    "what_appeared_earlier": "Meromorphically continue an Eisenstein series beyond its original domain and evaluate a coefficient in a global integral.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bernstein–Lapid, main theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/1911.02342",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Meromorphically continue an Eisenstein series beyond its original domain and evaluate a coefficient in a global integral.",
+      "Historical evidence": "https://arxiv.org/abs/1911.02342",
+      "Comparison limit": "Meromorphic continuation past the half-plane of absolute convergence is already established and used for Eisenstein series. An additional identity identifies the coefficient consumed here.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bernstein–Lapid, main theorem for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G25",
+    "page_id": "42226b72ec87816eb325e36832d329d9",
+    "what_appeared_earlier": "Use a common finite collection of coefficient tests to distinguish all forms in a specified modular-form space.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Armana–Wei, main Sturm bounds for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use a common finite collection of coefficient tests to distinguish all forms in a specified modular-form space.",
+      "Historical evidence": "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf",
+      "Comparison limit": "Sturm-type bounds provide earlier fixed finite tests separating every form in a prescribed space. The fitted row functionals and the simultaneous volume controls belong to this implementation.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Armana–Wei, main Sturm bounds for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G26",
+    "page_id": "42226b72ec878186a6ace3792fbafe3c",
+    "what_appeared_earlier": "Relate arithmetic intersection heights to projective or Chow-form heights and account for metric changes.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "The note names Bost for a slope inequality in item 13. I found no citation there to the Bost–Gillet–Soulé height comparison used as the earlier work for this entry.",
+    "evidence_url": "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Relate arithmetic intersection heights to projective or Chow-form heights and account for metric changes.",
+      "Historical evidence": "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+      "Comparison limit": "Arithmetic intersection theory already compares projective heights with self-intersections through Chow data. Verifying the specific shifted model and dimension-dependent bound is another matter.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "The note names Bost for a slope inequality in item 13. I found no citation there to the Bost–Gillet–Soulé height comparison used as the earlier work for this entry."
+    }
+  },
+  {
+    "id": "G27",
+    "page_id": "42226b72ec8781e5b819cc1e30a2f480",
+    "what_appeared_earlier": "Study a lattice of integral cusp forms and its small elements via sections of a metrized line bundle.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Chinburg, Guignard & Soulé (2021 version), On the slopes of the lattice of sections of Hermitian line bundles, §3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Study a lattice of integral cusp forms and its small elements via sections of a metrized line bundle.",
+      "Historical evidence": "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf",
+      "Comparison limit": "The measured lattice of integral modular forms has previously been studied through small sections of metrized line bundles. This use is close in both its inputs and its purpose. The specific injection from the chosen automorphic data still needs proof.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Chinburg, Guignard & Soulé (2021 version), On the slopes of the lattice of sections of Hermitian line bundles, §3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G28",
+    "page_id": "42226b72ec8781129005e11922c1e7e0",
+    "what_appeared_earlier": "Compose rational cohomological reduction maps using integral matrices and track the scalar denominators that accumulate.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "This is an off-path teaching construction in the RH material. I found no citation to Harvey’s cohomological matrix-chain calculation in the four-page release note.",
+    "evidence_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v179-n2-p07-p.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Compose rational cohomological reduction maps using integral matrices and track the scalar denominators that accumulate.",
+      "Historical evidence": "https://annals.math.princeton.edu/wp-content/uploads/annals-v179-n2-p07-p.pdf",
+      "Comparison limit": "Harvey composes rational reduction maps by multiplying integral numerators and accumulating explicit denominators. This is a comparable chain of cohomological calculations. The RH teaching example is off the recorded ordinary-RH route.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "This is an off-path teaching construction in the RH material. I found no citation to Harvey’s cohomological matrix-chain calculation in the four-page release note."
+    }
+  },
+  {
+    "id": "G29",
+    "page_id": "42226b72ec8781c2bec8c0a5eb5b0e37",
+    "what_appeared_earlier": "Show a minor or determinant is divisible by a prime power by comparing its rows under reduction and higher congruences.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Heath-Brown, p-adic determinant construction for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/math/0405392",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Show a minor or determinant is divisible by a prime power by comparing its rows under reduction and higher congruences.",
+      "Historical evidence": "https://arxiv.org/abs/math/0405392",
+      "Comparison limit": "Determinant methods force divisibility of minors by showing local rows coincide to sufficient order. The precise congruence in the target and its gain over repeated lifts are further assertions.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Heath-Brown, p-adic determinant construction for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G30",
+    "page_id": "42226b72ec87819091f3e2adc3639d31",
+    "what_appeared_earlier": "Apply slope inequalities for an integral evaluation map whose local and archimedean norms are controlled.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "Discovery item 13 explicitly identifies a Bost slope inequality. This is author-documented attribution to the slope method, not to every analogous determinant comparison.",
+    "evidence_url": "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Apply slope inequalities for an integral evaluation map whose local and archimedean norms are controlled.",
+      "Historical evidence": "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf",
+      "Comparison limit": "Bost’s slope method uses integral evaluation maps and bounded local and archimedean norms to derive an arithmetic slope inequality. The numerical operator cost here depends on the chosen family.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "Discovery item 13 explicitly identifies a Bost slope inequality. This is author-documented attribution to the slope method, not to every analogous determinant comparison."
+    }
+  },
+  {
+    "id": "G31",
+    "page_id": "42226b72ec87818cb20fd44129c4f2c6",
+    "what_appeared_earlier": "Accumulate high vanishing multiplicity in a finite-field point-counting argument. Separately, balance two competing block-size costs to obtain a square-root scale.",
+    "credit_status": "Named in related context",
+    "credit_note": "Alpöge explicitly calls Stepanov’s multiplicity an ancestor, explains the search for its number-field counterpart, and credits Claude with the chain-length suggestion. Bostan–Gaudry–Schost is an audit analogy.",
+    "evidence_url": "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Accumulate high vanishing multiplicity in a finite-field point-counting argument. Separately, balance two competing block-size costs to obtain a square-root scale.",
+      "Historical evidence": "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper",
+      "Comparison limit": "Stepanov supplies high vanishing multiplicity and a separate algorithm supplies a square-root balance. Neither supplies comparable repeated theta lifts whose multiplicity gain balances the associated arithmetic cost on a prime sum.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Alpöge explicitly calls Stepanov’s multiplicity an ancestor, explains the search for its number-field counterpart, and credits Claude with the chain-length suggestion. Bostan–Gaudry–Schost is an audit analogy."
+    }
+  },
+  {
+    "id": "G32",
+    "page_id": "42226b72ec8781228bd6fd128c5a3420",
+    "what_appeared_earlier": "Identify an arithmetic quantity in two geometric or spectral descriptions before comparing their remaining terms.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Du–Yang, Theorems 1.1–1.3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Identify an arithmetic quantity in two geometric or spectral descriptions before comparing their remaining terms.",
+      "Historical evidence": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+      "Comparison limit": "Matching an arithmetic main term through a geometric identity before subtracting is familiar from comparisons of Fourier coefficients and correspondences. The target's signed bound on the resulting excess is extra.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Du–Yang, Theorems 1.1–1.3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G33",
+    "page_id": "42226b72ec87811cb953ce56f4374b78",
+    "what_appeared_earlier": "Fourier-expand a Frobenius class indicator in characters and treat exceptional primes separately.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Lagarias–Odlyzko, reduction to Hecke L-functions for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Fourier-expand a Frobenius class indicator in characters and treat exceptional primes separately.",
+      "Historical evidence": "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+      "Comparison limit": "Character orthogonality converts class-restricted prime counts into character sums, with exceptional or ramified primes handled separately. The factor 2 here comes from the target normalization.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Lagarias–Odlyzko, reduction to Hecke L-functions for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G34",
+    "page_id": "42226b72ec878175b508d843f783e44c",
+    "what_appeared_earlier": "Use character orthogonality on a subgroup quotient and estimate the prime sums for the surviving characters.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Thorner & Zaman (2017), An explicit bound for the least prime ideal, §9B, Lemmas 9.2–9.3 and following estimates for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use character orthogonality on a subgroup quotient and estimate the prime sums for the surviving characters.",
+      "Historical evidence": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+      "Comparison limit": "Subgroup orthogonality followed by individual treatment of the remaining character sums already appears for cosets of ray class groups. This proof has a smaller distinguished level inside the annihilator and a particular budget for the surplus.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Thorner & Zaman (2017), An explicit bound for the least prime ideal, §9B, Lemmas 9.2–9.3 and following estimates for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G35",
+    "page_id": "42226b72ec8781e7b2c4f5057f7259ab",
+    "what_appeared_earlier": "Keep an exponent budget across several analytic estimates and choose parameters so accumulated losses remain admissible.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bourgain–Demeter, induction on scales for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Keep an exponent budget across several analytic estimates and choose parameters so accumulated losses remain admissible.",
+      "Historical evidence": "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+      "Comparison limit": "Amplification and scale induction already track multiple losses against a target exponent and optimize parameters. This historical result is for the accounting operation. The particular 9ε loss follows from the four inequalities in this proof.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bourgain–Demeter, induction on scales for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G36",
+    "page_id": "42226b72ec87812ea5a4d604e5162fff",
+    "what_appeared_earlier": "Use an auxiliary function with high-order zeros to bound the count of rational points on a finite-field curve.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "Alpöge identifies Stepanov as an ancestor on p. 1 and in discovery item 1. Bombieri–Pila is an additional comparison.",
+    "evidence_url": "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use an auxiliary function with high-order zeros to bound the count of rational points on a finite-field curve.",
+      "Historical evidence": "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper",
+      "Comparison limit": "Stepanov actually uses auxiliary functions with high-order zeros for a finite-field point bound. This is a documented predecessor identified by Alpöge, even though the eventual number-field mechanism differs.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "Alpöge identifies Stepanov as an ancestor on p. 1 and in discovery item 1. Bombieri–Pila is an additional comparison."
+    }
+  },
+  {
+    "id": "G37",
+    "page_id": "42226b72ec8781bdbd0ef7f6cc14e855",
+    "what_appeared_earlier": "Use CM theta functions to study p-adic Eisenstein–Kronecker values, including at supersingular primes.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bannai, Kobayashi & Tsuji (2010), On the de Rham and p-adic realizations of the elliptic polylogarithm for CM elliptic curves, §§2.3–2.4 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.numdam.org/item/10.24033/asens.2119.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Use CM theta functions to study p-adic Eisenstein–Kronecker values, including at supersingular primes.",
+      "Historical evidence": "https://www.numdam.org/item/10.24033/asens.2119.pdf",
+      "Comparison limit": "Earlier work treats CM theta coefficients and even p-adic Eisenstein–Kronecker values at supersingular primes. It does not provide the proposed inert-prime derivative divisibility progression in the discovery note.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bannai, Kobayashi & Tsuji (2010), On the de Rham and p-adic realizations of the elliptic polylogarithm for CM elliptic curves, §§2.3–2.4 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G38",
+    "page_id": "42226b72ec87813ea9dfddfc44b51abe",
+    "what_appeared_earlier": "Count finite-field paths cut out by quadratic-distance conditions by splitting the zero Fourier mode from the other modes.",
+    "credit_status": "Named in related context",
+    "credit_note": "The note to discovery item 3 explicitly invokes repeated Parseval and refers to Katz for square-root-quality estimates. The finite-field path-count paper added here is an audit comparison.",
+    "evidence_url": "https://arxiv.org/abs/1406.0107",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Count finite-field paths cut out by quadratic-distance conditions by splitting the zero Fourier mode from the other modes.",
+      "Historical evidence": "https://arxiv.org/abs/1406.0107",
+      "Comparison limit": "Bennett and coauthors already count paths constrained by finite-field quadratic distances by Fourier analysis separating the main contribution from the remaining frequencies. The particular path quadratic form and its geometric sign in the chronology are different.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "The note to discovery item 3 explicitly invokes repeated Parseval and refers to Katz for square-root-quality estimates. The finite-field path-count paper added here is an audit comparison."
+    }
+  },
+  {
+    "id": "G39",
+    "page_id": "42226b72ec87812d9426edcfe19dd5ac",
+    "what_appeared_earlier": "Realize arithmetic theta functions as sections of a Poincaré bundle and use multiplication laws on theta sections.",
+    "credit_status": "Named in related context",
+    "credit_note": "Discovery item 3 describes the Poincaré bundle on path edges and mentions Weil. A comparison to a named theta-function paper does not show the system used it.",
+    "evidence_url": "https://arxiv.org/abs/math/0610163",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Realize arithmetic theta functions as sections of a Poincaré bundle and use multiplication laws on theta sections.",
+      "Historical evidence": "https://arxiv.org/abs/math/0610163",
+      "Comparison limit": "Prior work realizes theta functions as sections on a Poincaré bundle and treats products of sections. No comparable realization of the specified path contraction with its edgewise CM data was located.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Discovery item 3 describes the Poincaré bundle on path edges and mentions Weil. A comparison to a named theta-function paper does not show the system used it."
+    }
+  },
+  {
+    "id": "G40",
+    "page_id": "42226b72ec8781ea99e5c3f2ceca1a12",
+    "what_appeared_earlier": "Study arithmetic Gauss sums over primes through Fourier coefficients of metaplectic theta functions.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to David–Dunn–Hamieh–Lin, quartic Gauss sums for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/2306.11875",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Study arithmetic Gauss sums over primes through Fourier coefficients of metaplectic theta functions.",
+      "Historical evidence": "https://arxiv.org/abs/2306.11875",
+      "Comparison limit": "Interpreting Gauss sums through Fourier coefficients of metaplectic theta functions already has applications to sums over primes. The proposed sixfold-cover model for the Möbius weight is additional.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to David–Dunn–Hamieh–Lin, quartic Gauss sums for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G41",
+    "page_id": "42226b72ec87810c8142cfb10bb209ee",
+    "what_appeared_earlier": "Use interlacing parameters and multiplicity-one branching to determine which lower-rank unitary representations occur.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "Item 7 explicitly names Gan–Gross–Prasad periods and the interlacing weights sought in the determinant. The He and Gan–Ichino papers are the audit’s specific historical comparisons.",
+    "evidence_url": "https://www.math.lsu.edu/~hongyu/pub/ggp_hhe_final.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Use interlacing parameters and multiplicity-one branching to determine which lower-rank unitary representations occur.",
+      "Historical evidence": "https://www.math.lsu.edu/~hongyu/pub/ggp_hhe_final.pdf",
+      "Comparison limit": "Interlacing parameters and multiplicity-one branching govern the occurrence of lower-rank unitary representations in earlier work. The global determinant permitting failures of interlacing is a further proposal.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "Item 7 explicitly names Gan–Gross–Prasad periods and the interlacing weights sought in the determinant. The He and Gan–Ichino papers are the audit’s specific historical comparisons."
+    }
+  },
+  {
+    "id": "G42",
+    "page_id": "42226b72ec8781ab8f56c29fb885e21a",
+    "what_appeared_earlier": "Study first occurrence in theta towers and use the Rallis formula to determine norms and nonvanishing of global theta lifts.",
+    "credit_status": "Named in related context",
+    "credit_note": "Items 8, 10 and 12 record the iterated lift, lower divisibility requirement, seesaw and Rallis. The prior papers support ingredients.",
+    "evidence_url": "https://arxiv.org/abs/1204.2969",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Study first occurrence in theta towers and use the Rallis formula to determine norms and nonvanishing of global theta lifts.",
+      "Historical evidence": "https://arxiv.org/abs/1204.2969",
+      "Comparison limit": "Published results control first occurrence in theta towers and compute norms and nonvanishing for global lifts. They do not provide the iterated output-to-input tower and accumulated divisibility gain in the discovery argument.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Items 8, 10 and 12 record the iterated lift, lower divisibility requirement, seesaw and Rallis. The prior papers support ingredients."
+    }
+  },
+  {
+    "id": "G43",
+    "page_id": "42226b72ec87813091b7d77da9ca099c",
+    "what_appeared_earlier": "Normalize CM periods through explicit gamma or L-value formulas to compare analytic and arithmetic quantities.",
+    "credit_status": "Credited for this idea",
+    "credit_note": "Discovery item 9 explicitly names Chowla–Selberg for the lift-cost calculation; Colmez is an additional antecedent for CM periods.",
+    "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/16588908/",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Normalize CM periods through explicit gamma or L-value formulas to compare analytic and arithmetic quantities.",
+      "Historical evidence": "https://pubmed.ncbi.nlm.nih.gov/16588908/",
+      "Comparison limit": "CM period formulas already turn analytic normalization factors into specified algebraic, gamma or L-value data. The cumulative cancellation of costs over this chain is separate.",
+      "Author attribution": "Credited for this idea",
+      "Attribution detail": "Discovery item 9 explicitly names Chowla–Selberg for the lift-cost calculation; Colmez is an additional antecedent for CM periods."
+    }
+  },
+  {
+    "id": "G44",
+    "page_id": "42226b72ec8781619272fad3c845a455",
+    "what_appeared_earlier": "Evaluate explicit masses of definite lattices and, in another application, compute representation dimensions from stabilizer traces.",
+    "credit_status": "Named in related context",
+    "credit_note": "The author explicitly names Weyl and Siegel mass in item 9. The two modern references illustrate these kinds of inputs.",
+    "evidence_url": "https://web.math.princeton.edu/~jonhanke/Web-02/Mass-Formula-of-Shimura/shimura-mass.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Evaluate explicit masses of definite lattices and, in another application, compute representation dimensions from stabilizer traces.",
+      "Historical evidence": "https://web.math.princeton.edu/~jonhanke/Web-02/Mass-Formula-of-Shimura/shimura-mass.pdf",
+      "Comparison limit": "Explicit mass and dimension calculations exist in closely related automorphic settings. The cited applications do not establish cancellation of both leading costs for the common growing family.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "The author explicitly names Weyl and Siegel mass in item 9. The two modern references illustrate these kinds of inputs."
+    }
+  },
+  {
+    "id": "G45",
+    "page_id": "42226b72ec878167a76ec8e5d33c8d36",
+    "what_appeared_earlier": "Average automorphic translates to amplify a period, or use integral cohomology to control divisibility and congruence primes.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "The four-page note describes the barrier, twisting and cross-character averaging in items 14–15. I found no citation there to Michel–Venkatesh or Ghate for this particular combination.",
+    "evidence_url": "https://arxiv.org/abs/0903.3591",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Average automorphic translates to amplify a period, or use integral cohomology to control divisibility and congruence primes.",
+      "Historical evidence": "https://arxiv.org/abs/0903.3591",
+      "Comparison limit": "Spectral amplification by averaging translates and divisibility in an integral Hecke module each have antecedents. Their documented uses do not cancel this per-lift cost by averaging a common integral structure after division.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "The four-page note describes the barrier, twisting and cross-character averaging in items 14–15. I found no citation there to Michel–Venkatesh or Ghate for this particular combination."
+    }
+  },
+  {
+    "id": "G46",
+    "page_id": "42226b72ec878106a56ae4f7832a5d71",
+    "what_appeared_earlier": "Resolve weighted correlations of cusp-form coefficients into a diagonal and a controlled off-diagonal term with a trace formula.",
+    "credit_status": "Named in related context",
+    "credit_note": "Item 16 explicitly describes the relative-trace idea, Cauchy–Schwarz and projection of Poincaré series. The papers named in this register are methodological comparisons.",
+    "evidence_url": "https://www.numdam.org/item/PMIHES_2000__91__55_0/",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Resolve weighted correlations of cusp-form coefficients into a diagonal and a controlled off-diagonal term with a trace formula.",
+      "Historical evidence": "https://www.numdam.org/item/PMIHES_2000__91__55_0/",
+      "Comparison limit": "Petersson trace formulas express a Gram sum of Fourier coefficients as a diagonal plus a controlled off-diagonal term, furnishing comparable arithmetic near-orthogonality. The target’s metaplectic columns and projection are extra.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Item 16 explicitly describes the relative-trace idea, Cauchy–Schwarz and projection of Poincaré series. The papers named in this register are methodological comparisons."
+    }
+  },
+  {
+    "id": "G47",
+    "page_id": "42226b72ec878126af42cb5c6c766aa3",
+    "what_appeared_earlier": "Obtain quantitative bounds in a cyclotomic class-group problem and deduce vanishing of selected eigenspaces in a restricted range.",
+    "credit_status": "Named in related context",
+    "credit_note": "Item 17 explicitly calls for a weakening of Vandiver. None of the comparison papers is identified in that passage as its source.",
+    "evidence_url": "https://arxiv.org/abs/math/9812171",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Obtain quantitative bounds in a cyclotomic class-group problem and deduce vanishing of selected eigenspaces in a restricted range.",
+      "Historical evidence": "https://arxiv.org/abs/math/9812171",
+      "Comparison limit": "Earlier work in the Vandiver setting bounds an étale-cohomological obstruction and obtains vanishing of selected cyclotomic class-group eigenspaces in a restricted range. This is a comparable quantitative alternative to unconditional universal vanishing, with different fields and twists.",
+      "Author attribution": "Named in related context",
+      "Attribution detail": "Item 17 explicitly calls for a weakening of Vandiver. None of the comparison papers is identified in that passage as its source."
+    }
+  },
+  {
+    "id": "G48",
+    "page_id": "42226b72ec8781b08ba2c5597112e6ec",
+    "what_appeared_earlier": "Read congruence information from integral modular forms. Separately, determine norm distributions for lattices of cusp forms via Hermitian line bundles.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Chinburg, Guignard & Soulé (2021 version), On the slopes of the lattice of sections of Hermitian line bundles, §3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf",
+    "properties": {
+      "Historical status": "Earlier components",
+      "What appeared earlier": "Read congruence information from integral modular forms. Separately, determine norm distributions for lattices of cusp forms via Hermitian line bundles.",
+      "Historical evidence": "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf",
+      "Comparison limit": "Congruence indices of integral modular forms are well established. A separate source uses their Petersson lattices for metric estimates. The evidence does not produce a covolume estimate and theta-lift congruence gain from the same lattice.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Chinburg, Guignard & Soulé (2021 version), On the slopes of the lattice of sections of Hermitian line bundles, §3 for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G49",
+    "page_id": "42226b72ec878131b5f8c8ddc12c659b",
+    "what_appeared_earlier": "Fix compatible global and local realizations, comparison maps and integral lattices before defining an arithmetic period or Tamagawa number.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Bloch & Kato (1990), L-functions and Tamagawa numbers of motives, §5, Definition 5.5 and subsequent Tamagawa number construction for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Fix compatible global and local realizations, comparison maps and integral lattices before defining an arithmetic period or Tamagawa number.",
+      "Historical evidence": "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf",
+      "Comparison limit": "Bloch–Kato’s motivic-pair formalism fixes comparable real and p-adic realizations and compatible integral lattices to define a global Tamagawa number. It is a substantial predecessor for packaging coherent data at all places, although the target uses different periods and constraints.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Bloch & Kato (1990), L-functions and Tamagawa numbers of motives, §5, Definition 5.5 and subsequent Tamagawa number construction for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G50",
+    "page_id": "42226b72ec8781ebbf19d501358e5799",
+    "what_appeared_earlier": "Impose rank, parity and signature conditions to determine when a theta lift or a regularized identity is available.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Xiong, the second-term range for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://arxiv.org/abs/1205.6025",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Impose rank, parity and signature conditions to determine when a theta lift or a regularized identity is available.",
+      "Historical evidence": "https://arxiv.org/abs/1205.6025",
+      "Comparison limit": "Rank and parity restrictions determining which theta identities or lifts exist are already part of work on unitary dual pairs and Witt towers. The frame's exact rank schedule is specific here.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Xiong, the second-term range for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  },
+  {
+    "id": "G51",
+    "page_id": "42226b72ec8781d2abf0ed1108536141",
+    "what_appeared_earlier": "Transfer automorphic representations between number fields by base change while comparing local components.",
+    "credit_status": "No citation located in checked text",
+    "credit_note": "No citation to Arthur–Clozel, cyclic base change for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison.",
+    "evidence_url": "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+    "properties": {
+      "Historical status": "Pre-existent",
+      "What appeared earlier": "Transfer automorphic representations between number fields by base change while comparing local components.",
+      "Historical evidence": "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+      "Comparison limit": "Cyclic and CM base change already transfer automorphic representations between number fields and compare their local factors. Turning this into a uniform arithmetic estimate is extra.",
+      "Author attribution": "No citation located in checked text",
+      "Attribution detail": "No citation to Arthur–Clozel, cyclic base change for this operation was located in Alpöge’s four-page release note (20 November 2026). The earlier use is a historical comparison."
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "edition": "3.2",
+  "operation": {
+    "v31": {
+      "derived": 58,
+      "scope": 1,
+      "open": 7
+    },
+    "v32": {
+      "derived": 59,
+      "scope": 1,
+      "open": 6
+    }
+  },
+  "junction": {
+    "v31": {
+      "derived": 28,
+      "open": 6
+    },
+    "v32": {
+      "derived": 28,
+      "open": 6
+    }
+  },
+  "conditional_exports": 5,
+  "end_to_end_historical_exports": 0,
+  "untested_inventory_junctions": 0,
+  "additional_inventory_candidates": 0,
+  "historical_58": {
+    "two_or_more": 34,
+    "one": 14,
+    "components": 10
+  }
+}

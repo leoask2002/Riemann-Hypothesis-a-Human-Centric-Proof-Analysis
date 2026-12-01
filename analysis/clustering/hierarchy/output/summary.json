@@ -1,0 +1,199 @@
+{
+  "target_names": [
+    "riemannHypothesis",
+    "riemannZeta_eq_zero_re",
+    "LFunction_ne_zero_of_half_lt_re",
+    "LFunction_eq_zero_re",
+    "LFunction_eq_zero_re_of_isPrimitive"
+  ],
+  "target_ids": [
+    1022210,
+    1022211,
+    1022212,
+    1022213,
+    1022214
+  ],
+  "union": 648297,
+  "outside": 170458,
+  "shared_all": 648279,
+  "all_project_theorems": 818755,
+  "eligibility_histogram": {
+    "1": 1,
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "8": 8,
+    "16": 4,
+    "31": 648279
+  },
+  "per_target": [
+    648283,
+    648283,
+    648280,
+    648287,
+    648283
+  ],
+  "pairwise": [
+    {
+      "a": 1,
+      "b": 2,
+      "intersection": 648282,
+      "union": 648284
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "intersection": 648279,
+      "union": 648284
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "intersection": 648279,
+      "union": 648291
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "intersection": 648279,
+      "union": 648287
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "intersection": 648279,
+      "union": 648284
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "intersection": 648279,
+      "union": 648291
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "intersection": 648279,
+      "union": 648287
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "intersection": 648279,
+      "union": 648288
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "intersection": 648279,
+      "union": 648284
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "intersection": 648279,
+      "union": 648291
+    }
+  ],
+  "full_theorem_to_theorem_body_edges": 1699281,
+  "root_ownership": {
+    "nearest": {
+      "sizes": [
+        4,
+        1,
+        648280,
+        8,
+        4
+      ],
+      "burden": [
+        4,
+        11
+      ],
+      "witness_hops": 12663735
+    },
+    "equal": {
+      "sizes": [
+        129660,
+        129657,
+        129656,
+        129664,
+        129660
+      ],
+      "burden": [
+        59791,
+        211346
+      ],
+      "witness_hops": 13182359
+    },
+    "overlap": {
+      "sizes": [
+        123177,
+        139381,
+        113450,
+        152353,
+        119936
+      ],
+      "burden": [
+        54669,
+        194549
+      ],
+      "witness_hops": 13198565
+    },
+    "weighted": {
+      "sizes": [
+        123177,
+        139381,
+        113450,
+        152353,
+        119936
+      ],
+      "burden": [
+        54669,
+        194549
+      ],
+      "witness_hops": 13198565
+    }
+  },
+  "root_shared_core_cuts": {
+    "equal": [
+      0,
+      129656,
+      259312,
+      388967,
+      518623,
+      648279
+    ],
+    "overlap": [
+      0,
+      123173,
+      262553,
+      376002,
+      528347,
+      648279
+    ],
+    "weighted": [
+      0,
+      123173,
+      262553,
+      376002,
+      528347,
+      648279
+    ]
+  },
+  "reconstructed_closure_masks": 1063440,
+  "witness_target_steps": 4034916,
+  "same_gateway_by_level": {
+    "1": 5,
+    "2": 5,
+    "3": 44,
+    "4": 196,
+    "5": 955
+  },
+  "distinct_gateways_by_level": {
+    "1": 5,
+    "2": 20,
+    "3": 70,
+    "4": 348,
+    "5": 1754
+  }
+}

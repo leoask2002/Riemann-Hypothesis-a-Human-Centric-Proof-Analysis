@@ -1,0 +1,1532 @@
+[
+ {
+  "id": "A01",
+  "title": "Whole good windows at arbitrarily late scales",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A02",
+  "title": "Choose the loss after seeing the alleged zero",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A03",
+  "title": "Smooth a prime-power cutoff and transform the ramp",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A04",
+  "title": "Center the sum to cancel the unwanted pole at one",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A05",
+  "title": "Read a zero and its multiplicity as a simple pole",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A06",
+  "title": "Keep shared zeros visible in a positive character combination",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A07",
+  "title": "Keep one target inside a family and return to it",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A08",
+  "title": "Move to log scale and differentiate a Laplace transform",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A09",
+  "title": "Aim the peak of a high moment at the middle of the window",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A10",
+  "title": "Budget both tails separately from the favorable interval",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A11",
+  "title": "Use an upper bound even when negative excursions are huge",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A12",
+  "title": "Move the center to separate competing poles",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A13",
+  "title": "Subtract the nearest principal part and bound the analytic remainder",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A14",
+  "title": "Handle a real pole and an off-axis pole separately",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A15",
+  "title": "Make both estimates concern the same order and compare rates",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A16",
+  "title": "Give the boundary at real part one its own argument",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A17",
+  "title": "Descend to the conductor and restore nonzero Euler factors",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A18",
+  "title": "Reflect a primitive zero and keep track of its character",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A19",
+  "title": "Check the completion factor on the exact domain",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A20",
+  "title": "Specialize at modulus one and inspect ζ’s boundary exceptions",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A21",
+  "title": "Recover the five target statements from a common half-plane",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A22",
+  "title": "Chronology step 4 · Seek the sign from a determinant",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A23",
+  "title": "Chronology step 5 · Test by variance and by averaging over twists",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A24",
+  "title": "Chronology step 6 · Combine two lengths in a positive test",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A25",
+  "title": "Chronology step 5 · Read the sign through the Guinand–Weil explicit formula",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "A26",
+  "title": "Chronology step 5 · Select a parameter by a Turán power-sum argument",
+  "family": "Analytic",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C01",
+  "title": "Tensor products of pulled-back line bundles",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C02",
+  "title": "Pull back an invertible function, then restrict the domain",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C03",
+  "title": "Closure of upper unitriangular matrices under multiplication",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C04",
+  "title": "Choose a valuation ring with a prescribed center",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C05",
+  "title": "Expand a linear functional in delta functions to control a dual order",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C06",
+  "title": "A finite sum of sequences retains a uniform valuation bound",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C07",
+  "title": "View a line-bundle section as a rational function satisfying a divisor bound",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C08",
+  "title": "Split an inert-prime orbit average and retain signed error terms",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C09",
+  "title": "Uniqueness of the lowest K-type inside a discrete-series representation",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C10",
+  "title": "Count the degree and archimedean places of a CM field",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C11",
+  "title": "Glue chartwise regularizations with a smooth maximum",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C12",
+  "title": "A zero displacement fixes a frame in local coordinates",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C13",
+  "title": "Descend a smooth dual functional to a quotient",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C14",
+  "title": "Cohomological pullback reverses the order of composition",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C15",
+  "title": "An indicator of bV is invariant under right multiplication by V",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "C16",
+  "title": "Vanishing of additive Galois cohomology in every positive degree",
+  "family": "Cluster representatives",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D01",
+  "title": "Typed declaration dependencies",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D02",
+  "title": "Release identity, provenance and replay",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D03",
+  "title": "Physical line census, imports and source witnesses",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D04",
+  "title": "Scope and filter sensitivity",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D05",
+  "title": "Independent projections of the same program",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D06",
+  "title": "Direct use and typed fan-out",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D07",
+  "title": "Walk multiplicity and mixed horizons",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D08",
+  "title": "Unique shortest-distance shells and cumulative reach",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D09",
+  "title": "Percentile heat and attention leaderboard",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D10",
+  "title": "Random-surfer attention",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D11",
+  "title": "Target closures, masks and distance",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D12",
+  "title": "Source-linked shortest routes and pillar matrix",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D13",
+  "title": "Every-route gateways and dominator subtrees",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D14",
+  "title": "Library frontier and downstream propagation",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D15",
+  "title": "Assign fields with explicit evidence and fractional mass",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D16",
+  "title": "Subject profiles of individual prerequisite sets",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D17",
+  "title": "Directed field flow, section heat and scope overlays",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D18",
+  "title": "Combined assignments, drill-down and field-by-context atlas",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D19",
+  "title": "Premise bundle as one directed hyperedge",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D20",
+  "title": "What pair projection forgets",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D21",
+  "title": "Shared inputs versus shared users",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D22",
+  "title": "Exact equivalence classes and near-duplicate overlap",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D23",
+  "title": "Rarity-weighted Jaccard and independent threshold joins",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D24",
+  "title": "Exhaustive prefix-filtered similarity search",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D25",
+  "title": "Frequent co-use and overlapping families",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D26",
+  "title": "Rank an association by frequency and specificity",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D27",
+  "title": "Higher arity, anti-monotone pruning and postings",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D28",
+  "title": "Closed families and directional completion",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D29",
+  "title": "Test sensitivity to thresholds and source concentration",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D30",
+  "title": "Represent a theorem by its neighbourhood roles",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D31",
+  "title": "Fit context k-means and vary its initialization",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D32",
+  "title": "Choose a coarse resolution and diagnose separation",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D33",
+  "title": "Retain second choices and ambiguous boundaries",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D34",
+  "title": "Weighted Ward merges of microclusters",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D35",
+  "title": "Local modularity, multilevel aggregation and connectivity",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D36",
+  "title": "Compare partitions across methods, resolutions and missing labels",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D37",
+  "title": "Co-user agreement against an independence baseline",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D38",
+  "title": "One owner, many uses and a product breakdown structure",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D39",
+  "title": "Minimize duplication under balance and eligibility constraints",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D40",
+  "title": "Choose exact cuts on a bounded ordered grid",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D41",
+  "title": "Count distinct or weighted support in overlapping intervals",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D42",
+  "title": "Propagate transitive-support sets to a fixed point",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D43",
+  "title": "Package gateways in a chosen witness tree",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D44",
+  "title": "Landmark resemblance and asymmetric containment",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D45",
+  "title": "Select five landmarks for coverage, separation and depth",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D46",
+  "title": "Community resolution and internal or boundary hubs",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D47",
+  "title": "Dispersion across consumer contexts and breadth-weighted reuse",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D48",
+  "title": "Compare shortlist stability, floors and consensus",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D49",
+  "title": "Keep the Pareto frontier of attention choices",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D50",
+  "title": "Distinguish a multi-input step from alternative routes",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D51",
+  "title": "Choose a feasible reading order and charge shared work once",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D52",
+  "title": "Measure the peak set of live prerequisites",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D53",
+  "title": "Account for context switches and question coverage",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D54",
+  "title": "Recover an unsupported efficient plan with a hard budget",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "D55",
+  "title": "Budgeted search with deferred obligations and a bounded frontier",
+  "family": "Proof analytics",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G01",
+  "title": "Keep ψ while the cyclotomic host changes",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G02",
+  "title": "Select auxiliary primes with several simultaneous requirements",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G03",
+  "title": "Supply prime norms and controlling estimates over short intervals",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G04",
+  "title": "Realize many local specifications in one automorphic representation",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G05",
+  "title": "Attach an ℓ-adic Galois representation and compare it place by place",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G06",
+  "title": "Use congruences and integral realizations to pass between automorphic weights",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G07",
+  "title": "Extract usable local information from a large Galois image",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G08",
+  "title": "Bound a locally trivial global cohomology group by duality",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G09",
+  "title": "Control every layer by passing to a cyclotomic tower",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G10",
+  "title": "Split the obstruction by parity and treat 2 separately",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G11",
+  "title": "At most one bounded integer can approach a fixed ℓ-adic center this closely",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G12",
+  "title": "Choose an entire good interval after excluding exceptional twists",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G13",
+  "title": "Pay for all coefficient primes with one nonzero integer",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G14",
+  "title": "Separate the exceptional coefficient primes and sum the complementary cases",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G15",
+  "title": "Transport a window, its rank scale and its cutoff together",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G16",
+  "title": "Build a dense progression-free set by encoding a sphere",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G17",
+  "title": "Use one arithmetic host to satisfy both estimates",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G18",
+  "title": "Use the local field attached to a place",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G19",
+  "title": "Transfer a form through a theta kernel and identify its period",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G20",
+  "title": "Match test functions in a common quotient, place by place",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G21",
+  "title": "Regularize a representative while preserving the information tested downstream",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G22",
+  "title": "Turn the graph of matched pairs into a single nonzero scalar",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G23",
+  "title": "Compute a theta average from an Eisenstein special value, with its normalization",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G24",
+  "title": "Continue an Eisenstein family past its half-plane of convergence",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G25",
+  "title": "Choose a common grid and ensure that its tests separate the required data",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G26",
+  "title": "Compare a self-intersection with a height via a Chow form",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G27",
+  "title": "Count small lattice elements by small sections",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G28",
+  "title": "Transport integrality along a chain and track accumulated denominators",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G29",
+  "title": "Force a divisor in a minor by reducing the two products",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G30",
+  "title": "Convert divisibility and metric size into a slope inequality",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G31",
+  "title": "Repeat lifts to buy multiplicity, balancing two opposing costs",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G32",
+  "title": "Identify the main term under two descriptions before bounding excess",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G33",
+  "title": "Fourier-invert a Frobenius class indicator and separate bad primes",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G34",
+  "title": "Average over a subgroup, keep its annihilator and bound extra survivors",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G35",
+  "title": "Normalize a bracket and account for every ε loss",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G36",
+  "title": "Use an auxiliary determinant to turn multiplicity into a point bound",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G37",
+  "title": "Seek divisibility of normalized CM theta derivatives at inert primes",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G38",
+  "title": "Sum the path quadric two ways and separate its zero mode",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G39",
+  "title": "Represent products on a CM path by theta sections of line bundles",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G40",
+  "title": "Use a metaplectic theta representation to organize Gauss-sum coefficients",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G41",
+  "title": "Detect allowable weights by interlacing and a period of multiplicity one",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G42",
+  "title": "Move up a tower of theta lifts and track nonvanishing and norms",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G43",
+  "title": "Normalize CM factors before comparing archimedean and integral sizes",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G44",
+  "title": "Compute rank and mass terms explicitly to expose cancellation",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G45",
+  "title": "Counter a per-lift cost by twisting, dividing or averaging an integral structure",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G46",
+  "title": "Use a relative trace or a projected norm to control approximate orthogonality",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G47",
+  "title": "Weaken vanishing of a class-group eigenspace to control of its size",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G48",
+  "title": "Read covolumes and congruences from an integral lattice of forms",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G49",
+  "title": "Package one coherent system of spaces, lattices, periods and local valuations",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G50",
+  "title": "Enforce permissible ranks, parities and signatures before a lift",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "G51",
+  "title": "Use base change to transfer automorphic information between fields",
+  "family": "Arithmetic and geometry",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H01",
+  "title": "Reason backward from the goal and forward from the available data",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H02",
+  "title": "Give one object two usable representations",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H03",
+  "title": "Grant a module on the first pass and audit a warrant on the second",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H04",
+  "title": "Expand a node from its role to its statement and proof",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H05",
+  "title": "Independently check the specification and certificate",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H06",
+  "title": "Extract the parameter dependence from a qualitative argument",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H07",
+  "title": "Exhaust the cases and identify the result that closes each",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H08",
+  "title": "Check a repaired statement where it is consumed",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H09",
+  "title": "Reflect a mathematical predicate into a checkable finite computation",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H10",
+  "title": "Split a verification across specialists and reassemble the inputs",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H11",
+  "title": "Check the case cover and the certificates separately",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H12",
+  "title": "Propagate a changed bound all the way to its final application",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H13",
+  "title": "Normalize, look for a sharp example and test a stronger conclusion",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H14",
+  "title": "Turn a visual incidence into an existence condition",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "H15",
+  "title": "Reconstruct a proof for a new reader and compare against the original",
+  "family": "Reading practice",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L01",
+  "title": "Preview the question and integrate background knowledge",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L02",
+  "title": "Adjust omitted steps to prior knowledge",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L03",
+  "title": "Recognize an underlying principle and build domain-specific chunks",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L04",
+  "title": "Test performance on the destination task",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L05",
+  "title": "Separate time, load, accuracy and perceived learning",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L06",
+  "title": "Compare two cases by matching their roles",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L07",
+  "title": "Vary the concrete example while preserving the structure",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L08",
+  "title": "Coordinate a diagram, a formula and a linear explanation",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L09",
+  "title": "Trace a transformation by gesture or by words",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L10",
+  "title": "Elicit a prediction, demand an explanation and compare it with a key",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L11",
+  "title": "Pause at meaningful event boundaries",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L12",
+  "title": "Recheck relational inference after a delay or sleep",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L13",
+  "title": "Score a global summary, a local warrant and a new proof separately",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L14",
+  "title": "Read once for the argument and again for a particular inference",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L15",
+  "title": "Explain why each step follows",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L16",
+  "title": "Separate domain reasoning from its language or sensory input",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L17",
+  "title": "Test a feeling of insight against an independent answer",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L18",
+  "title": "Integrate overlapping examples and distinguish similar witnesses",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L19",
+  "title": "Use a familiar schema to interpret a new case",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L20",
+  "title": "Reconstruct a proof or diagram from memory",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L21",
+  "title": "Space encounters with the same structure",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L22",
+  "title": "Interleave problems that require different decisions",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L23",
+  "title": "Teach a worked example, then fade a step",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L24",
+  "title": "Have the learner generate a candidate before instruction",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L25",
+  "title": "Vote independently, discuss and answer a fresh question",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L26",
+  "title": "Track whether a group engages with a proposed reason",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L27",
+  "title": "Place a visual explanation beside the feature it describes",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L28",
+  "title": "Remove details that draw attention away from the inference",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L29",
+  "title": "Make an expression navigable without relying on the diagram",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L30",
+  "title": "Expose the formal state behind a readable explanation",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L31",
+  "title": "Reveal an intermediate proof state or generate explanatory prose",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L32",
+  "title": "Distinguish an exact symbolic relation from an approximate visual judgment",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L33",
+  "title": "Vary how much earlier context a reader can use",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L34",
+  "title": "Record confidence and revisit the part with the weakest warrant",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L35",
+  "title": "Judge a concise summary or an oral explanation against independent criteria",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L36",
+  "title": "Choose independent work or split the load between specialists",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L37",
+  "title": "Use alternative input channels for mathematical expressions",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L38",
+  "title": "Check whether a mixed practice effect replicates",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "L39",
+  "title": "Use cumulative practice data to estimate time and accuracy separately",
+  "family": "Learning research",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M01",
+  "title": "A strip made into a spectrum",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M02",
+  "title": "Comparing a local geometric trace with a global spectral trace",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M03",
+  "title": "A shrinking cutoff at a singular archimedean endpoint",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M04",
+  "title": "Isolating one prime power with a compactly supported test",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M05",
+  "title": "Clustered zeros and the cost of separating their coordinates",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M06",
+  "title": "Proving trace class before identifying the trace",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M07",
+  "title": "Calibrating Haar measure against a computable normalization",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M08",
+  "title": "Testing over ℚ(√5) by quadratic factorization",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M09",
+  "title": "A window for the second moment of pairs of zeros",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M10",
+  "title": "A finite Weil matrix, its positive directions and its second moment",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M11",
+  "title": "A single Hilbert-space inequality for a conjugation-invariant multiset",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M12",
+  "title": "A short interval in the height of zeros",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M13",
+  "title": "A reciprocal Dirichlet series turns Möbius cancellation into zero exclusion",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M14",
+  "title": "Evaluating a completed cubic-theta sum in two ways",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M15",
+  "title": "Recursive mean-square bounds for a family of characters",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M16",
+  "title": "Balancing the scales, then detecting exceptional zero contributions",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M17",
+  "title": "Integrating actual low-slope ranks to remove a logarithm",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M18",
+  "title": "Matching arguments before taking the weighted character average",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M19",
+  "title": "Moving a positive real pole into two nonreal frequencies",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "M20",
+  "title": "From an integral upper bound to a pointwise bound on a shorter window",
+  "family": "Other RH approaches",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S01",
+  "title": "Combine a model of the proof with expert practice and observations of readers",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S02",
+  "title": "Move backward to orient, forward to verify and sideways to compare",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S03",
+  "title": "Compare rankings that value different kinds of importance",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S04",
+  "title": "Evaluate a reading route on content held in common",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S05",
+  "title": "Allocate attention through a named interface and trace the correction",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S06",
+  "title": "Distinguish three-to-five-way co-use, a mathematical join and an instructional block",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S07",
+  "title": "Measure interactions among teaching components",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S08",
+  "title": "Check when a study order depends on prior expertise",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S09",
+  "title": "Freeze the test and distinguish exploration from replication",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "S10",
+  "title": "Count timeouts when comparing time to mastery",
+  "family": "Strategy and evaluation",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V01",
+  "title": "Two paths must meet at the same object",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V02",
+  "title": "Order the choices and distinguish what stays fixed",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V03",
+  "title": "Synchronize independently supplied witnesses",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V04",
+  "title": "Disassemble the budget and recombine it",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V05",
+  "title": "Compare two realizations in a common target",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V06",
+  "title": "Show what vanishes, what survives and what still costs",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V07",
+  "title": "Track which entries of a mathematical object change",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V08",
+  "title": "Draw the fan-out from one common theorem",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V09",
+  "title": "Locate each specialist input at the first place it is needed",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V10",
+  "title": "Make exponent slack visible on one number line",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V11",
+  "title": "Overlay a normalized kernel and its entire good interval",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V12",
+  "title": "Put the requested and available ranges on the same axis",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V13",
+  "title": "Find where two opposing cost exponents cross",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V14",
+  "title": "Plot both coordinates of a hypothetical zero",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V15",
+  "title": "Display orders of magnitude without erasing exact counts",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V16",
+  "title": "Change one condition and recompute the consequence",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V17",
+  "title": "Trace one proof path and open its evidence",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V18",
+  "title": "Compare five valid reading orders by objective",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V19",
+  "title": "Read directional traffic from a matrix or heat map",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V20",
+  "title": "Show shares of a finite classified population",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V21",
+  "title": "Inspect overlaps, competing partitions and nested packages",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V22",
+  "title": "Compare clustering resolutions before following a representative",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ },
+ {
+  "id": "V23",
+  "title": "Mark the kind of evidence an arrow carries",
+  "family": "Visual method",
+  "page": "[workspace reference]"
+ }
+]

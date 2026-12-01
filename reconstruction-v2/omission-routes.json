@@ -1,0 +1,665 @@
+{
+  "773447": [
+    {
+      "id": 773447,
+      "name": "Formalism.L2.Col.mem_localization_standardLattice",
+      "file": "Formalism/LocalToGlobal/Columns/StdLatUnimodular.lean",
+      "line": 558,
+      "target_mask": 31,
+      "target_distance": 15
+    },
+    {
+      "id": 66978,
+      "name": "GlobalTheory.TopStep.mem_stdAt",
+      "file": "Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean",
+      "line": 131,
+      "target_mask": 31,
+      "target_distance": 14,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 67015,
+      "name": "GlobalTheory.TopStep.mem_stdAt_succ",
+      "file": "Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean",
+      "line": 364,
+      "target_mask": 31,
+      "target_distance": 13,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 67016,
+      "name": "GlobalTheory.TopStep.extI",
+      "file": "Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean",
+      "line": 373,
+      "target_mask": 31,
+      "target_distance": 12,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 29492,
+      "name": "GlobalTheory.Mem.Col2.extQ",
+      "file": "Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/CardStabilizerForgetFr.lean",
+      "line": 387,
+      "target_mask": 31,
+      "target_distance": 11,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 30086,
+      "name": "GlobalTheory.Mem.Col2.extTop",
+      "file": "Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/CongruenceLevelEqDepthSucc.lean",
+      "line": 374,
+      "target_mask": 31,
+      "target_distance": 10,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 34562,
+      "name": "GlobalTheory.Mem.Col2.TC.perIn",
+      "file": "Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/LatAtLattice.lean",
+      "line": 94,
+      "target_mask": 31,
+      "target_distance": 9,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 34565,
+      "name": "GlobalTheory.Mem.Col2.TC.Laws",
+      "file": "Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/LatAtLattice.lean",
+      "line": 112,
+      "target_mask": 31,
+      "target_distance": 8,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 36753,
+      "name": "GlobalTheory.Mem.Top.Bl.ColW",
+      "file": "Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/PositionOfIntro.lean",
+      "line": 23,
+      "target_mask": 31,
+      "target_distance": 7,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 559048,
+      "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 44,
+      "target_mask": 31,
+      "target_distance": 6,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 559049,
+      "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 69,
+      "target_mask": 31,
+      "target_distance": 5,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 556496,
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "target_mask": 31,
+      "target_distance": 4,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514632,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 3,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514633,
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "target_mask": 31,
+      "target_distance": 2,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1063436,
+      "name": "allChi",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 1,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1022212,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "target_mask": 4,
+      "target_distance": 0,
+      "incoming_edge_mask": 2
+    }
+  ],
+  "556496": [
+    {
+      "id": 556496,
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "target_mask": 31,
+      "target_distance": 4
+    },
+    {
+      "id": 514632,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 3,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514633,
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "target_mask": 31,
+      "target_distance": 2,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1063436,
+      "name": "allChi",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 1,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1022212,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "target_mask": 4,
+      "target_distance": 0,
+      "incoming_edge_mask": 2
+    }
+  ],
+  "502037": [
+    {
+      "id": 502037,
+      "name": "UpperTheory.One.vwin_of_row",
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean",
+      "line": 4,
+      "target_mask": 31,
+      "target_distance": 4
+    },
+    {
+      "id": 514632,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 3,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514633,
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "target_mask": 31,
+      "target_distance": 2,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1063436,
+      "name": "allChi",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 1,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1022212,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "target_mask": 4,
+      "target_distance": 0,
+      "incoming_edge_mask": 2
+    }
+  ],
+  "877937": [
+    {
+      "id": 877937,
+      "name": "Formalism.REAL.star_one_div_two_I",
+      "file": "Formalism/RealPlaceAnalysis/RealPlaceTaylor/CartanInvolutionConjTransposeMul.lean",
+      "line": 126,
+      "target_mask": 31,
+      "target_distance": 11
+    },
+    {
+      "id": 877938,
+      "name": "Formalism.REAL.complex_parts_mem_lie_algebra_holds",
+      "file": "Formalism/RealPlaceAnalysis/RealPlaceTaylor/CartanInvolutionConjTransposeMul.lean",
+      "line": 129,
+      "target_mask": 31,
+      "target_distance": 10,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 671428,
+      "name": "PositivityTheory.CW.e3b",
+      "file": "Development/WeilBound/CoreStatements/PublishedTheorems/CasselmanWallach/HilbertSchmidtSqEq.lean",
+      "line": 40,
+      "target_mask": 31,
+      "target_distance": 9,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 671248,
+      "name": "PositivityTheory.CW.cw_of",
+      "file": "Development/WeilBound/CoreStatements/PublishedTheorems/CasselmanWallach/CwOf.lean",
+      "line": 36,
+      "target_mask": 31,
+      "target_distance": 8,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 671360,
+      "name": "PositivityTheory.CWB.casselmanWallach",
+      "file": "Development/WeilBound/CoreStatements/PublishedTheorems/CasselmanWallach/FinalB.lean",
+      "line": 8,
+      "target_mask": 31,
+      "target_distance": 7,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 556353,
+      "name": "UpperTheory.LiteratureTheorems.casselman_wallach_of_literature",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 321,
+      "target_mask": 31,
+      "target_distance": 6,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 556493,
+      "name": "UpperTheory.LiteratureTheorems.published_results_eigen",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 666,
+      "target_mask": 31,
+      "target_distance": 5,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 556496,
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "target_mask": 31,
+      "target_distance": 4,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514632,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 3,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514633,
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "target_mask": 31,
+      "target_distance": 2,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1063436,
+      "name": "allChi",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 1,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1022212,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "target_mask": 4,
+      "target_distance": 0,
+      "incoming_edge_mask": 2
+    }
+  ],
+  "155069": [
+    {
+      "id": 155069,
+      "name": "GlobalTheory.BRing.θ_a",
+      "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/DvdOfEqZero.lean",
+      "line": 77,
+      "target_mask": 31,
+      "target_distance": 9
+    },
+    {
+      "id": 159886,
+      "name": "GlobalTheory.BRing.exists_bFrame",
+      "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsBFrame.lean",
+      "line": 203,
+      "target_mask": 31,
+      "target_distance": 8,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 553784,
+      "name": "UpperTheory.Lit.prismaticDieudonneHodge",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/PrismaticDieudonne/PrismaticDieudonneHodge.lean",
+      "line": 19,
+      "target_mask": 31,
+      "target_distance": 7,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 553785,
+      "name": "UpperTheory.Lit.farguesExact",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/PrismaticDieudonne/PrismaticDieudonneHodge.lean",
+      "line": 27,
+      "target_mask": 31,
+      "target_distance": 6,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 556467,
+      "name": "UpperTheory.LiteratureTheorems.fargues_exact_of_literature",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 549,
+      "target_mask": 31,
+      "target_distance": 5,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 556496,
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "target_mask": 31,
+      "target_distance": 4,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514632,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 3,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514633,
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "target_mask": 31,
+      "target_distance": 2,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1063436,
+      "name": "allChi",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 1,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1022212,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "target_mask": 4,
+      "target_distance": 0,
+      "incoming_edge_mask": 2
+    }
+  ],
+  "887194": [
+    {
+      "id": 887194,
+      "name": "Formalism.MainNotions.LatticeGluingRadicals.k_radL_le",
+      "file": "Formalism/SharpRestriction/CuspSpanNormBounds/LatticeGluingRadicals.lean",
+      "line": 8746,
+      "target_mask": 31,
+      "target_distance": 24
+    },
+    {
+      "id": 887202,
+      "name": "Formalism.MainNotions.LatticeGluingRadicals.k_oneside",
+      "file": "Formalism/SharpRestriction/CuspSpanNormBounds/LatticeGluingRadicals.lean",
+      "line": 8823,
+      "target_mask": 31,
+      "target_distance": 23,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 887216,
+      "name": "Formalism.MainNotions.LatticeGluingRadicals.k_thmA_deg",
+      "file": "Formalism/SharpRestriction/CuspSpanNormBounds/LatticeGluingRadicals.lean",
+      "line": 9145,
+      "target_mask": 31,
+      "target_distance": 22,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 887217,
+      "name": "Formalism.MainNotions.LatticeGluingRadicals.z_ThmADeg",
+      "file": "Formalism/SharpRestriction/CuspSpanNormBounds/LatticeGluingRadicals.lean",
+      "line": 9238,
+      "target_mask": 31,
+      "target_distance": 21,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 887218,
+      "name": "Formalism.MainNotions.LatticeGluingRadicals.lattice_theorem_A_from_degenerate",
+      "file": "Formalism/SharpRestriction/CuspSpanNormBounds/LatticeGluingRadicals.lean",
+      "line": 9241,
+      "target_mask": 31,
+      "target_distance": 20,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 887219,
+      "name": "Formalism.MainNotions.LatticeGluingRadicals.theorem_A_section",
+      "file": "Formalism/SharpRestriction/CuspSpanNormBounds/LatticeGluingRadicals.lean",
+      "line": 9243,
+      "target_mask": 31,
+      "target_distance": 19,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 883116,
+      "name": "Formalism.MainNotions.BridgeLemma.word_theorem_a_admissible",
+      "file": "Formalism/SharpRestriction/CuspSpanNormBounds/BruhatCellsKronecker/MinkowskiDividesFactorialOfBound.lean",
+      "line": 26,
+      "target_mask": 31,
+      "target_distance": 18,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 106044,
+      "name": "GlobalTheory.Core.Deg.rowsDeg_at_record",
+      "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DegenerateCollisionRowBoundAtParams.lean",
+      "line": 15,
+      "target_mask": 31,
+      "target_distance": 17,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 106043,
+      "name": "GlobalTheory.T.degenerateCollision_rowBound_at_sizeData",
+      "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DegenerateCollisionRowBoundAtParametersStatement.lean",
+      "line": 13,
+      "target_mask": 31,
+      "target_distance": 16,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 105411,
+      "name": "GlobalTheory.Core.Deg.collS_on",
+      "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CollSOn.lean",
+      "line": 16,
+      "target_mask": 31,
+      "target_distance": 15,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 106045,
+      "name": "GlobalTheory.Core.Deg.degenerate_and_collisions_uncond",
+      "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DegenerateTermsAndCollisionBoundsUniformWidths.lean",
+      "line": 57,
+      "target_mask": 31,
+      "target_distance": 14,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 106046,
+      "name": "GlobalTheory.T.degenerateTerms_and_collisionBounds_uniform_widths",
+      "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DegenerateTermsAndCollisionBoundsUniformWidthsStatement.lean",
+      "line": 45,
+      "target_mask": 31,
+      "target_distance": 13,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 106154,
+      "name": "GlobalTheory.Core.Rk.rowDiag_of_siegelWeilUnitary",
+      "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DiagonalRowOfSiegelWeilUnitary.lean",
+      "line": 50,
+      "target_mask": 31,
+      "target_distance": 12,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 106155,
+      "name": "GlobalTheory.T.diagonalRow_of_siegelWeil_unitary",
+      "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/DiagonalRowOfSiegelWeilUnitaryStatement.lean",
+      "line": 45,
+      "target_mask": 31,
+      "target_distance": 11,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 557886,
+      "name": "GlobalTheory.miStarRow_alt_alt",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTheoremPublishedInputsThird.lean",
+      "line": 22,
+      "target_mask": 31,
+      "target_distance": 10,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 557887,
+      "name": "GlobalTheory.T.main_theorem_published_inputs_third_alt_alt",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTheoremPublishedInputsThird.lean",
+      "line": 34,
+      "target_mask": 31,
+      "target_distance": 9,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 558173,
+      "name": "GlobalTheory.Fc.S0.Open0ProofU.open_orbit_of_unramified_exponents_alt",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/OpenOrbitOfUnramifiedExponents.lean",
+      "line": 39,
+      "target_mask": 31,
+      "target_distance": 8,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 558174,
+      "name": "GlobalTheory.T.open0_of_unitary_group_hypotheses",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/OpenOrbitOfUnramifiedExponents.lean",
+      "line": 75,
+      "target_mask": 31,
+      "target_distance": 7,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 559048,
+      "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 44,
+      "target_mask": 31,
+      "target_distance": 6,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 559049,
+      "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 69,
+      "target_mask": 31,
+      "target_distance": 5,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 556496,
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "target_mask": 31,
+      "target_distance": 4,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514632,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 3,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 514633,
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "target_mask": 31,
+      "target_distance": 2,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1063436,
+      "name": "allChi",
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "target_mask": 31,
+      "target_distance": 1,
+      "incoming_edge_mask": 2
+    },
+    {
+      "id": 1022212,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "file": "Main.lean",
+      "line": 8,
+      "target_mask": 4,
+      "target_distance": 0,
+      "incoming_edge_mask": 2
+    }
+  ]
+}

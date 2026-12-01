@@ -1,0 +1,38 @@
+{
+  "original_release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "earlier_public_release": "2026-10-06",
+  "earlier_announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+  "earlier_repository": "openai/math",
+  "earlier_commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "git_blobs": [
+    {
+      "path": "preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex",
+      "git_blob": "268c4e3206d460c617d3d2129742a72b831b3def",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex"
+    },
+    {
+      "path": "preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex",
+      "git_blob": "2000faddbbebac5de0ecfe0b962534ea61a852d5",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex"
+    },
+    {
+      "path": "preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/build/sections/04-theta.tex",
+      "git_blob": "a21319f3c8d08880a4732d3e37a18516b8accb98",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/build/sections/04-theta.tex"
+    },
+    {
+      "path": "preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/build/paper.tex",
+      "git_blob": "7e41c77c252348369ca0fb99cbe389271ba6ce86",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/build/paper.tex"
+    }
+  ],
+  "author_report": "https://alpo.ge/remark.pdf#page=2",
+  "edition_32_zip_sha256": "7d3be9d3d1e0e89677ac439a1a38b6b5d643b994af355602fec509032f22f9f7",
+  "additional_pinned_proof": {
+    "public_by": "2026-10-10",
+    "public_record": "https://github.com/GTimG/QuasiRiemannTracker/pull/6",
+    "commit": "ec626ec9c0e7ab7b29f6c916314932caeb4df39a",
+    "statement_git_blob": "dd5ee8a81645ce3db9d9706d79f6737947cfddd2",
+    "statement": "https://github.com/GTimG/QuasiRiemannTracker/blob/ec626ec9c0e7ab7b29f6c916314932caeb4df39a/proofs/akashlevy-20261009-weighted-numerator/formalization/WeightedQRH/Statements.lean#L8-L18"
+  }
+}

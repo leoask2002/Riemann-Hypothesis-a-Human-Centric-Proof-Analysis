@@ -1,0 +1,8 @@
+{
+  "checked_raw_edge_witnesses": 4034916,
+  "checked_result_to_gateway_memberships": 7779564,
+  "csv_rows": 648297,
+  "exhaustive_dp_fixture": true,
+  "unbounded_independent_BFS_checks": 15,
+  "complete_memberships": 3
+}

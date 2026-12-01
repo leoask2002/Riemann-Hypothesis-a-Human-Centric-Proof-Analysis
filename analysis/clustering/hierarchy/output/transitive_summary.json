@@ -1,0 +1,33 @@
+{
+  "levels": [
+    [
+      1,
+      5,
+      25,
+      3432539,
+      3646501,
+      3370077,
+      52711,
+      47494,
+      52599
+    ],
+    [
+      2,
+      25,
+      125,
+      4600338,
+      4610465,
+      4310178,
+      59731,
+      54223,
+      59033
+    ]
+  ],
+  "independent_full_BFS_checks": 15,
+  "fixed_point_sweeps": [
+    2
+  ],
+  "five_target_transitive_excess": 2593119,
+  "members": 648297,
+  "distinct_leaf_assignments": 125
+}

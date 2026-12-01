@@ -1,0 +1,31 @@
+{
+  "checks": "Sorted unique IDs, nonempty target mask, five target distances, minimum distance, mapped release-relative source path and physical line bounds.",
+  "catalog_sha256": "4a0b4be31f4a508cd77b8b4bc6bc77490abda8a0eec9c782f6aab6af592dc869",
+  "inventory_sha256": "aab513080c72260bf05a5bf89192d3c10bf62b9c45bfb08ab09d754f1cb82639",
+  "original_source_files": 175187,
+  "catalog_files": 146355,
+  "verified_catalog_rows": 807003,
+  "kinds": {
+    "abbrev": 9480,
+    "class": 31,
+    "def": 138028,
+    "generated": 5,
+    "inductive": 78,
+    "instance": 5475,
+    "lemma": 28177,
+    "other": 11,
+    "structure": 5598,
+    "theorem": 620120
+  },
+  "literal_declaration_lines_in_range": 806998,
+  "generated_rows_with_original_line_zero": [
+    733313,
+    733320,
+    733323,
+    733329,
+    733333
+  ],
+  "generator_and_original_template_locators_verified": 5,
+  "unresolved_location_or_mask_errors": 0,
+  "scope_limit": "A valid physical location gives a source anchor; it does not independently identify a proof term or establish its mathematical interpretation."
+}

@@ -1,0 +1,653 @@
+[
+  {
+    "id": "A01",
+    "urls": [
+      "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+      "https://arxiv.org/abs/1912.00853"
+    ]
+  },
+  {
+    "id": "A02",
+    "urls": [
+      "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+      "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+    ]
+  },
+  {
+    "id": "A03",
+    "urls": [
+      "https://arxiv.org/abs/1806.04930",
+      "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+    ]
+  },
+  {
+    "id": "A04",
+    "urls": [
+      "https://arxiv.org/abs/1512.03144",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf"
+    ]
+  },
+  {
+    "id": "A05",
+    "urls": [
+      "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+      "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+    ]
+  },
+  {
+    "id": "A06",
+    "urls": [
+      "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+      "https://www.cs.uleth.ca/~kadiri/articles/explicit_zerofree_regions_for_dirichlet_l_functions.pdf"
+    ]
+  },
+  {
+    "id": "A07",
+    "urls": [
+      "https://arxiv.org/abs/0808.1408",
+      "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+    ]
+  },
+  {
+    "id": "A08",
+    "urls": [
+      "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+      "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+    ]
+  },
+  {
+    "id": "A09",
+    "urls": [
+      "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+      "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf"
+    ]
+  },
+  {
+    "id": "A10",
+    "urls": [
+      "https://arxiv.org/abs/2202.01837",
+      "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf"
+    ]
+  },
+  {
+    "id": "A11",
+    "urls": [
+      "https://arxiv.org/abs/1512.03144",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf"
+    ]
+  },
+  {
+    "id": "A12",
+    "urls": [
+      "https://arxiv.org/abs/1912.00853",
+      "https://www.ibr.cs.tu-bs.de/courses/ws2425/ag/material/papers/Ch4/Fortune-1987-voronoi.pdf?lang=en"
+    ]
+  },
+  {
+    "id": "A13",
+    "urls": [
+      "https://algo.inria.fr/flajolet/Publications/book.pdf",
+      "https://www-users.cse.umn.edu/~odlyzko/doc/arch/singularity.anal.pdf"
+    ]
+  },
+  {
+    "id": "A14",
+    "urls": [
+      "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+      "https://arxiv.org/abs/1512.03144"
+    ]
+  },
+  {
+    "id": "A15",
+    "urls": [
+      "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+      "https://arxiv.org/abs/1912.00853"
+    ]
+  },
+  {
+    "id": "A16",
+    "urls": [
+      "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf",
+      "https://arxiv.org/abs/0808.1408"
+    ]
+  },
+  {
+    "id": "A17",
+    "urls": [
+      "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+      "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+    ]
+  },
+  {
+    "id": "A18",
+    "urls": [
+      "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+      "https://arxiv.org/abs/math/0507502"
+    ]
+  },
+  {
+    "id": "A19",
+    "urls": [
+      "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf",
+      "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+    ]
+  },
+  {
+    "id": "A20",
+    "urls": [
+      "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf",
+      "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+    ]
+  },
+  {
+    "id": "A21",
+    "urls": [
+      "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+      "https://arxiv.org/abs/2004.09765"
+    ]
+  },
+  {
+    "id": "A22",
+    "urls": [
+      "https://arxiv.org/abs/1409.2357",
+      "https://arxiv.org/abs/2006.13771"
+    ]
+  },
+  {
+    "id": "A23",
+    "urls": [
+      "https://www.math.tau.ac.il/~rudnick/papers/KeatingRudnickIMRNfinal.pdf",
+      "https://web.williams.edu/Mathematics/sjmiller/public_html/RH/KeatingSnaith_RandomMatrixThAndZeta%28s%2Bit%29.pdf"
+    ]
+  },
+  {
+    "id": "A24",
+    "urls": [
+      "https://link.springer.com/article/10.1007/s40993-017-0079-5",
+      "https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n2-p09.pdf"
+    ]
+  },
+  {
+    "id": "A25",
+    "urls": [
+      "https://arxiv.org/abs/math/9901141",
+      "https://link.springer.com/article/10.1007/s40993-017-0079-5"
+    ]
+  },
+  {
+    "id": "A26",
+    "urls": [
+      "https://arxiv.org/pdf/1912.00853",
+      "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+    ]
+  },
+  {
+    "id": "C01",
+    "urls": [
+      "https://stacks.math.columbia.edu/tag/0C4S",
+      "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/musix2.pdf"
+    ]
+  },
+  {
+    "id": "C02",
+    "urls": [
+      "https://stacks.math.columbia.edu/tag/0C4S",
+      "https://pi.math.cornell.edu/~tsh/cornell-only/cox-little-schenck-toric.pdf"
+    ]
+  },
+  {
+    "id": "C03",
+    "urls": [
+      "https://msp.org/pjm/2009/239-2/pjm-v239-n2-p01-s.pdf",
+      "https://arxiv.org/abs/math/9802056"
+    ]
+  },
+  {
+    "id": "C04",
+    "urls": [
+      "https://stacks.math.columbia.edu/tag/01KA",
+      "https://arxiv.org/abs/math/0304159"
+    ]
+  },
+  {
+    "id": "C05",
+    "urls": [
+      "https://virtualmath1.stanford.edu/~conrad/mordellsem/Notes/L06.pdf",
+      "https://www.terpconnect.umd.edu/~abarg/ECC/macwilliams1963.pdf"
+    ]
+  },
+  {
+    "id": "C06",
+    "urls": [
+      "https://www.mathnet.ru/php/archive.phtml?jrnid=mat&option_lang=eng&paperid=511&wshow=paper",
+      "https://arxiv.org/abs/math/0408311"
+    ]
+  },
+  {
+    "id": "C07",
+    "urls": [
+      "https://arxiv.org/abs/math/0105182",
+      "https://onlinelibrary.wiley.com/doi/10.1002/mana.19821090103"
+    ]
+  },
+  {
+    "id": "C08",
+    "urls": [
+      "https://arxiv.org/abs/1006.1002",
+      "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf"
+    ]
+  },
+  {
+    "id": "C09",
+    "urls": [
+      "https://arxiv.org/abs/2402.03552",
+      "https://arxiv.org/abs/1510.02650"
+    ]
+  },
+  {
+    "id": "C10",
+    "urls": [
+      "https://annals.math.princeton.edu/2018/187-2/p03",
+      "https://math.berkeley.edu/~swshin/StableGal.pdf"
+    ]
+  },
+  {
+    "id": "C11",
+    "urls": [
+      "https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/regularization.pdf",
+      "https://arxiv.org/abs/2005.04033"
+    ]
+  },
+  {
+    "id": "C12",
+    "urls": [
+      "https://arxiv.org/abs/math/9802056",
+      "https://modernrobotics.northwestern.edu/nu-gm-book-resource/4-1-2-product-of-exponentials-formula-in-the-end-effector-frame/"
+    ]
+  },
+  {
+    "id": "C13",
+    "urls": [
+      "https://www.numdam.org/item/ASENS_1977_4_10_4_441_0/",
+      "https://www.claymath.org/wp-content/uploads/2022/03/cmip013c.pdf"
+    ]
+  },
+  {
+    "id": "C14",
+    "urls": [
+      "https://www.numdam.org/articles/10.1007/BF02684373/",
+      "https://math.berkeley.edu/~swshin/StableGal.pdf"
+    ]
+  },
+  {
+    "id": "C15",
+    "urls": [
+      "https://www.numdam.org/article/PMIHES_1965__25__5_0.pdf",
+      "https://jvoight.github.io/articles/orthohecke-240123.pdf"
+    ]
+  },
+  {
+    "id": "C16",
+    "urls": [
+      "https://stacks.math.columbia.edu/tag/0A3J",
+      "https://arxiv.org/abs/1807.11564"
+    ]
+  },
+  {
+    "id": "G01",
+    "urls": [
+      "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf",
+      "https://uva.theopenscholar.com/files/ken-ono/files/037.pdf"
+    ]
+  },
+  {
+    "id": "G02",
+    "urls": [
+      "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf",
+      "https://arxiv.org/abs/1311.4600"
+    ]
+  },
+  {
+    "id": "G03",
+    "urls": [
+      "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C",
+      "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf"
+    ]
+  },
+  {
+    "id": "G04",
+    "urls": [
+      "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf",
+      "https://arxiv.org/abs/1206.0882"
+    ]
+  },
+  {
+    "id": "G05",
+    "urls": [
+      "https://math.berkeley.edu/~swshin/StableGal.pdf",
+      "https://arxiv.org/abs/1105.2242"
+    ]
+  },
+  {
+    "id": "G06",
+    "urls": [
+      "https://pmihes.centre-mersenne.org/item/10.1007/s10240-008-0016-1.pdf",
+      "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf"
+    ]
+  },
+  {
+    "id": "G07",
+    "urls": [
+      "https://www.college-de-france.fr/media/jean-pierre-serre/UPL5874918517843398173_Serre_proprie_te_s_galoisiennes_des_courbes_elliptiques.pdf",
+      "https://arxiv.org/abs/1707.07366"
+    ]
+  },
+  {
+    "id": "G08",
+    "urls": [
+      "https://arxiv.org/abs/1709.06913",
+      "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+    ]
+  },
+  {
+    "id": "G09",
+    "urls": [
+      "https://annals.math.princeton.edu/1979/190-2/p05",
+      "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en"
+    ]
+  },
+  {
+    "id": "G10",
+    "urls": [
+      "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf",
+      "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en"
+    ]
+  },
+  {
+    "id": "G11",
+    "urls": [
+      "https://arxiv.org/abs/1207.1651",
+      "https://arxiv.org/abs/math/0405392"
+    ]
+  },
+  {
+    "id": "G12",
+    "urls": [
+      "https://people.brandeis.edu/~kleinboc/47a/SchmidtGames.pdf",
+      "https://arxiv.org/abs/1508.01770"
+    ]
+  },
+  {
+    "id": "G13",
+    "urls": [
+      "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B3E68012A2D52921315F6AA9AE59CD3/S0010437X02000453a.pdf/adjoint_lvalues_and_primes_of_congruence_for_hilbert_modular_forms.pdf"
+    ]
+  },
+  {
+    "id": "G14",
+    "urls": [
+      "https://web.math.princeton.edu/~nmk/old/congKlvS.pdf",
+      "https://www.numdam.org/article/AST_2004__295__117_0.pdf"
+    ]
+  },
+  {
+    "id": "G15",
+    "urls": [
+      "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+      "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+    ]
+  },
+  {
+    "id": "G16",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+      "https://www.cs.bgu.ac.il/~elkinm/progfree_math.pdf"
+    ]
+  },
+  {
+    "id": "G17",
+    "urls": [
+      "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf",
+      "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+    ]
+  },
+  {
+    "id": "G18",
+    "urls": [
+      "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf",
+      "https://arxiv.org/pdf/1409.6824"
+    ]
+  },
+  {
+    "id": "G19",
+    "urls": [
+      "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf",
+      "https://arxiv.org/pdf/1409.6824"
+    ]
+  },
+  {
+    "id": "G20",
+    "urls": [
+      "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+      "https://annals.math.princeton.edu/2014/180-3/p04"
+    ]
+  },
+  {
+    "id": "G21",
+    "urls": [
+      "https://arxiv.org/pdf/1207.4709",
+      "https://arxiv.org/abs/1205.6025"
+    ]
+  },
+  {
+    "id": "G22",
+    "urls": [
+      "https://ocw.mit.edu/courses/18-757-representations-of-lie-groups-fall-2023/mit18_757_f23_lec07.pdf",
+      "https://arxiv.org/abs/1407.1995"
+    ]
+  },
+  {
+    "id": "G23",
+    "urls": [
+      "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+      "https://arxiv.org/pdf/1207.4709"
+    ]
+  },
+  {
+    "id": "G24",
+    "urls": [
+      "https://arxiv.org/abs/1911.02342",
+      "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+    ]
+  },
+  {
+    "id": "G25",
+    "urls": [
+      "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf",
+      "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+    ]
+  },
+  {
+    "id": "G26",
+    "urls": [
+      "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+      "https://www.numdam.org/item/ASENS_2013_4_46_4_549_0/"
+    ]
+  },
+  {
+    "id": "G27",
+    "urls": [
+      "https://arxiv.org/abs/1401.5772",
+      "https://arxiv.org/abs/1201.2221"
+    ]
+  },
+  {
+    "id": "G28",
+    "urls": [
+      "https://www.ams.org/mcom/1968-22-103/S0025-5718-1968-0226829-0/S0025-5718-1968-0226829-0.pdf",
+      "https://specfun.inria.fr/bostan/publications/BoGaSc07.pdf"
+    ]
+  },
+  {
+    "id": "G29",
+    "urls": [
+      "https://arxiv.org/abs/math/0405392",
+      "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+    ]
+  },
+  {
+    "id": "G30",
+    "urls": [
+      "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf",
+      "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+    ]
+  },
+  {
+    "id": "G31",
+    "urls": [
+      "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper",
+      "https://specfun.inria.fr/bostan/publications/BoGaSc07.pdf"
+    ]
+  },
+  {
+    "id": "G32",
+    "urls": [
+      "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+      "https://annals.math.princeton.edu/2014/180-3/p04"
+    ]
+  },
+  {
+    "id": "G33",
+    "urls": [
+      "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+      "https://www.math.uwaterloo.ca/~mrubinst/publications/Chebyshev.pdf"
+    ]
+  },
+  {
+    "id": "G34",
+    "urls": [
+      "https://www.terpconnect.umd.edu/~abarg/ECC/macwilliams1963.pdf",
+      "https://www.math.uwaterloo.ca/~mrubinst/publications/Chebyshev.pdf"
+    ]
+  },
+  {
+    "id": "G35",
+    "urls": [
+      "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+      "https://arxiv.org/abs/0903.3591"
+    ]
+  },
+  {
+    "id": "G36",
+    "urls": [
+      "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper",
+      "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+    ]
+  },
+  {
+    "id": "G37",
+    "urls": [
+      "https://web.math.princeton.edu/~nmk/old/congKlvS.pdf",
+      "https://arxiv.org/abs/math/0610163"
+    ]
+  },
+  {
+    "id": "G38",
+    "urls": [
+      "https://web.math.princeton.edu/~nmk/addmult15.pdf",
+      "https://arxiv.org/abs/0911.5508"
+    ]
+  },
+  {
+    "id": "G39",
+    "urls": [
+      "https://arxiv.org/abs/math/0610163",
+      "https://pazuki.perso.math.cnrs.fr/index_fichiers/Mumford66.pdf"
+    ]
+  },
+  {
+    "id": "G40",
+    "urls": [
+      "https://pmihes.centre-mersenne.org/item/10.1007/BF02698770.pdf",
+      "https://arxiv.org/abs/2306.11875"
+    ]
+  },
+  {
+    "id": "G41",
+    "urls": [
+      "https://www.math.lsu.edu/~hongyu/pub/ggp_hhe_final.pdf",
+      "https://arxiv.org/pdf/1409.6824"
+    ]
+  },
+  {
+    "id": "G42",
+    "urls": [
+      "https://arxiv.org/abs/1204.2969",
+      "https://arxiv.org/pdf/1207.4709"
+    ]
+  },
+  {
+    "id": "G43",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/16588908/",
+      "https://annals.math.princeton.edu/1993/138-3/p07"
+    ]
+  },
+  {
+    "id": "G44",
+    "urls": [
+      "https://web.math.princeton.edu/~jonhanke/Web-02/Mass-Formula-of-Shimura/shimura-mass.pdf",
+      "https://gaetan.chenevier.perso.math.cnrs.fr/articles/dimform.pdf"
+    ]
+  },
+  {
+    "id": "G45",
+    "urls": [
+      "https://arxiv.org/abs/0903.3591",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B3E68012A2D52921315F6AA9AE59CD3/S0010437X02000453a.pdf/adjoint_lvalues_and_primes_of_congruence_for_hilbert_modular_forms.pdf"
+    ]
+  },
+  {
+    "id": "G46",
+    "urls": [
+      "https://annals.math.princeton.edu/2014/180-3/p04",
+      "https://annals.math.princeton.edu/1995/141-2/p03"
+    ]
+  },
+  {
+    "id": "G47",
+    "urls": [
+      "https://arxiv.org/abs/0912.2121",
+      "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+    ]
+  },
+  {
+    "id": "G48",
+    "urls": [
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B3E68012A2D52921315F6AA9AE59CD3/S0010437X02000453a.pdf/adjoint_lvalues_and_primes_of_congruence_for_hilbert_modular_forms.pdf",
+      "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf"
+    ]
+  },
+  {
+    "id": "G49",
+    "urls": [
+      "https://www.math.kyoto-u.ac.jp/~ikeda/gp_revised.pdf",
+      "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+    ]
+  },
+  {
+    "id": "G50",
+    "urls": [
+      "https://arxiv.org/abs/1205.6025",
+      "https://arxiv.org/abs/1204.2969"
+    ]
+  },
+  {
+    "id": "G51",
+    "urls": [
+      "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+      "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+    ]
+  }
+]

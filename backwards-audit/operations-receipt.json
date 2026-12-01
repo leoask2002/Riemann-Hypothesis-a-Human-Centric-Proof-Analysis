@@ -1,0 +1,23 @@
+{
+  "total_rows": 78,
+  "original_edition_34a_rows": 66,
+  "original_58_bins": {
+    "0": 10,
+    "2+": 34,
+    "1": 14
+  },
+  "imported_historical_citation_entries": 121,
+  "imported_without_transcribed_date": 0,
+  "by_route": {
+    "original": 66,
+    "original pilot": 3,
+    "Sernau comparison": 9
+  },
+  "by_resolution": {
+    "derived": 60,
+    "scope": 1,
+    "open": 5,
+    "locally checked at stated inputs": 10,
+    "open at stated scope": 2
+  }
+}

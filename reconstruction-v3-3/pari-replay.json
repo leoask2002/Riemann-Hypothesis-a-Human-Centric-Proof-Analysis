@@ -1,0 +1,26 @@
+{
+  "trace-search.gp": {
+    "output_lines": 21,
+    "sha256": "1c06b4cd05435c1399014d5a64674a9841ab43d5cfe98581ebb51465b187eba6"
+  },
+  "detecting-primes.md": {
+    "output_lines": 5,
+    "sha256": "b42bb2e1c7f8c0048eeb61994286ec61a12f30731c3f60a28e3f8971c8747c6f"
+  },
+  "trace-review.md": {
+    "output_lines": 8,
+    "sha256": "d1ae3251b65ccd021d943255a833c9712815e67356a7c5dd3e15eccaa6715ab3"
+  },
+  "second-packet.md": {
+    "output_lines": 2,
+    "sha256": "5eb11cdaa8bb1b1ab76c9f242e1fc3e67972bd02a01bd9b823094a5283209196"
+  },
+  "orbit-coverage.md": {
+    "output_lines": 17,
+    "sha256": "a36e4b1836fea5dc43fbe1bc0e1544d38defae1892a95185d04f27726265c822"
+  },
+  "composite-packet.gp": {
+    "output_lines": 1,
+    "sha256": "8698e6d25ed1ae34e187a1edbe8585abf2ca3febb5b745f6382f9903ae700194"
+  }
+}

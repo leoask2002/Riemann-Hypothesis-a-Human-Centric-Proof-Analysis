@@ -1,0 +1,74 @@
+{
+  "original_source_lines_reopened": true,
+  "pinned_RH_locations": 9,
+  "parts": {
+    "comparison.md": "edf0d3d9f27e5a9a244947034cb51ef6d3f7dd5dcbcb79940348bf5bc0f611c4",
+    "earlier-window.md": "d0d994879eec5f0722f2a0402ac58f92c1cb653104a829ad84fe70e1e89cec83",
+    "phase-test.md": "28868548d285fc9417ecaca3dc6707b8202cd34ad75ec0b56b56fba9bb531c7b"
+  },
+  "combined_sha256": "7fca0177cbfc9ee26986a413a1a4b85d4ff83b76ca1083f6238822c43e4f02eb",
+  "utf8_bytes": 20677,
+  "native_page": "42726b72-ec87-819c-abeb-f881b8180547",
+  "native_probes": 130,
+  "source_links": 32,
+  "display_equations": 0,
+  "earlier_GitHub_passages": [
+    {
+      "url": "https://github.com/GTimG/QuasiRiemannTracker/blob/ec626ec9c0e7ab7b29f6c916314932caeb4df39a/proofs/akashlevy-20261009-weighted-numerator/formalization/WeightedQRH/Statements.lean#L8-L18",
+      "git_blob": "dd5ee8a81645ce3db9d9706d79f6737947cfddd2",
+      "locator_line": "theorem riemannZeta_ne_zero_of_10499_12000_lt_re"
+    },
+    {
+      "url": "https://github.com/GTimG/QuasiRiemannTracker/blob/ec626ec9c0e7ab7b29f6c916314932caeb4df39a/proofs/akashlevy-20261009-weighted-numerator/formalization/WeightedQRH/Statements.lean#L13-L18",
+      "git_blob": "dd5ee8a81645ce3db9d9706d79f6737947cfddd2",
+      "locator_line": "open scoped _root_.DirichletCharacter"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/build/paper.tex#L106",
+      "git_blob": "268c4e3206d460c617d3d2129742a72b831b3def",
+      "locator_line": "\\begin{theorem}\\label{thm:main}"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex#L679",
+      "git_blob": "2000faddbbebac5de0ecfe0b962534ea61a852d5",
+      "locator_line": "\\begin{proposition}\\label{thm:ms}"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/build/paper.tex#L66",
+      "git_blob": "7e41c77c252348369ca0fb99cbe389271ba6ce86",
+      "locator_line": "\\begin{theorem}\\label{thm:main}"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/build/paper.tex#L598",
+      "git_blob": "7e41c77c252348369ca0fb99cbe389271ba6ce86",
+      "locator_line": "\\begin{lemma}\\label{lem:divisibility}"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/README.md",
+      "git_blob": "0bd420dc5ee1c0fb5349f32a688f72eb4dd65487",
+      "locator_line": "# [The rational Hodge conjecture for CM abelian varieties](paper.pdf)"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/build/sections/04-theta.tex#L370",
+      "git_blob": "a21319f3c8d08880a4732d3e37a18516b8accb98",
+      "locator_line": "Consequently, for a rational symplectic transformation we may"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/build/sections/04-theta.tex#L523",
+      "git_blob": "a21319f3c8d08880a4732d3e37a18516b8accb98",
+      "locator_line": "vectors to the reference coordinate vectors.  Then"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/build/sections/04-theta.tex#L582",
+      "git_blob": "a21319f3c8d08880a4732d3e37a18516b8accb98",
+      "locator_line": "At a split finite place, choose as Schr\\\"odinger positions for a"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-September-30-2026/build/sections/04-theta.tex#L540",
+      "git_blob": "a21319f3c8d08880a4732d3e37a18516b8accb98",
+      "locator_line": "The preceding lemma uses paired lifts of rational symplectic"
+    }
+  ],
+  "frozen_archive_sha256": "7d3be9d3d1e0e89677ac439a1a38b6b5d643b994af355602fec509032f22f9f7",
+  "checked_utc": "2026-11-29 22:58:48 UTC"
+}

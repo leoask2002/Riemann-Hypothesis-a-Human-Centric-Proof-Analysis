@@ -1,0 +1,13 @@
+id,name,file,line,prerequisites,consumers,context,ward,premises,heat,second,ratio
+289846,GlobalTheory.LocalData.isLocalField,Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean,194,1,3028,14,1,1,2,1,7102
+514632,UpperTheory.FinalTheorems.everyCharacter_of_row,Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean,7,3,1,4,3,4,4,14,3911
+514633,UpperTheory.FinalTheorems.everyCharacter,Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean,10,2,2,4,3,4,4,9,6674
+519471,Deduction.zeroFree_of_rpow_window,Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean,11,2,1,4,3,4,4,14,3911
+559049,UpperTheory.Lit.every_character_of_theta_integrals_local_matching,Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean,69,4,1,4,16,4,4,14,6858
+1022210,riemannHypothesis,Main.lean,4,1,0,9,7,6,6,3,9218
+1022211,riemannZeta_eq_zero_re,Main.lean,6,1,0,9,7,6,6,3,9218
+1022212,LFunction_ne_zero_of_half_lt_re,Main.lean,8,1,0,9,7,6,6,3,9218
+1022213,LFunction_eq_zero_re,Main.lean,10,1,0,9,7,6,6,3,9218
+1022214,LFunction_eq_zero_re_of_isPrimitive,Main.lean,12,1,0,9,7,6,6,3,9218
+1063436,allChi,Supplements/Kernels/MainTheorems.lean,7,1,4,9,6,4,13,3,7987
+1063437,rhOfAll,Supplements/Kernels/MainTheorems.lean,9,2,2,9,6,6,13,3,2894

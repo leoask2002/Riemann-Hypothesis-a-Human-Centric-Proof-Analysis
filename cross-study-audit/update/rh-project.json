@@ -1,0 +1,2617 @@
+[
+  {
+    "id": "D01",
+    "verdict": "earlier",
+    "what": "Earlier proof-library studies extracted dependencies in Coq and Mizar and traced Lean premises to definitions.",
+    "boundary": "The Alpöge release’s rules for merging generated helpers and separating signature references from body references still need its own documentation.",
+    "evidence": [
+      {
+        "name": "Alama, Mamane & Urban, Coq and Mizar dependency extraction (2011)",
+        "url": "https://arxiv.org/abs/1109.3687",
+        "match": "Extracting Coq and Mizar dependencies requires system-specific decisions about what counts as a dependency."
+      },
+      {
+        "name": "Yang et al., LeanDojo data extraction and premise retrieval (2023)",
+        "url": "https://arxiv.org/abs/2306.15626",
+        "match": "LeanDojo traces elaborated Lean data to recover premises and their definitions for proof search. The typed graph and folding rule here belong to this release."
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "verdict": "earlier",
+    "what": "Content-addressed software and archived source objects establish a reproducible identity.",
+    "boundary": "The fingerprints of this release and success or failure of its replay are separate evidence.",
+    "evidence": [
+      {
+        "name": "Git, object database and tree objects (2014)",
+        "url": "https://git-scm.com/book/en/v2/Git-Internals-Git-Objects",
+        "match": "Git identifies blobs and trees from their contents, allowing reconstruction of a versioned source tree."
+      },
+      {
+        "name": "Di Cosmo, Gruenpeter & Zacchiroli, source-code archiving and reference (2020)",
+        "url": "https://arxiv.org/abs/2004.00514",
+        "match": "Software Heritage gives archived software objects persistent intrinsic identifiers and identifies source fragments in their original context."
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "verdict": "part",
+    "what": "Source indexing and traced theorem locations are well established.",
+    "boundary": "The cited workflows do not jointly count every physical line, record overlaps or gaps, inventory imports and connect individual proof claims to the same release.",
+    "evidence": [
+      {
+        "name": "SCIP, documents, symbols and occurrences (2022)",
+        "url": "https://github.com/scip-code/scip/blob/main/docs/scip.md",
+        "match": "A SCIP document records ranges and symbol occurrences used for definition and reference lookup."
+      },
+      {
+        "name": "Yang et al., LeanDojo data extraction and premise retrieval (2023)",
+        "url": "https://arxiv.org/abs/2306.15626",
+        "match": "LeanDojo associates tactics and premises with source locations in traced repositories. The full accounting of uncovered physical lines is an extra audit here."
+      },
+      {
+        "name": "Sourcegraph, introducing SCIP (8 June 2022)",
+        "url": "https://sourcegraph.com/blog/announcing-scip",
+        "match": "The protocol authors describe using language-specific indexers for precise code navigation. This dates the range-to-symbol method before the RH release."
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "verdict": "earlier",
+    "what": "Changing the definition of a dependency was already tested on formal libraries.",
+    "boundary": "The particular target restriction, treatment of generated declarations and number of unassigned entries belong to this analysis.",
+    "evidence": [
+      {
+        "name": "Alama, Mamane & Urban, Coq and Mizar dependency extraction (2011)",
+        "url": "https://arxiv.org/abs/1109.3687",
+        "match": "The authors compare formal-dependency extraction at different levels of detail and relate each representation to possible applications."
+      },
+      {
+        "name": "Kossinets, missing-data experiments (2003)",
+        "url": "https://arxiv.org/abs/cond-mat/0306335",
+        "match": "Experiments with incomplete social-network observations quantify how changing the observed vertices and edges changes graph statistics."
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "verdict": "earlier",
+    "what": "Comparing independent extractors on one fixed program is directly documented.",
+    "boundary": "It can identify artifacts of extraction without determining which locally defined ranking is best.",
+    "evidence": [
+      {
+        "name": "Murphy et al., comparison of static call-graph extractors (1996)",
+        "url": "https://homes.cs.washington.edu/~notkin/papers/p158-murphy.pdf",
+        "match": "Independent static call-graph extractors give differing edges for the same C programs. The authors investigate the sources of disagreement."
+      },
+      {
+        "name": "Alama, Mamane & Urban, Coq and Mizar dependency extraction (2011)",
+        "url": "https://arxiv.org/abs/1109.3687",
+        "match": "Coq and Mizar case studies expose extraction and dependency-definition choices. Their libraries differ, while the local cross-check holds the release fixed."
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "verdict": "earlier",
+    "what": "Direct-use frequency already contributed to theorem-lemma selection.",
+    "boundary": "The eligible kinds of caller, edge and declaration determine the meaning of this release’s count.",
+    "evidence": [
+      {
+        "name": "Kaliszyk & Urban, HOL and Flyspeck lemma mining (2014)",
+        "url": "https://arxiv.org/abs/1402.3578",
+        "match": "Reuse in HOL proof graphs enters the quality scores used to select intermediate lemmas for later theorem proving."
+      },
+      {
+        "name": "Decan, Mens & Grosjean, seven package ecosystems (2017)",
+        "url": "https://arxiv.org/abs/1710.04936",
+        "match": "Counts of direct reverse dependencies identify widely used packages across software ecosystems."
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "verdict": "earlier",
+    "what": "Both earlier network measures combine walks at multiple lengths and count repeated routes.",
+    "boundary": "The finite set of lengths and equal weights here produce a different score.",
+    "evidence": [
+      {
+        "name": "Katz, status from weighted chains (1953)",
+        "url": "https://doi.org/10.1007/BF02289026",
+        "match": "Powers of an adjacency matrix count chains, which Katz combines using geometric attenuation to rank network members."
+      },
+      {
+        "name": "Estrada & Hatano, network communicability (2007)",
+        "url": "https://arxiv.org/abs/0707.0756",
+        "match": "Communicability combines walk counts of different lengths with factorial attenuation. The project instead specifies finite orders and sums."
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "verdict": "earlier",
+    "what": "Distance shells and cumulative neighborhoods predate the project.",
+    "boundary": "Exact per-theorem four-hop values depend on the retained graph and edge direction.",
+    "evidence": [
+      {
+        "name": "Lee, path connections and routing (1961)",
+        "url": "https://janders.eecg.utoronto.ca/1387/readings/lee.pdf",
+        "match": "Lee’s wiring algorithm labels successive distance layers before retracing a path between terminals."
+      },
+      {
+        "name": "Boldi, Rosa & Vigna, HyperANF neighbourhood function (2010)",
+        "url": "https://arxiv.org/abs/1011.5599",
+        "match": "HyperANF estimates how many pairs are within each distance in a large graph. Here shell totals per declaration are exact through four hops."
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "verdict": "part",
+    "what": "Citation studies used percentile positions in a skewed reference population. Search research aggregated several rankings.",
+    "boundary": "Neither example computes this tie-adjusted mean of first-, second- and third-order proof walks to direct reader attention.",
+    "evidence": [
+      {
+        "name": "Leydesdorff et al., percentile-rank impact indicators (2011)",
+        "url": "https://arxiv.org/abs/1101.3863",
+        "match": "Percentile-based citation indicators compare impact over skewed citation distributions and explicit reference sets."
+      },
+      {
+        "name": "Dwork et al., aggregation of Web rankings (2001)",
+        "url": "https://archives.iw3c2.org/www10/cdrom/papers/577/index.html",
+        "match": "The rank-aggregation study combines several search rankings into one ordering. Neither paper supplies the three-order formula or a learning outcome."
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "verdict": "earlier",
+    "what": "Earlier HOL experiments applied PageRank to lemma selection in proof graphs.",
+    "boundary": "Attaching a human reading priority to a score requires a separate judgment.",
+    "evidence": [
+      {
+        "name": "Brin & Page, Google search engine, §2.1 (1998)",
+        "url": "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/",
+        "match": "PageRank redistributes the importance of linking documents to rank Web pages for retrieval."
+      },
+      {
+        "name": "Kaliszyk & Urban, HOL and Flyspeck lemma mining (2014)",
+        "url": "https://arxiv.org/abs/1402.3578",
+        "match": "PageRank and variants on formal-proof dependency graphs enter experiments selecting reusable HOL lemmas."
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "verdict": "part",
+    "what": "Slicing supplies a target closure, and package studies measure transitive reach.",
+    "boundary": "These sources do not combine five theorem-specific closure bits and shortest distances in one proof audit.",
+    "evidence": [
+      {
+        "name": "Horwitz, Reps & Binkley, dependence-graph slicing (1990)",
+        "url": "https://cs.odu.edu/~cmo/classes/old/cs791sp05/readings/HorwitzRepsBinkley90.pdf",
+        "match": "Interprocedural program slicing recovers statements that can affect a specified criterion through dependence edges."
+      },
+      {
+        "name": "Decan, Mens & Grosjean, seven package ecosystems (2017)",
+        "url": "https://arxiv.org/abs/1710.04936",
+        "match": "Package-ecosystem analyses measure direct and transitive dependencies and dependents. Five mask bits are specific to this proof map."
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "verdict": "part",
+    "what": "Earlier routing and program-slicing work recovered paths through dependency graphs.",
+    "boundary": "Neither supplied a matrix of named mathematical pillars and target statements with source-level reference types for each chosen shortest path.",
+    "evidence": [
+      {
+        "name": "Lee, path connections and routing (1961)",
+        "url": "https://janders.eecg.utoronto.ca/1387/readings/lee.pdf",
+        "match": "Distance labels and backward tracing give a realizable wire route rather than only a distance estimate."
+      },
+      {
+        "name": "Horwitz, Reps & Binkley, dependence-graph slicing (1990)",
+        "url": "https://cs.odu.edu/~cmo/classes/old/cs791sp05/readings/HorwitzRepsBinkley90.pdf",
+        "match": "Dependence-graph traversal identifies concrete chains connecting program elements across procedure calls. A chosen shortest route is only one of the local proof paths."
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "verdict": "earlier",
+    "what": "Domination and the descendants of a dominator were already used for mandatory passage and retained reachability.",
+    "boundary": "The orientation, artificial root and choice of target theorems determine which proof nodes qualify.",
+    "evidence": [
+      {
+        "name": "Cytron et al., dominance frontiers for SSA construction (1991)",
+        "url": "https://www.cs.utexas.edu/~pingali/CS380C/2010/papers/ssaCytron.pdf",
+        "match": "Dominators and dominance frontiers locate where a compiler must merge values when constructing static single assignment form."
+      },
+      {
+        "name": "Eclipse Memory Analyzer, dominator tree and retained set (method documented by 2008)",
+        "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/concepts/dominatortree.html",
+        "match": "The dominator subtree identifies objects kept reachable by one object in a heap. The graph direction and the meaning of retention change in the proof."
+      },
+      {
+        "name": "Kohler, Analyzing the Memory Consumption of Eclipse (2008)",
+        "url": "https://kohlerm.blogspot.com/2008/05/analyzing-memory-consumption-of-eclipse.html",
+        "match": "The original practitioner account uses the dominator tree to examine retained memory in a running Eclipse application."
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "verdict": "earlier",
+    "what": "Software ecosystem studies measured direct and transitive downstream dependence across package boundaries.",
+    "boundary": "Naming the actual Lean library declarations and separating their internal consumers are release-specific tasks.",
+    "evidence": [
+      {
+        "name": "Decan, Mens & Grosjean, seven package ecosystems (2017)",
+        "url": "https://arxiv.org/abs/1710.04936",
+        "match": "Direct and transitive dependence on other packages quantify how external software propagates through an ecosystem."
+      },
+      {
+        "name": "Yang et al., LeanDojo data extraction and premise retrieval (2023)",
+        "url": "https://arxiv.org/abs/2306.15626",
+        "match": "LeanDojo retrieves premises from accessible files and imports to support a theorem-proving step. The local analysis also follows the downstream consumers of those imported inputs."
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "verdict": "part",
+    "what": "Field classifications for overlays and fractional weights for multi-assigned records have precedents.",
+    "boundary": "They do not establish the project’s path-evidence hierarchy, review exceptions and equal splitting of two field assignments as one earlier procedure.",
+    "evidence": [
+      {
+        "name": "Rafols, Porter & Leydesdorff, science overlay maps (2009)",
+        "url": "https://arxiv.org/abs/0912.3882",
+        "match": "Science overlay maps place a publication portfolio against a classified disciplinary base map."
+      },
+      {
+        "name": "Perianes-Rodriguez et al., full and fractional counting (2016)",
+        "url": "https://arxiv.org/abs/1607.02452",
+        "match": "Fractional counting spreads a fixed contribution across multiple participants or links. The local taxonomy, reviewed exceptions and equal split are project decisions."
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "verdict": "earlier",
+    "what": "Research portfolios were already characterized by the disciplinary proportions of their cited inputs.",
+    "boundary": "A theorem’s source-directory field is an inferred label, and empty reference sets require a separate convention.",
+    "evidence": [
+      {
+        "name": "Porter & Rafols, reference diversity in six fields (2009)",
+        "url": "https://users.sussex.ac.uk/~ir28/docs/porter-rafols-2009.pdf",
+        "match": "Papers’ cited-reference distributions across subject categories measure integration in six research fields."
+      },
+      {
+        "name": "Henderson et al., RolX structural roles (2012)",
+        "url": "https://lileicc.github.io/pubs/henderson2012rolx.pdf",
+        "match": "RolX describes a node through features of its neighbourhood to infer a role. Its features and factorization differ from the source-field profile."
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "verdict": "part",
+    "what": "Directed field-to-field maps and interaction matrices precede this analysis.",
+    "boundary": "Neither source supplies the combination of fractional endpoint fields, a fixed heat baseline and drill-down from a target-restricted proof graph to a source witness.",
+    "evidence": [
+      {
+        "name": "Rosvall & Bergstrom, map of scientific communication (2007)",
+        "url": "https://arxiv.org/abs/0707.0609",
+        "match": "Maps of scientific communication use directional journal citations to show flow within and across fields. Their random-walk flow differs from raw reference mass."
+      },
+      {
+        "name": "Pimmler & Eppinger, climate-control design structure matrix (1994)",
+        "url": "https://stuff.mit.edu/people/eppinger/pdf/Pimmler_DTM1994.pdf",
+        "match": "The automobile climate-control study arrays direction-sensitive component interactions in a matrix and uses them to evaluate alternative system partitions."
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "verdict": "part",
+    "what": "NodeTrix gave a linked view of groups and their internal ties. Science overlay maps displayed a selected portfolio against a common field map.",
+    "boundary": "The cited systems do not combine path fields, fitted theorem contexts, release joins and exact source-edge lookup in one analysis.",
+    "evidence": [
+      {
+        "name": "Henry, Fekete & McGuffin, NodeTrix (2007)",
+        "url": "https://arxiv.org/abs/0705.0599",
+        "match": "NodeTrix combines adjacency matrices and node-link views so within-group structure and between-group edges remain accessible."
+      },
+      {
+        "name": "Rafols, Porter & Leydesdorff, science overlay maps (2009)",
+        "url": "https://arxiv.org/abs/0912.3882",
+        "match": "Science maps superimpose a selected corpus on a common classification so a reader can compare subsets and inspect the distribution. The theorem atlas preserves release IDs and exact counts."
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "verdict": "earlier",
+    "what": "A directed hyperedge and a deduction rule have both represented several inputs to one output.",
+    "boundary": "A syntactically recorded set of proof references can contain dispensable premises.",
+    "evidence": [
+      {
+        "name": "Gallo et al., directed hypergraphs and applications (1992)",
+        "url": "https://static.aminer.org/pdf/PDF/000/836/884/directed_hypergraphs_and_applications.pdf",
+        "match": "Directed hypergraphs use a set-valued tail for problems including implications with several conditions."
+      },
+      {
+        "name": "Goodman, semiring parsing (1999)",
+        "url": "https://aclanthology.org/J99-4004.pdf",
+        "match": "Semiring parsing treats a rule application as a deduction combining several antecedents to produce a consequent."
+      }
+    ]
+  },
+  {
+    "id": "D20",
+    "verdict": "earlier",
+    "what": "Earlier hypergraph work demonstrates information lost under pairwise projection.",
+    "boundary": "The small transaction example illustrates that loss and does not establish the role of a specific triple in a proof.",
+    "evidence": [
+      {
+        "name": "Chodrow, configuration models of random hypergraphs (2019)",
+        "url": "https://arxiv.org/abs/1902.09302",
+        "match": "Hypergraph configuration models preserve polyadic structure and let the author compare collaboration and other interactions with projected representations."
+      },
+      {
+        "name": "Benson, Gleich & Leskovec, higher-order organization (2016)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5133458/",
+        "match": "Motif-based clustering finds higher-order structures that ordinary edge-based clustering overlooks. Motifs can be graph patterns, while project transactions are observed groups."
+      }
+    ]
+  },
+  {
+    "id": "D21",
+    "verdict": "earlier",
+    "what": "Bibliographic coupling and co-citation instantiate the two directions of shared-neighbor overlap.",
+    "boundary": "A later before-cutoff study directly compared both projections on the same literature.",
+    "evidence": [
+      {
+        "name": "Boyack & Klavans, comparison of co-citation and bibliographic coupling (2010)",
+        "url": "https://doi.org/10.1002/asi.21419",
+        "match": "The authors constructed alternative maps of a research front using cited-reference overlap and being cited together. This directly compares both projections on a shared problem."
+      },
+      {
+        "name": "Kessler, bibliographic coupling over time (1963)",
+        "url": "https://www.sciencedirect.com/science/article/pii/0020027163900160",
+        "match": "Kessler couples papers by common bibliographic references to trace related scientific work."
+      },
+      {
+        "name": "Small, co-citation in scientific literature (1973)",
+        "url": "https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.4630240406",
+        "match": "Small couples two cited papers by their occurrence together in subsequent bibliographies. This corresponds to common downstream users."
+      }
+    ]
+  },
+  {
+    "id": "D22",
+    "verdict": "part",
+    "what": "Structural equivalence and near-duplicate set matching each have precedents.",
+    "boundary": "The two sources do not verify this two-direction theorem index with exact witness differences and source inspection in a single workflow.",
+    "evidence": [
+      {
+        "name": "Lorrain & White, structural equivalence (1971)",
+        "url": "https://doi.org/10.1080/0022250X.1971.9989788",
+        "match": "Structural equivalence groups network actors with matching ties to other actors. The project compares each direction separately."
+      },
+      {
+        "name": "Broder, resemblance and containment of documents (1997)",
+        "url": "https://doi.org/10.1109/SEQUEN.1997.666900",
+        "match": "Shingle-set resemblance detects nearly identical documents. The project supplies exact counts on theorem IDs and can name the differing elements."
+      }
+    ]
+  },
+  {
+    "id": "D23",
+    "verdict": "part",
+    "what": "Rarity weighting and weighted Jaccard each predate the project.",
+    "boundary": "Neither source performs separate exhaustive weighted and unweighted threshold joins on the proof neighborhoods or verifies where their output pairs differ.",
+    "evidence": [
+      {
+        "name": "Spärck Jones, term specificity in retrieval (1972)",
+        "url": "https://dmice.ohsu.edu/bedricks/courses/cs635_spring_2017/pdf/sparck_jones_1972.pdf",
+        "match": "In retrieval experiments, infrequent terms carry more discriminatory value."
+      },
+      {
+        "name": "Ioffe, weighted MinHash and L1 sketching (2010)",
+        "url": "https://research.google/pubs/improved-consistent-sampling-weighted-minhash-and-l1-sketching/",
+        "match": "Weighted MinHash targets the ratio of sum-minimum to sum-maximum for nonnegative vectors. The local calculation computes this ratio exactly on IDF weights."
+      }
+    ]
+  },
+  {
+    "id": "D24",
+    "verdict": "earlier",
+    "what": "Exact all-pairs similarity joins already used safe pruning followed by verification.",
+    "boundary": "Completeness for the project’s weighted and unweighted metrics depends on the bounds used in each pass.",
+    "evidence": [
+      {
+        "name": "Xiao et al., exact similarity joins for near duplicates (2008)",
+        "url": "https://archives.iw3c2.org/www2008/papers/pdf/p131-xiaoA.pdf",
+        "match": "Prefix, positional and suffix bounds eliminate impossible near-duplicate record pairs before exact verification."
+      },
+      {
+        "name": "Bayardo, Ma & Srikant, scaling all-pairs similarity search (2007)",
+        "url": "https://ra.ethz.ch/cdstore/www2007/www2007.org/papers/paper342.pdf",
+        "match": "An inverted index and score bounds find all highly similar vector pairs while avoiding exhaustive pair scoring. Each bound here must match its chosen metric."
+      }
+    ]
+  },
+  {
+    "id": "D25",
+    "verdict": "part",
+    "what": "Transaction support and overlapping membership are established.",
+    "boundary": "Requiring both distinct consumer heads and distinct full premise contexts is an additional eligibility condition.",
+    "evidence": [
+      {
+        "name": "Agrawal & Srikant, frequent itemsets and rule confidence (1994)",
+        "url": "https://www.vldb.org/conf/1994/P487.PDF",
+        "match": "Frequent-itemset support counts transactions containing an itemset and permits transactions to support multiple patterns."
+      },
+      {
+        "name": "Palla et al., overlapping communities (2005)",
+        "url": "https://www.nature.com/articles/nature03607",
+        "match": "Clique percolation allows a protein or social actor to participate in overlapping groups. Their clique rule differs from the local shared-premise rule."
+      }
+    ]
+  },
+  {
+    "id": "D26",
+    "verdict": "part",
+    "what": "Support and normalized specificity were measured in earlier transaction and co-occurrence work.",
+    "boundary": "The particular ranking by cosine multiplied by log of one plus support is uncited as a prior formula in this comparison.",
+    "evidence": [
+      {
+        "name": "van Eck & Waltman, normalization of co-occurrences (2009)",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/asi.21075",
+        "match": "van Eck and Waltman compare probabilistic and set-theoretic normalizations of term co-occurrence in scientometrics."
+      },
+      {
+        "name": "Agrawal, Imieliński & Swami, transaction association rules (1993)",
+        "url": "https://www.cs.cmu.edu/~natassa/courses/15-721/papers/p207-agrawal.pdf",
+        "match": "Transaction mining distinguishes how frequently an item combination occurs from how predictive an association is. The cosine–log product is local."
+      }
+    ]
+  },
+  {
+    "id": "D27",
+    "verdict": "earlier",
+    "what": "Frequent-itemset routines prune by the subset property and use intersections of transaction IDs for support.",
+    "boundary": "The highest arity inspected and folding of repeated contexts are local.",
+    "evidence": [
+      {
+        "name": "Agrawal & Srikant, frequent itemsets and rule confidence (1994)",
+        "url": "https://www.vldb.org/conf/1994/P487.PDF",
+        "match": "Apriori uses failure of a frequent-subset condition to prune larger transaction candidates."
+      },
+      {
+        "name": "Zaki & Hsiao, CHARM closed-itemset mining (2004)",
+        "url": "https://www.cs.rpi.edu/~zaki/PaperDir/DMKD04.pdf",
+        "match": "CHARM represents itemsets through transaction-ID sets and intersects those sets to count support. It also compresses equivalent search states."
+      }
+    ]
+  },
+  {
+    "id": "D28",
+    "verdict": "earlier",
+    "what": "Closed frequent sets and confidence of directed association rules were already mined from transactions.",
+    "boundary": "Omitting a premise defines a particular conditional frequency, rather than a valid proof implication.",
+    "evidence": [
+      {
+        "name": "Pasquier et al., frequent closed itemsets (1999)",
+        "url": "https://www2.cs.sfu.ca/CourseCentral/741/jpei/readings/PBTL99.pdf",
+        "match": "Frequent closed sets retain the greatest common itemset for a fixed supporting transaction set and compact redundant associations."
+      },
+      {
+        "name": "Agrawal & Srikant, frequent itemsets and rule confidence (1994)",
+        "url": "https://www.vldb.org/conf/1994/P487.PDF",
+        "match": "Association-rule confidence divides joint support by antecedent support. Different omitted premises yield different directional completion rates here."
+      }
+    ]
+  },
+  {
+    "id": "D29",
+    "verdict": "part",
+    "what": "Sensitivity to support thresholds and deletion of structured groups have separate precedents.",
+    "boundary": "Removing just the largest contributing source file under several context floors is the project's combined diagnostic.",
+    "evidence": [
+      {
+        "name": "Agrawal & Srikant, frequent itemsets and rule confidence (1994)",
+        "url": "https://www.vldb.org/conf/1994/P487.PDF",
+        "match": "Minimum-support experiments show how the set of reportable associations changes as the threshold varies."
+      },
+      {
+        "name": "Roberts et al., validation respecting group structure (2017)",
+        "url": "https://florianhartig.github.io/publications/roberts2017cross/",
+        "match": "The authors compare validation schemes that hold out structured groups such as spatial blocks. A one-file omission here is a limited concentration check."
+      }
+    ]
+  },
+  {
+    "id": "D30",
+    "verdict": "part",
+    "what": "Structural-role features and the square-root transformation of relative composition predate the project.",
+    "boundary": "The cited sources do not fit the same model to this combined upstream, downstream and frequent-ID theorem representation.",
+    "evidence": [
+      {
+        "name": "Legendre & Gallagher, Hellinger transformation for species tables (2001)",
+        "url": "https://www.numericalecology.com/Reprints/Legendre_%26_Gallagher.pdf",
+        "match": "Square roots of species’ relative abundances make Euclidean comparisons correspond to Hellinger geometry in ecological ordination."
+      },
+      {
+        "name": "Henderson et al., RolX structural roles (2012)",
+        "url": "https://lileicc.github.io/pubs/henderson2012rolx.pdf",
+        "match": "RolX uses structural features of nodes and their neighbourhoods to recover network roles. Here the source-section categories and weights are chosen locally."
+      }
+    ]
+  },
+  {
+    "id": "D31",
+    "verdict": "earlier",
+    "what": "Nearest-center clustering and distance-weighted initialization were used in the earlier k-means work.",
+    "boundary": "The fitted clusters, retained features and initialization results must be computed for the supplied corpus.",
+    "evidence": [
+      {
+        "name": "MacQueen, classification of multivariate observations (1967)",
+        "url": "https://www.cs.cmu.edu/~bhiksha/courses/mlsp.fall2010/class14/macqueen.pdf",
+        "match": "MacQueen uses nearest-centre classification and updated means to group multivariate observations."
+      },
+      {
+        "name": "Arthur & Vassilvitskii, k-means++ (2007)",
+        "url": "https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf",
+        "match": "k-means++ samples new seeds with probability proportional to squared distance from the nearest existing seed, then tests resulting clustering costs."
+      }
+    ]
+  },
+  {
+    "id": "D32",
+    "verdict": "part",
+    "what": "Silhouettes give a direct diagnostic of separation, and knee heuristics were used on performance curves.",
+    "boundary": "These references do not specify the project’s chord rule, its split samples and the eventual refit as a single resolution procedure.",
+    "evidence": [
+      {
+        "name": "Satopaa et al., Kneedle (2011)",
+        "url": "https://www.cs.williams.edu/~jeannie/papers/kneedle-simplex11.pdf",
+        "match": "Kneedle detects a marked change in the rate of improvement of system performance curves. The project uses maximum distance below the endpoint chord."
+      },
+      {
+        "name": "Rousseeuw, silhouettes and neighbouring clusters (1987)",
+        "url": "https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf",
+        "match": "Silhouettes compare within-cluster cohesion with the closest neighbouring group. A different resolution can maximize this criterion."
+      }
+    ]
+  },
+  {
+    "id": "D33",
+    "verdict": "earlier",
+    "what": "Lowe used the nearest-to-second-nearest distance ratio to flag ambiguous assignments.",
+    "boundary": "The project applies that diagnostic to cluster centers. Neither sufficient separation nor a true mathematical category follows from a ratio alone.",
+    "evidence": [
+      {
+        "name": "Lowe, distinctive image features, §7.1 (2004)",
+        "url": "https://home.cis.rit.edu/~cnspci/references/dip/feature_extraction/lowe2004.pdf",
+        "match": "The SIFT matching test contrasts first- and second-nearest descriptor distances to reject ambiguous feature correspondences."
+      },
+      {
+        "name": "Rousseeuw, silhouettes and neighbouring clusters (1987)",
+        "url": "https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf",
+        "match": "A silhouette near zero indicates a borderline observation relative to another cluster. It uses average pair distances while the project compares centres."
+      }
+    ]
+  },
+  {
+    "id": "D34",
+    "verdict": "earlier",
+    "what": "Earlier hierarchical clustering compressed observations into weighted summaries and grouped them; Ward gives the merge-cost principle.",
+    "boundary": "The 96 prototypes approximate a full point-level hierarchy for this corpus.",
+    "evidence": [
+      {
+        "name": "Ward, hierarchical grouping by an objective function (1963)",
+        "url": "https://iv.cns.iu.edu/sw/data/ward.pdf",
+        "match": "The minimum-variance instance of Ward’s hierarchical grouping minimizes the increment in within-group dispersion at each merge."
+      },
+      {
+        "name": "Zhang, Ramakrishnan & Livny, BIRCH (1996)",
+        "url": "https://dsf.berkeley.edu/cs286/papers/birch-sigmod1996.pdf",
+        "match": "BIRCH summarizes large point sets in weighted clustering features for subsequent grouping. Its tree construction differs from the project’s k-means prototypes."
+      }
+    ]
+  },
+  {
+    "id": "D35",
+    "verdict": "earlier",
+    "what": "Multilevel modularity optimization and an explicit test or repair for disconnected groups both occur in prior community-detection work.",
+    "boundary": "The local component split is a different repair from Leiden refinement.",
+    "evidence": [
+      {
+        "name": "Blondel et al., fast unfolding (2008)",
+        "url": "https://arxiv.org/abs/0803.0476",
+        "match": "Louvain applies multilevel modularity optimization to, among other examples, Belgian mobile-phone communications."
+      },
+      {
+        "name": "Traag, Waltman & van Eck, Leiden connectivity tests (2018)",
+        "url": "https://arxiv.org/abs/1810.08473",
+        "match": "Disconnected Louvain communities motivated Leiden’s refinement and connectivity guarantees. The local post-split implements a narrower check."
+      }
+    ]
+  },
+  {
+    "id": "D36",
+    "verdict": "earlier",
+    "what": "Earlier partition-comparison studies measured chance-adjusted and information-based agreements across competing clusterings.",
+    "boundary": "Dropping undefined IDs changes the population compared and must be reported with the scores.",
+    "evidence": [
+      {
+        "name": "Hubert & Arabie, comparing partitions (1985)",
+        "url": "https://doi.org/10.1007/BF01908075",
+        "match": "Hubert and Arabie compare partitions of the same objects by adjusting pair agreement for chance."
+      },
+      {
+        "name": "Vinh, Epps & Bailey, comparing clusterings (2010)",
+        "url": "https://jmlr.org/papers/v11/vinh10a.html",
+        "match": "Vinh, Epps and Bailey compare information-theoretic normalizations and chance correction, particularly as the number of groups changes. A 16-by-thousands comparison mixes granularities."
+      }
+    ]
+  },
+  {
+    "id": "D37",
+    "verdict": "earlier",
+    "what": "Network assortativity already compared matches to expected mixing under marginal class frequencies.",
+    "boundary": "The project's sampling of pairs that share one theorem changes the pair distribution and the meaning of that baseline.",
+    "evidence": [
+      {
+        "name": "Newman, mixing patterns in networks (2002)",
+        "url": "https://arxiv.org/abs/cond-mat/0209450",
+        "match": "Categorical assortativity compares observed same-type mixing with expected mixing under edge-end marginals."
+      },
+      {
+        "name": "Hubert & Arabie, comparing partitions (1985)",
+        "url": "https://doi.org/10.1007/BF01908075",
+        "match": "Chance-corrected partition comparison contrasts observed pair agreement with agreement implied by fixed class sizes. Its randomization differs from the sampled co-user baseline."
+      }
+    ]
+  },
+  {
+    "id": "D38",
+    "verdict": "earlier",
+    "what": "Product-oriented work breakdown assigns scope to defined locations and permits the separate inspection of interactions.",
+    "boundary": "Package ownership here is an editorial partition even when a result supports several formal targets.",
+    "evidence": [
+      {
+        "name": "NASA Work Breakdown Structure Handbook (2018)",
+        "url": "https://ntrs.nasa.gov/citations/20180000844",
+        "match": "A product-oriented work breakdown decomposes project scope into defined elements for planning and accounting."
+      },
+      {
+        "name": "Pimmler & Eppinger, climate-control design structure matrix (1994)",
+        "url": "https://stuff.mit.edu/people/eppinger/pdf/Pimmler_DTM1994.pdf",
+        "match": "The climate-control design study clusters interacting components into architectural chunks and inspects interfaces across those chunks."
+      }
+    ]
+  },
+  {
+    "id": "D39",
+    "verdict": "earlier",
+    "what": "Connectivity and cut metrics for balanced hypergraph partitioning were used to reduce replicated data or cut circuit nets.",
+    "boundary": "The project adds target eligibility, support variants and a chosen set of allowable cuts.",
+    "evidence": [
+      {
+        "name": "Çatalyürek & Aykanat, sparse matrix–vector multiplication (1999)",
+        "url": "https://ohiostate.elsevierpure.com/en/publications/hypergraph-partitioning-based-decomposition-for-parallel-sparse-m/",
+        "match": "A hypergraph models communication volume for distributed sparse matrix–vector multiplication through the number of partitions that share data."
+      },
+      {
+        "name": "Karypis et al., multilevel hypergraph partitioning for VLSI (1999)",
+        "url": "https://janders.eecg.utoronto.ca/1387/readings/hMetis.pdf",
+        "match": "hMETIS balances circuit blocks while reducing nets cut between them. Circuit cut and connectivity-minus-one differ when a net spans several blocks."
+      }
+    ]
+  },
+  {
+    "id": "D40",
+    "verdict": "earlier",
+    "what": "Ordered segmentation and one-dimensional clustering used dynamic programming to choose optimal contiguous cuts under additive costs.",
+    "boundary": "The proof-tree traversal and restricted grid determine the scope of the reported optimum.",
+    "evidence": [
+      {
+        "name": "Wang & Song, ordered univariate clustering (2011)",
+        "url": "https://rj.urbanek.nz/issues/2011-2/RJ-2011-2.pdf",
+        "match": "Dynamic programming splits one-dimensional sorted observations into contiguous clusters minimizing within-cluster error."
+      },
+      {
+        "name": "Killick, Fearnhead & Eckley, exact changepoint detection (2011)",
+        "url": "https://arxiv.org/abs/1101.1438",
+        "match": "Exact changepoint algorithms optimize an additive cost over contiguous time segments. Their segmentation costs differ from repeated proof support."
+      }
+    ]
+  },
+  {
+    "id": "D41",
+    "verdict": "part",
+    "what": "Distinct-color range queries and incremental prefix sums are established.",
+    "boundary": "The references do not directly document their complete combination with last-occurrence updates and weighted multi-package theorem support.",
+    "evidence": [
+      {
+        "name": "Gagie, Kärkkäinen, Navarro & Puglisi, colored range queries (2013)",
+        "url": "https://researchportal.helsinki.fi/en/publications/colored-range-queries-and-document-retrieval/",
+        "match": "Colored-range queries recover distinct document IDs represented in a suffix-array interval even when many positions have the same ID."
+      },
+      {
+        "name": "Fenwick, cumulative frequency tables (1994)",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/spe.4380240306",
+        "match": "Fenwick’s cumulative-frequency table supports incremental updates and prefix totals for arithmetic coding. Last-occurrence bookkeeping adds distinctness here."
+      }
+    ]
+  },
+  {
+    "id": "D42",
+    "verdict": "earlier",
+    "what": "Monotone dataflow propagation already combined reachable information until it stopped changing.",
+    "boundary": "The local bit identities and independent breadth-first checks pertain to this theorem corpus.",
+    "evidence": [
+      {
+        "name": "Kildall, global dataflow analysis (1973)",
+        "url": "https://haoxintu.github.io/files/1-A%20Unified%20Approach%20to%20Global%20Program%20Optimization.pdf",
+        "match": "Dataflow analysis iterates propagation and combination of information over control flow to a fixed point."
+      },
+      {
+        "name": "Boldi, Rosa & Vigna, HyperANF neighbourhood function (2010)",
+        "url": "https://arxiv.org/abs/1011.5599",
+        "match": "Approximate neighbourhood summaries propagate through graph neighbours until they stabilize. Local interval identities use exact bits, so no cardinality sketch is required."
+      }
+    ]
+  },
+  {
+    "id": "D43",
+    "verdict": "part",
+    "what": "Lowest-common-ancestor queries and mapping groups to ancestral locations have direct antecedents.",
+    "boundary": "Interpreting the result as a gateway after choosing a particular shortest-path witness tree and climbing to an eligible theorem requires additional choices.",
+    "evidence": [
+      {
+        "name": "Bender & Farach-Colton, lowest common ancestor and range-minimum queries (2000)",
+        "url": "https://www.ics.uci.edu/~eppstein/261/BenFar-LCA-00.pdf",
+        "match": "Lowest common ancestor reduces to range minimum in a tree traversal and supports repeated queries."
+      },
+      {
+        "name": "Wu et al., reconciliation using labeled coalescent trees (2014)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3941112/",
+        "match": "Species-tree reconciliation uses ancestral locations to place gene-lineage events. A common ancestor in one proof witness tree need not dominate the full graph."
+      }
+    ]
+  },
+  {
+    "id": "D44",
+    "verdict": "earlier",
+    "what": "Broder explicitly used symmetric resemblance and directed containment on the same sets.",
+    "boundary": "The project substitutes inclusive transitive theorem contexts for document shingles.",
+    "evidence": [
+      {
+        "name": "Broder, resemblance and containment of documents (1997)",
+        "url": "https://doi.org/10.1109/SEQUEN.1997.666900",
+        "match": "Document shingles yield distinct symmetric resemblance and directed containment when one text is largely included in another."
+      },
+      {
+        "name": "Agrawal & Srikant, frequent itemsets and rule confidence (1994)",
+        "url": "https://www.vldb.org/conf/1994/P487.PDF",
+        "match": "Rule confidence conditions on one itemset’s transactions, so opposite directions can have different values despite the same co-occurrences."
+      }
+    ]
+  },
+  {
+    "id": "D45",
+    "verdict": "part",
+    "what": "Coverage with a limited budget and selection for coverage plus diversity are documented.",
+    "boundary": "Neither source demonstrates the conjunction of proof reach, separation and minimum branch depth on this constrained landmark choice.",
+    "evidence": [
+      {
+        "name": "Church, Stoms & Davis, reserve selection as maximal covering (1996)",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0006320795001026",
+        "match": "Maximal-covering reserve models choose a limited set of sites to cover species."
+      },
+      {
+        "name": "Lin & Bilmes, coverage and diversity in summaries (2011)",
+        "url": "https://aclanthology.org/P11-1052/",
+        "match": "Budgeted summarization selects sentences for corpus coverage and diversity. The theorem search evaluates all candidates exactly and uses explicit set and size constraints."
+      }
+    ]
+  },
+  {
+    "id": "D46",
+    "verdict": "part",
+    "what": "Varying community resolution and distinguishing connector from internal hubs both have precedents.",
+    "boundary": "The sources do not demonstrate the project's specific resolution sweep with per-declaration internal and crossing witnesses in one analysis.",
+    "evidence": [
+      {
+        "name": "Reichardt & Bornholdt, community resolution in a spin model (2006)",
+        "url": "https://doi.org/10.1103/PhysRevE.74.016110",
+        "match": "A tunable resolution parameter changes the scale of community detection in a statistical-mechanical model."
+      },
+      {
+        "name": "Sporns, Honey & Kötter, hubs in brain networks (2007)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0001049",
+        "match": "The brain-network study distinguishes highly connected hubs whose links stay within modules from hubs linking modules. Here raw internal and crossing degrees also identify source witnesses."
+      }
+    ]
+  },
+  {
+    "id": "D47",
+    "verdict": "part",
+    "what": "The participation coefficient is inherited directly from network cartography.",
+    "boundary": "Multiplying it by the number of theorem users changes the ranking; the cited applications do not establish that product as a prior reading score.",
+    "evidence": [
+      {
+        "name": "Guimerà & Amaral, metabolic cartography, eq. 4 (2005)",
+        "url": "https://arxiv.org/abs/q-bio/0502035",
+        "match": "A participation coefficient separates metabolic-network nodes by how their edges distribute across modules."
+      },
+      {
+        "name": "Sporns, Honey & Kötter, hubs in brain networks (2007)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0001049",
+        "match": "Participation and other network measures help distinguish connector from provincial brain hubs. The product dP is the project’s additional attention score."
+      }
+    ]
+  },
+  {
+    "id": "D48",
+    "verdict": "part",
+    "what": "Ranked-list overlap and graph sensitivity analyses are established.",
+    "boundary": "Combining several eligibility floors, tie rules, alternative partitions and a consensus reading queue is a further local synthesis.",
+    "evidence": [
+      {
+        "name": "Fagin, Kumar & Sivakumar, comparing top-k lists (2003)",
+        "url": "https://www.biz.uiowa.edu/faculty/nstreet/Fagin03.pdf",
+        "match": "Measures comparing partially overlapping top-k rankings were tested on lists including search results. The project uses set intersection and Jaccard at fixed k."
+      },
+      {
+        "name": "Kossinets, missing-data experiments (2003)",
+        "url": "https://arxiv.org/abs/cond-mat/0306335",
+        "match": "Sensitivity experiments on missing network observations show that changing eligibility can alter network measures. Replacing one partition is another explicit perturbation here."
+      }
+    ]
+  },
+  {
+    "id": "D49",
+    "verdict": "earlier",
+    "what": "Skyline queries and nondominated sorting select candidates that no competitor improves on all dimensions.",
+    "boundary": "This analysis specifies degree and dispersion as its two priorities.",
+    "evidence": [
+      {
+        "name": "Börzsönyi, Kossmann & Stocker, skyline operator (2001)",
+        "url": "https://cse.hkust.edu.hk/~raywong/reading/paper/skyline.pdf",
+        "match": "Skyline queries retain nondominated database rows, illustrated with criteria such as hotel cost and location."
+      },
+      {
+        "name": "Deb et al., NSGA-II nondominated sorting (2002)",
+        "url": "https://sci2s.ugr.es/sites/default/files/files/Teaching/OtherPostGraduateCourses/MasterEstructuras/bibliografia/Deb_NSGAII.pdf",
+        "match": "NSGA-II ranks candidate solutions by nondominated fronts for multiobjective optimization. The local finite frontier is enumerated exactly."
+      }
+    ]
+  },
+  {
+    "id": "D50",
+    "verdict": "earlier",
+    "what": "Directed hypergraph inference and semiring parsing distinguish the premises required together by one rule from independent derivations of the same goal.",
+    "boundary": "A list of declarations alone does not certify an alternative derivation.",
+    "evidence": [
+      {
+        "name": "Gallo et al., directed hypergraphs and applications (1992)",
+        "url": "https://static.aminer.org/pdf/PDF/000/836/884/directed_hypergraphs_and_applications.pdf",
+        "match": "Directed hypergraph reachability in conjunctive settings requires the tail set of a chosen rule, while other hyperarcs can lead to the same head."
+      },
+      {
+        "name": "Goodman, semiring parsing (1999)",
+        "url": "https://aclanthology.org/J99-4004.pdf",
+        "match": "Grammar deduction composes inputs within a rule and combines competing derivations across rules. Semiring choice distinguishes recognition, total weight and best derivation."
+      }
+    ]
+  },
+  {
+    "id": "D51",
+    "verdict": "part",
+    "what": "Earlier precedence sorting gives feasible orders, and grammar search compares alternative derivations.",
+    "boundary": "Charging a shared prerequisite exactly once across the selected pedagogical route adds a separate objective.",
+    "evidence": [
+      {
+        "name": "Kahn, topological sorting of large networks (1962)",
+        "url": "https://doi.org/10.1145/368996.369025",
+        "match": "Topological sorting orders the activities in large precedence-constrained networks so predecessors appear first."
+      },
+      {
+        "name": "Knuth, grammar derivations and generalized shortest paths (1977)",
+        "url": "https://web.engr.oregonstate.edu/~huanlian/papers/knuth77.pdf",
+        "match": "Competing grammar productions give alternative derivations with costs. Counting a shared reading unit once is a further project convention."
+      }
+    ]
+  },
+  {
+    "id": "D52",
+    "verdict": "earlier",
+    "what": "One-shot pebbling and the directed vertex-layout formulation already count live computed vertices that future operations still need.",
+    "boundary": "The toy reading statistic applies the same combinatorial cut to proof units. Whether it measures a real reader’s workload remains untested.",
+    "evidence": [
+      {
+        "name": "Austrin, Pitassi & Wu, one-shot pebbling and graph layout (2011), §§2–3",
+        "url": "https://arxiv.org/abs/1109.4910",
+        "match": "A topological ordering induces a directed vertex layout whose cut counts earlier vertices with an outgoing edge to a later vertex. Maximizing over cuts gives the peak active frontier, closely matching the toy reading statistic."
+      },
+      {
+        "name": "Hong & Kung, red-blue pebble game (1981)",
+        "url": "https://doi.org/10.1145/800076.802486",
+        "match": "Red-blue pebbling relates the scheduling of computation DAGs to fast memory and data movement."
+      },
+      {
+        "name": "Griewank & Walther, reversal schedules and checkpointing (2008)",
+        "url": "https://epubs.siam.org/doi/10.1137/1.9780898717761.ch12",
+        "match": "Reverse-mode differentiation schedules storage of intermediate values against later recomputation. The toy keeps an input live until its final use and does not model reload costs."
+      }
+    ]
+  },
+  {
+    "id": "D53",
+    "verdict": "part",
+    "what": "Changeover costs in scheduling and covered information units under a budget have independent precedents.",
+    "boundary": "The same earlier plan and scoring rule for subject switches plus joint-prerequisite question coverage was not identified.",
+    "evidence": [
+      {
+        "name": "Automotive paint-shop scheduling objectives (2017)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800132/",
+        "match": "Paint-shop sequencing penalizes changes of paint colour while respecting production requirements."
+      },
+      {
+        "name": "Lin & Bilmes, coverage and diversity in summaries (2011)",
+        "url": "https://aclanthology.org/P11-1052/",
+        "match": "Sentence selection under a budget scores coverage of information units. Project questions are explicitly enumerated opportunities, with learner answers requiring separate measurement."
+      }
+    ]
+  },
+  {
+    "id": "D54",
+    "verdict": "earlier",
+    "what": "Integer multiobjective optimization explicitly uses a bound on one objective to recover efficient points that linear weighting can miss.",
+    "boundary": "The numerical three-plan counterexample and its reading interpretation are particular to this project.",
+    "evidence": [
+      {
+        "name": "An exact algebraic ε-constraint method for bi-objective linear integer programming based on test sets (2020 journal issue)",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0377221719307891",
+        "match": "The authors explain why weighted sums can miss unsupported efficient points and use a bound on one objective while optimizing the other."
+      },
+      {
+        "name": "Börzsönyi, Kossmann & Stocker, skyline operator (2001)",
+        "url": "https://cse.hkust.edu.hk/~raywong/reading/paper/skyline.pdf",
+        "match": "Skyline filtering returns every nondominated row without having to supply a particular linear utility function."
+      },
+      {
+        "name": "Lin & Bilmes, coverage and diversity in summaries (2011)",
+        "url": "https://aclanthology.org/P11-1052/",
+        "match": "A fixed summary budget permits maximization of coverage or diversity among feasible selections. The project’s three-plan inequalities supply the specific counterexample."
+      }
+    ]
+  },
+  {
+    "id": "D55",
+    "verdict": "part",
+    "what": "Bounded search and retaining a limited set of candidate continuations have historical uses.",
+    "boundary": "The pair does not establish the combined nondominated-frontier, deferred-obligation and beam-cap reading sequencer, or its performance on a full proof.",
+    "evidence": [
+      {
+        "name": "Korf, iterative-deepening heuristic search (1985)",
+        "url": "https://ijcai.org/proceedings/1985/208",
+        "match": "Iterative-deepening search explores within a cost bound and expands the bound in later passes under explicit admissibility conditions."
+      },
+      {
+        "name": "Seki et al., beam search for speech recognition (2018)",
+        "url": "https://arxiv.org/abs/1811.04568",
+        "match": "Speech recognition retains a bounded set of competing hypotheses at each decoding step. A beam cap can discard the eventual best route. The project learner sequencer has no measured full-scale result."
+      }
+    ]
+  },
+  {
+    "id": "V01",
+    "verdict": "earlier",
+    "what": "A proof blueprint already showed independent results converging on a single later declaration.",
+    "boundary": "The figure’s obligation that two estimates refer to the same Taylor order still requires the RH argument.",
+    "evidence": [
+      {
+        "name": "Liquid Tensor Experiment, section 1 dependency graph (project documented by 2022)",
+        "url": "https://leanprover-community.github.io/liquid/dep_graph_section_1.html",
+        "match": "The first Liquid Tensor dependency graph shows separate supporting results feeding technical conclusions about complexes of normed groups."
+      },
+      {
+        "name": "Hales et al., revised Kepler proof, §8.1, Figs. 3–4 (2009)",
+        "url": "https://arxiv.org/pdf/0902.0350",
+        "match": "In the Kepler revision a pictured hypothetical obstruction must be ruled out for the very deformation being used. Matching the marked configuration to the proof obligation plays the role of matching k."
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "verdict": "earlier",
+    "what": "Lamport’s proof layouts distinguish assumptions and witnesses by scope and order of introduction.",
+    "boundary": "The proof-specific order of depth, scale, prime and host depends on its quantified statements.",
+    "evidence": [
+      {
+        "name": "Lamport, How to Write a 21st Century Proof (2012)",
+        "url": "https://lamport.org/pubs/proof.pdf",
+        "match": "Lamport’s hierarchical proof examples introduce givens, local assumptions and selected witnesses in the subproof where they are valid."
+      },
+      {
+        "name": "Malcolm et al., program evaluation network for Polaris (1959)",
+        "url": "https://doi.org/10.1287/opre.7.5.646",
+        "match": "The Polaris PERT network records which stages must precede others. In these figures the ordering constrains mathematical dependence and quantifiers, a stronger meaning than chronology."
+      }
+    ]
+  },
+  {
+    "id": "V03",
+    "verdict": "part",
+    "what": "Existing dependency diagrams and precedence networks represent simultaneous prerequisite availability.",
+    "boundary": "Neither graph by itself synchronizes mathematical witnesses by taking a common eventual threshold or constructing one admissible host.",
+    "evidence": [
+      {
+        "name": "Polynomial Freiman–Ruzsa blueprint, dependency graph (2023)",
+        "url": "https://teorth.github.io/pfr/blueprint/dep_graph_document.html",
+        "match": "The PFR blueprint identifies prerequisites that must be established before a particular result can be formalized."
+      },
+      {
+        "name": "Malcolm et al., program evaluation network for Polaris (1959)",
+        "url": "https://doi.org/10.1287/opre.7.5.646",
+        "match": "A project-network event waits for incoming activities, so the last required arrival controls the earliest feasible event. A maximum of mathematical thresholds works here because each property holds on an entire tail."
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "verdict": "earlier",
+    "what": "Earlier error analyses displayed distinct error contributions and recombined them under a stated estimate.",
+    "boundary": "The deterministic normalization, density division and exponent slack in the RH diagram require its own inequalities.",
+    "evidence": [
+      {
+        "name": "Kehlet & Logg, a posteriori round-off error analysis (2015)",
+        "url": "https://arxiv.org/abs/1504.06765",
+        "match": "The investigators decomposed total numerical ODE error into contributions from initial data, discretization and computation and bounded their effects separately. This is a deterministic error-budget precedent."
+      },
+      {
+        "name": "JCGM, worked uncertainty budgets, Annex H (2008)",
+        "url": "https://www.iso.org/sites/JCGM/GUM/JCGM100/C045315e-html/C045315e_FILES/MAIN_C045315e/AH_e.html",
+        "match": "The gauge-block example in Annex H identifies separate uncertainty components before combining them under a specified propagation rule."
+      },
+      {
+        "name": "LIGO Scientific Collaboration, detector noise budget (2016)",
+        "url": "https://arxiv.org/abs/1604.00439",
+        "match": "LIGO’s detector sensitivity analysis displays modeled noise contributions alongside measured total sensitivity. Here each line is a deterministic upper estimate, so the project’s own inequalities determine the combination."
+      }
+    ]
+  },
+  {
+    "id": "V05",
+    "verdict": "earlier",
+    "what": "A commutative diagram compares two maps with a shared domain and target; naturality was an explicit earlier use.",
+    "boundary": "Equality of the actual scalar constructions in this proof remains a theorem to check.",
+    "evidence": [
+      {
+        "name": "Eilenberg & Mac Lane, natural equivalences (1945)",
+        "url": "https://people.math.osu.edu/cogdell.1/6112-Eilenberg%26MacLane-www.pdf",
+        "match": "The naturality condition compares two composites into the same object and records when the routes agree."
+      },
+      {
+        "name": "Coecke & Duncan, interacting quantum observables (2009)",
+        "url": "https://arxiv.org/abs/0906.4725",
+        "match": "The graphical calculus for interacting quantum observables represents equal morphisms by diagram rewrites. The RH arrows summarize a scalar-comparison theorem and its hypotheses."
+      }
+    ]
+  },
+  {
+    "id": "V06",
+    "verdict": "earlier",
+    "what": "Earlier scientific flow diagrams tracked items removed, retained and counted at successive stages.",
+    "boundary": "Their precedent is the visual accounting operation. The subgroup cancellation and cost of the survivors use a different justification.",
+    "evidence": [
+      {
+        "name": "PRISMA 2020 flow diagrams",
+        "url": "https://www.prisma-statement.org/prisma-2020-flow-diagram",
+        "match": "The PRISMA diagram records how records are retained, excluded and counted at each screening stage."
+      },
+      {
+        "name": "Schulz, Altman & Moher, CONSORT participant flow (2010)",
+        "url": "https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1000251",
+        "match": "The CONSORT diagram follows participants through allocation, follow-up and analysis, identifying attrition separately. The filtering rule in the proof is exact character orthogonality."
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "verdict": "earlier",
+    "what": "Earlier mathematical deformation diagrams tracked invariant quantities, and stepwise program visualizers displayed which values change.",
+    "boundary": "The tuple of character, conductor and complex argument is specific to the depicted transformation.",
+    "evidence": [
+      {
+        "name": "Guo, Online Python Tutor (SIGCSE 2013)",
+        "url": "https://pg.ucsd.edu/publications/Online-Python-Tutor-web-based-program-visualization_SIGCSE-2013.pdf",
+        "match": "The program visualizer displays variable values, references and frames as a learner steps through execution. It makes changed and retained state visible across consecutive steps."
+      },
+      {
+        "name": "Lamport, How to Write a 21st Century Proof (2012)",
+        "url": "https://lamport.org/pubs/proof.pdf",
+        "match": "Lamport’s staged proof format records the assumptions available for each step, allowing the reader to track which earlier premises survive a transformation."
+      },
+      {
+        "name": "Hales et al., revised Kepler proof, §8.1, Figs. 3–4 (2009)",
+        "url": "https://arxiv.org/pdf/0902.0350",
+        "match": "The Kepler revision follows a deformation while specifying which standard regions and quantities remain invariant. The comparison is the diagrammatic tracking of changing and fixed data."
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "verdict": "earlier",
+    "what": "Earlier mathematical blueprints already showed one formal result supplying multiple later conclusions.",
+    "boundary": "The identity of the common theorem and the five endpoints comes from this release.",
+    "evidence": [
+      {
+        "name": "Polynomial Freiman–Ruzsa blueprint, dependency graph (2023)",
+        "url": "https://teorth.github.io/pfr/blueprint/dep_graph_document.html",
+        "match": "The PFR graph exposes reusable entropy and combinatorial lemmas upstream of multiple later statements."
+      },
+      {
+        "name": "Liquid Tensor Experiment, section 1 dependency graph (project documented by 2022)",
+        "url": "https://leanprover-community.github.io/liquid/dep_graph_section_1.html",
+        "match": "The Liquid Tensor blueprint lets a reader trace how intermediate machinery serves later parts of its principal comparison."
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "verdict": "earlier",
+    "what": "Mathematical blueprints locate specialized results on the paths to a larger theorem and allow the reader to inspect them.",
+    "boundary": "“First needed” depends on the selected traversal of the argument.",
+    "evidence": [
+      {
+        "name": "Liquid Tensor Experiment, section 1 dependency graph (project documented by 2022)",
+        "url": "https://leanprover-community.github.io/liquid/dep_graph_section_1.html",
+        "match": "The Liquid Tensor blueprint places results about polyhedral lattices, homological algebra and completions on the routes into its technical result."
+      },
+      {
+        "name": "Polynomial Freiman–Ruzsa blueprint, dependency graph (2023)",
+        "url": "https://teorth.github.io/pfr/blueprint/dep_graph_document.html",
+        "match": "The PFR graph puts probability, entropy and additive-combinatorial statements in one dependency diagram while preserving individual theorem links."
+      }
+    ]
+  },
+  {
+    "id": "V10",
+    "verdict": "earlier",
+    "what": "Earlier equivalence-test graphics located estimates relative to prespecified limits on one quantitative scale.",
+    "boundary": "The RH markers are exact example exponents, with a strict inequality to be established algebraically.",
+    "evidence": [
+      {
+        "name": "Cleveland & McGill, graphical perception experiments (1984)",
+        "url": "https://faculty.washington.edu/aragon/classes/hcde411/w13/readings/cleveland84.pdf",
+        "match": "Cleveland and McGill tested judgments of quantitative position on a common scale in their graphical perception experiments."
+      },
+      {
+        "name": "Lakens, equivalence tests and bounds, Fig. 1 (2017)",
+        "url": "https://pure.tue.nl/ws/files/80918653/lakeequi2017.pdf",
+        "match": "An equivalence-test diagram locates an estimated effect and uncertainty interval relative to two prespecified bounds. Here all four plotted positions are deterministic exponents."
+      }
+    ]
+  },
+  {
+    "id": "V11",
+    "verdict": "earlier",
+    "what": "Earlier signal-processing work plotted window shapes and their concentration or leakage relative to a prescribed interval or band.",
+    "boundary": "The plotted gamma-type moment and the uniform theorem controlling its tails require different analysis.",
+    "evidence": [
+      {
+        "name": "Harris, window profiles and spectral leakage (1978)",
+        "url": "https://www.cs.cmu.edu/afs/cs/user/bhiksha/WWW/courses/dsp/spring2013/WWW/schedule/readings/windows_comparison2_harris.pdf",
+        "match": "Window profiles and their spectral responses show how a choice of taper controls concentration and leakage in harmonic analysis."
+      },
+      {
+        "name": "Slepian, discrete concentration, Part V (1978)",
+        "url": "https://www.math.ucdavis.edu/~saito/data/ONR15/PSWF-V.pdf",
+        "match": "Discrete prolate sequences concentrate energy in a prescribed frequency band. Their extremal characterization differs from localization of a Laplace moment on a late interval."
+      }
+    ]
+  },
+  {
+    "id": "V12",
+    "verdict": "earlier",
+    "what": "Earlier scientific comparisons put multiple coverage intervals, including genomic tracks, on a shared coordinate axis.",
+    "boundary": "The transformation between the two exponent intervals and inclusion of both endpoints are particular to this use.",
+    "evidence": [
+      {
+        "name": "Kent et al., The Human Genome Browser at UCSC (2002)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12045153/",
+        "match": "The authors align multiple genomic annotation tracks on a shared genomic coordinate range, allowing users to inspect which features cover a chosen locus."
+      },
+      {
+        "name": "Torrence & Compo, wavelet scales and cone of influence, Fig. 1 (1998)",
+        "url": "https://doi.org/10/bhbwhf",
+        "match": "A wavelet power plot puts scale and time support together and marks the cone where finite-record boundaries affect interpretation."
+      },
+      {
+        "name": "Rafelski et al., ultraviolet to near-infrared coverage (2015)",
+        "url": "https://arxiv.org/abs/1505.01160",
+        "match": "The Hubble Ultra Deep Field catalogue combines filter coverage across a common wavelength scale to identify what its observations span. Here the coordinate conversion z = x/k is exact."
+      }
+    ]
+  },
+  {
+    "id": "V13",
+    "verdict": "earlier",
+    "what": "A Roofline chart identifies a change of limiting regime by intersecting two constraints.",
+    "boundary": "Numerical error analysis also balances opposing terms. The specified minimum of the maximum of the two proof exponents is its own calculation.",
+    "evidence": [
+      {
+        "name": "Williams, Waterman & Patterson, Roofline performance model (2009)",
+        "url": "https://escholarship.org/uc/item/5tz795vq",
+        "match": "Roofline places compute capacity and bandwidth constraints on one chart. Their intersection separates the limiting regimes."
+      },
+      {
+        "name": "Truncation and roundoff in three-point derivative approximations (2011)",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0096300310011203",
+        "match": "Finite-difference error analysis balances growing roundoff against diminishing truncation error to choose a step. These complementary costs supply a second use of the same trade-off argument."
+      }
+    ]
+  },
+  {
+    "id": "V14",
+    "verdict": "part",
+    "what": "Earlier visualizations locate zeros and poles using both complex coordinates.",
+    "boundary": "The cited pictures do not specifically show the paired points for the inverse-character functional equation together with its half-turn and shaded exclusion region.",
+    "evidence": [
+      {
+        "name": "NIST DLMF, Fig. 25.3.3, complex ζ modulus (release 1.2.8, 15 September 2026)",
+        "url": "https://dlmf.nist.gov/25.3.F3",
+        "match": "NIST plots the modulus of ζ(x+iy) over both real and imaginary coordinates to show the complex landscape."
+      },
+      {
+        "name": "Wegert & Semmler, phase plots of complex functions (2010)",
+        "url": "https://arxiv.org/abs/1007.2295",
+        "match": "Wegert and Semmler use complex-plane phase plots to locate zeros and poles of analytic functions. The local two-point diagram marks a functional-equation partner for the inverse primitive character."
+      }
+    ]
+  },
+  {
+    "id": "V15",
+    "verdict": "earlier",
+    "what": "Earlier citation studies used rank plots across orders of magnitude, and graphical-perception studies tested common-scale comparison.",
+    "boundary": "The theorem counts were audited separately and should not be interpreted as a fitted statistical law.",
+    "evidence": [
+      {
+        "name": "Redner, citation distribution and rank plot (1998)",
+        "url": "https://arxiv.org/abs/cond-mat/9804163",
+        "match": "Redner plots citations against rank over a wide dynamic range. The local figure selects four cases and prints counts, so it does not imply a fitted rank law."
+      },
+      {
+        "name": "Cleveland & McGill, graphical perception experiments (1984)",
+        "url": "https://faculty.washington.edu/aragon/classes/hcde411/w13/readings/cleveland84.pdf",
+        "match": "Cleveland and McGill study how common scales and aligned positions help readers compare magnitudes. Numerical labels preserve differences at the low end of the log axis."
+      }
+    ]
+  },
+  {
+    "id": "V16",
+    "verdict": "earlier",
+    "what": "Linked mathematical and physical simulations previously let a reader change an input and inspect the updated consequences.",
+    "boundary": "The panel parameters and exact algebraic checks are particular to this reading exercise.",
+    "evidence": [
+      {
+        "name": "Hohenwarter & Jones, linking geometry and algebra in GeoGebra (2007)",
+        "url": "https://eprints.soton.ac.uk/50742/2/Hohenwarter_Jones_link_geom_alg_GeoGebra_2007.pdf",
+        "match": "GeoGebra links symbolic and geometric objects so changing one quantity updates its dependent representations."
+      },
+      {
+        "name": "Adams et al., PhET interface study, Part II (2008)",
+        "url": "https://phet.colorado.edu/publications/PhET_Interviews_II.pdf",
+        "match": "PhET interface experiments examine how sliders and immediate visual feedback support investigation of physical models. These three panels are finite mathematical experiments."
+      }
+    ]
+  },
+  {
+    "id": "V17",
+    "verdict": "earlier",
+    "what": "Proof blueprints and explorable proof interfaces already connected displayed mathematics to formal evidence.",
+    "boundary": "The selected RH route, typed witness and missing-path status depend on the release graph.",
+    "evidence": [
+      {
+        "name": "Polynomial Freiman–Ruzsa blueprint, dependency graph (2023)",
+        "url": "https://teorth.github.io/pfr/blueprint/dep_graph_document.html",
+        "match": "PFR blueprint graph entries expose the statement and links to the corresponding source or formal declaration."
+      },
+      {
+        "name": "Kambhamettu et al., Explorable Proofs (2026)",
+        "url": "https://andrewhead.info/assets/pdf/explorable-proofs.pdf",
+        "match": "The Explorable Proofs interface connects displayed mathematical prose to formal dependencies and examples. Its user study concerns that interface."
+      }
+    ]
+  },
+  {
+    "id": "V18",
+    "verdict": "part",
+    "what": "The comparison layout and the precedence constraint have separate ancestors.",
+    "boundary": "The two cited cases do not compare competing proof-reading orders under the same live-prerequisite, subject-switch and checkpoint objectives.",
+    "evidence": [
+      {
+        "name": "Gleicher et al., visual comparison by juxtaposition, superposition and encoding differences (2011)",
+        "url": "https://graphics.cs.wisc.edu/Papers/2011/GAWJHR11/paper.pdf",
+        "match": "Comparative visualization can juxtapose corresponding representations so users can compare one property while holding others fixed."
+      },
+      {
+        "name": "Malcolm et al., program evaluation network for Polaris (1959)",
+        "url": "https://doi.org/10.1287/opre.7.5.646",
+        "match": "A precedence network distinguishes feasible sequences of tasks from the objective used to select a schedule. The route scores here describe an invented teaching model."
+      }
+    ]
+  },
+  {
+    "id": "V19",
+    "verdict": "earlier",
+    "what": "Earlier matrix views encoded relationships between two indexed sets and supported investigation of clusters or links.",
+    "boundary": "A cell in the RH display additionally has an oriented producer, consumer and source witness.",
+    "evidence": [
+      {
+        "name": "NodeTrix, adjacency matrices inside a network (2007)",
+        "url": "https://arxiv.org/abs/0705.0599",
+        "match": "NodeTrix uses adjacency-matrix cells to show within-group relationships and links between groups in social networks."
+      },
+      {
+        "name": "Eisen et al., cluster analysis and display of expression patterns (1998)",
+        "url": "https://botsteinlab.scholar.princeton.edu/sites/g/files/toruqf4046/files/botsteinlab/files/1998_eisen_cluster.pdf",
+        "match": "Clustered expression displays align genes and experiments in a colored matrix so patterns can be inspected across both dimensions. The proof flow has a directed source/consumer interpretation."
+      }
+    ]
+  },
+  {
+    "id": "V20",
+    "verdict": "earlier",
+    "what": "Comparing shares of a classified total with aligned length or angle is an established graphical task.",
+    "boundary": "Fractional attribution, the unknown category and the denominator govern these particular totals.",
+    "evidence": [
+      {
+        "name": "Cleveland & McGill, graphical perception experiments (1984)",
+        "url": "https://faculty.washington.edu/aragon/classes/hcde411/w13/readings/cleveland84.pdf",
+        "match": "Cleveland and McGill compare readers’ judgments using different encodings, including angle, length and common-scale position. Their experiments explain why the same shares can be easier to compare in the ordered list."
+      },
+      {
+        "name": "Lex et al., UpSet and its element view (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26356912/",
+        "match": "UpSet pairs quantitative group sizes with the underlying members and their attributes. The local field panel retains the fractional accounting and links to individual landmarks."
+      }
+    ]
+  },
+  {
+    "id": "V21",
+    "verdict": "part",
+    "what": "Prior systems offered element-level investigation of set intersections or linked navigation of hierarchies.",
+    "boundary": "These sources do not establish the combined premise overlap, competing partition and nested proof-ownership explorer.",
+    "evidence": [
+      {
+        "name": "Lex et al., UpSet and its element view (2014)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26356912/",
+        "match": "UpSet links intersection cardinalities with an element view that shows exactly which members satisfy a set query."
+      },
+      {
+        "name": "Munzner et al., TreeJuxtaposer (2003)",
+        "url": "https://www.cs.ubc.ca/~tmm/papers/tj/",
+        "match": "TreeJuxtaposer compares and navigates large evolutionary trees through linked detail and context. Reading ownership, unlike phylogenetic ancestry, is an imposed partition here."
+      }
+    ]
+  },
+  {
+    "id": "V22",
+    "verdict": "part",
+    "what": "The cited visual diagnostics support comparing candidate resolutions.",
+    "boundary": "Following a selected theorem representative to its precise source in the same interface is an additional operation.",
+    "evidence": [
+      {
+        "name": "Rousseeuw, silhouettes (1987)",
+        "url": "https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf",
+        "match": "Silhouette plots expose cohesion, neighbouring clusters and borderline observations for candidate partitions."
+      },
+      {
+        "name": "Satopaa et al., Kneedle and system performance curves (2011)",
+        "url": "https://www.cs.williams.edu/~jeannie/papers/kneedle-simplex11.pdf",
+        "match": "Kneedle compares the shape of performance curves to locate a knee where marginal improvement slows. The local diagnostic uses its own chord-based criterion."
+      }
+    ]
+  },
+  {
+    "id": "V23",
+    "verdict": "earlier",
+    "what": "Mathematical blueprints and scientific network interfaces already used visual attributes or legends for link and node semantics.",
+    "boundary": "The distinction between a conceptual transition and an extracted formal reference is particular to this map.",
+    "evidence": [
+      {
+        "name": "Polynomial Freiman–Ruzsa blueprint, dependency graph (2023)",
+        "url": "https://teorth.github.io/pfr/blueprint/dep_graph_document.html",
+        "match": "The PFR blueprint distinguishes declaration types and the formalization status of statements and proofs using shapes, borders and fills."
+      },
+      {
+        "name": "Shannon et al., Cytoscape (2003)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC403769/",
+        "match": "Cytoscape maps attributes onto node and edge appearance so interaction types can be distinguished in biomolecular maps. The local legend concerns a proof-reading assertion and a recorded reference."
+      }
+    ]
+  },
+  {
+    "id": "H01",
+    "verdict": "earlier",
+    "what": "Published proof reconstructions explicitly worked both from the goal and from the givens.",
+    "boundary": "This supports the reading strategy without establishing the sequence in which the RH proof was discovered.",
+    "evidence": [
+      {
+        "name": "Gowers, worked analysis example (2014)",
+        "url": "https://gowers.wordpress.com/2014/02/03/how-to-work-out-proofs-in-analysis-i/",
+        "match": "Gowers expands the destination and givens in parallel until a sufficient intermediate claim meets what is available."
+      },
+      {
+        "name": "Morris, Carleman’s inequality, §§2–3 (2020)",
+        "url": "https://arxiv.org/abs/2001.02657",
+        "match": "The direct route stalls. Working from the desired estimate suggests auxiliary weights and gives them a purpose."
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "verdict": "earlier",
+    "what": "Earlier authors translated one mathematical object between representations to unlock different deductions.",
+    "boundary": "The identity that lets the RH derivative act as both a coefficient and a moment has its own domain assumptions.",
+    "evidence": [
+      {
+        "name": "Thurston, §2 on the derivative (1994)",
+        "url": "https://arxiv.org/abs/math/9404236",
+        "match": "Limits, local linear approximation and geometric slopes support different deductions about the same derivative."
+      },
+      {
+        "name": "Tao, Lemma 6 and equations (2)–(9) (2026)",
+        "url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/",
+        "match": "Identities connect roots and critical points through two factorizations of the polynomial and its derivative."
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "verdict": "earlier",
+    "what": "Research mathematicians reported reading at more than one level, and a documented blueprint inspection exposed a missing hypothesis.",
+    "boundary": "The particular decision to grant the window theorem and return to its signed use is local.",
+    "evidence": [
+      {
+        "name": "Weber and Mejía-Ramos, §4 · Why and how mathematicians read proofs: An exploratory study (2011)",
+        "url": "https://doi.org/10.1007/s10649-010-9292-z",
+        "match": "Research mathematicians described reading at the level of modules and examining selected local reasons."
+      },
+      {
+        "name": "Tao, blueprint tour of Lemma 3.13 (2023)",
+        "url": "https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/",
+        "match": "Opening a node and checking its precise hypotheses exposed a nonemptiness condition in the PFR exposition."
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "verdict": "earlier",
+    "what": "Both mathematical blueprint examples let a reader expand a node from its role in the argument to its statement and supporting results.",
+    "boundary": "The corresponding mathematical premise still needs inspection at each RH consumer.",
+    "evidence": [
+      {
+        "name": "Liquid Tensor blueprint, introduction and section graph (project documented by 2022)",
+        "url": "https://leanprover-community.github.io/liquid/sect0001.html",
+        "match": "A reader can grant the technical result, see the final deduction, then follow the internal dependencies of the technical part."
+      },
+      {
+        "name": "Tao, PFR blueprint walkthrough (2023)",
+        "url": "https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/",
+        "match": "The route from dependency graph to mathematical lemma to Lean makes a chosen call inspectable."
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "verdict": "earlier",
+    "what": "Flyspeck and the Boolean Pythagorean-triples proof checked the connection between a mathematical claim, its formal encoding and a certificate.",
+    "boundary": "These precedents are assurance methods; the verification record for this release is separate.",
+    "evidence": [
+      {
+        "name": "Hales et al., §§8–10 (2015)",
+        "url": "https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf",
+        "match": "Flyspeck checked the formal statements and the correspondence between the graph archives used in two theorem provers."
+      },
+      {
+        "name": "Heule, Kullmann and Marek, SAT 2016",
+        "url": "https://arxiv.org/abs/1605.00723",
+        "match": "The Boolean Pythagorean triples computation paired a mathematical encoding with a checkable unsatisfiability proof for that encoding."
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "verdict": "earlier",
+    "what": "Proof mining and bounds on prime gaps both extracted explicit dependencies from qualitative or less explicit reasoning.",
+    "boundary": "Those bounds control different quantities from this proof’s window margins.",
+    "evidence": [
+      {
+        "name": "Freund and Kohlenbach, introduction and worked bounds (2021)",
+        "url": "https://arxiv.org/abs/2108.08555",
+        "match": "Proof mining extracts a computable bound for finite-window metastability where uniform tail convergence is too strong."
+      },
+      {
+        "name": "Tao, Polymath8 retrospective (2014)",
+        "url": "https://arxiv.org/abs/1409.8361",
+        "match": "Bounding the gaps between primes involved tracing numerical losses through competing sieve and distribution estimates."
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "verdict": "earlier",
+    "what": "The prior classification and four-colour projects separately verified exhaustive cases and the argument eliminating each remaining candidate.",
+    "boundary": "The local case split and its exceptional values must be shown to cover the stated domain.",
+    "evidence": [
+      {
+        "name": "Aschbacher and Smith, Quasithin, Vol. I §0 and Vol. II §16 (2004)",
+        "url": "https://homepages.math.uic.edu/~smiths/papers/quasithin/quasithin.pdf",
+        "match": "The classification required identifying and closing a residual quasithin family with its hypotheses intact."
+      },
+      {
+        "name": "Gonthier, four-colour proof, unavoidability and reducibility (2005)",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf",
+        "match": "An unavoidable collection forces a configuration in a hypothetical minimal counterexample. Reducibility eliminates its members."
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "verdict": "earlier",
+    "what": "Earlier mathematical repairs traced the replacement estimate or algebraic input into its later application.",
+    "boundary": "The RH exercise asks a counterfactual question about a weakened premise; it does not attribute a historical error to the original.",
+    "evidence": [
+      {
+        "name": "Taylor and Wiles, ring-theoretic properties of Hecke algebras (1995)",
+        "url": "https://annals.math.princeton.edu/1995/141-3/p02",
+        "match": "The auxiliary-prime argument supplied the algebraic result required in the modularity argument."
+      },
+      {
+        "name": "Morgan and Tian, correction pp. 8–9 (2015)",
+        "url": "https://arxiv.org/abs/1512.00699",
+        "match": "They carried a corrected length-dependent curvature estimate through the finite-extinction application."
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "verdict": "earlier",
+    "what": "Both formal developments used a proved bridge from a decidable finite test to a proposition.",
+    "boundary": "Here reflection is the verification technique; the complex-plane symmetry has a separate record.",
+    "evidence": [
+      {
+        "name": "Gonthier, formal four-colour theorem (2005)",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf",
+        "match": "Boolean tests of finite map properties were connected to propositional claims used in the proof."
+      },
+      {
+        "name": "Gonthier et al., odd-order theorem §§3–4 (2013)",
+        "url": "https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf",
+        "match": "Small-scale reflection organizes reasoning about finite groups, including operations on finite sets and character-theoretic arguments."
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "verdict": "earlier",
+    "what": "Earlier large formal proofs coordinated separately established specialist inputs under explicit matching conditions.",
+    "boundary": "The identity of the common arithmetic host is specific to this proof.",
+    "evidence": [
+      {
+        "name": "Hales et al., §8 (2015)",
+        "url": "https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf",
+        "match": "Formal developments in HOL Light and Isabelle/HOL needed matching graph classifications and archive interfaces."
+      },
+      {
+        "name": "Liquid Tensor blueprint, technical theorem and final deduction (project documented by 2022)",
+        "url": "https://leanprover-community.github.io/liquid/sect0001.html",
+        "match": "A separately developed technical theorem had to supply the precise statement used by the global deduction."
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "verdict": "earlier",
+    "what": "SAT and packing proofs both distinguish exhaustive case coverage from checking the certificates eliminating those cases.",
+    "boundary": "Inventory coverage cannot establish the correctness of every mathematical use in a selected release.",
+    "evidence": [
+      {
+        "name": "Heule, Kullmann and Marek, cube-and-conquer (2016)",
+        "url": "https://arxiv.org/abs/1605.00723",
+        "match": "A covering split into cubes and refutations of individual cubes fulfill different obligations in the SAT proof."
+      },
+      {
+        "name": "Hales et al., §§8–9 (2015)",
+        "url": "https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf",
+        "match": "Classification covers the tame graphs. Inequalities or linear infeasibility certificates dispose of the candidates."
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "verdict": "earlier",
+    "what": "The geometric correction papers propagated altered local bounds through their consumers.",
+    "boundary": "The dependence of a gamma-tail estimate on the window width is a separate analytic calculation.",
+    "evidence": [
+      {
+        "name": "Morgan and Tian, Lemma 0.4 and final estimates (2015)",
+        "url": "https://arxiv.org/abs/1512.00699",
+        "match": "The curvature estimate gained a dependence on length. The authors checked that the needed downstream estimate survived."
+      },
+      {
+        "name": "Hales et al., revision §8 and Figure 3 (2009)",
+        "url": "https://arxiv.org/pdf/0902.0350",
+        "match": "A missing geometric deformation required a new route to biconnected graphs while preserving the quantities used later."
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "verdict": "earlier",
+    "what": "A published analysis of Sendov’s conjecture normalized the data, tested boundary examples and investigated limits of the resulting argument.",
+    "boundary": "The local exponent exercise must restore the omitted losses.",
+    "evidence": [
+      {
+        "name": "Tao, Sendov Examples 4–5 (2026)",
+        "url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/",
+        "match": "Rotating the chosen zero and testing a boundary polynomial reveals equality and the need for a separate boundary discussion."
+      },
+      {
+        "name": "Tao, quantitative Szemerédi theorem, introduction (2004)",
+        "url": "https://arxiv.org/abs/math/0405251",
+        "match": "Reconstructing an ergodic argument in a finite quantitative form exposed which bounds the stronger version would give."
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "verdict": "earlier",
+    "what": "Formal Euclidean constructions and the revised Kepler proof checked whether the configuration suggested by a drawing can actually exist.",
+    "boundary": "Here the relevant conditions are two inequalities, not incidences of circles or a sphere packing.",
+    "evidence": [
+      {
+        "name": "Avigad, Dean and Mumma, system E §4.2 (2009)",
+        "url": "https://www.andrew.cmu.edu/user/avigad/Papers/formal_system_for_euclids_elements.pdf",
+        "match": "The formal construction of Euclid I.1 justifies the circle intersection before the equal-radius inference."
+      },
+      {
+        "name": "Hales et al., Figure 3 and §8 (2009)",
+        "url": "https://arxiv.org/pdf/0902.0350",
+        "match": "A nearby vertex can obstruct the deformation suggested by a packing diagram. The revised argument proves a permissible deformation."
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "verdict": "part",
+    "what": "Prior authors reconstructed a published argument for readers or exposed its technical obligations in a linked blueprint.",
+    "boundary": "The sources do not implement its entire workflow of unaided retelling, comparison with the source and scoring which local joins disappeared.",
+    "evidence": [
+      {
+        "name": "Tao, Sendov digestion, Examples 4–5 and Lemma 6 (2026)",
+        "url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/",
+        "match": "A reconstruction presents difficult examples, extracts the joint identities and identifies the obstruction to a counterexample."
+      },
+      {
+        "name": "Liquid Tensor blueprint, linked technical and final sections (project documented by 2022)",
+        "url": "https://leanprover-community.github.io/liquid/sect0001.html",
+        "match": "The blueprint exposes the division between the public argument and the technical obligations a reader can inspect separately."
+      }
+    ]
+  },
+  {
+    "id": "L01",
+    "verdict": "earlier",
+    "what": "Supplying relevant context before interpretation was already manipulated in learning experiments.",
+    "boundary": "Whether this specific RH preview helps a reader identify a common witness was not measured.",
+    "evidence": [
+      {
+        "name": "Bransford & Johnson, 1972 · Contextual prerequisites for understanding: Some investigations of comprehension and recall",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022537172800069",
+        "match": "Early context changed what listeners recovered from an ambiguous passage."
+      },
+      {
+        "name": "Demir, Haverkamp, Braasch & Bråten, 2024 · Investigating the role of prior knowledge in comprehending intratextual and intertextual relationships when reading multiple texts",
+        "url": "https://doi.org/10.1016/j.lindif.2024.102442",
+        "match": "Readers of several documents were tested separately on within-text comprehension and connections across texts."
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "verdict": "earlier",
+    "what": "Prior-knowledge differences were explicitly tested when authors manipulated textual coherence or the form of worked examples.",
+    "boundary": "Which conductor-descent steps an individual reader can supply needs local assessment.",
+    "evidence": [
+      {
+        "name": "McNamara, E. Kintsch, Songer & W. Kintsch, 1996 · Are good texts always better? Interactions of text coherence, background knowledge, and levels of understanding in learning from text",
+        "url": "https://doi.org/10.1207/s1532690xci1401_1",
+        "match": "Varying the coherence of science texts changed which readers benefited from filling gaps."
+      },
+      {
+        "name": "Rittle-Johnson, Star & Durkin, 2009 · The importance of prior knowledge when comparing examples: Influences on conceptual and procedural knowledge of equation solving",
+        "url": "https://doi.org/10.1037/a0016026",
+        "match": "Algebra students’ prior methods affected the payoff from comparing solution methods versus other example sequences."
+      }
+    ]
+  },
+  {
+    "id": "L03",
+    "verdict": "earlier",
+    "what": "Earlier researchers varied meaningful mathematical or physical structure and measured expert grouping or recall.",
+    "boundary": "Counting drawn boxes is not a measurement of a proof reader’s working-memory capacity.",
+    "evidence": [
+      {
+        "name": "Chi, Feltovich & Glaser, 1981 · Categorization and representation of physics problems by experts and novices",
+        "url": "https://www.cmu.edu/teaching/resources/Research/cognitive/Chi1981.pdf",
+        "match": "Expert mechanics solvers sorted tasks by physical principles."
+      },
+      {
+        "name": "Michaela A. Meier et al., 2023 · Mathematical expertise: the role of domain-specific knowledge for memory and creativity",
+        "url": "https://doi.org/10.1038/s41598-023-39309-w",
+        "match": "Mathematically trained participants’ recall advantage changed when meaningful theorem or numerical structure was disrupted."
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "verdict": "earlier",
+    "what": "Both studies tested performance on transfer questions after an intervention, including cases where a testing advantage failed to appear.",
+    "boundary": "A changed-exponent RH example is a different transfer task.",
+    "evidence": [
+      {
+        "name": "Butler, 2010 · Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying",
+        "url": "https://doi.org/10.1037/a0019902",
+        "match": "Testing prose improved transfer to new inference questions in Butler’s experiments."
+      },
+      {
+        "name": "van Gog et al., 2015 · Testing After Worked Example Study Does Not Enhance Delayed Problem-Solving Performance Compared to Restudy",
+        "url": "https://doi.org/10.1007/s10648-015-9297-3",
+        "match": "After worked-example study, a test did not reliably outperform restudy on delayed problem solving in van Gog and colleagues’ experiments."
+      }
+    ]
+  },
+  {
+    "id": "L05",
+    "verdict": "part",
+    "what": "The prior experiments distinguished workload or felt learning from tested outcomes.",
+    "boundary": "The cited designs do not document the entire time, load, correctness and perceived-learning measurement protocol for proof reading.",
+    "evidence": [
+      {
+        "name": "Ashcraft & Kirk, 2001 · The relationships among working memory, math anxiety, and performance",
+        "url": "https://doi.org/10.1037/0096-3445.130.2.224",
+        "match": "A secondary memory load made arithmetic interference measurable in participants with differing mathematics anxiety."
+      },
+      {
+        "name": "Deslauriers et al., 2019 · Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom",
+        "url": "https://doi.org/10.1073/pnas.1821936116",
+        "match": "Students’ own sense of learning diverged from their test performance under active instruction versus lecture."
+      }
+    ]
+  },
+  {
+    "id": "L06",
+    "verdict": "earlier",
+    "what": "Learners in earlier studies compared structurally similar examples and transferred relations to a fresh case.",
+    "boundary": "A label supplied in advance can itself cue the intended comparison.",
+    "evidence": [
+      {
+        "name": "Gick & Holyoak, 1983",
+        "url": "https://doi.org/10.1016/0010-0285%2883%2990002-6",
+        "match": "Comparison helped learners abstract the relations shared by source stories and a transfer problem."
+      },
+      {
+        "name": "Gentner, Loewenstein & Thompson, 2003 · Learning and transfer: A general role for analogical encoding",
+        "url": "https://doi.org/10.1037/0022-0663.95.2.393",
+        "match": "Comparing negotiation cases helped learners use analogous agreement structures in a new negotiation."
+      }
+    ]
+  },
+  {
+    "id": "L07",
+    "verdict": "earlier",
+    "what": "Earlier experiments varied instantiations while preserving an underlying mathematical relation; the results depended on the examples.",
+    "boundary": "They do not establish a universal preference for numerical or symbolic exponent diagrams.",
+    "evidence": [
+      {
+        "name": "Kaminski, Sloutsky & Heckler, 2008 · The advantage of abstract examples in learning math",
+        "url": "https://doi.org/10.1126/science.1154659",
+        "match": "Generic symbolic examples outperformed the particular concrete examples chosen for a transfer task."
+      },
+      {
+        "name": "Trninic, Kapur & Sinha, 2020 · The disappearing “advantage of abstract examples in learning math”",
+        "url": "https://doi.org/10.1111/cogs.12851",
+        "match": "Changing the concrete instantiation and its mapping changed or reversed this advantage in a later investigation."
+      }
+    ]
+  },
+  {
+    "id": "L08",
+    "verdict": "earlier",
+    "what": "Prior studies manipulated diagram formats and tracked mathematical proof readers moving between figures and text.",
+    "boundary": "The exponent-axis presentation adds its own synchronized formula and explanation.",
+    "evidence": [
+      {
+        "name": "Schnotz & Bannert, 2003",
+        "url": "https://doi.org/10.1016/S0959-4752%2802%2900017-8",
+        "match": "Graph format changed the mental models learners constructed and which questions they could answer."
+      },
+      {
+        "name": "Jana T. Beitlich et al., 2014 · The Role of Pictures in Reading Mathematical Proofs: An Eye Movement Study",
+        "url": "https://eric.ed.gov/?id=ED599716",
+        "match": "Mathematical proof readers moved between text and figures, allocating different amounts of time according to the item."
+      }
+    ]
+  },
+  {
+    "id": "L09",
+    "verdict": "earlier",
+    "what": "Earlier experiments and observations used physical gestures to represent transformations during mathematical reasoning.",
+    "boundary": "The availability of a verbal alternative and its effectiveness for this item require separate checks.",
+    "evidence": [
+      {
+        "name": "Novack, Congdon, Hemani-Lopez & Goldin-Meadow, 2014 · From action to abstraction: Using the hands to learn math",
+        "url": "https://doi.org/10.1177/0956797613518351",
+        "match": "A gesture intervention tested generalization of an arithmetic procedure beyond its training examples."
+      },
+      {
+        "name": "Mitchell J. Nathan et al., 2021 · Embodied Geometric Reasoning: Dynamic Gestures During Intuition, Insight, and Proof",
+        "url": "https://doi.org/10.1037/edu0000638",
+        "match": "Dynamic gesture was observed as participants reasoned about moving geometric configurations."
+      }
+    ]
+  },
+  {
+    "id": "L10",
+    "verdict": "earlier",
+    "what": "Earlier explanation and model-answer experiments elicited a judgment, an attempted explanation and a comparison with a reference.",
+    "boundary": "Calibration, the decision to restudy and eventual correctness remain separate outcomes.",
+    "evidence": [
+      {
+        "name": "Rozenblit & Keil, 2002 · The misunderstood limits of folk science: An illusion of explanatory depth",
+        "url": "https://doi.org/10.1207/s15516709cog2605_1",
+        "match": "Explaining familiar mechanisms exposed discrepancies between expected understanding and what subjects could explain."
+      },
+      {
+        "name": "Hepner et al., 2024 · Improving (meta)comprehension: Feedback and self-assessment",
+        "url": "https://doi.org/10.1016/j.learninstruc.2024.101922",
+        "match": "Providing model answers changed comprehension and restudy decisions in an experimental self-assessment task."
+      }
+    ]
+  },
+  {
+    "id": "L11",
+    "verdict": "earlier",
+    "what": "A mathematics-learning experiment segmented worked probability animations and tested pauses and temporal cues.",
+    "boundary": "The two earlier event-memory studies supply a weaker mechanism-level analogy. Choosing the shared host as a breakpoint remains a proposal.",
+    "evidence": [
+      {
+        "name": "Spanjers et al., pausing and temporal cueing in worked animations (2012)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0360131511003411",
+        "match": "The instructional experiment segmented animations illustrating probability calculations and compared pauses, cues and their combination. It tests intentional instructional segmentation directly."
+      },
+      {
+        "name": "Baldassano et al., 2017 · Discovering Event Structure in Continuous Narrative Perception and Memory",
+        "url": "https://doi.org/10.1016/j.neuron.2017.06.041",
+        "match": "Narrative perception and recall showed changes in neural patterns associated with event boundaries."
+      },
+      {
+        "name": "DuBrow & Davachi, 2013 · The influence of context boundaries on memory for the sequential order of events",
+        "url": "https://doi.org/10.1037/a0034024",
+        "match": "Changing context in a sequence of items changed later judgments of their order at matched separations."
+      }
+    ]
+  },
+  {
+    "id": "L12",
+    "verdict": "earlier",
+    "what": "Earlier studies tested indirect relationships or generalization after matched sleep and wake intervals.",
+    "boundary": "Outcomes varied by task, so these trials do not set an ideal interval for returning to a proof.",
+    "evidence": [
+      {
+        "name": "Ellenbogen et al., 2007 · Human relational memory requires time and sleep",
+        "url": "https://doi.org/10.1073/pnas.0702503104",
+        "match": "A transitive-pair task compared direct premise memory and more distant inferences over sleep and wake intervals."
+      },
+      {
+        "name": "Lu, Ji, Tompary & Schechtman, 2026 · No evidence for sleep-dependent memory generalization in a large online sample",
+        "url": "https://doi.org/10.1101/lm.054219.126",
+        "match": "A spatial generalization study compared sleep and wake and found no special generalization gain for sleep in that task."
+      }
+    ],
+    "credit_note": "Lu et al. appeared online on 17 August 2026, before the November RH release."
+  },
+  {
+    "id": "L13",
+    "verdict": "earlier",
+    "what": "Earlier mathematics-education research used distinct measures for global comprehension, local inference and other proof performances.",
+    "boundary": "The local shortened rubric samples selected outcomes.",
+    "evidence": [
+      {
+        "name": "Evan Fuller et al., 2014 · Comprehending Structured Proofs",
+        "url": "https://jieem.pgsscogna.com.br/jieem/article/download/84/74",
+        "match": "Structured proof presentation improved identification of high-level summaries while local items showed a different pattern."
+      },
+      {
+        "name": "Neuhaus-Eckhardt, Sommerhoff, Rach & Ufer, 2025 · Proof comprehension, proof validation, & proof construction: All the same or different skills? An answer based on an empirical analysis",
+        "url": "https://doi.org/10.1007/s10763-025-10621-3",
+        "match": "Separate construction, validation and comprehension tasks were compared by modeling their observed scores."
+      }
+    ]
+  },
+  {
+    "id": "L14",
+    "verdict": "earlier",
+    "what": "Mathematicians reported modular and local modes of proof reading.",
+    "boundary": "The studies support switching levels of inspection; they do not prescribe a two-pass sequence that works for every reader.",
+    "evidence": [
+      {
+        "name": "Keith Weber & Juan Pablo Mejía-Ramos, 2011 · Why and how mathematicians read proofs: An exploratory study",
+        "url": "https://doi.org/10.1007/s10649-010-9292-z",
+        "match": "Mathematicians described local, modular and socially supported modes of reading in interviews."
+      },
+      {
+        "name": "Matthew Inglis & Lara Alcock, 2012 · Expert and Novice Approaches to Reading Mathematical Proofs",
+        "url": "https://doi.org/10.5951/jresematheduc.43.4.0358",
+        "match": "An eye-tracking study recorded transitions between neighboring proof lines and differences between readers."
+      }
+    ]
+  },
+  {
+    "id": "L15",
+    "verdict": "earlier",
+    "what": "Undergraduates were explicitly trained to explain why proof steps follow, and comprehension was evaluated.",
+    "boundary": "This does not determine which prompt or audience works best for the Euler-factor exercise.",
+    "evidence": [
+      {
+        "name": "Mark Hodds, Lara Alcock & Matthew Inglis, 2014 · Self-Explanation Training Improves Proof Comprehension",
+        "url": "https://doi.org/10.5951/jresematheduc.45.1.0062",
+        "match": "Training undergraduates to explain proof steps improved performance on proof-comprehension tests."
+      },
+      {
+        "name": "Andreas Lachner et al., 2021 · Learning by writing explanations: Is explaining to a fictitious student more effective than self-explaining?",
+        "url": "https://doi.org/10.1016/j.learninstruc.2020.101438",
+        "match": "Writing for oneself and for a fictitious student were compared on transfer following study of instructional material."
+      }
+    ]
+  },
+  {
+    "id": "L16",
+    "verdict": "earlier",
+    "what": "Earlier studies separated mathematical judgments from aspects of vision or grammatical processing using particular tasks and participants.",
+    "boundary": "They leave open the effectiveness of the proposed spoken and symbolic RH alternatives.",
+    "evidence": [
+      {
+        "name": "Amalric, Denghien & Dehaene, 2018 · On the role of visual experience in mathematical development: Evidence from blind mathematicians",
+        "url": "https://doi.org/10.1016/j.dcn.2017.09.007",
+        "match": "Blind mathematicians judged spoken advanced-mathematics statements during imaging."
+      },
+      {
+        "name": "Varley et al., 2005 · Agrammatic but numerate",
+        "url": "https://doi.org/10.1073/pnas.0407470102",
+        "match": "Participants with severe grammatical impairments still evaluated arithmetic expressions whose order and parentheses mattered."
+      }
+    ]
+  },
+  {
+    "id": "L17",
+    "verdict": "earlier",
+    "what": "Earlier work measured subjective insight or understanding alongside an independently checked solution or explanation.",
+    "boundary": "An insight report cannot substitute for reconstructing the required bound.",
+    "evidence": [
+      {
+        "name": "Jung-Beeman et al., 2004 · Neural Activity When People Solve Verbal Problems with Insight",
+        "url": "https://doi.org/10.1371/journal.pbio.0020097",
+        "match": "A verbal insight study recorded subjective insight alongside the time of a solved item and brain activity."
+      },
+      {
+        "name": "Rozenblit & Keil, 2002 · The misunderstood limits of folk science: An illusion of explanatory depth",
+        "url": "https://doi.org/10.1207/s15516709cog2605_1",
+        "match": "Explaining everyday mechanisms exposed confidence that outstripped subjects’ actual explanations."
+      }
+    ]
+  },
+  {
+    "id": "L18",
+    "verdict": "part",
+    "what": "Pair-learning experiments tested integration and separation of overlapping materials. Instructional comparison studies asked students to recover distinctions across examples.",
+    "boundary": "The cited memory tasks do not implement the combination as a proof-reading exercise that checks both common-host identity and distinct scales.",
+    "evidence": [
+      {
+        "name": "Zeithamova, Dominick & Preston, 2012 · Hippocampal and Ventral Medial Prefrontal Activation during Retrieval-Mediated Learning Supports Novel Inference",
+        "url": "https://doi.org/10.1016/j.neuron.2012.05.010",
+        "match": "Retrieval of earlier associations during new pair learning predicted inference about indirectly linked items."
+      },
+      {
+        "name": "Schlichting, Mumford & Preston, 2015 · Learning-related representational changes reveal dissociable integration and separation signatures in the hippocampus and prefrontal cortex",
+        "url": "https://doi.org/10.1038/ncomms9151",
+        "match": "Overlapping pairs produced distinguishable integration and separation patterns as prior learning varied."
+      },
+      {
+        "name": "Schwartz & Bransford, A Time for Telling (1998)",
+        "url": "https://aaalab.stanford.edu/papers/time_for_telling.pdf",
+        "match": "Students compared contrasting cases before later instruction to learn task-relevant distinctions. The lesson design gives a closer teaching analogue, but does not test identity of mathematical witnesses."
+      }
+    ]
+  },
+  {
+    "id": "L19",
+    "verdict": "earlier",
+    "what": "Schema-induction and transfer experiments explicitly tested whether familiar relational patterns aid a new problem.",
+    "boundary": "Extending an explicit-formula schema to a one-sided bound still requires checking the changed hypothesis.",
+    "evidence": [
+      {
+        "name": "Gick & Holyoak, schema induction and analogical transfer (1983)",
+        "url": "https://reasoninglab.psych.ucla.edu/wp-content/uploads/sites/273/2021/04/Gick_Holyoak1983_SchemaInduction.pdf",
+        "match": "The authors taught source problems, elicited common schemas and tested transfer to a new problem with the same relational structure."
+      },
+      {
+        "name": "van Kesteren et al., 2013 · Differential roles for medial prefrontal and medial temporal cortices in schema-dependent encoding: From congruent to incongruent",
+        "url": "https://doi.org/10.1016/j.neuropsychologia.2013.05.027",
+        "match": "Congruent and incongruent associations produced distinct memory and encoding patterns."
+      },
+      {
+        "name": "Baldassano, Hasson & Norman, 2018 · Representation of Real-World Event Schemas during Narrative Perception",
+        "url": "https://doi.org/10.1523/JNEUROSCI.0251-18.2018",
+        "match": "Narratives in different media showed common patterns for corresponding stages in familiar event scripts."
+      }
+    ]
+  },
+  {
+    "id": "L20",
+    "verdict": "earlier",
+    "what": "Learners previously reconstructed prose or concept maps from memory and were compared with restudy conditions.",
+    "boundary": "Copying a visible proof diagram poses a different task from unaided reconstruction.",
+    "evidence": [
+      {
+        "name": "Roediger & Karpicke, 2006 · Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+        "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+        "match": "Retrieving prose and rereading it produced different rankings at immediate and delayed tests."
+      },
+      {
+        "name": "Blunt & Karpicke, 2014 · Learning With Retrieval-Based Concept Mapping",
+        "url": "https://doi.org/10.1037/a0035934",
+        "match": "Two closed-book formats, written paragraphs and concept maps, were compared against additional study."
+      }
+    ]
+  },
+  {
+    "id": "L21",
+    "verdict": "earlier",
+    "what": "Spacing across sessions was tested directly with mathematical problem solving and delayed assessment.",
+    "boundary": "The particular timetable for this proof has not been tested.",
+    "evidence": [
+      {
+        "name": "Cepeda et al., 2008 · Spacing Effects in Learning: A Temporal Ridgeline of Optimal Retention",
+        "url": "https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+        "match": "Varying the gap before restudy and the final delay showed that useful spacing depended on the retention interval."
+      },
+      {
+        "name": "Rohrer & Taylor, 2007 · The Shuffling of Mathematics Problems Improves Learning",
+        "url": "https://doi.org/10.1007/s11251-007-9015-8",
+        "match": "Mathematics practice spread across sessions was tested with a delayed assessment of problem solving."
+      }
+    ]
+  },
+  {
+    "id": "L22",
+    "verdict": "earlier",
+    "what": "Prior mathematics courses interleaved problem types to require selection among procedures.",
+    "boundary": "The magnitude of any benefit depends on material, schedule and assessment.",
+    "evidence": [
+      {
+        "name": "Rohrer & Taylor, 2007 · The Shuffling of Mathematics Problems Improves Learning",
+        "url": "https://doi.org/10.1007/s11251-007-9015-8",
+        "match": "Mixed practice on mathematics problems was compared with practice in blocks on a later test."
+      },
+      {
+        "name": "Rohrer, Dedrick, Hartwig & Cheung, 2020 · A Randomized Controlled Trial of Interleaved Mathematics Practice",
+        "url": "https://doi.org/10.1037/edu0000367",
+        "match": "A randomized classroom trial varied interleaving of mathematics assignments and tested students a month later."
+      }
+    ]
+  },
+  {
+    "id": "L23",
+    "verdict": "earlier",
+    "what": "Earlier algebra instruction presented worked examples, and later studies explicitly faded worked steps.",
+    "boundary": "Jumping directly from a worked answer to an unaided RH item is a different schedule.",
+    "evidence": [
+      {
+        "name": "Sweller & Cooper, 1985 · The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra",
+        "url": "https://doi.org/10.1207/s1532690xci0201_3",
+        "match": "Worked algebra solutions were used in place of some unaided problem solving."
+      },
+      {
+        "name": "Atkinson, Renkl & Merrill, 2003 · Transitioning From Studying Examples to Solving Problems: Effects of Self-Explanation Prompts and Fading Worked-Out Steps",
+        "url": "https://doi.org/10.1037/0022-0663.95.4.774",
+        "match": "Fading worked steps with principle-focused prompts was tested on near and far transfer."
+      }
+    ]
+  },
+  {
+    "id": "L24",
+    "verdict": "earlier",
+    "what": "Earlier experiments in mathematics had students generate candidate solutions before formal instruction.",
+    "boundary": "Studies in other settings found different effects, so the method has task-specific evidence.",
+    "evidence": [
+      {
+        "name": "Kapur, 2014 · Productive Failure in Learning Math",
+        "url": "https://doi.org/10.1111/cogs.12107",
+        "match": "In mathematics, generating solutions before instruction improved immediate conceptual transfer on the studied tasks."
+      },
+      {
+        "name": "Nachtigall, Serova & Rummel, 2020 · When failure fails to be productive: probing the effectiveness of productive failure for learning beyond STEM domains",
+        "url": "https://doi.org/10.1007/s11251-020-09525-2",
+        "match": "Two studies outside the original STEM context compared generation-first with instruction-first and found no superiority."
+      }
+    ]
+  },
+  {
+    "id": "L25",
+    "verdict": "earlier",
+    "what": "A procedure with an individual vote, peer explanation and an individual related item was tested in classroom concept questions.",
+    "boundary": "Related real-analysis work gives a closer domain comparison without guaranteeing a later exam effect.",
+    "evidence": [
+      {
+        "name": "Michelle K. Smith et al., 2009 · Why peer discussion improves student performance on in-class concept questions",
+        "url": "https://doi.org/10.1126/science.1165919",
+        "match": "In-class concept questions tested an individual response after peer discussion on a related question."
+      },
+      {
+        "name": "Thomas Bauer, Rolf Biehler & Elisa Lankeit, 2023 · ConcepTests in Undergraduate Real Analysis: Comparing Peer Discussion and Instructional Explanation Settings",
+        "url": "https://doi.org/10.1007/s40753-022-00167-y",
+        "match": "Real-analysis ConcepTests compared peer discussion with tutor explanation after an individual vote."
+      }
+    ]
+  },
+  {
+    "id": "L26",
+    "verdict": "earlier",
+    "what": "Earlier group-problem-solving studies distinguished whether correct ideas were taken up and evaluated individual transfer separately.",
+    "boundary": "A shared correct answer is insufficient evidence about how each reader reasoned.",
+    "evidence": [
+      {
+        "name": "Victor Sampson & Douglas Clark, 2009 · The impact of collaboration on the outcomes of scientific argumentation",
+        "url": "https://doi.org/10.1002/sce.20306",
+        "match": "A science argumentation study measured both group products and later individual transfer."
+      },
+      {
+        "name": "Brigid Barron, 2003 · When Smart Groups Fail",
+        "url": "https://doi.org/10.1207/S15327809JLS1203_1",
+        "match": "Video analysis of group problem solving distinguished reasoned uptake from ignoring a correct proposal."
+      }
+    ]
+  },
+  {
+    "id": "L27",
+    "verdict": "earlier",
+    "what": "Instructional experiments varied where an explanation appeared relative to the figure it described.",
+    "boundary": "Surrounding modality and redundancy can alter its usefulness.",
+    "evidence": [
+      {
+        "name": "Moreno & Mayer, 1999 · Cognitive Principles of Multimedia Learning: The Role of Modality and Contiguity",
+        "url": "https://doi.org/10.1037/0022-0663.91.2.358",
+        "match": "Multimedia learning experiments varied how close explanatory text was to the lightning diagram."
+      },
+      {
+        "name": "Leahy, Chandler & Sweller, 2003 · When auditory presentations should and should not be a component of multimedia instruction",
+        "url": "https://doi.org/10.1002/acp.877",
+        "match": "In graph instruction, a spoken explanation helped in some integrations but duplicating already visible information could hurt."
+      }
+    ]
+  },
+  {
+    "id": "L28",
+    "verdict": "earlier",
+    "what": "Earlier studies experimentally added or removed interesting but irrelevant details and measured subsequent learning.",
+    "boundary": "Whether a particular historical aside is irrelevant depends on its mathematical use.",
+    "evidence": [
+      {
+        "name": "Harp & Mayer, 1998 · How seductive details do their damage: A theory of cognitive interest in science learning",
+        "url": "https://doi.org/10.1037/0022-0663.90.3.414",
+        "match": "Interesting tangential details changed recall and problem solving in a science lesson."
+      },
+      {
+        "name": "Tislar & Steelman, 2021 · Inconsistent seduction: Addressing confounds and methodological issues in the study of the seductive detail effect",
+        "url": "https://doi.org/10.1002/brb3.2322",
+        "match": "A later manipulation of goals and interesting details found that the cost depended on conditions and outcome."
+      }
+    ]
+  },
+  {
+    "id": "L29",
+    "verdict": "earlier",
+    "what": "Mathematical accessibility research tested navigable spoken expressions and examined expression-reading performance across modalities.",
+    "boundary": "The present linear rendering has not undergone an assistive-technology usability trial.",
+    "evidence": [
+      {
+        "name": "Riga & Kouroupetroglou, 2024 · How Blind Individuals Recall Mathematical Expressions in Auditory, Tactile, and Auditory–Tactile Modalities",
+        "url": "https://doi.org/10.3390/mti8070057",
+        "match": "Speech-only and tactile presentations of mathematical expressions produced different recall errors and reading times."
+      },
+      {
+        "name": "Frankel, Brownstein & Soiffer, 2017 · Expanding Audio Access to Mathematics Expressions by Students With Visual Impairments via MathML",
+        "url": "https://doi.org/10.1002/ets2.12132",
+        "match": "Students used navigable spoken MathML to parse expressions and solve mathematics tasks."
+      }
+    ]
+  },
+  {
+    "id": "L30",
+    "verdict": "earlier",
+    "what": "An earlier Lean-grounded interface exposed formal objects behind mathematical prose.",
+    "boundary": "The RH explorer is a new corpus application, and its readers were not subjects of the earlier trial.",
+    "evidence": [
+      {
+        "name": "Kambhamettu, Crichton, Welleck, Goldstein & Head, 2026 · Making Written Theorems Explorable (preprint 3 April 2026)",
+        "url": "https://arxiv.org/abs/2604.02598",
+        "match": "A Lean-grounded interface connected displayed prose and formal objects and was evaluated on comprehension and reordering."
+      },
+      {
+        "name": "Shi, Pierce & Head, 2023 · Towards a Science of Interactive Proof Reading",
+        "url": "https://andrewhead.info/assets/pdf/proof-reading.pdf",
+        "match": "Coq readers were observed inspecting states and finding alternate valid hypothesis combinations during proof tasks."
+      }
+    ]
+  },
+  {
+    "id": "L31",
+    "verdict": "earlier",
+    "what": "Earlier Lean, Isabelle and KeY research investigated generated explanations or access to intermediate states.",
+    "boundary": "A readable expansion still requires separate checks for accuracy and its effect on comprehension.",
+    "evidence": [
+      {
+        "name": "Ayers, 2021 · A Tool for Producing Verified, Explainable Proofs",
+        "url": "https://doi.org/10.17863/CAM.81869",
+        "match": "Ayers compared generated prose and Lean scripts on topology and group-theory lemmas. The preference changed with the theorem."
+      },
+      {
+        "name": "Beckert, Grebing & Böhl, 2015 · A Usability Evaluation of Interactive Theorem Provers Using Focus Groups",
+        "url": "https://doi.org/10.1007/978-3-319-15201-1_1",
+        "match": "Focus groups using Isabelle and KeY asked for visibility into intermediate automation and links to the specification."
+      }
+    ]
+  },
+  {
+    "id": "L32",
+    "verdict": "part",
+    "what": "Exact-versus-approximate arithmetic and diagram-rule interpretation were each studied.",
+    "boundary": "These sources do not test the proposed sequence of first judging an exponent gap visually and then establishing the exact strict ordering symbolically.",
+    "evidence": [
+      {
+        "name": "Dehaene et al., 1999 · Sources of mathematical thinking: Behavioral and brain-imaging evidence",
+        "url": "https://doi.org/10.1126/science.284.5416.970",
+        "match": "Dehaene and colleagues contrasted exact with approximate arithmetic in bilingual training and imaging experiments."
+      },
+      {
+        "name": "Linker, Burton & Blake, 2016 · Measuring User Comprehension of Inference Rules in Euler Diagrams",
+        "url": "https://doi.org/10.1007/978-3-319-42333-3_3",
+        "match": "Linker and colleagues measured speed and errors on distinct Euler-diagram inference rules, including redundant syntax."
+      }
+    ]
+  },
+  {
+    "id": "L33",
+    "verdict": "part",
+    "what": "Earlier experiments changed how much prior narrative context was accessible.",
+    "boundary": "They do not supply a prior comparable proof-reading intervention involving simultaneous access to the particular two estimates and an independently varied overview.",
+    "evidence": [
+      {
+        "name": "Lerner et al., 2011 · Topographic Mapping of a Hierarchy of Temporal Receptive Windows Using a Narrated Story",
+        "url": "https://doi.org/10.1523/JNEUROSCI.3684-10.2011",
+        "match": "Scrambling a spoken story at different temporal scales probed how much prior context supported synchronized responses."
+      },
+      {
+        "name": "Baldassano, Hasson & Norman, 2018 · Representation of Real-World Event Schemas during Narrative Perception",
+        "url": "https://doi.org/10.1523/JNEUROSCI.0251-18.2018",
+        "match": "Scrambling stages of familiar narrative scripts tested whether a learned order supports schema-related responses."
+      }
+    ]
+  },
+  {
+    "id": "L34",
+    "verdict": "earlier",
+    "what": "Earlier metacomprehension work measured judgments about learning, subsequent restudy selection and performance.",
+    "boundary": "Choosing which proof warrant to revisit remains specific to the local task.",
+    "evidence": [
+      {
+        "name": "Thiede, Anderson & Therriault, 2003 · Accuracy of metacognitive monitoring affects learning of texts",
+        "url": "https://doi.org/10.1037/0022-0663.95.1.66",
+        "match": "Delayed keyword generation changed how well readers distinguished better and worse learned texts and their subsequent restudy."
+      },
+      {
+        "name": "Hepner et al., 2024 · Improving (meta)comprehension: Feedback and self-assessment",
+        "url": "https://doi.org/10.1016/j.learninstruc.2024.101922",
+        "match": "Model answers and self-assessment instructions had distinguishable effects on regulation and comprehension."
+      }
+    ]
+  },
+  {
+    "id": "L35",
+    "verdict": "earlier",
+    "what": "Earlier mathematics studies independently judged written proof summaries or video proof explanations and compared ratings with other outcomes.",
+    "boundary": "A correlation with later proof performance cannot establish a causal benefit of recording the explanation.",
+    "evidence": [
+      {
+        "name": "Ben Davies & Ian Jones, 2022 · Assessing Proof Reading Comprehension Using Summaries",
+        "url": "https://doi.org/10.1007/s40753-021-00157-6",
+        "match": "Judges compared pairs of summaries of a mathematical proof and explained their preferences."
+      },
+      {
+        "name": "Huixin Gao & Tanya Evans, 2026 · Beyond Proof Construction and Proof Comprehension: Investigating Students’ Presentation of Mathematical Proofs Through Video Explanations",
+        "url": "https://doi.org/10.1007/s40753-026-00319-4",
+        "match": "Video explanations of an irrationality proof were rated and compared with performance on a related later proof."
+      }
+    ],
+    "credit_note": "The publisher dates Gao and Evans to 6 November 2026, before the November RH release."
+  },
+  {
+    "id": "L36",
+    "verdict": "earlier",
+    "what": "Earlier work compared individual and group learning under different task complexities and recorded individual outcomes.",
+    "boundary": "Dividing this particular project into specialist checks still requires successful common-host reassembly.",
+    "evidence": [
+      {
+        "name": "Femke Kirschner, Fred Paas & Paul A. Kirschner, 2011 · Task complexity as a driver for collaborative learning efficiency: The collective working-memory effect",
+        "url": "https://doi.org/10.1002/acp.1730",
+        "match": "Group versus individual learning was tested at different task complexities using individual transfer and effort."
+      },
+      {
+        "name": "Brigid Barron, 2003 · When Smart Groups Fail",
+        "url": "https://doi.org/10.1207/S15327809JLS1203_1",
+        "match": "Groups attempting mathematics problems differed in whether they noticed and used valid suggestions from members."
+      }
+    ]
+  },
+  {
+    "id": "L37",
+    "verdict": "earlier",
+    "what": "Prior mathematics-access studies compared auditory and tactile expressions and examined how readers revisit algebraic structure.",
+    "boundary": "Presence of a transcript alone does not establish equal access to this proof.",
+    "evidence": [
+      {
+        "name": "van Leendert et al., 2019 · An Exploratory Study of Reading Mathematical Expressions by Braille Readers",
+        "url": "https://doi.org/10.1177/0145482X18822024",
+        "match": "Scan paths of braille readers exposed how they revisited parts of algebraic expressions."
+      },
+      {
+        "name": "Riga & Kouroupetroglou, 2024 · How Blind Individuals Recall Mathematical Expressions in Auditory, Tactile, and Auditory–Tactile Modalities",
+        "url": "https://doi.org/10.3390/mti8070057",
+        "match": "Recall of expressions was compared under tactile, auditory and combined presentations."
+      }
+    ]
+  },
+  {
+    "id": "L38",
+    "verdict": "earlier",
+    "what": "A multi-district replication with an overlapping author used new classroom data to retest the delayed benefits of interleaved mathematics practice.",
+    "boundary": "The mixed RH examination remains a proposed future measurement.",
+    "evidence": [
+      {
+        "name": "Rohrer, Dedrick, Hartwig & Cheung, 2020 · A Randomized Controlled Trial of Interleaved Mathematics Practice",
+        "url": "https://doi.org/10.1037/edu0000367",
+        "match": "A randomized classroom study tested mixed mathematics assignments with a delayed outcome."
+      },
+      {
+        "name": "Matlen et al., 2026 · Systematic Replication Study of Interleaved Math Practice",
+        "url": "https://escholarship.org/uc/item/9429f5h9",
+        "match": "A systematic replication estimated a smaller delayed benefit under its classroom conditions."
+      }
+    ],
+    "credit_note": "Doug Rohrer appears on both interleaving studies. Matlen et al. reported new classroom data and an overlapping author team."
+  },
+  {
+    "id": "L39",
+    "verdict": "earlier",
+    "what": "Earlier algebra and geometry studies recorded acquisition time apart from later problem-solving performance.",
+    "boundary": "A planned fifty-hour proof schedule is a budget, not an observed duration or mastery result.",
+    "evidence": [
+      {
+        "name": "Sweller & Cooper, 1985 · The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra",
+        "url": "https://doi.org/10.1207/s1532690xci0201_3",
+        "match": "Sweller and Cooper timed acquisition and later algebra problem solving."
+      },
+      {
+        "name": "Schwonke et al., 2009 · The worked-example effect: Not an artefact of lousy control conditions",
+        "url": "https://doi.org/10.1016/j.chb.2008.12.011",
+        "match": "Schwonke and colleagues measured time and later outcomes separately in geometry tutoring with faded examples."
+      }
+    ]
+  },
+  {
+    "id": "S01",
+    "verdict": "earlier",
+    "what": "Andes used a domain solution graph, expert reasoning model and observed student steps to select tutoring feedback.",
+    "boundary": "Its mechanics-course evaluation does not validate an optimal policy for a long research proof.",
+    "evidence": [
+      {
+        "name": "VanLehn et al., Andes physics tutor (2005)",
+        "url": "https://oli.cmu.edu/wp-content/uploads/2012/05/VanLehn_2005_Andes_Physics_Tutoring_System.pdf",
+        "match": "A physics solution graph and student steps were joined to feedback policies and evaluated in mechanics courses."
+      },
+      {
+        "name": "Anderson et al., Cognitive Tutors (1995)",
+        "url": "https://pact.cs.cmu.edu/pubs/Anderson-CKP-95.pdf",
+        "match": "Production-rule models of domain skill supported tutoring decisions, including when to give feedback or assign another problem."
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "verdict": "part",
+    "what": "Bidirectional blueprint navigation and comparing analogous examples have separate precedents.",
+    "boundary": "Neither reference establishes the entire backward–forward–sideways reading sequence and its effect on a proof reader.",
+    "evidence": [
+      {
+        "name": "Liquid Tensor blueprint (project documented by 2022)",
+        "url": "https://leanprover-community.github.io/liquid/sect0001.html",
+        "match": "The final deduction and its technical inputs can be followed from either end, with the formal implication fixed."
+      },
+      {
+        "name": "Gentner et al., negotiation cases · Learning and transfer: A general role for analogical encoding (2003)",
+        "url": "https://doi.org/10.1037/0022-0663.95.2.393",
+        "match": "Side-by-side cases let learners align roles across superficially different negotiations and transfer a common principle."
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "verdict": "earlier",
+    "what": "Earlier ranking studies distinguished different roles of a node and compared resulting notions of influence.",
+    "boundary": "The project still requires a mathematical decision about why a particular lemma should receive attention.",
+    "evidence": [
+      {
+        "name": "Kleinberg, hub and authority computations (1999)",
+        "url": "https://www.cs.cmu.edu/afs/cs/project/pscico-guyb/realworld/www/papers/kleinberg.pdf",
+        "match": "A web page can supply links or receive high-quality links. Two coupled scores assign distinct roles."
+      },
+      {
+        "name": "Redner, citation distribution and ranking (1998)",
+        "url": "https://arxiv.org/abs/cond-mat/9804163",
+        "match": "Citation counts rank papers by observed reuse and display a long tail and its extreme cases."
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "verdict": "earlier",
+    "what": "Earlier studies compared presentation or sequencing while assessing content held in common, including a proof-reading interface.",
+    "boundary": "Varying both selection and order introduces a different causal question.",
+    "evidence": [
+      {
+        "name": "Kambhamettu et al., Lean-grounded display experiment · Explorable Proofs: Making Written Proofs Explorable by Grounding Them in Formal Representations (2026)",
+        "url": "https://doi.org/10.1145/3830398.3830614",
+        "match": "Compared reading conditions on both proof questions and reordering, obtaining different outcome patterns."
+      },
+      {
+        "name": "Rohrer et al., randomized mathematics practice · A Randomized Controlled Trial of Interleaved Mathematics Practice (2020)",
+        "url": "https://doi.org/10.1037/edu0000367",
+        "match": "Changed scheduling of mathematics problems and tested learning later under a shared assessment."
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "verdict": "part",
+    "what": "Documented proof inspections located missing assumptions and propagated repairs into later applications.",
+    "boundary": "The whole six-step sequence, including unaided reconstruction by a reader, is a further instructional synthesis.",
+    "evidence": [
+      {
+        "name": "Tao, PFR blueprint lemma tour (2023)",
+        "url": "https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/",
+        "match": "Examining the formal statement of a graph node identified a missing assumption in the human account."
+      },
+      {
+        "name": "Morgan and Tian, curvature correction (2015)",
+        "url": "https://arxiv.org/abs/1512.00699",
+        "match": "An identified local error was followed through the argument using the corrected quantitative estimate."
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "verdict": "part",
+    "what": "Earlier transaction mining measured joint multi-item support, and an earlier proof assembled named mathematical inputs.",
+    "boundary": "A single earlier method that also turns that join into an independently evaluated unit of instruction was not identified.",
+    "evidence": [
+      {
+        "name": "Agrawal and Srikant, Apriori and AprioriTid (1994)",
+        "url": "https://www.vldb.org/conf/1994/P487.PDF",
+        "match": "Customer transactions witness actual multi-item supports. Pair counts alone cannot recover the support of each triple."
+      },
+      {
+        "name": "Hales et al., §8 main theorem and computer-assisted components (2015)",
+        "url": "https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf",
+        "match": "The combined Kepler deduction names specific assumptions contributed by separate mathematical developments."
+      }
+    ]
+  },
+  {
+    "id": "S07",
+    "verdict": "earlier",
+    "what": "Earlier intervention studies used factorial designs to estimate main effects and interactions among multiple components.",
+    "boundary": "Their applications concerned behavioral health. The proposed educational factors, eight cells and example scores are local.",
+    "evidence": [
+      {
+        "name": "Piper et al., factorial screening experiment (2015)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4699315/",
+        "match": "Several preparation and counseling components were randomized together so main and interaction effects could be estimated."
+      },
+      {
+        "name": "Strecher et al., web-based cessation program (2008)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2697448/",
+        "match": "A fractional factorial experiment screened multiple online design components and examined moderation by baseline variables."
+      }
+    ]
+  },
+  {
+    "id": "S08",
+    "verdict": "earlier",
+    "what": "Earlier mathematics experiments tested how example sequences interacted with prior methods or expertise.",
+    "boundary": "They establish the design principle, not which RH route is best for each specialist.",
+    "evidence": [
+      {
+        "name": "Rittle-Johnson et al., equation-solving comparison · The importance of prior knowledge when comparing examples: Influences on conceptual and procedural knowledge of equation solving (2009)",
+        "url": "https://doi.org/10.1037/a0016026",
+        "match": "The effects of comparing methods varied with students’ prior algebraic strategies."
+      },
+      {
+        "name": "Kalyuga et al., when problem solving beats worked examples · When Problem Solving Is Superior to Studying Worked Examples (2001)",
+        "url": "https://doi.org/10.1037/0022-0663.93.3.579",
+        "match": "The relative benefit of further example study changed as task-specific expertise increased."
+      }
+    ]
+  },
+  {
+    "id": "S09",
+    "verdict": "part",
+    "what": "Registered multisite protocols and mathematical classroom replication have precedents.",
+    "boundary": "Together they do not document the additional exclusion of near-duplicate theorem families from the project's training and evaluation sets.",
+    "evidence": [
+      {
+        "name": "Klein et al., Many Labs 2 (2018)",
+        "url": "https://doi.org/10.1177/2515245918810225",
+        "match": "Shared protocols reviewed before data collection made cross-site replication and heterogeneity estimable."
+      },
+      {
+        "name": "Matlen et al., systematic replication of interleaved mathematics practice · Systematic Replication Study of Interleaved Math Practice (2026)",
+        "url": "https://escholarship.org/uc/item/9429f5h9",
+        "match": "New classroom data tested whether the earlier scheduling result carried over."
+      }
+    ],
+    "credit_note": "Doug Rohrer appears on both interleaving studies. Matlen et al. reported new classroom data and an overlapping author team."
+  },
+  {
+    "id": "S10",
+    "verdict": "earlier",
+    "what": "Earlier problem-solving studies treated unfinished observations as censored when modeling time to a solution.",
+    "boundary": "Counting everyone in the time-limited completion rate does not measure eventual completion time.",
+    "evidence": [
+      {
+        "name": "Ball et al., proportion of insight problems solved over time (2015)",
+        "url": "https://clok.uclan.ac.uk/13978/1/13978_Ball%20et%20al.%20TAR%20-%20Insight%20Ms%20-%20Final.pdf",
+        "match": "Kaplan–Meier comparisons included the unsolved cases when comparing problem-solving conditions."
+      },
+      {
+        "name": "Macchi et al., time-to-solution analysis (2025)",
+        "url": "https://doi.org/10.3390/jintelligence13030036",
+        "match": "A Cox model treated participants at the ten-minute deadline without a solution as right-censored."
+      }
+    ]
+  }
+]

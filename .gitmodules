@@ -1,0 +1,6 @@
+[submodule "original"]
+	path = lean/original
+	url = https://github.com/leanprover-community/riemann-hypothesis.git
+[submodule "shorter-editions"]
+	path = lean/shorter-editions
+	url = https://github.com/lsernau/grh-lean.git

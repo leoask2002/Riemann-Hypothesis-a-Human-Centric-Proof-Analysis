@@ -1,0 +1,34 @@
+<svg width="500" height="255" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 255" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title-scale-transport desc-scale-transport"><title id="title-scale-transport">Rescaling a host interval</title><desc id="desc-scale-transport">The available z-exponent interval is [400,800]. The rescaled requested interval is [400,600.5], entirely inside it. Both begin at 400.</desc>
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="255"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-255)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="500" height="255" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,98%); fill-rule: evenodd;"/>
+			<text x="22" y="227" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,454) scale(1,-1)">The host interval fits the arithmetic one</text>
+			<path d="M 56.767442,54 L 56.767442,176 Z" style="stroke: rgb(74%,80%,77%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="46.75944186046512" y="34" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,68) scale(1,-1)">400</text>
+			<path d="M 154.44186,54 L 154.44186,176 Z" style="stroke: rgb(74%,80%,77%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="144.43386046511628" y="34" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,68) scale(1,-1)">500</text>
+			<path d="M 252.116279,54 L 252.116279,176 Z" style="stroke: rgb(74%,80%,77%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="242.10827906976743" y="34" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,68) scale(1,-1)">600</text>
+			<path d="M 349.790698,54 L 349.790698,176 Z" style="stroke: rgb(74%,80%,77%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="339.7826976744186" y="34" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,68) scale(1,-1)">700</text>
+			<path d="M 447.465116,54 L 447.465116,176 Z" style="stroke: rgb(74%,80%,77%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="437.4571162790698" y="34" style="font-family: Helvetica; font-size: 12px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,68) scale(1,-1)">800</text>
+			<text x="30" y="177" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(16%,30%,52%); stroke:none;" transform="translate(0,354) scale(1,-1)">Cohomology covers z from W to W squared</text>
+			<path d="M 56.767442,157 L 447.465116,157 Z" style="stroke: rgb(16%,30%,52%); stroke-linecap: butt; stroke-width: 7;"/>
+			<circle cx="56.76744186046511" cy="157" r="4" style="stroke: rgb(16%,30%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,30%,52%); fill-rule: evenodd;"/>
+			<circle cx="447.4651162790698" cy="157" r="4" style="stroke: rgb(16%,30%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,30%,52%); fill-rule: evenodd;"/>
+			<text x="427.44911627906976" y="137" style="font-family: Helvetica; font-size: 12px;fill: rgb(16%,30%,52%); stroke:none;" transform="translate(0,274) scale(1,-1)">800</text>
+			<text x="30" y="108" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(0%,38%,30%); stroke:none;" transform="translate(0,216) scale(1,-1)">Host points, converted to z = x / k</text>
+			<path d="M 56.767442,88 L 252.604651,88 Z" style="stroke: rgb(0%,38%,30%); stroke-linecap: butt; stroke-width: 7;"/>
+			<circle cx="56.76744186046511" cy="88" r="4" style="stroke: rgb(0%,38%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,38%,30%); fill-rule: evenodd;"/>
+			<circle cx="252.6046511627907" cy="88" r="4" style="stroke: rgb(0%,38%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,38%,30%); fill-rule: evenodd;"/>
+			<text x="222.5806511627907" y="68" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,38%,30%); stroke:none;" transform="translate(0,136) scale(1,-1)">600.5</text>
+			<text x="25" y="11" style="font-family: Helvetica; font-size: 13px;fill: rgb(9%,21%,20%); stroke:none;" transform="translate(0,22) scale(1,-1)">Horizontal axis: log base k of z. Here W = k^400, k &gt; 1.</text>
+		</g>
+	</g>
+</svg>

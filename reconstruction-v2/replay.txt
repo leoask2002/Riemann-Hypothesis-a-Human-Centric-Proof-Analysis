@@ -1,0 +1,7 @@
+Methods, junctions and historical bins 58 27 {'0': 10, '2+': 34, '1': 14}
+Recorded operations absent from the 27 junction tags ['A08', 'G06', 'G18', 'G23', 'G24', 'G29', 'G49', 'G50']
+Body-only / body-and-type edges {2: 56, 3: 2}
+Blind-spot sample (1, 4) [502037, 556496]
+Blind-spot sample (5, 12) [877937, 155069]
+Blind-spot sample (13, 999999) [773447, 887194]
+Source references and files 133 96

@@ -1,0 +1,90 @@
+{
+  "archive": "rh-historical-reconstruction-v3-4.zip",
+  "bytes": 1698903,
+  "sha256": "2bda7316f1a95adc8a75489384775cb696447801731170df457e1e1eddb48323",
+  "edition_files": 35,
+  "identical_ledger": true,
+  "checks": {
+    "historical": {
+      "verified_historical_submissions": [
+        141,
+        143
+      ],
+      "unadmitted_submission": 144,
+      "beta_rounded_outwards": "0.873345856106719",
+      "threshold_epsilon_upper_bound": "0.041482872900747",
+      "wrapper_sha256": "9e065d9128d448a38cff706899ef116ad54e160829bd42f43a1e0f031f1c43d0"
+    },
+    "integral": {
+      "bernoulli_tests": [
+        "7 1 11 17",
+        "7 -1 2 16",
+        "13 2 6 17",
+        "13 -2 15 5",
+        "[12, 8, 14, 14]"
+      ],
+      "dyadic_cutoffs": 3244
+    },
+    "determinant": {
+      "jet_identities": 871,
+      "projective_line_determinants": 4,
+      "sum_error_coefficients": "167/14"
+    },
+    "boundary_tail_limit": 0.052,
+    "exceptional_prime_exponent": 0.55,
+    "rank_three_eighth_root_triples": 512,
+    "trace_three_matches": 1,
+    "quadratic_signs_at_37": [
+      1,
+      1,
+      36
+    ],
+    "negative_discriminants_at_19": [
+      18,
+      18,
+      18
+    ],
+    "ledger": {
+      "operation": {
+        "derived": 60,
+        "scope": 1,
+        "open": 5
+      },
+      "junction": {
+        "derived": 28,
+        "open": 6
+      },
+      "conditional_exports": 5,
+      "independently_reconstructed_end_to_end": 0,
+      "new_inventory_ids": 0,
+      "pending_individual_dispositions": 0
+    },
+    "graph": {
+      "anchor_export_tests": 320,
+      "join_tests": 38,
+      "present": 345,
+      "absent": 13,
+      "absent_joins": [
+        [
+          197453,
+          135009
+        ],
+        [
+          135009,
+          181412
+        ],
+        [
+          500262,
+          511487
+        ]
+      ],
+      "source_locators": 174
+    },
+    "new_pari_odd_characters": 1260,
+    "new_pari_vanishing": 0
+  },
+  "edition_33_verified": "bf57c28f1c0d91d7637bc3592a7fdcf443aa7fbc697e65cef1d202d2719602ff",
+  "edition_32_verified": "7d3be9d3d1e0e89677ac439a1a38b6b5d643b994af355602fec509032f22f9f7",
+  "companion_verified": "ef1c194fb688c84eb1217c2957ac949a1a4b3cefd3095f004c190f1555a33903",
+  "previous_pari_runs": 6
+}

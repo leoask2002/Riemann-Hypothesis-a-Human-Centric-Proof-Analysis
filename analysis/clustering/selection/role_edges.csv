@@ -1,0 +1,37 @@
+prerequisite_role,consumer_role,type_only,body_only,both
+other context,other context,24023,328587,382405
+other context,theorem or lemma,593353,2136367,3272949
+other context,documented mathematical object,0,73,0
+other context,explicit Prop interface,461,488019,162941
+other context,notation,0,0,0
+other context,generated,0,129,29
+theorem or lemma,other context,60,53047,496
+theorem or lemma,theorem or lemma,1899,1688497,10784
+theorem or lemma,documented mathematical object,0,0,0
+theorem or lemma,explicit Prop interface,4,1487,24
+theorem or lemma,notation,0,0,0
+theorem or lemma,generated,0,53,0
+documented mathematical object,other context,299,4067,31093
+documented mathematical object,theorem or lemma,20354,12486,159774
+documented mathematical object,documented mathematical object,0,1,0
+documented mathematical object,explicit Prop interface,1,10909,23391
+documented mathematical object,notation,0,0,0
+documented mathematical object,generated,0,0,0
+explicit Prop interface,other context,483,28584,15209
+explicit Prop interface,theorem or lemma,192630,538647,580345
+explicit Prop interface,documented mathematical object,0,9,0
+explicit Prop interface,explicit Prop interface,15,177875,2944
+explicit Prop interface,notation,0,0,0
+explicit Prop interface,generated,12,62,45
+notation,other context,0,0,0
+notation,theorem or lemma,0,0,0
+notation,documented mathematical object,0,0,0
+notation,explicit Prop interface,0,0,0
+notation,notation,0,0,0
+notation,generated,0,0,0
+generated,other context,0,0,0
+generated,theorem or lemma,0,1,0
+generated,documented mathematical object,0,0,0
+generated,explicit Prop interface,0,0,0
+generated,notation,0,0,0
+generated,generated,4,16,3

@@ -1,0 +1,30 @@
+{
+  "edition": "Publication evidence, 30 November 2026",
+  "original_release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "rewrite_release": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "complete_historical_reconstruction_established": false,
+  "candidate_citations_without_transcribed_date": 0,
+  "imported_citation_entries": 121,
+  "input_sha256": {
+    "backwards-audit/operations.csv": "e7c4dc8e6de1c32628faa4d786b0861024b89ca54711f5ea6e599e79ac0d7261",
+    "backwards-audit/junctions.csv": "1cde69f32fa45c63602e9766c255c896ba70b2607736209963d8ab897a3094a7",
+    "backwards-audit/graph-receipt.json": "0fda6d537caef22250e33e5fc308f4532df6a6fd9848e4d38d7df167f69ddb69",
+    "analysis/clustering/statistical/output/partition-comparisons.csv": "e01e4dca10f89e78bbc4da1605c5b5974d4d6d08acef13fd527a0a7e86ce2264",
+    "reconstruction-v2/rh-methods.csv": "fc316cafda96b10dc9d46f73da2d4644edf0350a87b574ee58dc5b4799a2fd7c"
+  },
+  "file_sha256": {
+    "cluster-agreement.csv": "b3c4d8598e2773f143a94a5d0ae6aaf621d72716c61b96b718a961ef95f91312",
+    "example-edges.csv": "7f18bbbf80f2376d5439cb9d20225ad0a4c8f97496cb8434d12ed6a72f8b9f93",
+    "graph-summary.json": "8b21788c2caed42004ba7dec4ea2d7c7969d1e36f05ffa1115ebb115fa4b3a68",
+    "historical-evidence.csv": "b783e7a99edcd7512649f22fc0215d3d0b1e27095eafe8786e3b8cd701b37f9c",
+    "junctions.csv": "c37c602bbcc0ae75288e6a1de90a6b7ca0cbccf4a0904e28307eef1df9e6b617",
+    "operations.csv": "61ef00a6506aeeec0ef1de74fde17ec967e956b4c242872e602c70d6abc835da",
+    "declaration-anchors.csv": "f587fac2b71b15d7e8227bcfd778678fa367f6cee0ba8d812758c84cecf6afe9"
+  },
+  "public_input_sha256": {
+    "backwards-audit/operations.csv": "35d20cd59a72c6c3b92a61e53682c8188c3b92d7651dd9065dc8973b4a70496d",
+    "backwards-audit/junctions.csv": "fd53606d4d559c458f16f72e82595841038540b585bd92ffa7e72bbe937f758f",
+    "backwards-audit/rh-backwards-audit.zip": "4e383e01153c4ff17ff808f41728a8f43f0cdbf93fcfee6cac149f8c7524a408",
+    "analysis/clustering/cluster-reproduction-kit.zip": "de0916a13f8081ba00154153d5d748a692226b634a401a64e45727b340f1f91e"
+  }
+}

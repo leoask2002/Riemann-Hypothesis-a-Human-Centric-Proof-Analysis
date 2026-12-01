@@ -1,0 +1,317 @@
+{
+  "version": 3,
+  "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "date": "2026-11-29",
+  "scope": "Manuscript derivations using pre-release results, separately at each frozen interface",
+  "writeup": "theta.md",
+  "additional_writeup": "theta-decay.md",
+  "local_matching_and_doubling": "theta-matching.md",
+  "rows": [
+    {
+      "id": "G19",
+      "decision": "derived",
+      "route": [
+        46433,
+        15253,
+        15279,
+        15289,
+        556496
+      ],
+      "derived": "At every fixed datum the large integral converges and the supported small integral has rapid quotient-height decay. Both maps are globally nonzero on the actual tests. Strict Jacquet exponents give square integrability, the unique global head gives factorization, and the stable auxiliary multiplicity inequality gives a single realization in the original discrete spectrum. The two periods therefore agree up to one nonzero scalar on every matched pair.",
+      "remaining": "No remaining inference at the single-datum Decay, OneConst and Coinv interface. Across-rank, character-dependent StepBeta and StepAlpha are accounted for separately under R06.",
+      "alternate": "Modern discrete-spectrum construction. The split doubled formula alone leaves a missing restriction; a line-constant-term construction has additional local normalization requirements. Neither substitute is needed for the single-datum result.",
+      "credit": "Pinned release note item 12 credits seesaw and Rallis."
+    },
+    {
+      "id": "G20",
+      "decision": "derived",
+      "route": [
+        15274,
+        15278,
+        15288,
+        556496
+      ],
+      "derived": "Construct a common normalized GL induction at split finite places using the exact pinned zeta integrals when ramified; normalize spherical integrals when unramified. At inert places the target is hyperbolic and the two unimodular source spaces are complementary, so Yamana 1.4 gives the required quotient map and a nonzero common vacuum. At infinity Paul–Trapa 4.1 gives the same ordered Levi and the same two inducing weights after the specified determinant twists.",
+      "remaining": "No remaining inference at the LocalMatching interface. The global period comparison is derived separately under G19.",
+      "alternate": "Direct Cartan-shell cancellation recovers the literal finite sum, compact averaging verifies both normalized spherical lines, and the one-coordinate oscillator sign links the two real outputs to the same module.",
+      "credit": "No new source-specific attribution established."
+    },
+    {
+      "id": "G21",
+      "decision": "derived",
+      "route": [
+        425235,
+        468538,
+        554567,
+        559048,
+        559049,
+        556496
+      ],
+      "derived": "Full-rank tests at the split place surject on the small-source coinvariant. In a source Witt polarization the untransformed component of each expanding row is nonzero on the rational support. Adelic reduction, conjugated Heisenberg lattice/Schwartz bounds and lattice summation give |Θ| ≤ C_R H(h)^N T^(-R) on the reduced domain, proving ModInt for the same representative.",
+      "remaining": "No remaining inference in the representative and absolute-bound clauses. Equality of the two distinct periods in the same pinned declaration remains in G19.",
+      "alternate": "Direct mixed-model derivation for nonsplit W. A fixed nonzero minor or a target split polarization is not required.",
+      "credit": "No new source-specific attribution established."
+    },
+    {
+      "id": "G22",
+      "decision": "derived",
+      "route": [
+        555221,
+        555222,
+        555481,
+        555482,
+        559048,
+        559049,
+        556496
+      ],
+      "derived": "Given both matched systems, historical real and finite Howe theorems imply the two actual global quotient kernels equal the finite-tensor kernels. PolMatch is onto on both sides. The graph is an automorphism, and Dixmier gives one nonzero scalar; So and constant approximants yield Match.",
+      "remaining": "The conditional scalar interface is derived. Construction of the local matching maps is derived separately under G20.",
+      "alternate": "Bruhat §§5.4–5.5 only cover the scalar comparison in finite dimension. Dixmier covers the countable-dimensional scalar theorem, and local heads plus tensor proof handle the missing kernel conditions.",
+      "credit": "No new source-specific attribution established."
+    },
+    {
+      "id": "G23",
+      "decision": "derived",
+      "route": [
+        700172,
+        702927,
+        556475,
+        556496
+      ],
+      "derived": "Rational Darboux intertwiner on Schwartz; l is c times evaluation, c nonzero; the same c calibrates the lattice theta distribution. Both splittings coincide by invariant evaluation and rank-one generation. Base.IsGood is everywhere unramified, so the actual hyperbolic compact is hyperspecial, and its Iwasawa height yields precisely the historical flat family. Theorem 7.1 gives normalized probability average times 1 or 2.",
+      "remaining": "No remaining inference at this special-value interface.",
+      "alternate": "Yamana Theorem 2 and GQT Theorem 7.1. Both Hermitian signs are explicitly covered by GQT.",
+      "credit": "Item 12 credits Rallis on the period route; no new author attribution to the transport argument."
+    },
+    {
+      "id": "J17",
+      "decision": "derived",
+      "route": [
+        555481,
+        555482,
+        559048,
+        559049,
+        556496
+      ],
+      "derived": "For arbitrary allowed source Haar measures and fundamental domains, fix the single-datum scalar and the universal G22 scalar before the small input. Replace any small algebraic test by a full-rank representative in its finite source class using G21. For every later large test with the same quotient image, the product of the two scalars gives equality of functions and the representative satisfies ModInt.",
+      "remaining": "No remaining inference at the square period-comparison consumer 468538. The separate across-rank normalizations at 555072 and 555558 are accounted for under R06.",
+      "alternate": "555481 lines 23–41 consumes only the single-datum projection. Its product c·u agrees with the direct quotient-module computation and the prescribed measures.",
+      "credit": "No new attribution."
+    },
+    {
+      "id": "J-Eis",
+      "decision": "derived",
+      "route": [
+        655523,
+        556474,
+        556475,
+        556496
+      ],
+      "derived": "G23 has the actual distinguished functional, splittings, compact, height, measure and nonzero common scale. One-variable meromorphic uniqueness identifies G24 with that same family.",
+      "remaining": "No remaining inference at this join.",
+      "alternate": "The independent continuation branch runs 685973 → 556473 → 556475 → 556496.",
+      "credit": "No new attribution."
+    },
+    {
+      "id": "G25/J18",
+      "decision": "shared-open",
+      "route": [
+        557958,
+        557959,
+        557127,
+        559048,
+        559049,
+        556496
+      ],
+      "derived": "Enlargement preserves quotient tests. In fixed dimension h a separating family contains at most h tests still separating.",
+      "remaining": "Integral inverse-norm control, extension compatibility and linked-bundle estimates on the same varying grid.",
+      "alternate": "Sturm-type bounded tests concern different spaces and supply no quantitative norm bound on this integral lattice.",
+      "credit": "No new attribution."
+    }
+  ],
+  "sources": [
+    {
+      "authors": "Paul–Trapa",
+      "dated": "2002-10-20",
+      "locator": "§2.8; Lemma 3.2, Table 1, Theorem 4.1(1),(2) and Remark 4.2",
+      "url": "https://www.math.utah.edu/~ptrapa/char6_4.pdf"
+    },
+    {
+      "authors": "Kudla–Sweet",
+      "dated": "1997",
+      "locator": "Theorem 1.2, p-adic U(n,n) degenerate principal series",
+      "url": "https://doi.org/10.1007/BF02937337"
+    },
+    {
+      "authors": "Godement–Jacquet",
+      "dated": "1972",
+      "locator": "Theorem 3.3 and Lemma 6.10, normalized local zeta integral",
+      "url": "https://link.springer.com/book/10.1007/BFb0070263"
+    },
+    {
+      "authors": "Tadić",
+      "dated": "1986",
+      "locator": "Theorem A, irreducibility of normalized unitary GL products",
+      "url": "https://www.numdam.org/item/10.24033/asens.1510.pdf"
+    },
+    {
+      "authors": "Godement",
+      "dated": "1963-05",
+      "locator": "Exposé 257, §8 Theorem 7 and §10 Lemma 1, pp. 211–213, 216–217",
+      "url": "https://www.numdam.org/item/SB_1962-1964__8__201_0.pdf"
+    },
+    {
+      "authors": "Weil",
+      "dated": "1964",
+      "locator": "§§1.6–1.7, §1.10; Theorems 1 and 4, Proposition 2",
+      "url": "https://www.chromotopy.org/latex/misc/weil-eng.pdf"
+    },
+    {
+      "authors": "Bruhat",
+      "dated": "1958",
+      "locator": "§§5.4–5.5 pp.85–86",
+      "url": "https://mathweb.tifr.res.in/Documents/Publications/Lectures/tifr14.pdf#page=95"
+    },
+    {
+      "authors": "Dixmier",
+      "dated": "1963",
+      "locator": "§I.1 Theorem 1",
+      "url": "https://www.mathnet.ru/links/d90cd2adcce59b5c22680f7bc2525726/mat674.pdf#page=2"
+    },
+    {
+      "authors": "Howe",
+      "dated": "1989",
+      "locator": "§2, Theorem 2.1 pp.537–539",
+      "url": "https://www.math.utah.edu/~ptrapa/math-library/howe/howe-transcending-1989.pdf#page=4"
+    },
+    {
+      "authors": "Mínguez",
+      "dated": "2008",
+      "locator": "§§5–6, Theorem 5.1 and Corollary 6.3",
+      "url": "https://www.numdam.org/item/ASENS_2008_4_41_5_717_0.pdf"
+    },
+    {
+      "authors": "Harris–Li–Sun",
+      "dated": "2010-05-30",
+      "locator": "introduction, §4",
+      "url": "https://webusers.imj-prg.fr/~michael.harris/closeunitaryweb.pdf"
+    },
+    {
+      "authors": "Xiong",
+      "dated": "2012-05-28",
+      "locator": "§3.2 p.12 before Proposition 3.2",
+      "url": "https://arxiv.org/pdf/1205.6025#page=12"
+    },
+    {
+      "authors": "Gan–Qiu–Takeda",
+      "dated": "2012-07-19",
+      "locator": "§§2.3,2.8,2.11,3.1–3.4,6.1,7.1 Theorem 7.1; 7.3, 8.1 alternatives",
+      "url": "https://arxiv.org/pdf/1207.4709"
+    },
+    {
+      "authors": "Du–Yang",
+      "dated": "2012",
+      "locator": "§§3.1–3.3, Propositions 3.1 and 3.5",
+      "url": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+    },
+    {
+      "authors": "Yamana",
+      "dated": "2013",
+      "locator": "Theorem 2 pp.236–237, Proposition 1.4, §3",
+      "url": "https://msp.org/pjm/2013/264-1/pjm-v264-n1-p11-s.pdf"
+    },
+    {
+      "authors": "Gan–Takeda",
+      "dated": "2014-07-08",
+      "locator": "§1 (HD), Theorem 1.2",
+      "url": "https://arxiv.org/pdf/1407.1995#page=2"
+    },
+    {
+      "authors": "Kaletha–Mínguez–Shin–White",
+      "dated": "2014",
+      "locator": "§1.7 multiplicity formula",
+      "url": "https://public.websites.umich.edu/~kaletha/unitary.pdf"
+    },
+    {
+      "authors": "Chen–Li–Long–Tang–Zou",
+      "dated": "2025-07-10",
+      "locator": "eq. (1.0.1), Theorem 1.4, Corollary 1.11, Proposition 4.4 and proof §4.2",
+      "url": "https://arxiv.org/pdf/2507.07531v1"
+    },
+    {
+      "authors": "Armana–Wei",
+      "dated": "2022",
+      "locator": "Theorem 0.4 and Corollary 0.6",
+      "url": "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf"
+    },
+    {
+      "authors": "Hanzer",
+      "dated": "2011",
+      "locator": "§3, Theorem 3.1 and equations (3.1)–(3.3)",
+      "url": "https://hrcak.srce.hr/en/file/102825"
+    },
+    {
+      "authors": "Bernstein–Zelevinsky",
+      "dated": "1977",
+      "locator": "§2.12, §3.5 and Corollary 4.14(c)",
+      "url": "https://www.numdam.org/article/ASENS_1977_4_10_4_441_0.pdf"
+    },
+    {
+      "authors": "Liu",
+      "dated": "2011",
+      "locator": "§2E, Lemmas 2.7–2.10 and Proposition 2.11",
+      "url": "https://msp.org/ant/2011/5-7/ant-v5-n7-p01-s.pdf#page=21"
+    },
+    {
+      "authors": "Miller–Schmid",
+      "dated": "2011-06-10",
+      "locator": "§5, equations (5.9)–(5.11); Theorem 2.24",
+      "url": "https://arxiv.org/pdf/1106.2149#page=27"
+    },
+    {
+      "authors": "Lapid–Rallis",
+      "dated": "2005",
+      "locator": "§§7 and 9–10, local standard factors",
+      "url": "https://doi.org/10.1515/9783110892703.309"
+    },
+    {
+      "authors": "Mœglin–Waldspurger",
+      "dated": "1995",
+      "locator": "I.4.11, pp. 74ff, square integrability",
+      "url": "https://www.cambridge.org/core/books/abs/spectral-decomposition-and-eisenstein-series/upper-bounds-as-functions-of-the-constant-term/6954B52A48F500F8AB1D27A8BF91175A"
+    },
+    {
+      "authors": "Liu–Lo–Shahidi",
+      "dated": "2024-05-27",
+      "locator": "Theorem 5.9, multiplicity in anti-tempered local packets",
+      "url": "https://arxiv.org/pdf/2405.17407#page=15"
+    },
+    {
+      "authors": "Mœglin–Renard",
+      "dated": "2018-04",
+      "locator": "Theorem 1.3 on real unitary Arthur packets",
+      "url": "https://webusers.imj-prg.fr/~colette.moeglin/MR7.pdf"
+    },
+    {
+      "authors": "Tate",
+      "dated": "1950",
+      "locator": "§§2.5 and 4.4–4.5, complex factors and functional equation",
+      "url": "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf"
+    }
+  ],
+  "historical_bins": "frozen; no changes",
+  "review": "One project reviewer with primary-source and pinned source reads. No external specialist certification or new Lean compilation.",
+  "global_periods": "theta-global.md",
+  "line_coefficients": "theta-line.md",
+  "independent_in_team": [
+    "theta-review.md",
+    "g20-review.md",
+    "theta-decay-review.md",
+    "g19-norm-review.md",
+    "g19-large-norm-review.md"
+  ],
+  "global_scalar": "theta-discrete.md",
+  "adjacent_global_unfolding": "r06-unfolding.md",
+  "adjacent_finite_test": "r06-split.md",
+  "adjacent_secondary_reading": "r06-orbit-review.md"
+}

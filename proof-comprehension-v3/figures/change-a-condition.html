@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Change a condition of the proof</title>
+<style>:root{color:#183831;background:#fbfaf4;font:16px/1.5 "Source Sans 3","Segoe UI",sans-serif}*{box-sizing:border-box}body{max-width:680px;padding:clamp(14px,4vw,32px);margin:auto}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.16}h1{font-size:2.05rem;margin:.35rem 0}h2{font-size:1.45rem;margin:.3rem 0}section{padding:1.15rem 0;border-top:1px solid #bdcec4}label{display:block;margin:.45rem 0}input[type=range]{vertical-align:middle;width:min(100%,16rem);accent-color:#00634f}output,strong{font-variant-numeric:tabular-nums}output{display:block;background:#edf2eb;border-left:3px solid #286955;padding:.6rem .8rem}p{margin:.45rem 0 .8rem}.digits{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}.digits span{border:1px solid #9caaa1;border-radius:3px;padding:.2rem .45rem;min-width:3.6em}.keep{background:#d3eade}.extra{background:#ffead4}.gone{background:#f2f0e8}select{font:inherit}input:focus-visible,select:focus-visible{outline:3px solid #985127;outline-offset:2px}a{color:#005b49}</style></head><body><main>
+<h1>Change a condition of the proof</h1><p>Predict the outcome before moving a control. Each small model tests a different mathematical obligation.</p>
+<section><h2>Does the exponent fit?</h2><p>Take the threshold θ halfway between ½ and the hypothetical real part β. Assume ε also satisfies the construction’s independent ceiling.</p><label for="beta">Real part β <strong id="bv"></strong></label><input id="beta" type="range" min="501" max="590" value="540" step="1"><label for="eps">Positive loss ε <strong id="ev"></strong></label><input id="eps" type="range" min="1" max="90" value="10" step="1"><output id="exponents" aria-live="polite"></output></section>
+<section><h2>Will the old cutoff reach the new one?</h2><p>Take k&gt;1, z=kᵘ and x=kz. The old allowance is z⁴⁰¹. The host requests x⁴⁰⁰. Try u=399, 400 and 401.</p><label for="power">Exponent u <strong id="pv"></strong></label><input id="power" type="range" min="392" max="408" value="400"><output id="powers" aria-live="polite"></output></section>
+<section><h2>Which characters survive averaging?</h2><p>Work modulo 8. Keep characters 0 and 4. A character with index j survives averaging exactly when it is trivial on the subgroup.</p><label for="order">Averaging subgroup <select id="order"><option value="1">{0}</option><option value="2" selected>{0,4}</option><option value="4">{0,2,4,6}</option></select></label><div id="residues" class="digits"></div><output id="fourier" aria-live="polite"></output></section></main>
+<script>
+const byId = id => document.getElementById(id);
+function illustrate(){
+ const b=Number(byId('beta').value), e=Number(byId('eps').value);
+ const bound=5000+9*e, theta=(500+b)*5;
+ byId('bv').textContent=(b/1000).toFixed(3); byId('ev').textContent=(e/10000).toFixed(4);
+ byId('exponents').textContent='Geometric exponent '+(bound/10000).toFixed(4)+'; threshold θ = '+(theta/10000).toFixed(4)+'. '+(bound<=theta?'The estimate implies the required upper bound for x ≥ 1.':'This choice does not supply x to the power θ. Reduce ε or move the proposed zero.');
+ const u=Number(byId('power').value), d=u-400;
+ byId('pv').textContent=u;
+ byId('powers').textContent='Available exponent '+(401*u).toLocaleString('en-US')+'; required exponent '+(400*(u+1)).toLocaleString('en-US')+'. '+(d===0?'The two cutoffs coincide.':d>0?'The allowance is larger by the factor k^'+d+'.':'The request exceeds the allowance by the factor k^'+(-d)+'.');
+ const order=Number(byId('order').value),extra=[]; byId('residues').replaceChildren();
+ for(let j=0;j<8;j++){const keep=j===0||j===4, alive=j%order===0, el=document.createElement('span');el.className=alive?(keep?'keep':'extra'):'gone';el.textContent=j+' · '+(alive?(keep?'kept':'extra'):'zero');byId('residues').append(el);if(alive&&!keep)extra.push(j)}
+ byId('fourier').textContent='Surviving discarded indices: '+(extra.length?extra.join(', '):'none')+'. '+(extra.length?'Their contributions need a separate estimate.':'Here the toy average leaves exactly the retained characters.');
+}
+for(const id of ['beta','eps','power','order'])byId(id).addEventListener('input',illustrate);illustrate();
+</script></body></html>

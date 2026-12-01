@@ -1,0 +1,44 @@
+prerequisite,consumer,operation,expected_edge_mask,disposition
+519406,519467,A01,1,Definition in output of pointwise-to-integral operation
+519467,519471,A01,2,One occurrence plus exact forwarding at the supplied WindowHyp
+519483,519471,A15,2,Apply existing signed contradiction to supplied hypothesis
+519471,552455,A01,2,Forward whole-window use at the analytic import
+519470,519483,A08,2,Logarithmic transport supplies identical signed family
+519452,519478,A08,2,Derivative identity for the signed moment
+519476,519478,A09,2,Peak order and established tail bound
+519474,519476,A10,2,Instantiate two exponential tail tilts
+519478,519480,A11,2,Signed upper estimate at order selected by whole-window argument
+519451,519461,A13,2,Cauchy inequality for the pole-subtracted remainder
+519480,519483,A15,2,Same-order competing rates give zero exclusion
+773447,66978,R01,2,Known omission and exact forwarding of localization equivalence
+66978,67015,R01,2,Rewriting in both directions and splitting off a coordinate
+67015,67016,R01,2,Actual use extending an integral automorphism by identity
+547201,547605,B01,2,Terminal principal minor gives exact valuation of every coefficient
+549456,549459,B01,2,Two consecutive maximal terms and derivative cancellation
+549457,549459,B01,2,Extend valuation to test roots in algebraic closure
+549459,547605,B01,2,Specialize separability to the exact torus coset polynomial
+547605,547607,B01,2,Every supported matrix is regular semisimple
+547607,503330,B01,2,Definitionally identical checked forwarding
+503330,503373,B01,2,Supply regular support without changing the trace selector's torus element
+503373,495745,B01,2,Use regular-support trace test in multiplicity-one choice
+550971,547607,B01,0,Negative control for a different Iwahori double-coset operation
+547607,556496,B01,0,Negative control as the actual route bypasses this assembly
+567864,567850,B02,2,Call Artin–Rees with one uniform shift for the intrinsic powers
+567850,567851,B02,2,Definitionally identical checked forwarding of the restricted system
+567851,582827,B02,2,Instantiate with input from the proper pushforward and smaller-support induction
+567851,581044,B02,2,Instantiate with the first quotient and product ideal containment
+582827,582828,B02,2,Use in closed-support induction
+582828,582829,B02,2,Promote statement at bottom ideal to GEClosed
+582829,582833,B02,2,Definitionally identical checked forwarding of GEClosed
+582833,674788,B02,2,Formal morphisms branch of published algebraization
+674788,556383,B02,2,Forwarding independent of literature record fields
+556383,556495,B02,2,Use in published arithmetic record
+973225,971786,B03,1,Statement predicate in the type of its proof
+973225,972809,B03,3,Parameterized mass operation references the predicate and its contents
+971786,601340,B03,2,Supply the concrete finite linear projection proof
+972809,601340,B03,2,Apply parameterized monotonicity argument to fixed projection
+601340,675143,B03,2,Use the local mass estimate in Poincare–Lelong
+675143,556318,B03,2,Apply Poincare–Lelong in the arithmetic degree supplier
+556318,556496,B03,2,Use arithmetic degree supplier in character-bound assembly
+971786,972809,B03,0,Negative control as the argument takes a hypothesis
+971786,968922,B03,0,Negative control for similarly named cone local mass lemma

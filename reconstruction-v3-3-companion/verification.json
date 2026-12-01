@@ -1,0 +1,10 @@
+{
+  "native_page": "42726b72-ec87-8107-9fce-e757cf3768d7",
+  "markdown_bytes_match": true,
+  "equations": 3,
+  "links": 6,
+  "arithmetic": "def VVle (E : Type) [Field E] [NumberField E] (t : ℕ) (B : ℝ) : Prop :=\r\n\r\nef1c194fb688c84eb1217c2957ac949a1a4b3cefd3095f004c190f1555a33903\r\n150 dyadic controls\r\n",
+  "passed": true,
+  "source_lines": "ExistsPageN.lean 12–25, 39–49; VVle, IsChiField, PageN, VAt, VWinAt, VWin",
+  "frozen_archive_sha256": "bf57c28f1c0d91d7637bc3592a7fdcf443aa7fbc697e65cef1d202d2719602ff"
+}

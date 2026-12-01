@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+/graph-cache/
+/alp-declaration-graph.json.gz
+/analysis/data/
+/analysis/results/*.sqlite*
+/analysis/results/*.npy
+/analysis/results/*.i32le
+/analysis/clustering/replay-*/
+/proof-comprehension-v5/.build/
+/build/
+.lake/
+*.olean

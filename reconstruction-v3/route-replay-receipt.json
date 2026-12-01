@@ -1,0 +1,7 @@
+{
+  "sha256": "b3edad54a6cc4310fb9303bce5a18907f6a49fdee00d6fe23a4cd774cab85c43",
+  "equal_to_rebuilt_routes": true,
+  "tests": 854,
+  "positive": 470,
+  "negative": 384
+}

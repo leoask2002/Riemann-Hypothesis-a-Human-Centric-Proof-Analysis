@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Explorable Proofs: Making Written Proofs Explorable by Grounding Them in Formal Representations",
+    "authors": "Kambhamettu, Crichton, Welleck, Goldstein & Head",
+    "year": 2026,
+    "url": "https://doi.org/10.1145/3830398.3830614",
+    "design": "Within-participant comparison of written proofs augmented with Lean-grounded worked examples and dependency links versus proof text plus Gemini. Tool order was counterbalanced; both closed-book assessments were immediate.",
+    "population": "16 undergraduate computer-science students at one university, 15 with prior introductory proof coursework.",
+    "finding": "Four comprehension questions per theorem set averaged 2.59 vs 1.67 on a 0–3 correctness scale. Proof reordering accuracy, duration and actions showed no reliable differences.",
+    "limit": "Short elementary theorem sets and a bundled interface. Effects of individual features, learning over a delay and navigating large developments were untested.",
+    "open": "https://andrewhead.info/assets/pdf/explorable-proofs.pdf"
+  },
+  {
+    "title": "Towards a Science of Interactive Proof Reading",
+    "authors": "Shi, Pierce & Head",
+    "year": 2023,
+    "url": "https://andrewhead.info/assets/pdf/proof-reading.pdf",
+    "design": "Exploratory Coq pilot with three tasks in participants’ own editors, semi-structured interviews and iterative feedback on prototype displays.",
+    "population": "Four PhD students from the authors’ labs. Two knew Coq through coursework and two used it in research.",
+    "finding": "In a binary-search-tree proof debugging task, two participants found the altered definition in approximately 12 and 3 minutes. On another task three found valid hypothesis combinations different from Coq’s automated choice.",
+    "limit": "Small convenience sample and no controlled interface comparison. Finding an alternative proof and correctly recovering the machine’s actual reasoning are different scoring targets.",
+    "open": "https://andrewhead.info/assets/pdf/proof-reading.pdf"
+  },
+  {
+    "title": "A Tool for Producing Verified, Explainable Proofs",
+    "authors": "Ayers",
+    "year": 2021,
+    "url": "https://doi.org/10.17863/CAM.81869",
+    "design": "Chapter 6 of a Cambridge PhD thesis compared ratings and verbal explanations for textbook prose, Lean 3 scripts and HumanProof-generated prose for the same lemmas.",
+    "population": "11 Cambridge undergraduate and postgraduate mathematics students. One practice lemma was excluded, leaving three scored lemmas.",
+    "finding": "HumanProof prose received higher understandability ratings than the Lean script for two topology lemmas. The Lean script was rated more understandable on the group-kernel lemma. Ratings for textbook and generated prose showed no consistent preference.",
+    "limit": "Self-rated understandability and confidence after short examples, without an independent reconstruction or transfer test.",
+    "open": "https://edayers.com/thesis/evaluation"
+  },
+  {
+    "title": "A Usability Evaluation of Interactive Theorem Provers Using Focus Groups",
+    "authors": "Beckert, Grebing & Böhl",
+    "year": 2015,
+    "url": "https://doi.org/10.1007/978-3-319-15201-1_1",
+    "design": "Two focus groups discussed proof states and reacted to mockups for tracing formulas and reasoning steps.",
+    "population": "Five Isabelle participants and seven KeY participants, from less experienced through expert users.",
+    "finding": "Isabelle participants requested visibility into intermediate stages of automation. KeY participants wanted stronger links to the original program or specification. Some respondents anticipated clutter from additional information.",
+    "limit": "Elicited preferences and reported practices. The study did not compare comprehension scores, retention or times with and without the proposed interface.",
+    "open": "https://formal.kastel.kit.edu/~beckert/pub/hofm2014revised.pdf"
+  },
+  {
+    "title": "Measuring User Comprehension of Inference Rules in Euler Diagrams",
+    "authors": "Linker, Burton & Blake",
+    "year": 2016,
+    "url": "https://doi.org/10.1007/978-3-319-42333-3_3",
+    "design": "After training, participants identified the applied formal rule, its source diagrams and the changed diagram in 20 randomized single-step tasks. Researchers recorded time and accuracy.",
+    "population": "30 undergraduates aged 18–34.",
+    "finding": "Redundant diagram syntax slowed correct responses (reported d = 0.45), without a reliable effect on error count. Copy Shading produced more errors than the other tested rules.",
+    "limit": "Formal Euler-diagram inferences, one step at a time. Response-time analysis excluded errors and timeouts. Whole-proof comprehension and learning were unmeasured.",
+    "open": "https://cris.brighton.ac.uk/ws/portalfiles/portal/421000/chp_3A10.1007_2F978-3-319-42333-3_3.pdf"
+  }
+]

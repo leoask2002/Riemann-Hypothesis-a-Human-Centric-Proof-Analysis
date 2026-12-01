@@ -1,0 +1,13 @@
+{
+  "joined": {
+    "all-assignments.tsv": "7699300d76e3dbf1bce563ca8cb5f94c8d93347592b869a94bd7b1791a6733b2",
+    "agreement.csv": "4774393f9c8da15d059f5e41d894759aca6d045d76df41f43079269759fe23bc",
+    "directed-flow.csv": "00d743c80723bff931a93fe39c2655d7749673c44266baf19268679809cc9a08",
+    "pbs5-by-context.csv": "cb0482bf50656b6a81a38cdac7aece8fe668a67a40c24b262ecca08e556b365f",
+    "largest-between-groups.csv": "4c465a147d9d4d0556efeda37c5f808f03ef4ea527518e88dac729caf0a5fba5",
+    "source-verified-landmarks.csv": "294989d60877d6b752a2eea0c7491650577752e0225293a84a32f6698b030e81",
+    "integrated.json": "44073954e911092314438e0455589b4ebda9d8b55614f14cfcec08c053da98b2",
+    "compare.py": "000a3b883b88355dc07456497db034daef421eb21646a00599e078ac6a967048"
+  },
+  "explorer": "55e4ecffdc6c539ba6786d5f0acc7bf27edb90488ffc6fb77afa5572d8eac8cb"
+}

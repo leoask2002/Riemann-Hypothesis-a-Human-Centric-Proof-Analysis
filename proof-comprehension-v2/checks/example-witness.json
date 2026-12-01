@@ -1,0 +1,46 @@
+[
+  {
+    "id": 502037,
+    "name": "UpperTheory.One.vwin_of_row",
+    "kind": "theorem",
+    "targets_mask": 31,
+    "distance_remaining": 4,
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean#L4",
+    "next_usage": "body"
+  },
+  {
+    "id": 514632,
+    "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+    "kind": "theorem",
+    "targets_mask": 31,
+    "distance_remaining": 3,
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L7",
+    "next_usage": "body"
+  },
+  {
+    "id": 514633,
+    "name": "UpperTheory.FinalTheorems.everyCharacter",
+    "kind": "theorem",
+    "targets_mask": 31,
+    "distance_remaining": 2,
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L10",
+    "next_usage": "body"
+  },
+  {
+    "id": 1063436,
+    "name": "allChi",
+    "kind": "theorem",
+    "targets_mask": 31,
+    "distance_remaining": 1,
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L7",
+    "next_usage": "body"
+  },
+  {
+    "id": 1022212,
+    "name": "LFunction_ne_zero_of_half_lt_re",
+    "kind": "theorem",
+    "targets_mask": 4,
+    "distance_remaining": 0,
+    "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L8"
+  }
+]

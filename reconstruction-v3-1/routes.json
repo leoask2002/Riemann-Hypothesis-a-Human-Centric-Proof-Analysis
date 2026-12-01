@@ -1,0 +1,8203 @@
+{
+  "declarations": 1063440,
+  "export_reachability": {
+    "14194": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "475198": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "475433": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "475436": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "475612": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "475689": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "475690": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "500262": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "500574": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "500723": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "500724": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "511432": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "511737": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "511768": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "511795": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "511949": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "511965": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "512114": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "514602": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "514607": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "532846": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "541450": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "543879": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "543958": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "553879": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "553881": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "553887": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "932719": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "932732": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "933514": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ],
+    "933521": [
+      1022210,
+      1022211,
+      1022212,
+      1022213,
+      1022214
+    ]
+  },
+  "headers": {
+    "1022210": {
+      "file": "Main.lean",
+      "line": 4,
+      "name": "riemannHypothesis",
+      "source_line": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll"
+    },
+    "1022211": {
+      "file": "Main.lean",
+      "line": 6,
+      "name": "riemannZeta_eq_zero_re",
+      "source_line": "theorem riemannZeta_eq_zero_re : RiemannZetaZerosOnLine := rhOfAll"
+    },
+    "1022212": {
+      "file": "Main.lean",
+      "line": 8,
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "source_line": "theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := allChi"
+    },
+    "1022213": {
+      "file": "Main.lean",
+      "line": 10,
+      "name": "LFunction_eq_zero_re",
+      "source_line": "theorem LFunction_eq_zero_re : DirichletLZerosOnLine := claimAll.2.1"
+    },
+    "1022214": {
+      "file": "Main.lean",
+      "line": 12,
+      "name": "LFunction_eq_zero_re_of_isPrimitive",
+      "source_line": "theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine := critAll"
+    },
+    "1063436": {
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 7,
+      "name": "allChi",
+      "source_line": "theorem allChi : UpperTheory.EveryCharacter := UpperTheory.FinalTheorems.everyCharacter"
+    },
+    "1063437": {
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 9,
+      "name": "rhOfAll",
+      "source_line": "theorem rhOfAll : RiemannHypothesis := Formalism.VW.rh_of_every allChi"
+    },
+    "1063438": {
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 11,
+      "name": "critAll",
+      "source_line": "theorem critAll (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (hχ : χ.IsPrimitive) (s : ℂ)"
+    },
+    "1063439": {
+      "file": "Supplements/Kernels/MainTheorems.lean",
+      "line": 15,
+      "name": "claimAll",
+      "source_line": "theorem claimAll : Claim.HalfPlane ∧ Claim.Strip ∧ Claim.Zeta :="
+    },
+    "14194": {
+      "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/LevelPlusSubgroup.lean",
+      "line": 83,
+      "name": "GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup.FunctionalsSeparate",
+      "source_line": "def FunctionalsSeparate : Prop :="
+    },
+    "475198": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean",
+      "line": 249,
+      "name": "UpperTheory.V.Alg.LemmaP",
+      "source_line": "def LemmaP : Prop :="
+    },
+    "475433": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/MainCotSpan.lean",
+      "line": 32,
+      "name": "UpperTheory.V.Alg.M.main_holds",
+      "source_line": "theorem UpperTheory.V.Alg.M.main_holds :"
+    },
+    "475436": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/Mprime.lean",
+      "line": 38,
+      "name": "UpperTheory.V.Alg.M.mprime_holds",
+      "source_line": "theorem UpperTheory.V.Alg.M.mprime_holds :"
+    },
+    "475612": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/LemmaP.lean",
+      "line": 256,
+      "name": "UpperTheory.V.Alg.lemmaP",
+      "source_line": "theorem UpperTheory.V.Alg.lemmaP :"
+    },
+    "475689": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean",
+      "line": 111,
+      "name": "UpperTheory.V.Alg.LemmaM",
+      "source_line": "def LemmaM : Prop :="
+    },
+    "475690": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean",
+      "line": 120,
+      "name": "UpperTheory.V.Alg.LemmaM'",
+      "source_line": "def LemmaM' : Prop :="
+    },
+    "499756": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean",
+      "line": 33,
+      "name": "UpperTheory.V.HV.DescentVanishingReductions.countII_and_countIII_of_printsH_of_sp4In",
+      "source_line": "theorem countII_and_countIII_of_printsH_of_sp4In (hH : _root_.UpperTheory.V.Af.HypothesesH') (hK : ∃ CK : ℝ, LemmaK CK) (hS : _root_.UpperTheory.V.Aut.SymplecticFourImageDense) : CountII ∧ CountIII := by"
+    },
+    "500250": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FOneCharU.lean",
+      "line": 19,
+      "name": "oneChar_unramU",
+      "source_line": "private theorem oneChar_unramU (hC : U3.CohInp) (hLM : LemmaM) (hLM' : LemmaM') (hLP : LemmaP) (hK : _root_.UpperTheory.V.Z.Kato.WeilSphericalRecords.KatoTwoW)"
+    },
+    "500251": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FOneCharU.lean",
+      "line": 75,
+      "name": "UpperTheory.V.Z.J.oneCharU_of_katoTwoW_rig_admI_automorphy",
+      "source_line": "theorem UpperTheory.V.Z.J.oneCharU_of_katoTwoW_rig_admI_automorphy :"
+    },
+    "500262": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean",
+      "line": 110,
+      "name": "UpperTheory.V.Z.J.propGK_of_numberU3U_of_oneCharU",
+      "source_line": "theorem UpperTheory.V.Z.J.propGK_of_numberU3U_of_oneCharU :"
+    },
+    "500574": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean",
+      "line": 49,
+      "name": "UpperTheory.V.Z.J.count_i_of_printed_bound_k_kato_automorphy",
+      "source_line": "theorem count_i_of_printed_bound_k_kato_automorphy (hH : _root_.UpperTheory.V.Af.HypothesesH') (hK : ∃ CK : ℝ, LemmaK CK) (hKa : _root_.UpperTheory.V.Z.Kato.WeilSphericalRecords.KatoTwoW) (h3 : _root_.UpperTheory.V.Aut.AutomorphyUnramifiedCoefficientsAlt) : CountI :="
+    },
+    "500723": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean",
+      "line": 30,
+      "name": "UpperTheory.V.Z.J.NumberU3U_s",
+      "source_line": "def NumberU3U_s : Prop :="
+    },
+    "500724": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean",
+      "line": 49,
+      "name": "UpperTheory.V.Z.J.OneCharU_s",
+      "source_line": "def OneCharU_s : Prop :="
+    },
+    "501862": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean",
+      "line": 55,
+      "name": "UpperTheory.One.Join.v_window_of_depth_zero_residual_bc_cm",
+      "source_line": "theorem UpperTheory.One.Join.v_window_of_depth_zero_residual_bc_cm (O : _root_.UpperTheory.LiteratureTheorems.OpenImageCondition)"
+    },
+    "501864": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean",
+      "line": 71,
+      "name": "UpperTheory.One.Join.automorphic_window_of_inputs",
+      "source_line": "theorem UpperTheory.One.Join.automorphic_window_of_inputs (O : _root_.UpperTheory.LiteratureTheorems.OpenImageCondition)"
+    },
+    "502037": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean",
+      "line": 4,
+      "name": "UpperTheory.One.vwin_of_row",
+      "source_line": "theorem UpperTheory.One.vwin_of_row (h : UpperTheory.GalStar.Row0b fun h rc => UpperTheory.Zero.LLC.IsRecT h rc) : UpperTheory.Top.VWin :="
+    },
+    "502100": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean",
+      "line": 25,
+      "name": "UpperTheory.V.HV.DescentVanishingReductions.vwin_of_hypotheses_H_E_alt",
+      "source_line": "theorem vwin_of_hypotheses_H_E_alt (hH : _root_.UpperTheory.V.Af.HypothesesH') : VWin :="
+    },
+    "502101": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean",
+      "line": 30,
+      "name": "UpperTheory.V.HV.DescentVanishingReductions.v_window_of_automorphy_csd_ss_mono_odd",
+      "source_line": "theorem v_window_of_automorphy_csd_ss_mono_odd (hN : _root_.GlobalTheory.Mem.LiteralAutomorphy.LiteratureRankNHypothesis) : VWin :="
+    },
+    "502102": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean",
+      "line": 33,
+      "name": "UpperTheory.V.v_window_of_literal_automorphy_n",
+      "source_line": "theorem UpperTheory.V.v_window_of_literal_automorphy_n (hN : _root_.GlobalTheory.Mem.LiteralAutomorphy.LiteratureRankNHypothesis) : VWin :="
+    },
+    "511432": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/BoxPresOf.lean",
+      "line": 149,
+      "name": "UpperTheory.V.U3.boxPres",
+      "source_line": "theorem UpperTheory.V.U3.boxPres :"
+    },
+    "511737": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelEx.lean",
+      "line": 156,
+      "name": "UpperTheory.V.U3.exists_model",
+      "source_line": "theorem UpperTheory.V.U3.exists_model :"
+    },
+    "511768": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelLower.lean",
+      "line": 373,
+      "name": "UpperTheory.V.U3.model_lower",
+      "source_line": "theorem UpperTheory.V.U3.model_lower :"
+    },
+    "511795": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelUpper.lean",
+      "line": 103,
+      "name": "UpperTheory.V.U3.model_upper",
+      "source_line": "theorem UpperTheory.V.U3.model_upper :"
+    },
+    "511949": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ShaInj.lean",
+      "line": 29,
+      "name": "UpperTheory.V.U3.sha_inj",
+      "source_line": "theorem UpperTheory.V.U3.sha_inj :"
+    },
+    "511965": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ShaInjGen.lean",
+      "line": 338,
+      "name": "UpperTheory.V.U3.sha_inj_gen",
+      "source_line": "theorem UpperTheory.V.U3.sha_inj_gen {Ω : Type} [Field Ω] [Algebra ℚ Ω] {l : ℕ} [Fact l.Prime] {O : Type} [CommRing O]"
+    },
+    "512114": {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/VlenLe.lean",
+      "line": 52,
+      "name": "UpperTheory.V.U3.vlen_le",
+      "source_line": "theorem UpperTheory.V.U3.vlen_le :"
+    },
+    "514602": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "line": 12,
+      "name": "UpperTheory.Top.VVle",
+      "source_line": "def VVle (E : Type) [Field E] [NumberField E] (t : ℕ) (B : ℝ) : Prop :="
+    },
+    "514606": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "line": 41,
+      "name": "UpperTheory.Top.VAt",
+      "source_line": "def VAt (ψ : PChar) (eps Ct : ℝ) (q d e : ℕ) (x : ℝ) : Prop :="
+    },
+    "514607": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "line": 44,
+      "name": "UpperTheory.Top.VWinAt",
+      "source_line": "def VWinAt (ψ : PChar) (Ct : ℝ) : Prop :="
+    },
+    "514608": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "line": 49,
+      "name": "UpperTheory.Top.VWin",
+      "source_line": "def VWin : Prop := ∀ ψ : PChar, VWinAt ψ 401"
+    },
+    "514617": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean",
+      "line": 17,
+      "name": "UpperTheory.Top.supplyOfAdm",
+      "source_line": "theorem UpperTheory.Top.supplyOfAdm :"
+    },
+    "514632": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 7,
+      "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "source_line": "theorem UpperTheory.FinalTheorems.everyCharacter_of_row (h : UpperTheory.GalStar.Row0b fun h rc => UpperTheory.Zero.LLC.IsRecT h rc) : UpperTheory.EveryCharacter :="
+    },
+    "514633": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "line": 10,
+      "name": "UpperTheory.FinalTheorems.everyCharacter",
+      "source_line": "theorem UpperTheory.FinalTheorems.everyCharacter : UpperTheory.EveryCharacter :="
+    },
+    "514691": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/SupplyChi.lean",
+      "line": 8,
+      "name": "UpperTheory.Top.supplyChi",
+      "source_line": "theorem UpperTheory.Top.supplyChi :"
+    },
+    "514708": {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+      "line": 26,
+      "name": "UpperTheory.Top.zeroFreeAll_of_topG",
+      "source_line": "theorem zeroFreeAll_of_topG {la : ℝ} (hla : 1 < la) (h : TopG) (hS : ∀ ψ : PChar, HostExW la (GChi ψ).req) : ZeroFreeAll := by"
+    },
+    "532846": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "line": 20,
+      "name": "UpperTheory.Gal.Int.coreAll_of",
+      "source_line": "theorem coreAll_of (seed : SeedFinOdd) (cong : CongFinOdd) (up : UpperTheory.TP.TLiftK) : GlobalTheory.RoadU.CoreAll :="
+    },
+    "532848": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "line": 27,
+      "name": "UpperTheory.Gal.Int.galoisLocalGlobal_of_geometry_lift",
+      "source_line": "theorem galoisLocalGlobal_of_geometry_lift (geo : UpperTheory.Gal.Int.Geo.GeoOne) (up : UpperTheory.TP.TLiftK) : UpperTheory.GalStar.Row0 recT :="
+    },
+    "532849": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+      "line": 30,
+      "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_of_geometry_lift",
+      "source_line": "theorem galoisLocalGlobalStrong_of_geometry_lift (geo : UpperTheory.Gal.Int.Geo.GeoOne) (up : UpperTheory.TP.TLiftK) : UpperTheory.GalStar.Row0b recT :="
+    },
+    "532850": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/GaloisRepresentationsOfThetaLift.lean",
+      "line": 6,
+      "name": "UpperTheory.Gal.Int.galoisRepresentations_of_thetaLift",
+      "source_line": "theorem galoisRepresentations_of_thetaLift (up : UpperTheory.TP.TLiftK) : UpperTheory.GalStar.Row0b recT := galoisLocalGlobalStrong_of_geometry_lift UpperTheory.Gal.Int.Geo.geoOne_holds up"
+    },
+    "533517": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean",
+      "line": 6,
+      "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter",
+      "source_line": "theorem galoisLocalGlobalStrong_recParameter : UpperTheory.GalStar.Row0b recT := galoisRepresentations_of_thetaLift UpperTheory.TP.K.tLiftK"
+    },
+    "541450": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/HalfIndexLattices/TLiftK.lean",
+      "line": 12,
+      "name": "UpperTheory.TP.TLiftK",
+      "source_line": "def TLiftK : Prop :="
+    },
+    "543879": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/TLiftK.lean",
+      "line": 4,
+      "name": "UpperTheory.TP.K.tLiftK",
+      "source_line": "theorem UpperTheory.TP.K.tLiftK : UpperTheory.TP.TLiftK :="
+    },
+    "543958": {
+      "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/TPGHolds.lean",
+      "line": 58,
+      "name": "UpperTheory.TP.tLift_holds_k",
+      "source_line": "theorem tLift_holds_k : _root_.UpperTheory.TP.TLift_k := _root_.UpperTheory.TP.tLift_of_tools_k _root_.UpperTheory.TP.tools_holds_k (_root_.GlobalTheory.ThK.Dbl.hgtEx_of_k _root_.GlobalTheory.ThK.Dbl.stab2Cpt_k)"
+    },
+    "552455": {
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean",
+      "line": 8,
+      "name": "UpperTheory.Comparison₂.formB",
+      "source_line": "theorem UpperTheory.Comparison₂.formB :"
+    },
+    "552463": {
+      "file": "Development/AutomorphicArithmetic/PrimitiveCosets/LevelGmLeOnFamilyScales.lean",
+      "line": 28,
+      "name": "UpperTheory.Comparison₂.level_gm_le_on_family_scales",
+      "source_line": "theorem level_gm_le_on_family_scales (Λ : Level) :"
+    },
+    "553400": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/RealBranch.lean",
+      "line": 140,
+      "name": "UpperTheory.Lit.Branch.projLarge_of",
+      "source_line": "theorem projLarge_of (hS : PositivityTheory.RgHe.A.SchurEigenProjectionExists) (hB : PositivityTheory.RgHe.A.BigProjP) : ProjLarge := by"
+    },
+    "553402": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/RealBranch.lean",
+      "line": 231,
+      "name": "UpperTheory.Lit.realInputE_holds",
+      "source_line": "theorem realInputE_holds : Branch.RealInputE :="
+    },
+    "553879": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchDefs.lean",
+      "line": 11,
+      "name": "UpperTheory.Lit.Branch.RealInputE",
+      "source_line": "def RealInputE : Prop := ∃ C : ℝ, 0 < C ∧ ForPair fun n e ε lam ε' _ B H H' _ _ _ _ π σ =>"
+    },
+    "553881": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchDefs.lean",
+      "line": 26,
+      "name": "UpperTheory.Lit.Branch.ProjLarge",
+      "source_line": "def ProjLarge : Prop := ForPair fun n e ε lam ε' _ B H H' _ _ _ _ π σ => ∀ v₀, IsLowUnit ε lam π v₀ →"
+    },
+    "553887": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchInput.lean",
+      "line": 41,
+      "name": "UpperTheory.Lit.Branch.realInputE",
+      "source_line": "theorem UpperTheory.Lit.Branch.realInputE :"
+    },
+    "554717": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/FunctionalsSeparateOfHoweUnramOfSiegelWeil.lean",
+      "line": 17,
+      "name": "UpperTheory.Lit.functionalsSeparate_of_howeUnram_of_siegelWeil",
+      "source_line": "theorem functionalsSeparate_of_howeUnram_of_siegelWeil (P : _root_.GlobalTheory.FunPr.ThetaLocalInputs) (hH : GlobalTheory.Hk3.HoweUnram)"
+    },
+    "556496": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "line": 810,
+      "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "source_line": "theorem UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) (hV : UpperTheory.Top.VWin) : UpperTheory.EveryCharacter :="
+    },
+    "559048": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 44,
+      "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "source_line": "theorem nonempty_hyps_definite_side_of_closed_bound : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.CovTop.CovolumeBoundOfX → ∀ (hL : _root_.UpperTheory.Zero.LLC.RecTExists), (∀ cDep : ℝ, _root_.GlobalTheory.Fc.RL.LinkedAt (_root_.GlobalTheory.Mem.Top.Bl.parametersOfDependence hL cDep) (fun Q L => _root_.GlobalTheory.Fc.R1.SlotNormCondition Q L fun 𝒞 => Formalism.MainNotions.Closed 𝒞 fun Fm _ => _root_.GlobalTheory.NLink.BoundAtTwoThreeFamilyFonAlt Fm)) → Nonempty (_root_.GlobalTheory.Fc.HypsAlt S0.NL _root_.GlobalTheory.Fc.DefiniteSideCondition) := by"
+    },
+    "559049": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "line": 69,
+      "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "source_line": "theorem every_character_of_theta_integrals_local_matching (P : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses) (F : _root_.GlobalTheory.FunPr.ThetaLocalInputs) (hA : GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree)"
+    },
+    "559316": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+      "line": 12,
+      "name": "UpperTheory.Top.zero_free_all_of_green_v_win",
+      "source_line": "theorem UpperTheory.Top.zero_free_all_of_green_v_win (hG : GlobalTheory.GLq.Green) (hV : UpperTheory.Top.VWin)"
+    },
+    "559317": {
+      "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+      "line": 16,
+      "name": "UpperTheory.Top.every_character_of_green_v_win",
+      "source_line": "theorem UpperTheory.Top.every_character_of_green_v_win (hG : GlobalTheory.GLq.Green) (hV : UpperTheory.Top.VWin)"
+    },
+    "932719": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean",
+      "line": 38,
+      "name": "Formalism.HC.Level.Gm",
+      "source_line": "def Gm (y : ℝ) : ℝ := Formalism.Gz y + ∑ ψ ∈ Λ.Nt, Λ.wt ψ * (An.gChi ψ.χ y).re"
+    },
+    "932732": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean",
+      "line": 121,
+      "name": "Formalism.HC.Level.cyc",
+      "source_line": "def Level.cyc (ψ : PChar) : Level := Level.ofSub (Subgroup.zpowers ψ.χ)"
+    },
+    "933514": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 26,
+      "name": "Formalism.HC.ChebyshevInequalityOnWindows",
+      "source_line": "def ChebyshevInequalityOnWindows (Λ : Level) : Prop :="
+    },
+    "933521": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 68,
+      "name": "Formalism.HC.level_of_tiedWin",
+      "source_line": "theorem level_of_tiedWin {Λ : Level} {la : ℝ} (h112 : ChebyshevInequalityOnWindows @core @Tied Λ) (hB : Λ.FormBAt la)"
+    },
+    "933522": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 83,
+      "name": "Formalism.HC.zeroFreeOn_of_tiedWin",
+      "source_line": "theorem zeroFreeOn_of_tiedWin {Q : PChar → Prop}"
+    },
+    "933523": {
+      "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+      "line": 90,
+      "name": "Formalism.HC.zeroFreeOn_of_tiedWin_cyc",
+      "source_line": "theorem zeroFreeOn_of_tiedWin_cyc {Q : PChar → Prop} {la : ℝ} (hla : 1 < la)"
+    }
+  },
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "routes": {
+    "14194>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        14194,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "14194>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        14194,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "14194>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        14194,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "14194>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        14194,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "14194>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        14194,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "14194>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "14194>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475198>1022210": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "475198>1022211": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "475198>1022212": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "475198>1022213": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "475198>1022214": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "475198>499756": {
+      "edge_masks": [
+        1,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        499756
+      ]
+    },
+    "475198>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475198>500574": {
+      "edge_masks": [
+        1,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        500574
+      ]
+    },
+    "475198>502100": {
+      "edge_masks": [
+        1,
+        2,
+        2
+      ],
+      "nodes": [
+        475198,
+        475612,
+        499756,
+        502100
+      ]
+    },
+    "475198>511737": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        475198,
+        511737
+      ]
+    },
+    "475198>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475198>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475198>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475198>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475198>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475433>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "475433>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "475433>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "475433>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "475433>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "475433>499756": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        475433,
+        499756
+      ]
+    },
+    "475433>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475433>500574": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        475433,
+        500574
+      ]
+    },
+    "475433>502100": {
+      "edge_masks": [
+        2,
+        2
+      ],
+      "nodes": [
+        475433,
+        499756,
+        502100
+      ]
+    },
+    "475433>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475433>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475433>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475433>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475433>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475433>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475436>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "475436>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "475436>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "475436>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "475436>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "475436>499756": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        475436,
+        499756
+      ]
+    },
+    "475436>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475436>500574": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        475436,
+        500574
+      ]
+    },
+    "475436>502100": {
+      "edge_masks": [
+        2,
+        2
+      ],
+      "nodes": [
+        475436,
+        499756,
+        502100
+      ]
+    },
+    "475436>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475436>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475436>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475436>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475436>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475436>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475612>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "475612>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "475612>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "475612>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "475612>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475612,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "475612>499756": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        475612,
+        499756
+      ]
+    },
+    "475612>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475612>500574": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        475612,
+        500574
+      ]
+    },
+    "475612>502100": {
+      "edge_masks": [
+        2,
+        2
+      ],
+      "nodes": [
+        475612,
+        499756,
+        502100
+      ]
+    },
+    "475612>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475612>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475612>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475612>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475612>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475612>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475689>1022210": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "475689>1022211": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "475689>1022212": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "475689>1022213": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "475689>1022214": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "475689>499756": {
+      "edge_masks": [
+        3,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        499756
+      ]
+    },
+    "475689>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475689>500574": {
+      "edge_masks": [
+        3,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        500574
+      ]
+    },
+    "475689>502100": {
+      "edge_masks": [
+        3,
+        2,
+        2
+      ],
+      "nodes": [
+        475689,
+        475433,
+        499756,
+        502100
+      ]
+    },
+    "475689>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475689>511795": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        475689,
+        511795
+      ]
+    },
+    "475689>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475689>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475689>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475689>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475690>1022210": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "475690>1022211": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "475690>1022212": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "475690>1022213": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "475690>1022214": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        499756,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "475690>499756": {
+      "edge_masks": [
+        3,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        499756
+      ]
+    },
+    "475690>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475690>500574": {
+      "edge_masks": [
+        3,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        500574
+      ]
+    },
+    "475690>502100": {
+      "edge_masks": [
+        3,
+        2,
+        2
+      ],
+      "nodes": [
+        475690,
+        475436,
+        499756,
+        502100
+      ]
+    },
+    "475690>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475690>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475690>512114": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        475690,
+        512114
+      ]
+    },
+    "475690>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475690>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "475690>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500262>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "500262>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "500262>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "500262>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "500262>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "500262>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500262>500574": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        500262,
+        500574
+      ]
+    },
+    "500262>502100": {
+      "edge_masks": [
+        2,
+        2
+      ],
+      "nodes": [
+        500262,
+        500574,
+        502100
+      ]
+    },
+    "500262>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500262>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500262>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500262>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500262>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500262>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "500574>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "500574>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "500574>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "500574>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "500574>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>502100": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        500574,
+        502100
+      ]
+    },
+    "500574>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500574>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500723>1022210": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "500723>1022211": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "500723>1022212": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "500723>1022213": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "500723>1022214": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500723,
+        500262,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "500723>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500723>500262": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        500723,
+        500262
+      ]
+    },
+    "500723>500574": {
+      "edge_masks": [
+        3,
+        2
+      ],
+      "nodes": [
+        500723,
+        500262,
+        500574
+      ]
+    },
+    "500723>502100": {
+      "edge_masks": [
+        3,
+        2,
+        2
+      ],
+      "nodes": [
+        500723,
+        500262,
+        500574,
+        502100
+      ]
+    },
+    "500723>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500723>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500723>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500723>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500723>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500723>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500724>1022210": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "500724>1022211": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "500724>1022212": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "500724>1022213": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "500724>1022214": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        500724,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "500724>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500724>500262": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        500724,
+        500262
+      ]
+    },
+    "500724>500574": {
+      "edge_masks": [
+        3,
+        2
+      ],
+      "nodes": [
+        500724,
+        500251,
+        500574
+      ]
+    },
+    "500724>502100": {
+      "edge_masks": [
+        3,
+        2,
+        2
+      ],
+      "nodes": [
+        500724,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "500724>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500724>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500724>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500724>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500724>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "500724>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511432>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511432,
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "511432>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511432,
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "511432>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511432,
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "511432>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511432,
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "511432>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511432,
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "511432>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511432>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511432>500574": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511432,
+        511737,
+        500250,
+        500251,
+        500574
+      ]
+    },
+    "511432>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511432,
+        511737,
+        500250,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "511432>511737": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        511432,
+        511737
+      ]
+    },
+    "511432>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511432>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511432>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511432>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511432>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511737>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "511737>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "511737>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "511737>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "511737>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511737,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "511737>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511737>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511737>500574": {
+      "edge_masks": [
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511737,
+        500250,
+        500251,
+        500574
+      ]
+    },
+    "511737>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511737,
+        500250,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "511737>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511737>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511737>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511737>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511737>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511768>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511768,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "511768>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511768,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "511768>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511768,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "511768>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511768,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "511768>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511768,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "511768>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511768>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511768>500574": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511768,
+        512114,
+        500250,
+        500251,
+        500574
+      ]
+    },
+    "511768>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511768,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "511768>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511768>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511768>512114": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        511768,
+        512114
+      ]
+    },
+    "511768>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511768>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511768>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511795>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511795,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "511795>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511795,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "511795>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511795,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "511795>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511795,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "511795>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511795,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "511795>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511795>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511795>500574": {
+      "edge_masks": [
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511795,
+        500250,
+        500251,
+        500574
+      ]
+    },
+    "511795>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511795,
+        500250,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "511795>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511795>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511795>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511795>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511795>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511949>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "511949>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "511949>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "511949>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "511949>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "511949>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511949>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511949>500574": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511949,
+        512114,
+        500250,
+        500251,
+        500574
+      ]
+    },
+    "511949>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "511949>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511949>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511949>512114": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        511949,
+        512114
+      ]
+    },
+    "511949>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511949>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511949>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511965>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "511965>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "511965>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "511965>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "511965>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "511965>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511965>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511965>500574": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114,
+        500250,
+        500251,
+        500574
+      ]
+    },
+    "511965>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114,
+        500250,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "511965>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511965>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511965>512114": {
+      "edge_masks": [
+        2,
+        2
+      ],
+      "nodes": [
+        511965,
+        511949,
+        512114
+      ]
+    },
+    "511965>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511965>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "511965>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "512114>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "512114>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "512114>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "512114>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "512114>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        512114,
+        500250,
+        500251,
+        500574,
+        502100,
+        502101,
+        502102,
+        501862,
+        501864,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "512114>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "512114>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "512114>500574": {
+      "edge_masks": [
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        512114,
+        500250,
+        500251,
+        500574
+      ]
+    },
+    "512114>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        512114,
+        500250,
+        500251,
+        500574,
+        502100
+      ]
+    },
+    "512114>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "512114>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "512114>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "512114>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "512114>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514602,
+        514606,
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "514602>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514602,
+        514606,
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "514602>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514602,
+        514606,
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "514602>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514602,
+        514606,
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "514602>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514602,
+        514606,
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "514602>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>502100": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "nodes": [
+        514602,
+        514606,
+        514607,
+        514608,
+        502100
+      ]
+    },
+    "514602>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>514691": {
+      "edge_masks": [
+        1,
+        2
+      ],
+      "nodes": [
+        514602,
+        514617,
+        514691
+      ]
+    },
+    "514602>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514602>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>1022210": {
+      "edge_masks": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "514607>1022211": {
+      "edge_masks": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "514607>1022212": {
+      "edge_masks": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "514607>1022213": {
+      "edge_masks": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "514607>1022214": {
+      "edge_masks": [
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        514607,
+        514608,
+        502037,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "514607>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>502100": {
+      "edge_masks": [
+        2,
+        1
+      ],
+      "nodes": [
+        514607,
+        514608,
+        502100
+      ]
+    },
+    "514607>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>514691": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        514607,
+        514691
+      ]
+    },
+    "514607>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "514607>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        532846,
+        532848,
+        532849,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "532846>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        532846,
+        532848,
+        532849,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "532846>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        532846,
+        532848,
+        532849,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "532846>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        532846,
+        532848,
+        532849,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "532846>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        532846,
+        532848,
+        532849,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "532846>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "532846>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>1022210": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        541450,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "541450>1022211": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        541450,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "541450>1022212": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        541450,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "541450>1022213": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        541450,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "541450>1022214": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        541450,
+        532850,
+        533517,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "541450>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "541450>532846": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        541450,
+        532846
+      ]
+    },
+    "541450>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "543879>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "543879>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543879,
+        533517,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "543879>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "543879>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "543879>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543879>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543958,
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "543958>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543958,
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "543958>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543958,
+        543879,
+        533517,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "543958>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543958,
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "543958>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        543958,
+        543879,
+        533517,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "543958>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "543958>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>1022210": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553879,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "553879>1022211": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553879,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "553879>1022212": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553879,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "553879>1022213": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553879,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "553879>1022214": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553879,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "553879>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553879>553887": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        553879,
+        553887
+      ]
+    },
+    "553881>1022210": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553881,
+        553400,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "553881>1022211": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553881,
+        553400,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "553881>1022212": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553881,
+        553400,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "553881>1022213": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553881,
+        553400,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "553881>1022214": {
+      "edge_masks": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553881,
+        553400,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "553881>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553881>553887": {
+      "edge_masks": [
+        3
+      ],
+      "nodes": [
+        553881,
+        553887
+      ]
+    },
+    "553887>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553887,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "553887>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553887,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "553887>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553887,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "553887>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553887,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "553887>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        553887,
+        553402,
+        554717,
+        559048,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "553887>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "553887>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932719,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "932719>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932719,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "932719>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932719,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "932719>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932719,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "932719>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932719,
+        552455,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "932719>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932719>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932732,
+        514691,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "932732>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932732,
+        514691,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "932732>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932732,
+        514691,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "932732>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932732,
+        514691,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "932732>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        932732,
+        514691,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "932732>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>514691": {
+      "edge_masks": [
+        2
+      ],
+      "nodes": [
+        932732,
+        514691
+      ]
+    },
+    "932732>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "932732>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>1022210": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933514,
+        552463,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "933514>1022211": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933514,
+        552463,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "933514>1022212": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933514,
+        552463,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "933514>1022213": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933514,
+        552463,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "933514>1022214": {
+      "edge_masks": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933514,
+        552463,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "933514>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933514>553887": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>1022210": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933521,
+        933522,
+        933523,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022210
+      ]
+    },
+    "933521>1022211": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933521,
+        933522,
+        933523,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063437,
+        1022211
+      ]
+    },
+    "933521>1022212": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933521,
+        933522,
+        933523,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1022212
+      ]
+    },
+    "933521>1022213": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933521,
+        933522,
+        933523,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063439,
+        1022213
+      ]
+    },
+    "933521>1022214": {
+      "edge_masks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nodes": [
+        933521,
+        933522,
+        933523,
+        514708,
+        559316,
+        559317,
+        559049,
+        556496,
+        514632,
+        514633,
+        1063436,
+        1063438,
+        1022214
+      ]
+    },
+    "933521>499756": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>500262": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>500574": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>502100": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>511737": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>511795": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>512114": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>514691": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>532846": {
+      "edge_masks": [],
+      "nodes": []
+    },
+    "933521>553887": {
+      "edge_masks": [],
+      "nodes": []
+    }
+  },
+  "source_locators": {
+    "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/LevelPlusSubgroup.lean#63": {
+      "line": "def rowForm (w : SmT (R.MY 0)) (t : Mult.MMap (R.MY 0)) : GA D (Yc D 0) → ℂ := PiTensorProduct.lift t w",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/GKeyFin.lean#36": {
+      "line": "def NFSq : Prop := ∃ CF0 : ℝ, ∀ ε CF : ℝ, CF0 ≤ CF → ∃ x₀ : ℝ, ∀ (D : D7) (large₂ : SizeData₂ D), large₂.sc.eps = ε → x₀ ≤ large₂.sc.x →",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/BasePlaceNotMemChiGridBadPlaces.lean#70": {
+      "line": "def S0 : Finset (Pl D.host.F) := insert P.v0 (S1 D)",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean#26": {
+      "line": "abbrev dat : Datum p.T.Q.H := p.T.Q.Dw ((i : ℕ) + 1)",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean#57": {
+      "line": "def RecAt : Prop :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/EntireEqOfHalfPlane.lean#79": {
+      "line": "abbrev PicO (c : Ideal (OF E)) : Type := (Af E)ˣ ⧸ (princ ⊔ hatOUnits c)",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/FinitePrimesUnder.lean#270": {
+      "line": "def IsTor (s : ℕ) (χ : HChar D.host.E) (x : ℂ) : Prop :=",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/GenOf.lean#14": {
+      "line": "def TyEll : GlobalTheory.CongL.UnitaryAutomorphicTypeClass := fun E _ _ _ l a w₀ U =>",
+      "reports": [
+        "congruence-review.md",
+        "congruence.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/IsFinSetSplitPlacesCoprimeConductor.lean#34": {
+      "line": "def IsValChar {I : Type} [Fintype I] (φ : I → E →+* ℂ) (s : ℕ) (κ : I → ℕ) (𝔣 : Ideal (OF E))",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/LeastSplitAuxiliaryPrimeThetaChainSpec.lean#250": {
+      "line": "def sizeP (C b : ℝ) : ℝ :=",
+      "reports": [
+        "grid-review.md",
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/NormNegCmConstantEqAtAllEmbeddings.lean#34": {
+      "line": "def latAll : Submodule (𝓞 D.what₂.LL) (Fin (R.nW i) → D.what₂.LL) :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/RankEqCardIffExistsFrameMatrixFirstColumnBlock.lean#193": {
+      "line": "def omA (ν β : kˣ →* ℂˣ) (g : GL A k) (h : GL D k) (Φ : Matrix A D k → ℂ) : Matrix A D k → ℂ := fun X =>",
+      "reports": [
+        "rank-review.md",
+        "rank.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Divisors/SlopeTestRemainingChoicesAlt.lean#24": {
+      "line": "structure SqIn (σ : K →+* ℂ) : Prop where",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Foundations/EventuallyNormFinLeOne.lean#405": {
+      "line": "def heightGL (g : GL n (AF F ⊗[F] E)) : ℝ≥0 :=",
+      "reports": [
+        "grid-orbit-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/Foundations/NotIsSelfDualAtScaled.lean#252": {
+      "line": "theorem absFin_normalised (v : HeightOneSpectrum (𝓞 F)) (a : Fv F v) :",
+      "reports": [
+        "grid-orbit-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/GaloisGeometry/JetSplitAmb.lean#15": {
+      "line": "def JetSplitAmb : Prop :=",
+      "reports": [
+        "jet.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/GaloisGeometry/KernelRationalReferenceTuple.lean#123": {
+      "line": "theorem last_real (u : D.what₂.Word) (μ : D.what₂.Tup) (i : ℕ) (hi : i + 1 < D.R.m) (τ : D.what₂.Tau) :",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/GaloisGeometry/LimWPhi.lean#14": {
+      "line": "def DGen (a : ℕ) : MvPolynomial (Fin a) ℤ :=",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/GaloisGeometry/LimWU4OfLimWU3.lean#37": {
+      "line": "def CongUW4 (Rk : ℕ → Prop) (Ty : UnitaryAutomorphicTypeClass) (Gen : ℕ → ℕ → Multiset ℂˣ → Prop) (Wt : SeedWtU) : Prop :=",
+      "reports": [
+        "congruence-review.md",
+        "congruence.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/ChainParSucc.lean#19": {
+      "line": "def UpPair (t : ℕ) (S S' : SPar) (aS aT : ℚ) : Prop :=",
+      "reports": [
+        "grid-kernel-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/ExistsHeightLeTwoMulQuotHeight.lean#330": {
+      "line": "def quotHeight (g : GA D V) : ℝ := ⨅ γ : GQ V, height V (γ * g)",
+      "reports": [
+        "grid-orbit-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/ExistsHeightLeTwoMulQuotHeight.lean#458": {
+      "line": "def RapidDec (Φ : GA D V → X) : Prop :=",
+      "reports": [
+        "grid-orbit-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsAuxiliaryVectorWittDec.lean#45": {
+      "line": "structure Pieces.Is (ψ : AddChar (AF D.host.F) ℂ) : Prop where",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsAuxiliaryVectorWittDec.lean#58": {
+      "line": "def cls (ψ : AddChar (AF D.host.F) ℂ) : Set (WO V W → ℂ) :=",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsCoreLat.lean#137": {
+      "line": "def CosSupp : Prop := All fun {D} _ _ _ {G} W _ => ∀ i, i < D.R.m → ∀ x₀, IsOntoMod G i x₀ → ∀ Φ, CosLaw W i x₀ Φ →",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsCoreLat.lean#44": {
+      "line": "def exch (A B : HSp D) (f : WO A B → ℂ) : WO (negSp B) A → ℂ := fun x => f (adjO A B x)",
+      "reports": [
+        "grid-kernel-review.md",
+        "grid-kernel.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsCoreLat.lean#72": {
+      "line": "def gridCom : Com D where",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/IsStepWeil.lean#15": {
+      "line": "structure IsVacVec {V W : HSp D} {S S' : D.what₂.Tau → SPar} (ψ : AddChar (AF D.host.F) ℂ) (θ : InfFam D)",
+      "reports": [
+        "grid-kernel-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/MemHalfCosetSelf.lean#197": {
+      "line": "def LRatiosIn (μ₀ : T) (i j : Fin D.R.m) : Prop :=",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/OffQOfSizeRows.lean#65": {
+      "line": "",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/PartFixed.lean#87": {
+      "line": "def ConjRead : Prop := All fun {D} _ {L} _ {G} W M => ∀ i, ∀ hi : i < D.R.m,",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/ProjExists.lean#52": {
+      "line": "structure Par (e : Option (Fin n) ≃ Fin (n + 1)) (ε : Fin (n + 1) → Bool) (lam : Fin (n + 1) → ℝ) (ε' : Fin n → Bool) (mu : Fin n → ℝ)",
+      "reports": [
+        "grid-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/TowerEx.lean#116": {
+      "line": "def VanBF (D : D7) : Prop :=",
+      "reports": [
+        "grid-orbit-review.md",
+        "grid-orbit-review.md",
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Definitions/TwistedInnerProducts/TowerEx.lean#73": {
+      "line": "abbrev flBF {ρ : ℕ} {B : BesL D ρ} {J : JacL D ρ} (s : StBF ψ B J) : (WO B.V J.W → ℂ) → WO B.V₀ J.W₀ → ℂ :=",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/FlagUnipotentUnfoldingBesselFourierJacobiEq.lean#45": {
+      "line": "theorem integrand_eq {ψ : AddChar (AF D.host.F) ℂ} (hψ : IsStdChar D ψ (-1)) {V V₀ W W₀ : HSp D} {ρ : ℕ}",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/KFiniteSpanLeSpanRealIntertwinerValues.lean#44": {
+      "line": "theorem kfinSpan_le_span_it : GlobalTheory.Published.DiscreteSeriesCover → GlobalTheory.Published.HarishChandraModules → ∀ (D : D7) (V W : HSp D) (S S' : D.what₂.Tau → SPar) (M : DSModel V S) (M' : DSModel W S') (θ : InfFam D) (ψ : AddChar (AF D.host.F) ℂ) (aS aT : D.what₂.Tau → ℚ) (ω : (GA D V × GA D W →* Module.End ℂ (WO V W → ℂ))) (f : WO V W → ℂ) (It : PolF D W.rank V.rank →ₗ[ℂ] SmT M' →ₗ[ℂ] SmT M), IsInfFam θ → IsWeilExp ψ V W aS aT ω → IsVacVec ψ θ M M' f → IsItW θ M M' ω (ptOf ψ θ M M' f) It → (Submodule.span ℂ {w : SmT M | ∃ v : (M).Vec, (∀ τ, (v τ : (M).H τ) ∈ GlobalTheory.IndefiniteRowSideFullHecke.ThetaSourceAction.kfin M τ) ∧ w = PiTensorProduct.tprod ℂ v}) ≤ Submodule.span ℂ {w | ∃ P, ∃ v ∈ (Submodule.span ℂ {w : SmT M' | ∃ v : (M').Vec, (∀ τ, (v τ : (M').H τ) ∈ GlobalTheory.IndefiniteRowSideFullHecke.ThetaSourceAction.kfin M' τ) ∧ w = PiTensorProduct.tprod ℂ v}), w = It P v} := by",
+      "reports": [
+        "grid-kernel.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/CovolumeFromGramAndBounds.lean#39": {
+      "line": "theorem lcv_le {A B PP C1 C2 : ℝ} (hx : 0 < L.sc.x) (h1 : 0 ≤ C1) (h2 : 0 ≤ C2)",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricSumEqHeckeLValueMulAuxiliaryFactors.lean#72": {
+      "line": "theorem hasSum_classes {E : Type} [Field E] [NumberField E] [IsCMField E] {I : Type} [Fintype I] {φ : I → E →+* ℂ}",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricSumEqHeckeLValueMulAuxiliaryFactors.lean#95": {
+      "line": "theorem toricSum_eq : (∀ (E : Type) [Field E] [NumberField E] [IsCMField E] (I : Type) [Fintype I] (φ : I → E →+* ℂ) (m : I → ℤ) (χ : HChar E), IsCMType φ → IsUnitary χ → HasInf χ φ m → (∃ i, m i ≠ 0) → ∃ Λ, IsHeckeL χ Λ) → ∀ (E : Type) [Field E] [NumberField E] [IsCMField E] (I : Type) [Fintype I] (φ : I → E →+* ℂ), IsCMType φ → ∀ (s : ℕ) (κ : I → ℕ) (𝔣 : Ideal (OF E)) (Q : Finset (HeightOneSpectrum (OF E))) (χ : HChar E) (Pq : HeightOneSpectrum (OF E) → HeightOneSpectrum (𝓞 E)) (Λ : ℂ → ℂ), UnramFin E → 1 ≤ s → IsBaseCond 𝔣 → IsFinSetSplitPlacesCoprimeConductor 𝔣 Q → IsValChar φ s κ 𝔣 Q χ → (∀ q ∈ Q, Over (Pq q) q) → IsHeckeL χ Λ → open Classical in IsToricSum φ s κ (condQ 𝔣 Q) χ (Λ s * ∏ q ∈ Q.filter (fun q => UnrAt χ (Pq q)), Formalism.PairingDivisionLocalBalance.eq (Ideal.absNorm q.asIdeal) s (val χ (Pq q) : ℂ)) := by",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/FlagMeasures/SmallFundamentalSetRealUnipotent.lean#135": {
+      "line": "theorem small_fundamental_set : ∀ (I : AutInst) (x : I.GA) (g : ℕ) (R : Submodule (𝓞 I.E) (Fin I.n → I.E)) (lo hi rho : ℝ), 1 ≤ g → IsSat (Formalism.HermitianLatticesTheory.realize (bas I) (frm I x)) (lamX I x) R → R ≠ ⊥ → R ≤ perpIn I x R → 0 < hi → largestSize (bas I) (frm I x) R ≤ hi → (∀ N, R < N → N ≤ lamX I x → lo ≤ sizeQ (bas I) (frm I x) N R) → hi ≤ rho * lo → hi ^ 2 ≤ rho / 4 → ∀ ν : I.Ginf, ((ν, 1) : I.GA) ∈ I.NA (Submodule.span I.E (R : Set (Fin I.n → I.E))) → ∃ γ ∈ I.GFset ∩ I.NA (Submodule.span I.E (R : Set (Fin I.n → I.E))), (x⁻¹ * γ * x).2 ∈ I.Kg g ∧ ∃ A Z : InfinitePlace I.F → Matrix (Fin I.n) (Fin I.n) ℂ, (∀ v, inG (I.ε v) (A v) ∧ inG (I.ε v) (Z v)) ∧ (∀ v, uMat (ν v) * uMat (x.1 v) = uMat (γ.1 v) * uMat (x.1 v) * NormedSpace.exp (A v) * NormedSpace.exp (Z v)) ∧ Real.sqrt (∑ v, hs (A v)) + Real.sqrt (∑ v, hs (Z v)) ≤ (I.n : ℝ) ^ 2 * Real.sqrt I.f * g * I.rd * rho / 4 ∧ ∀ s t : ℝ, ∃ m : I.Ginf, ((m, 1) : I.GA) ∈ I.NA (Submodule.span I.E (R : Set (Fin I.n → I.E))) ∧ ∀ v, uMat (m v) * uMat (x.1 v) = uMat (x.1 v) * NormedSpace.exp ((s : ℂ) • A v) * NormedSpace.exp ((t : ℂ) • Z v) := by",
+      "reports": [
+        "grid-review.md",
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/GridExistenceOfPieces.lean#34": {
+      "line": "theorem exGrid_of : WeilEx → IsEx → NFAll → NFSq → CarryG → CarryW → CarryS → TrEasy → TrPhase → TrJet → TrBot → TrSq → KeyFin →",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/SatakeParameters/ThetaJetIntegralityTypePrimeOfSplitTableBound.lean#255": {
+      "line": "    exact (hlam k).1 ⟨hq, by rwa [hιC _ hq]⟩",
+      "reports": [
+        "jet.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/BasePointCharacterTrivialOnDepthLattice.lean#23": {
+      "line": "theorem sympl_xZero {V V₀ W W₀ : HSp D} {ρ : ℕ} (dB : HypDec V V₀ ρ) (dJ : HypDec W W₀ ρ) (u : Mx D W.rank V.rank) :",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/BesselLevelUnfoldingCharacterAndFlatMap.lean#53": {
+      "line": "theorem fl_eq_flBF (D : D7) (ψ : AddChar (AF D.host.F) ℂ) (ρ : ℕ) (B : BesL D ρ) (J : JacL D ρ) (s : StBF ψ B J)",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/BesselSecondBasePointCharacterTrivialDepthLattic.lean#242": {
+      "line": "theorem z_eq {F : Asc.Frames G} (hF : Std F) (ρ : ℕ) (h : 2 * ρ + 2 ≤ D.R.m) :",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/BesselToJacobiFlatMapEquivariant.lean#45": {
+      "line": "  have e2 : ((1 : GA D B.V₀), k) = (1, J.d.nB b) * ((1, J.d.nC c) * (1, J.d.emb0 h')) :=",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/CoreChainCompositesExistLiftCombinations.lean#102": {
+      "line": "      obtain ⟨ω, f, hpre, hexch, hdep⟩ := hPre k (by omega) r r' hr hr' v M M'",
+      "reports": [
+        "grid-kernel-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/CoreChainCompositesExistLiftCombinations.lean#108": {
+      "line": "      · rintro ⟨ι, P⟩ y w",
+      "reports": [
+        "grid-kernel.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/CoreChainLiftsSurjectiveOfEvenRank.lean#28": {
+      "line": "theorem coreOnto_of_chain (hO : ∀ D : D7, GlobalTheory.EvenOnto.OntoAll D) (hC : ComOK) (hS : StageOK) (hE : ChainEx) (hT : TopCols) :",
+      "reports": [
+        "grid-review.md",
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/DependenceFixed.lean#31": {
+      "line": "theorem om_split_cong {ψ : AddChar (AF D.host.F) ℂ} {S T : HSp D}",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/EvenRankThetaChainWeilDatumExtendsToStep.lean#55": {
+      "line": "  have hItW := hIt ω f hwe hpre.vac",
+      "reports": [
+        "grid-kernel.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/EvenThetaChainLValuesNeZeroAndParamsInjective.lean#95": {
+      "line": "theorem GlobalTheory.EvenOnto.chainL_and_inj : ∀ D : D7, ChainL D ∧ ∀ (c : Com D) (k : ℕ) (B B' : GlobalTheory.LFun.Fam D.host.E)",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsLatticeHomOntoModuloDepthIdeal.lean#1": {
+      "line": "import Development.AbelianVarietyTheory.Definitions.TwistedInnerProducts.IsCoreLat",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/ExistsUnfoldingFlatMapNeZeroFullRank.lean#42": {
+      "line": "theorem flat_ne_zero : ∀ (D : D7) (ψ : AddChar (AF D.host.F) ℂ), IsStdChar D ψ (-1) → ∀ (V V₀ W W₀ : HSp D) (ρ σ : ℕ) (dV : HypDec V V₀ ρ) (dW : HypDec W W₀ σ) (s : Step ψ V V₀ W W₀ ρ σ) (x₀ : Matrix (Fin W.rank) (Fin ρ) D.host.E) (y : Mx D V₀.rank σ), LinearIndependent D.host.E x₀.transpose → ∀ p : Pieces V₀ W W₀ ρ σ, p.Is dV dW (rat x₀) ψ → ∃ Φ ∈ cls dV dW p (rat x₀) y ψ, flatS dV dW s (rat x₀) y Φ ≠ 0 := by",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/FourierJacobiBasePointCharacterTrivialDepthLatti.lean#22": {
+      "line": "theorem charx_fb : OnStd fun {D} _ _ {sc} {G} W F => ∀ σ (h : 2 * (σ + 1) + 2 ≤ D.R.m) (h' : 2 * σ + 2 ≤ D.R.m)",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/FourierJacobiLevelOneCosetAtGoodPlace.lean#212": {
+      "line": "  · have hε : (eps v * c) • ratV z = c • ratV z := by",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/GoodPlaceOneCosetOfBesselLevel.lean#119": {
+      "line": "theorem oneCoset_good : ∀ (D : D7) (ψ : AddChar (AF D.host.F) ℂ), IsStdChar D ψ (-1) → ∀ (V V₀ W W₀ : HSp D) (ρ : ℕ) (dV : HypDec V V₀ ρ) (dW : HypDec W W₀ ρ) (p : Pieces V₀ W W₀ ρ ρ) (z : Fin V₀.rank → D.host.E) (LV : Lat V) (LV₀ : Lat V₀) (LW : Lat W) (LW₀ : Lat W₀) (v : GlobalTheory.FinPl.Pl D), GoodAt dV dW (xZero dW) ψ LV LV₀ LW LW₀ v → StdAt dV dW p LV LW v → (0 < ρ → ∀ a ∈ idAt D (· = v), dW.incAdj V₀ (a • yZero V₀ ρ z) ∈ latO V₀ W (LV₀ : Set _) (LW : Set _) (· = v) ↔ a ∈ intAt D (· = v)) → ∀ h ∈ grpAt W (· = v), (∀ κ, GlobalTheory.FinPl.InK W LW (· = v) κ → Cond dW p (xZero dW) (yZero V₀ ρ z) ψ (· = v) (h * κ)) → CosetAt W (Rgrp W (xZero dW)) LW v h := by",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/GridDepthPaysEveryLoss.lean#148": {
+      "line": "theorem depth_pays : DepthPays := by",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/GridDepthPaysEveryLoss.lean#199": {
+      "line": "  have hkC : C + 1 ≤ (D.R.k : ℝ) := by",
+      "reports": [
+        "grid-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/JacobiToBesselFlatMapEquivariant.lean#62": {
+      "line": "theorem simpleSum_eq_upSum (B : BesL D σ) {n : GA D B.V} {U : Mx D (σ + 1) (σ + 1)} (e : mt B.V n ⬝ bx B = bx B ⬝ U) :",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/L2UnitaryRepresentationData.lean#102": {
+      "line": "def phi {p q n : ℕ} (br : Bool) (e : Ix p q ≃ Fin n) (Z : Mat p q) : Mn n := if br then barMat e Z else plainMat e Z",
+      "reports": [
+        "grid-kernel-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/LatticeMembershipAdjointIff.lean#46": {
+      "line": "theorem incAdj_yZero_mem_latO_iff_gen : ∀ (D : D7) (ψ : AddChar (AF D.host.F) ℂ), IsStdChar D ψ (-1) → ∀ (S A L T T₀ : HSp D) (o : OrthDec S A L) (ζ : Fin L.rank → D.host.E) (ρ : ℕ) (d : HypDec T T₀ ρ) (M : Lat S) (LW : Lat T) (LW₀ : Lat T₀) (𝔟 : ℕ → GlobalTheory.SeeSaw.FI D) (𝔠 : GlobalTheory.SeeSaw.FI D) (v : GlobalTheory.FinPl.Pl D), IsSelfDualC S M → IsSelfDualC T LW → GlobalTheory.SeeSaw.MonoId d LW LW₀ 𝔟 v → GlobalTheory.SeeSaw.LineId o ζ M 𝔠 v → 𝔠 ≠ 0 → 𝔟 (ρ - 1) ≠ 0 → (∀ s, s ∈ GlobalTheory.SeeSaw.idV ((D.host.AAbar : GlobalTheory.SeeSaw.FI D) * (𝔟 (ρ - 1))⁻¹) v ↔ s ∈ GlobalTheory.SeeSaw.idV (FractionalIdeal.spanSingleton _ D.host.xi0⁻¹ * 𝔠⁻¹) v) → 0 < ρ → ∀ a ∈ idAt D (· = v), d.incAdj S (a • yZero S ρ (vecB o ζ)) ∈ latO S T (M : Set _) (LW : Set _) (· = v) ↔ a ∈ intAt D (· = v) := by",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/PoincareSeriesIdentityTermDominates.lean#61": {
+      "line": "  obtain ⟨hlongV, hz₀, hz1⟩ := GlobalTheory.T.long_element_embedding_norm D θ hθ Y V d p.A p.B hbase.adapted Λ x s hΛ hs0 hs1 hlong",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/PsiPrimitiveStandardFramesBesselLevel.lean#49": {
+      "line": "  have hst : ∀ p, stairId (G.pl.stA sc) (G.pl.stAbar sc) (2 * ρ + 2 - 1) p ≠ 0 := fun p =>",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/RealThetaCorrespondenceUpwardPairBothDirections.lean#29": {
+      "line": "theorem upPair_down {D : D7} {X : ProvA} (h : GlobalTheory.ArchRec.Good D X) (h1 : Formalism.MainNotions.SchurIrreducible.ArchimedeanRallisFirst X) (h3 : Formalism.MainNotions.SchurIrreducible.ArchimedeanRallisUpDownLine X)",
+      "reports": [
+        "grid-kernel-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/RowSeparationByRealFunctionalsOfChainSteps.lean#71": {
+      "line": "theorem weakSep_of_steps : SizeGap → CoreModels → RowRapid → PeriodNe → CoreOnto → Ascent → WeakSep := by",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/SplitLocalFrameDiagonal.lean#17": {
+      "line": "theorem GlobalTheory.FrameFB.frame_fb : OnStd fun {D} _ _ {sc} {G} W F => ∀ σ (h : 2 * (σ + 1) + 2 ≤ D.R.m) (h' : 2 * σ + 2 ≤ D.R.m), ∀ v ∈ G.pl.S0,",
+      "reports": [
+        "grid-ascent.md",
+        "grid-level-review.md",
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/SplitLocalFrameOddLevel.lean#19": {
+      "line": "theorem frame_bf : OnStd fun {D} _ _ {sc} {G} W F => ∀ σ (h : 2 * (σ + 1) + 2 ≤ D.R.m), ∀ v ∈ G.pl.S0,",
+      "reports": [
+        "grid-ascent.md",
+        "grid-level-review.md",
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/StandardAuxiliaryFramesGoodRowGrids.lean#94": {
+      "line": "theorem loc_cls {V V₀ W W₀ : HSp D} {ρ σ : ℕ} (dV : HypDec V V₀ ρ) (dW : HypDec W W₀ σ) (s : Step ψ V V₀ W W₀ ρ σ)",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/StandardFramesSuccessiveLevels.lean#30": {
+      "line": "theorem goodAt_stdAt_fb : OnStd fun {D} _ _ {sc} {G} W F => ∀ σ (h : 2 * (σ + 1) + 2 ≤ D.R.m) (h' : 2 * σ + 2 ≤ D.R.m), ∀ v ∉ G.pl.S0, GoodAt (F.dJ (σ + 1) h) (F.dB σ h') (xFB F σ h') W.ψ (G.Λ (.grid (2 * σ + 3) 0)) (G.Λ (.core (2 * σ + 3))) (G.Λ (.grid (2 * σ + 2) 0)) (lat0 F σ h') v ∧ StdAt (F.dJ (σ + 1) h) (F.dB σ h') (pcFB W F σ h h') (G.Λ (.grid (2 * σ + 3) 0)) (G.Λ (.grid (2 * σ + 2) 0)) v := by",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/ThetaGridPairingBoundMemCompletionOfMapBound.lean#37": {
+      "line": "theorem pair_mem_idV_of_maps {S T : HSp D} {ΛS : Lat S} {ΛT : Lat T} (sdT : IsSelfDualC T ΛT) {u : WO S T}",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/UnfoldedBaseTermEqFlatMapLineContraction.lean#28": {
+      "line": "theorem fl_base_eq_contract : ∀ (D : D7) (ψ : AddChar (AF D.host.F) ℂ) (σ : ℕ) (J : JacL D (σ + 1)) (B : BesL D σ) (s : StFB ψ J B) (vb : VolM D (σ + 1) J.W₀.rank) (vL : VolM D B.L.rank J.W₀.rank) (y : WO J.W₀ B.L → ℂ) (Ψ : WO J.W B.V → ℂ), GlobalTheory.Unf.FB.Quasi ψ J.W₀ B.L y → IsThetaFunO ψ J.W B.V Ψ → fl ψ J.d B.V s.vS vb s.vU (fun n => star (jacS ψ J.d B.L (zEll B.L (σ + 1) B.ζ) n y 0) * star (psiFlag ψ J.d n)) (xLast B.d (vecB B.o B.ζ)) Ψ = contractT B.o J.W₀ vL.μ vL.𝓕 (flFB s Ψ) y 0 ∧ ∀ M : ℝ, (∀ w, ‖y w‖ ≤ M) → ‖contractT B.o J.W₀ vL.μ vL.𝓕 (flFB s Ψ) y 0‖ₑ ≤ ENNReal.ofReal M * ∫⁻ u, ∫⁻ b in vb.𝓕, ‖J.d.mixS B.V ψ s.vS.μ s.vS.𝓕 Ψ (xLast B.d (vecB B.o B.ζ) ⬝ u.1.1) (xLast B.d (vecB B.o B.ζ) ⬝ b)‖ₑ ∂vb.μ ∂s.vU.ν := by",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/UnfoldingConditionsOfFlatMapWeilActionNeZero.lean#85": {
+      "line": "  refine ⟨?_, ?_, ?_⟩",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/VanishingDescendsBesselToFourierJacobi.lean#184": {
+      "line": "  obtain ⟨-, -, -, -, hconj, hinj, -⟩ := GlobalTheory.MixPer.flag_jacobi_structure D J.W J.W₀ ρ J.d",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/VanishingDescendsBesselToFourierJacobi.lean#193": {
+      "line": "  obtain ⟨habs, hTc⟩ := GlobalTheory.T.besselMean_period_converges_continuous D ψ ρ B J s φ G Φ hφ hG hΦ",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/VanishingDescendsFourierJacobiToBessel.lean#254": {
+      "line": "  obtain ⟨-, -, hfd⟩ := GlobalTheory.T.rational_unitary_subgroup_countable_discrete_fundDomain D B.V (GQ B.V ⊓ besGrp B.d B.o) inf_le_left",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Proofs/TwistedOperators/VanishingDescendsFourierJacobiToBessel.lean#267": {
+      "line": "  obtain ⟨-, hone, -, -, hdec, -⟩ := GlobalTheory.T.flag_unipotent_bessel_character_laws D ψ s.weil.std.1 B.V B.V₀ B.A B.L σ B.d B.o B.ζ 1",
+      "reports": [
+        "grid-orbit.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/PublishedTheorems/GaloisCohomology₂/BaseChangeDefiniteUnitary.lean#109": {
+      "line": "structure IsAutFormU (φ : UA E n → ℂ) : Prop where",
+      "reports": [
+        "rank.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/PublishedTheorems/GaloisCohomology₂/BaseChangeDefiniteUnitary.lean#139": {
+      "line": "def HasWeightAt (π : Submodule ℂ (UA E n → ℂ)) (τ : E →+* ℂ) (lam : DomWeight n) : Prop :=",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AbelianVarietyTheory/Statements/EllipticCurveLevels/HasLevel.lean#36": {
+      "line": "structure LocOps (l : ℕ) [Fact l.Prime] (ι : Qbar l ≃+* ℂ) (Kw : Levels E a) (J : Type) where",
+      "reports": [
+        "congruence-review.md",
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean#89": {
+      "line": "def LevelAway (M : ℕ) (r : G F Ω →* GL (Fin n) (Qbar l)) : Prop :=",
+      "reports": [
+        "trace-review.md",
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/CongruenceNumberRankThree.lean#121": {
+      "line": "def eis3 (q e : ℕ) (z : ℂ) : ℂ := ((q : ℂ) ^ e)⁻¹ * z + 1 + (q : ℂ) ^ e * z⁻¹",
+      "reports": [
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/Newform.lean#41": {
+      "line": "def heckePoly (p : ℕ) : ℂ[X] := X ^ 2 - C (g.a p) * X + C (g.χ (p : ZMod g.M) * (p : ℂ) ^ (k - 1))",
+      "reports": [
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CharacterLevelBounds/ShaFamMono.lean#15": {
+      "line": "def Psi (e : ℕ) (ψ : G k Ω →* Oˣ) : G k Ω →* Oˣ := chiO k Ω l O ^ (e : ℤ) * ψ",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean#112": {
+      "line": "structure IsLocCond (r0 : Γ →* Matrix ι ι O) (N : Subgroup Γ) (L : Cond O rbar) : Prop where",
+      "reports": [
+        "framed-model-check.md",
+        "framed-model-review.md",
+        "framed-model.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean#158": {
+      "line": "def dOne {k G M : Type} [CommRing k] [Group G] [AddCommGroup M] [Module k M] (ρ : Representation k G M) (a : G → M) :",
+      "reports": [
+        "framed-model-check.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean#185": {
+      "line": "abbrev C2 (M : Type) : Type := (Γ × Γ → M) × (∀ v, F.Gv v → M) × (∀ q, F.Gq q → M)",
+      "reports": [
+        "framed-model-check.md",
+        "framed-model-review.md",
+        "framed-model.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean#227": {
+      "line": "def IsFramed {R : Type} [CommRing R] [Algebra O R] [IsCO O R] (i : B →ₐ[O] R) (r : Lift O rbar R)",
+      "reports": [
+        "framed-model-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean#241": {
+      "line": "def IsRelPres {O X B R : Type} [CommRing O] [AddCommGroup X] [CommRing B] [Algebra O B] [CommRing R] [Algebra O R]",
+      "reports": [
+        "framed-model-check.md",
+        "framed-model.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean#249": {
+      "line": "def LemmaP : Prop :=",
+      "reports": [
+        "framed-model-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean#263": {
+      "line": "    (α : F.T → Matrix ι ι R) (W : WPres O X R) (τ κ : Type) (_ : Fintype τ) (_ : Fintype κ) (e : WB.σ ⊕ τ ≃ W.σ)",
+      "reports": [
+        "framed-model.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/AlgMemCoef.lean#132": {
+      "line": "  have h1 := low_holds O A 𝒜 x hW r s r' s' m Q τ wt φ hφ hr hd ϖ hϖ y c hy hF a m5.2.1 hadm'",
+      "reports": [
+        "orbit-length-review.md",
+        "orbit-length.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/LocLenAPieceIdeal2LeTwoPow.lean#69": {
+      "line": "theorem UpperTheory.V.Alg.M.locLen_aPiece_ideal2_le_two_pow :",
+      "reports": [
+        "orbit-length-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/ToDegInjective.lean#187": {
+      "line": "def mN (F : A) : Fin 3 → Submodule (𝒜 0) A :=",
+      "reports": [
+        "orbit-length-review.md",
+        "orbit-length.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/ZmOfHom.lean#163": {
+      "line": "theorem UpperTheory.V.Alg.M.zm_holds :",
+      "reports": [
+        "orbit-length-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean#111": {
+      "line": "def LemmaM : Prop :=",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean#21": {
+      "line": "structure IsWRing [IsLocalRing O] (x : A →ₐ[O] O) : Prop where",
+      "reports": [
+        "orbit-length-review.md",
+        "orbit-length.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/ResMapBijective.lean#132": {
+      "line": "def IsHomog (J : Ideal (MvPowerSeries σ O)) : Prop := ∀ f ∈ J, ∀ j, wcomp O wt j f ∈ J",
+      "reports": [
+        "framed-model-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/ResMapBijective.lean#231": {
+      "line": "def PtDer {O A B : Type} [CommRing O] [CommRing A] [Algebra O A] [CommRing B] [Algebra O B] (x : A →ₐ[O] B)",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/ResMapBijective.lean#79": {
+      "line": "variable (O : Type) [CommRing O] {σ X : Type} [AddCommGroup X] (wt : σ → X)",
+      "reports": [
+        "framed-model-check.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/ResMapBijective.lean#9": {
+      "line": "class IsCO (O R : Type) [CommRing O] [IsLocalRing O] [CommRing R] [Algebra O R] : Prop",
+      "reports": [
+        "framed-model-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/SelmerTransport/ConjStableShaFam.lean#94": {
+      "line": "def shaFam : Set (Subgroup (G k Ω)) :=",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean#16": {
+      "line": "theorem pointHV_of_counts (hP : GlobalTheory.Published.PoitouTateDuality) (hF : LocalFinitenessK) (hT : LocalTateDualityK) {CK : ℝ}",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean#50": {
+      "line": "theorem UpperTheory.V.HV.sumOut :",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/AutomorphyDescent/AutNewformW.lean#14": {
+      "line": "def Adm2A (ι : Qbar l ≃+* ℂ) (e M : ℕ) (ρ : G K Ω →* GL (Fin 3) (Qbar l)) : Prop :=",
+      "reports": [
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AfStmt.lean#29": {
+      "line": "structure Adm3Alt [IsCMField K] (ι : Qbar l ≃+* ℂ) (e N : ℕ) (ρ : G K Ω →* GL (Fin 3) (Qbar l)) : Prop where",
+      "reports": [
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FOneCharU.lean#32": {
+      "line": "  obtain ⟨D⟩ := exists_dat hG",
+      "reports": [
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FOneCharU.lean#48": {
+      "line": "  have hadm : ∀ f, TwoPt D.η S.r.hom f → _root_.UpperTheory.V.Z.J.Adm3U_s ι e N (ρ f) ∨ _root_.UpperTheory.V.Z.Win.Dn.Adm2A ι e (N * (discr K).natAbs) (ρ f) := by",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean#110": {
+      "line": "theorem UpperTheory.V.Z.J.propGK_of_numberU3U_of_oneCharU :",
+      "reports": [
+        "rows.md",
+        "trace-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean#49": {
+      "line": "theorem count_i_of_printed_bound_k_kato_automorphy (hH : _root_.UpperTheory.V.Af.HypothesesH') (hK : ∃ CK : ℝ, LemmaK CK) (hKa : _root_.UpperTheory.V.Z.Kato.WeilSphericalRecords.KatoTwoW) (h3 : _root_.UpperTheory.V.Aut.AutomorphyUnramifiedCoefficientsAlt) : CountI :=",
+      "reports": [
+        "rows.md",
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean#27": {
+      "line": "structure Adm3U_s {l : ℕ} [Fact l.Prime] {K Ω : Type} [Field K] [NumberField K] [IsCMField K] [Field Ω] [Algebra K Ω] [IsAlgClosure K Ω]",
+      "reports": [
+        "trace-review.md",
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/TheoremsMuLinked/AutP.lean#10": {
+      "line": "def Unl (l : ℕ) [Fact l.Prime] {F Ω : Type} [Field F] [NumberField F] [Field Ω] [Algebra F Ω] [IsAlgClosure F Ω] {n : ℕ} (M : ℕ)",
+      "reports": [
+        "trace-review.md",
+        "trace.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/AdRepBaseLiftApply.lean#18": {
+      "line": "theorem UpperTheory.V.U3.adRep_baseLift_apply :",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/BoxPresOf.lean#149": {
+      "line": "theorem UpperTheory.V.U3.boxPres :",
+      "reports": [
+        "framed-model.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelEx.lean#173": {
+      "line": "  have hcont : ∀ j : ℤ, AdicCont (maximalIdeal c.O) fun g => ((D.Ψ g ^ j : (c.O)ˣ) : c.O) := D.Ψ_cont",
+      "reports": [
+        "framed-model.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ShaInjGen.lean#338": {
+      "line": "theorem UpperTheory.V.U3.sha_inj_gen {Ω : Type} [Field Ω] [Algebra ℚ Ω] {l : ℕ} [Fact l.Prime] {O : Type} [CommRing O]",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/VlenLe.lean#52": {
+      "line": "theorem UpperTheory.V.U3.vlen_le :",
+      "reports": [
+        "selmer-cotangent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean#11": {
+      "line": "",
+      "reports": [
+        "tower-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean#12": {
+      "line": "def VVle (E : Type) [Field E] [NumberField E] (t : ℕ) (B : ℝ) : Prop :=",
+      "reports": [
+        "arithmetic.md",
+        "finite-test.md",
+        "old-classes.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean#19": {
+      "line": "def IsChiField (ψ : PChar) (e q d : ℕ) (E : Type) [Field E] [NumberField E] : Prop :=",
+      "reports": [
+        "arithmetic.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean#36": {
+      "line": "  d_q : q ∣ d + 1",
+      "reports": [
+        "tower-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean#44": {
+      "line": "def VWinAt (ψ : PChar) (Ct : ℝ) : Prop :=",
+      "reports": [
+        "arithmetic.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean#17": {
+      "line": "theorem UpperTheory.Top.supplyOfAdm :",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/CharFamily.lean#10": {
+      "line": "def ramp (f : ℕ → ℂ) (y : ℝ) : ℂ :=",
+      "reports": [
+        "numerical-window.md",
+        "window.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/CharFamily.lean#41": {
+      "line": "def WindowHyp (F : CharFamily) (θ δ : ℝ) : Prop :=",
+      "reports": [
+        "window.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#335": {
+      "line": "    · exact (hw i).2 ((hconj i w).1 hi)",
+      "reports": [
+        "window.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/CongruenceOddLevel/NotApartOfOverPair.lean#138": {
+      "line": "  choose tp htp hpact using fun p : W × ℤ => exists_powOp (a := a) (hW p.1.1 p.1.2).1 p.2",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/CongruenceOddLevel/NotApartOfOverPair.lean#203": {
+      "line": "  have h1 := toPolyX_holds E l ι a w₀ K' hK'.fin lam _ (denseGen_holds E l ι a ha w₀ hw₀ hs₀ K' hK' (Wt.ofFam lam) Z _ hd) _ t η",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/CongruenceOddLevel/WtDefs.lean#13": {
+      "line": "def WtTo (Q : ∀ a : ℕ, DomWeight a → Prop) : Prop :=",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#18": {
+      "line": "def recT : UpperTheory.GalStar.RecNotion := fun h rc => UpperTheory.Zero.LLC.IsRecT h rc",
+      "reports": [
+        "rank.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#20": {
+      "line": "theorem coreAll_of (seed : SeedFinOdd) (cong : CongFinOdd) (up : UpperTheory.TP.TLiftK) : GlobalTheory.RoadU.CoreAll :=",
+      "reports": [
+        "congruence-review.md",
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#27": {
+      "line": "theorem galoisLocalGlobal_of_geometry_lift (geo : UpperTheory.Gal.Int.Geo.GeoOne) (up : UpperTheory.TP.TLiftK) : UpperTheory.GalStar.Row0 recT :=",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/GenDataEmpty.lean#39": {
+      "line": "def Dense {l : ℕ} [Fact l.Prime] (ι : Qbar l ≃+* ℂ) (W : Wt E a) (K : Subgroup (UA E a))",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/GroupDetAlt.lean#30": {
+      "line": "def GroupDet : Prop :=",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/SeparatingAlgebras/StGlob.lean#114": {
+      "line": "def CountCore : Prop :=",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/HalfIndexLattices/SplitStab.lean#18": {
+      "line": "structure GoodK (σ : E →ₐ[F] E) (B : Base F E) : Prop where",
+      "reports": [
+        "rank.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/HalfIndexLattices/TLiftK.lean#12": {
+      "line": "def TLiftK : Prop :=",
+      "reports": [
+        "rank-review.md",
+        "rank.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/SchurStep.lean#89": {
+      "line": "abbrev CompAt {n : ℕ} (U : Submodule ℂ (GlobalTheory.UnitaryBC.UA E n → ℂ)) (w : HeightOneSpectrum (𝓞 E))",
+      "reports": [
+        "rank.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/SchurStep.lean#93": {
+      "line": "def LocPair {n d : ℕ} {v : Pl (maximalRealSubfield E)} (t : E →ₐ[maximalRealSubfield E] Fv (maximalRealSubfield E) v)",
+      "reports": [
+        "rank-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/WeightCharacters/LadicWeightAtEmbeddingOverPlace.lean#15": {
+      "line": "theorem ladic_weight_at_embedding_over_place : Kap0 := by",
+      "reports": [
+        "congruence.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#13": {
+      "line": "theorem UpperTheory.T3.supplyOfAdmOf :",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#93": {
+      "line": "  obtain ⟨φ, H0, hφe, hφord, hHq, hHd, hφo, hFR, hQSdvd, hQSle, hkept, hps, hker, htw⟩ :=",
+      "reports": [
+        "arithmetic.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/BesselModels/SepGap.lean#222": {
+      "line": "theorem separate_of_burGapPos (hB : BurGapPos) (hCT : CoefTensor) (hTS : TopSep) (hT : RowTower) :",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchDefs.lean#11": {
+      "line": "def RealInputE : Prop := ∃ C : ℝ, 0 < C ∧ ForPair fun n e ε lam ε' _ B H H' _ _ _ _ π σ =>",
+      "reports": [
+        "grid-review.md",
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchDefs.lean#21": {
+      "line": "def IsEmb {n : ℕ} {H H' : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [NormedAddCommGroup H'] [InnerProductSpace ℂ H']",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchDefs.lean#26": {
+      "line": "def ProjLarge : Prop := ForPair fun n e ε lam ε' _ B H H' _ _ _ _ π σ => ∀ v₀, IsLowUnit ε lam π v₀ →",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchPack.lean#110": {
+      "line": "    (B : Matrix (Fin (G.V (.core 0)).rank) (Fin (G.V (.core 0)).rank) ℂ) (v₀ : MP.H τ)",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/BranchPeriod.lean#14": {
+      "line": "theorem periodNe_of_eigen : GlobalTheory.Published.HarishChandraModules → GlobalTheory.Published.CasselmanWallach →",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/RealBands/Period.lean#32": {
+      "line": "  obtain ⟨hsdY, hsdV, hlam, hz0, hJ, hrY, hrV, hmY⟩ :=",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean#10": {
+      "line": "def SmallSectionsInject : Prop := _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → ∀ (D : D7) (T : Core D) (j : ℕ) (Y : Deep T j) (e : ℕ) (o : ℝ), Y.Good e o → 2 < Module.finrank ℚ D.host.E / 2 → ∀ (Z : Comp Y.d.Xo₂ Y.d.c₂) (u : GlobalTheory.AllWt.Weight (T.Q.Dw j)) (X : AlgebraicGeometry.Scheme.{0}) [AlgebraicGeometry.IsIntegral X] (p : X ⟶ Sp (𝓞 Y.d.c₂.F)) (L : GlobalTheory.HermLB p) (ψ : Om Z →+* X.functionField) (s : latOn Y.U Z (wtOf (T.Q.Dw j) u 0) → L.B.Sec) (t : ℝ), GoodOn Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0) → GlobalTheory.DegVal.BirOn Y.U Z (wtOf (T.Q.Dw j) u 0) → NoBase Y.U Z (wtOf (T.Q.Dw j) u 0) → 0 < Y.dg u Z → GlobalTheory.ImageModel.IsModelOf (normOn Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0)) (latOn Y.U Z (wtOf (T.Q.Dw j) u 0)) (genPoint Z (cuspOn Y.U Z (wtOf (T.Q.Dw j) u 0))) (dimFlag (T.Q.Dw j)) p L ψ s → ∀ i : ℕ, 1 ≤ i → (smallL Y.U (xiR D) (fun _ => D.sp.W j) Y.dict Z (wtOf (T.Q.Dw j) u 0) (8 * i) t).encard ≤ ((L.shift (fun _ => t) (fun _ => rfl)).pow (8 * i)).smallSec.encard",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/EvaluationGridOfJoin.lean#23": {
+      "line": "theorem evaluation_grid_of_join : GlobalTheory.Published.HoweDualityReal → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.Mem.LiteralAutomorphy.JoinOut → GlobalTheory.Published.HeckeTateFunctionalEquation → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.SquareSt.WeilConvergence → GlobalTheory.SquareSt.LocalMatching → GlobalTheory.SquareSt.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.LevelPlusSubgroup.FunctionalsSeparate → ∃ CF0 : ℝ, ∀ CF, CF0 ≤ CF → EvLgG (GridA CF) :=",
+      "reports": [
+        "grid-ascent.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/RealFunctionalsSeparateOfHypothesis.lean#20": {
+      "line": "  have rowModels := _root_.GlobalTheory.T.exists_models_of_separating_data P",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistRatioMemNumberField.lean#23": {
+      "line": "  refine ⟨x₀, fun D large₂ he hx Γ _ _ Pl0 T A Ks _ _ _ R F hS ch _ hsc => ?_⟩",
+      "reports": [
+        "grid-ascent-review.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CutAtOfRows.lean#18": {
+      "line": "theorem cutAt_of_rows_alt {D : D7} {L : SizeData₂ D} {hT : GatTies D} {Gi : Formalism.MainNotions.G.Inst D L} {Gl : Formalism.MainNotions.G.LatInst D}",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#44": {
+      "line": "theorem nonempty_hyps_definite_side_of_closed_bound : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.CovTop.CovolumeBoundOfX → ∀ (hL : _root_.UpperTheory.Zero.LLC.RecTExists), (∀ cDep : ℝ, _root_.GlobalTheory.Fc.RL.LinkedAt (_root_.GlobalTheory.Mem.Top.Bl.parametersOfDependence hL cDep) (fun Q L => _root_.GlobalTheory.Fc.R1.SlotNormCondition Q L fun 𝒞 => Formalism.MainNotions.Closed 𝒞 fun Fm _ => _root_.GlobalTheory.NLink.BoundAtTwoThreeFamilyFonAlt Fm)) → Nonempty (_root_.GlobalTheory.Fc.HypsAlt S0.NL _root_.GlobalTheory.Fc.DefiniteSideCondition) := by",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#69": {
+      "line": "theorem every_character_of_theta_integrals_local_matching (P : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses) (F : _root_.GlobalTheory.FunPr.ThetaLocalInputs) (hA : GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree)",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/WeilBound/CoreStatements/BranchingTraces/BranchingComatrices/OneLeDiff.lean#147": {
+      "line": "  refine ⟨?_, ?_⟩",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/WeilBound/CoreStatements/BranchingTraces/BranchingComatrices/OneLeDiff.lean#220": {
+      "line": "  · refine ⟨c0 * ∏ j : Fin n, (-((lam i : ℂ) - (((n + 1 : ℕ) : ℂ) - 1) / 2) + ((mu j : ℂ) - ((n : ℂ) - 1) / 2)), ?_, ?_⟩",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean#13": {
+      "line": "theorem nineAddFS_V : NineAddFS := by",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean#18": {
+      "line": "theorem poitouTateNormalised_holds : GlobalTheory.Published.PoitouTateNormalised :=",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Development/WeilBound/RepresentationTheoryGL/HolomorphicDiscreteSeries/SchurEigenProjections/HolomorphicMoments/MomentHigherEstimateHolds.lean#16": {
+      "line": "def MomentHeA : Prop := ForPairs fun {n} ε lam ε' _ B e H H' _ _ _ _ _ _ π σ ν =>",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Development/WeilBound/RepresentationTheoryGL/HolomorphicDiscreteSeries/SchurEigenProjections/HolomorphicMoments/MomentHigherEstimateHolds.lean#70": {
+      "line": "  have step : ∀ s ∈ X.S, ∀ l, Integrable (fun g : UJ ε => ‖⟪ξ, X.p s (actT π (um g) (Pi.single l v)) z⟫_ℂ‖ ^ 2) (muG ε) ∧",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Formalism/GaloisCohomology/Statement.lean#50": {
+      "line": "def Above : Set (HeightOneSpectrum (𝓞 F)) := {v | ((l : ℕ) : 𝓞 F) ∈ v.asIdeal}",
+      "reports": [
+        "arithmetic.md",
+        "finite-test.md"
+      ]
+    },
+    "Formalism/GradedWeylDivisibility/StatementA.lean#56": {
+      "line": "    MvPolynomial (Fin r × Fin n) R :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/HarderNarasimhan/StatementPl.lean#64": {
+      "line": "def muDef (b : Basis ι K V) (X : InfinitePlace K → Matrix ι ι ℂ) (L : Submodule (𝓞 K) V) : ℝ :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalRingCardinality/DataCoeff.lean#21": {
+      "line": "def detShift (lam : DomWeight N) : ℤ := if h : 0 < N then lam.w ⟨N - 1, by omega⟩ else 0",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalRingCardinality/DataKernels.lean#39": {
+      "line": "  unf : ∀ i, cls i → cls (i + 1) → ((Y i → ℂ) →ₗ[ℂ] (Y (i + 1) → ℂ))",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalRingCardinality/DataSpaces.lean#119": {
+      "line": "  baseSpace_signature_eq : ∀ τ : E →+* ℂ, (Y 0).sig τ = R.sigY0",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalRingCardinality/Params.lean#6": {
+      "line": "structure Ranks extends Formalism.HC.Frame where",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean#76": {
+      "line": "structure D7 where",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean#96": {
+      "line": "  hcW : what₂.Word → what₂.Tau → HCParam R",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/AlgebraicTheory/AlgebraicTheoryProofs/CardTwoSidedQuotient.lean#393": {
+      "line": "  set S₁ := repsOf Λ (killIn (c' : ℂ) B Λ) with hS₁def",
+      "reports": [
+        "jet.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/AlgebraicTheory/AlgebraicTheoryProofs/CardTwoSidedQuotient.lean#402": {
+      "line": "  set SA := repsOf B (Λ ⊓ AC (X.embC A.σ₀) A.δ A.AA S N N' (p * c')) with hSAdef",
+      "reports": [
+        "chain-height-review.md",
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/AlgebraicTheory/AlgebraicTheoryProofs/KernelIndexForm.lean#25": {
+      "line": "  set Λ := LamC (X.embC A.σ₀) A.δ A.AA N N' with hΛdef",
+      "reports": [
+        "chain-height.md",
+        "jet.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/AlgebraicTheory/StatementEig.lean#16": {
+      "line": "def EigenFrameDual : Prop :=",
+      "reports": [
+        "jet.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Columns/FiniteSumNonzeroLargeDepth.lean#1116": {
+      "line": "def XiEntry {u : Pr.Word} (i : ℕ) (al : L.β i) (be : L.β (i + 1)) (p : ChPt (R := R) sel mu u i) (p' : ChPt (R := R) sel mu u (i + 1))",
+      "reports": [
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Columns/FiniteSumNonzeroLargeDepth.lean#521": {
+      "line": "def Cbe (J : Subgroup ((Fin (n + c) → k) ≃ₗ[k] (Fin (n + c) → k))) (h : (Fin (n + c) → k) ≃ₗ[k] (Fin (n + c) → k)) :",
+      "reports": [
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Columns/FiniteSumNonzeroLargeDepth.lean#542": {
+      "line": "def volN (K : Type) [Field K] (C N1O : Subgroup ((Fin (n + c) → k) ≃ₗ[k] (Fin (n + c) → k))) : K :=",
+      "reports": [
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Columns/FiniteSumNonzeroLargeDepth.lean#560": {
+      "line": "def IsFree (l s : ℕ) : Prop := n' ≤ s ∧ (s - n' = c ∨ (1 ≤ s - n' ∧ (l < n ∨ l - n < s - n')))",
+      "reports": [
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Columns/FiniteSumNonzeroLargeDepth.lean#769": {
+      "line": "variable {P} (ψ₀ : AddChar (𝓞 E ⧸ P.asIdeal) K) (χ : ℕ → (𝓞 E ⧸ P.asIdeal)ˣ →* Kˣ)",
+      "reports": [
+        "chain-height-review.md",
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Columns/FiniteSumNonzeroLargeDepth.lean#907": {
+      "line": "def Jat (sharp : Bool) (j : ℕ) (P : HeightOneSpectrum (𝓞 X.E)) : Subgroup (AutY X R j) :=",
+      "reports": [
+        "chain-height-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Divisibility/CoefMod.lean#160": {
+      "line": "def extNorm (K : Type) [Field K] [StarRing K] (lam : ι → DomWeight n) : K :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Divisibility/CoefMod.lean#184": {
+      "line": "def nabStd (K : Type) [Field K] [NumberField K] (lam : ι → DomWeight n) : Submodule (𝓞 K) (Pol K ι n) :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/Divisibility/GoodPartHermitianSpec.lean#17": {
+      "line": "def IsAbsIrrChar (χ : G → K) : Prop :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/ExponentGrids/EntryG.lean#24": {
+      "line": "structure Term (X : Fields) (p : ℕ) [Fact p.Prime] (a b : ℕ) where",
+      "reports": [
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/ExponentGrids/IntegerShiftClosedExponent.lean#20": {
+      "line": "def PerBd [StarRing K] {Bs : DefBase K} {Df : DefSide Bs} (Dc : DefCols Df) (u : Dc.Mem)",
+      "reports": [
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/DatumVec.lean#130": {
+      "line": "def pureTensorO (ψ : AddChar (AF D.host.F) ℂ) (θ : InfFam D) (S T : HSp D)",
+      "reports": [
+        "grid-kernel-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/LinksChar.lean#58": {
+      "line": "structure IsItW {V W : HSp D} {S S' : D.what₂.Tau → SPar} (θ : InfFam D) (M : DSModel V S) (M' : DSModel W S')",
+      "reports": [
+        "grid-kernel-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/LinksDefs.lean#636": {
+      "line": "def EEat (P : LevelP R.Pg D.R.r ℂ) : Submodule ℂ (MMap (R.MY 0)) :=",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/LocalNewformFunction.lean#184": {
+      "line": "def latO (S T : HSp D) (LS : Set (Fin S.rank → D.host.E)) (LT : Set (Fin T.rank → D.host.E))",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/LocalNewformFunction.lean#40": {
+      "line": "structure IsThetaFunO (ψ : AddChar (AF D.host.F) ℂ) (S T : HSp D) (f : WO S T → ℂ) : Prop where",
+      "reports": [
+        "grid-orbit-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/LocalNewformFunction.lean#53": {
+      "line": "structure IsWeilDatumO (ψ : AddChar (AF D.host.F) ℂ) (S T : HSp D) (χS χT : (AE D)ˣ →* Circle)",
+      "reports": [
+        "grid-level-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/ScalarOnPartsFull.lean#330": {
+      "line": "theorem mem_goodPart (M : DSModel V S) (J : Set (GA D V)) (χ : GA D V → ℂ) (e : (GA D V → ℂ) →ₗ[ℂ] (GA D V → ℂ))",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/IndefiniteReal/ScalarOnPartsFull.lean#82": {
+      "line": "structure IsMultMap (M : DSModel V S) (J : Set (GA D V)) (χ : GA D V → ℂ) (T : MMap M) : Prop where",
+      "reports": [
+        "grid-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/JetFieldLeKR.lean#103": {
+      "line": "def KerEntTied.VQTie {ex : Extra D L hT Gi Gl K Y cX} (t : KerEntTied ex) (lam : ∀ (_ : D.what₂.Word) (i : ℕ), D.what₂.Tau → DomWeight (D.R.N i))",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/KerStd.lean#43": {
+      "line": "def Base.KappaAt (p : ℕ) [Fact p.Prime] (ι : ℂ ≃+* ℂ_[p]) : Prop :=",
+      "reports": [
+        "jet.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/SelfDualLatticeNorms/EmbCInjective.lean#289": {
+      "line": "theorem inMul_std (hok : s.Ok) {a b : ℕ} (N : Submodule (𝓞 X.E) (Sp X.E a)) (N' : Submodule (𝓞 X.E) (Sp X.E b)) (p : ℕ) [hp : Fact p.Prime]",
+      "reports": [
+        "jet-calibration-review.md",
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/KernelLocalFactors/SelfDualLatticeNorms/KapDet.lean#290": {
+      "line": "theorem det_compare (hsd : IsSelfDual (Formalism.L2.Th1.H.stdH B.L (Fin 4 × D.what₂.Tau)) B.latA) (p : ℕ) [hp : Fact p.Prime] (ι : ℂ ≃+* ℂ_[p])",
+      "reports": [
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/LateralTheory.lean#145": {
+      "line": "def lamM (_B : Base D cc δ) : AddSubgroup (D.what₂.Tau → ℂ) := lamMM D (TaylorLogMetric.lamOf D cc δ)",
+      "reports": [
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/LateralTheory.lean#23": {
+      "line": "def IsThM (ΛM : AddSubgroup (n → ℂ)) (g : (Fin 4 × n → ℂ) ≃ₗ[ℂ] (Fin 4 × n → ℂ)) (κ : ℂ)",
+      "reports": [
+        "jet-calibration.md",
+        "jet.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/LateralTheory.lean#73": {
+      "line": "structure IsoKG (K E : Type) [Field K] [Field E] [Algebra K E] (cj : E → E) (n : Type) [Fintype n] where",
+      "reports": [
+        "jet-calibration-review.md",
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/LateralTheory.lean#95": {
+      "line": "structure KapChoice (γ₀ : IsoK D) where",
+      "reports": [
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/ThDistC.lean#54": {
+      "line": "def coordX (k : DVar ι a b) : VCx ι a b := fun τ i j => if τ = k.1 ∧ i = k.2.1 ∧ j = k.2.2 then 1 else 0",
+      "reports": [
+        "jet.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/ThDistC.lean#56": {
+      "line": "def derivAt0 (G : VCx ι a b → ℂ) (m : DVar ι a b →₀ ℕ) : ℂ :=",
+      "reports": [
+        "chain-height-review.md",
+        "chain-height.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/KernelLattices/XiIndCClass.lean#155": {
+      "line": "def HV (sc : ℝ) : Sesq (VV ι a b) :=",
+      "reports": [
+        "chain-height-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/TorsionIntegrality/EisensteinTranslationProducts/SemiChar.lean#20": {
+      "line": "def s2 (L : PeriodPair) : ℂ :=",
+      "reports": [
+        "jet.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/TorsionIntegrality/QuadraticSemicharacters/IsSemiChar.lean#19": {
+      "line": "def altE (H : Sesq V) (x y : V) : ℝ := (H x y).im",
+      "reports": [
+        "chain-height-review.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/TorsionIntegrality/QuadraticSemicharacters/IsSemiChar.lean#58": {
+      "line": "def sumU (H : Sesq V) (α : V → ℂ) (S : Finset V) (F : V → ℂ) (z : V) : ℂ := ∑ x ∈ S, α x * opU H x F z",
+      "reports": [
+        "jet-calibration-review.md",
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/TorsionIntegrality/QuadraticSemicharacters/ProductThetaMem.lean#65": {
+      "line": "",
+      "reports": [
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/LocalToGlobal/TorsionIntegrality/QuadraticSemicharacters/QuadraticSemicharactersFactAltForm.lean#34": {
+      "line": "def KernelRatio : Prop :=",
+      "reports": [
+        "jet-calibration.md"
+      ]
+    },
+    "Formalism/QuotientMetricDivisors/Statement.lean#28": {
+      "line": "def vw (w : HeightOneSpectrum (𝓞 K)) (a : K) : ℤ :=",
+      "reports": [
+        "chain-height.md"
+      ]
+    },
+    "Formalism/SharpRestriction/CuspSpanNormBounds/RelevantZeroGramTerms.lean#37": {
+      "line": "def IsFdeg {ε : Fin n → Bool} (μ : Measure (Formalism.REAL.UJ ε)) (σ : Matrix (Fin n) (Fin n) ℂ → (H →L[ℂ] H))",
+      "reports": [
+        "grid.md"
+      ]
+    },
+    "Formalism/SharpRestriction/GlobalSchurBounds/GL3Theta.lean#474": {
+      "line": "def rhoOf (D : D7) (mt : ℕ → D.Dt →* ℂˣ) (i : ℕ) : D.Dt →* ℂˣ :=",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/SharpRestriction/GlobalSchurBounds/GL3Theta.lean#556": {
+      "line": "structure LiftObj (D : D7) {u : D.what₂.Word} (C : ColumnChain D.R D.what₂.Tau (D.hcW u)) where",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/SharpRestriction/GlobalSchurBounds/GL3Theta.lean#564": {
+      "line": "  frm : ∀ i, C.Y i → D.what₂.Tau → Matrix (Fin (D.R.N i)) (Fin (D.R.N i)) ℂ",
+      "reports": [
+        "chain.md"
+      ]
+    },
+    "Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean#97": {
+      "line": "def ChainTied {eps : ℝ} (Fm : FamP eps) (eD eL K cHH eK CL x : ℝ) : Prop :=",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean#105": {
+      "line": "def Level.ofSub {M : ℕ} [NeZero M] (Ξ : Subgroup (DirichletCharacter ℂ M)) : Level where",
+      "reports": [
+        "numerical-window.md",
+        "splitting-primes.md",
+        "window.md"
+      ]
+    },
+    "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean#30": {
+      "line": "open Classical in",
+      "reports": [
+        "window.md"
+      ]
+    },
+    "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#68": {
+      "line": "theorem level_of_tiedWin {Λ : Level} {la : ℝ} (h112 : ChebyshevInequalityOnWindows @core @Tied Λ) (hB : Λ.FormBAt la)",
+      "reports": [
+        "window.md"
+      ]
+    },
+    "Formalism/SizeWindowBrackets/SChain.lean#17": {
+      "line": "def SizeData₂ (Dd : Data U0 W Top m f) (C : Consts) (Xpp : ℝ) : Prop :=",
+      "reports": [
+        "rows.md"
+      ]
+    },
+    "Main.lean#4": {
+      "line": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll",
+      "reports": [
+        "results.md",
+        "window.md"
+      ]
+    }
+  }
+}
