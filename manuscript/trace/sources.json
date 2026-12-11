@@ -1,0 +1,1027 @@
+{
+  "A22": {
+    "locator": "Hallouin & Perret, From Hodge index to point counts, Gram matrices of projected Frobenius graphs and point bounds",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1409.2357"
+  },
+  "A23": {
+    "locator": "Keating & Rudnick, Variance of prime polynomials, Theorems 2.1–2.2 and proofs",
+    "slot": 1,
+    "url": "https://www.math.tau.ac.il/~rudnick/papers/KeatingRudnickIMRNfinal.pdf"
+  },
+  "A24": {
+    "locator": "Jones & Roberts, Artin L-functions of small conductor (2017), §§3.1–3.3, (3.1), Lemma 3.1",
+    "slot": 1,
+    "url": "https://link.springer.com/article/10.1007/s40993-017-0079-5"
+  },
+  "A25": {
+    "locator": "Jones–Roberts, Artin L-functions of small conductor (2017), §3 and Lemma 3.1",
+    "slot": 2,
+    "url": "https://link.springer.com/article/10.1007/s40993-017-0079-5"
+  },
+  "A26": {
+    "locator": "Thorner–Zaman, A bound for the least prime ideal, §5, Prop. 5.1 and Thms 5.2–5.3",
+    "slot": 2,
+    "url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+  },
+  "C01": {
+    "locator": "Ando–Hopkins–Strickland, cubical structures and the Witten genus",
+    "slot": 2,
+    "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/musix2.pdf"
+  },
+  "C02": {
+    "locator": "Cox, Little & Schenck, Toric Varieties (2011), Proposition 6.2.7, pp. 281–282",
+    "slot": 2,
+    "url": "https://pi.math.cornell.edu/~tsh/cornell-only/cox-little-schenck-toric.pdf"
+  },
+  "C03": {
+    "locator": "Fomin–Zelevinsky, double Bruhat cells and factorization",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/math/9802056"
+  },
+  "C04": {
+    "locator": "Stacks Project, Lemma 26.20.4 and the valuative criterion",
+    "slot": 1,
+    "url": "https://stacks.math.columbia.edu/tag/01KA"
+  },
+  "C05": {
+    "locator": "Rubinstein-Salzedo, Cartier duality §1, cyclic example",
+    "slot": 1,
+    "url": "https://virtualmath1.stanford.edu/~conrad/mordellsem/Notes/L06.pdf"
+  },
+  "C06": {
+    "locator": "Tate, Rigid analytic spaces, affinoid algebras",
+    "slot": 1,
+    "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=mat&option_lang=eng&paperid=511&wshow=paper"
+  },
+  "C07": {
+    "locator": "Tsfasman–Vlăduţ–Zink, curve codes",
+    "slot": 2,
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/mana.19821090103"
+  },
+  "C08": {
+    "locator": "Lagarias–Odlyzko, effective Chebotarev, §§2–4",
+    "slot": 2,
+    "url": "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf"
+  },
+  "C09": {
+    "locator": "Adams–Afgoustidis, lowest K-types and local Langlands",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/2402.03552"
+  },
+  "C10": {
+    "locator": "Andreatta et al., CM types and the averaged height theorem",
+    "slot": 1,
+    "url": "https://annals.math.princeton.edu/2018/187-2/p03"
+  },
+  "C11": {
+    "locator": "Harvey–Lawson–Pliś, Richberg technique",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/2005.04033"
+  },
+  "C12": {
+    "locator": "Lynch–Park, product-of-exponentials formula",
+    "slot": 2,
+    "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/4-1-2-product-of-exponentials-formula-in-the-end-effector-frame/"
+  },
+  "C13": {
+    "locator": "Bernstein–Zelevinsky, induced representations I, §2",
+    "slot": 1,
+    "url": "https://www.numdam.org/item/ASENS_1977_4_10_4_441_0/"
+  },
+  "C14": {
+    "locator": "Shin, Shimura-variety cohomology",
+    "slot": 2,
+    "url": "https://math.berkeley.edu/~swshin/StableGal.pdf"
+  },
+  "C15": {
+    "locator": "Iwahori–Matsumoto, Hecke ring of a p-adic group",
+    "slot": 1,
+    "url": "https://www.numdam.org/article/PMIHES_1965__25__5_0.pdf"
+  },
+  "C16": {
+    "locator": "Stacks Project, Artin–Schreier sequence",
+    "slot": 1,
+    "url": "https://stacks.math.columbia.edu/tag/0A3J"
+  },
+  "D01": {
+    "locator": "Yang et al., LeanDojo data extraction and premise retrieval",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/2306.15626"
+  },
+  "D02": {
+    "locator": "Di Cosmo, Gruenpeter & Zacchiroli, source-code archiving and reference",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/2004.00514"
+  },
+  "D03": {
+    "locator": "Yang et al., LeanDojo data extraction and premise retrieval",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/2306.15626"
+  },
+  "D04": {
+    "locator": "Alama, Mamane & Urban, Coq and Mizar dependency extraction",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1109.3687"
+  },
+  "D05": {
+    "locator": "Murphy et al., comparison of static call-graph extractors",
+    "slot": 1,
+    "url": "https://homes.cs.washington.edu/~notkin/papers/p158-murphy.pdf"
+  },
+  "D06": {
+    "locator": "Decan, Mens & Grosjean, seven package ecosystems",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/1710.04936"
+  },
+  "D07": {
+    "locator": "Katz, status from weighted chains",
+    "slot": 1,
+    "url": "https://doi.org/10.1007/BF02289026"
+  },
+  "D08": {
+    "locator": "Lee, path connections and routing",
+    "slot": 1,
+    "url": "https://janders.eecg.utoronto.ca/1387/readings/lee.pdf"
+  },
+  "D09": {
+    "locator": "Leydesdorff et al., percentile-rank impact indicators",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1101.3863"
+  },
+  "D10": {
+    "locator": "Kaliszyk & Urban, HOL and Flyspeck lemma mining",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/1402.3578"
+  },
+  "D11": {
+    "locator": "Horwitz, Reps & Binkley, dependence-graph slicing",
+    "slot": 1,
+    "url": "https://cs.odu.edu/~cmo/classes/old/cs791sp05/readings/HorwitzRepsBinkley90.pdf"
+  },
+  "D12": {
+    "locator": "Lee, path connections and routing",
+    "slot": 1,
+    "url": "https://janders.eecg.utoronto.ca/1387/readings/lee.pdf"
+  },
+  "D13": {
+    "locator": "Cytron et al., dominance frontiers for SSA construction",
+    "slot": 1,
+    "url": "https://www.cs.utexas.edu/~pingali/CS380C/2010/papers/ssaCytron.pdf"
+  },
+  "D14": {
+    "locator": "Decan, Mens & Grosjean, seven package ecosystems",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1710.04936"
+  },
+  "D15": {
+    "locator": "Perianes-Rodriguez et al., full and fractional counting",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/1607.02452"
+  },
+  "D16": {
+    "locator": "Porter & Rafols, reference diversity in six fields",
+    "slot": 1,
+    "url": "https://users.sussex.ac.uk/~ir28/docs/porter-rafols-2009.pdf"
+  },
+  "D17": {
+    "locator": "Rosvall & Bergstrom, map of scientific communication",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/0707.0609"
+  },
+  "D18": {
+    "locator": "Henry, Fekete & McGuffin, NodeTrix",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/0705.0599"
+  },
+  "D19": {
+    "locator": "Gallo et al., directed hypergraphs and applications",
+    "slot": 1,
+    "url": "https://static.aminer.org/pdf/PDF/000/836/884/directed_hypergraphs_and_applications.pdf"
+  },
+  "D20": {
+    "locator": "Chodrow, configuration models of random hypergraphs",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1902.09302"
+  },
+  "D21": {
+    "locator": "Small, co-citation in scientific literature",
+    "slot": 2,
+    "url": "https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.4630240406"
+  },
+  "D22": {
+    "locator": "Lorrain & White, structural equivalence",
+    "slot": 1,
+    "url": "https://doi.org/10.1080/0022250X.1971.9989788"
+  },
+  "D23": {
+    "locator": "Ioffe, weighted MinHash and L1 sketching",
+    "slot": 2,
+    "url": "https://research.google/pubs/improved-consistent-sampling-weighted-minhash-and-l1-sketching/"
+  },
+  "D24": {
+    "locator": "Xiao et al., exact similarity joins for near duplicates",
+    "slot": 1,
+    "url": "https://archives.iw3c2.org/www2008/papers/pdf/p131-xiaoA.pdf"
+  },
+  "D25": {
+    "locator": "Agrawal & Srikant, frequent itemsets and rule confidence",
+    "slot": 1,
+    "url": "https://www.vldb.org/conf/1994/P487.PDF"
+  },
+  "D26": {
+    "locator": "van Eck & Waltman, normalization of co-occurrences",
+    "slot": 1,
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/asi.21075"
+  },
+  "D27": {
+    "locator": "Zaki & Hsiao, CHARM closed-itemset mining",
+    "slot": 2,
+    "url": "https://www.cs.rpi.edu/~zaki/PaperDir/DMKD04.pdf"
+  },
+  "D28": {
+    "locator": "Pasquier et al., frequent closed itemsets",
+    "slot": 1,
+    "url": "https://www2.cs.sfu.ca/CourseCentral/741/jpei/readings/PBTL99.pdf"
+  },
+  "D29": {
+    "locator": "Agrawal & Srikant, frequent itemsets and rule confidence",
+    "slot": 1,
+    "url": "https://www.vldb.org/conf/1994/P487.PDF"
+  },
+  "D30": {
+    "locator": "Henderson et al., RolX structural roles",
+    "slot": 2,
+    "url": "https://lileicc.github.io/pubs/henderson2012rolx.pdf"
+  },
+  "D31": {
+    "locator": "Arthur & Vassilvitskii, k-means++",
+    "slot": 2,
+    "url": "https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf"
+  },
+  "D32": {
+    "locator": "Rousseeuw, silhouettes and neighbouring clusters",
+    "slot": 2,
+    "url": "https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf"
+  },
+  "D33": {
+    "locator": "Lowe, distinctive image features, §7.1",
+    "slot": 1,
+    "url": "https://home.cis.rit.edu/~cnspci/references/dip/feature_extraction/lowe2004.pdf"
+  },
+  "D34": {
+    "locator": "Ward, hierarchical grouping by an objective function",
+    "slot": 1,
+    "url": "https://iv.cns.iu.edu/sw/data/ward.pdf"
+  },
+  "D35": {
+    "locator": "Blondel et al., fast unfolding",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/0803.0476"
+  },
+  "D36": {
+    "locator": "Hubert & Arabie, comparing partitions",
+    "slot": 1,
+    "url": "https://doi.org/10.1007/BF01908075"
+  },
+  "D37": {
+    "locator": "Newman, mixing patterns in networks",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/cond-mat/0209450"
+  },
+  "D38": {
+    "locator": "NASA Work Breakdown Structure Handbook",
+    "slot": 1,
+    "url": "https://ntrs.nasa.gov/citations/20180000844"
+  },
+  "D39": {
+    "locator": "Çatalyürek & Aykanat, sparse matrix–vector multiplication",
+    "slot": 1,
+    "url": "https://ohiostate.elsevierpure.com/en/publications/hypergraph-partitioning-based-decomposition-for-parallel-sparse-m/"
+  },
+  "D40": {
+    "locator": "Wang & Song, ordered univariate clustering",
+    "slot": 1,
+    "url": "https://rj.urbanek.nz/issues/2011-2/RJ-2011-2.pdf"
+  },
+  "D41": {
+    "locator": "Fenwick, cumulative frequency tables",
+    "slot": 2,
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/spe.4380240306"
+  },
+  "D42": {
+    "locator": "Kildall, global dataflow analysis",
+    "slot": 1,
+    "url": "https://haoxintu.github.io/files/1-A%20Unified%20Approach%20to%20Global%20Program%20Optimization.pdf"
+  },
+  "D43": {
+    "locator": "Bender & Farach-Colton, lowest common ancestor and range-minimum queries",
+    "slot": 1,
+    "url": "https://www.ics.uci.edu/~eppstein/261/BenFar-LCA-00.pdf"
+  },
+  "D44": {
+    "locator": "Broder, resemblance and containment of documents",
+    "slot": 1,
+    "url": "https://doi.org/10.1109/SEQUEN.1997.666900"
+  },
+  "D45": {
+    "locator": "Church, Stoms & Davis, reserve selection as maximal covering",
+    "slot": 1,
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0006320795001026"
+  },
+  "D46": {
+    "locator": "Sporns, Honey & Kötter, hubs in brain networks",
+    "slot": 2,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0001049"
+  },
+  "D47": {
+    "locator": "Guimerà & Amaral, metabolic cartography, eq. 4",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/q-bio/0502035"
+  },
+  "D48": {
+    "locator": "Fagin, Kumar & Sivakumar, comparing top-k lists",
+    "slot": 1,
+    "url": "https://www.biz.uiowa.edu/faculty/nstreet/Fagin03.pdf"
+  },
+  "D49": {
+    "locator": "Börzsönyi, Kossmann & Stocker, skyline operator",
+    "slot": 1,
+    "url": "https://cse.hkust.edu.hk/~raywong/reading/paper/skyline.pdf"
+  },
+  "D50": {
+    "locator": "Gallo et al., directed hypergraphs and applications",
+    "slot": 1,
+    "url": "https://static.aminer.org/pdf/PDF/000/836/884/directed_hypergraphs_and_applications.pdf"
+  },
+  "D51": {
+    "locator": "Kahn, topological sorting of large networks",
+    "slot": 1,
+    "url": "https://doi.org/10.1145/368996.369025"
+  },
+  "D52": {
+    "locator": "Hong & Kung, red-blue pebble game",
+    "slot": 1,
+    "url": "https://doi.org/10.1145/800076.802486"
+  },
+  "D53": {
+    "locator": "Automotive paint-shop scheduling objectives",
+    "slot": 1,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800132/"
+  },
+  "D54": {
+    "locator": "Lin & Bilmes, coverage and diversity in summaries",
+    "slot": 2,
+    "url": "https://aclanthology.org/P11-1052/"
+  },
+  "D55": {
+    "locator": "Seki et al., beam search for speech recognition",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/1811.04568"
+  },
+  "G28": {
+    "locator": "Bareiss, integer-preserving Gaussian elimination",
+    "slot": 1,
+    "url": "https://www.ams.org/mcom/1968-22-103/S0025-5718-1968-0226829-0/S0025-5718-1968-0226829-0.pdf"
+  },
+  "G36": {
+    "locator": "Stepanov, point-count argument",
+    "slot": 1,
+    "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper"
+  },
+  "G37": {
+    "locator": "Bannai–Kobayashi, generating function and p-adic interpolation",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/math/0610163"
+  },
+  "G38": {
+    "locator": "Forney, normal-factor-graph duality theorem",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/0911.5508"
+  },
+  "G39": {
+    "locator": "Bannai–Kobayashi, Poincaré-bundle construction",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/math/0610163"
+  },
+  "G40": {
+    "locator": "David–Dunn–Hamieh–Lin, quartic Gauss sums",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/2306.11875"
+  },
+  "G41": {
+    "locator": "Hongyu He, main branching theorem",
+    "slot": 1,
+    "url": "https://www.math.lsu.edu/~hongyu/pub/ggp_hhe_final.pdf"
+  },
+  "G42": {
+    "locator": "Gan–Qiu–Takeda, global nonvanishing",
+    "slot": 2,
+    "url": "https://arxiv.org/pdf/1207.4709"
+  },
+  "G43": {
+    "locator": "Chowla–Selberg, On Epstein's zeta function I",
+    "slot": 1,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16588908/"
+  },
+  "G44": {
+    "locator": "Gan–Hanke–Yu, exact mass formula",
+    "slot": 1,
+    "url": "https://web.math.princeton.edu/~jonhanke/Web-02/Mass-Formula-of-Shimura/shimura-mass.pdf"
+  },
+  "G45": {
+    "locator": "Michel–Venkatesh, period amplification",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/0903.3591"
+  },
+  "G46": {
+    "locator": "Iwaniec–Sarnak, amplified pre-trace estimate",
+    "slot": 2,
+    "url": "https://annals.math.princeton.edu/1995/141-2/p03"
+  },
+  "G47": {
+    "locator": "Mazur–Rubin, dual Selmer-group bound",
+    "slot": 2,
+    "url": "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+  },
+  "G48": {
+    "locator": "Ghate, Hilbert modular forms",
+    "slot": 1,
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B3E68012A2D52921315F6AA9AE59CD3/S0010437X02000453a.pdf/adjoint_lvalues_and_primes_of_congruence_for_hilbert_modular_forms.pdf"
+  },
+  "H01": {
+    "locator": "Gowers, worked analysis example",
+    "slot": 1,
+    "url": "https://gowers.wordpress.com/2014/02/03/how-to-work-out-proofs-in-analysis-i/"
+  },
+  "H02": {
+    "locator": "Tao, Lemma 6 and equations (2)–(9)",
+    "slot": 2,
+    "url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/"
+  },
+  "H03": {
+    "locator": "Weber and Mejía-Ramos, §4",
+    "slot": 1,
+    "url": "https://doi.org/10.1007/s10649-010-9292-z"
+  },
+  "H04": {
+    "locator": "Tao, PFR blueprint walkthrough",
+    "slot": 2,
+    "url": "https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/"
+  },
+  "H05": {
+    "locator": "Hales et al., §§8–10",
+    "slot": 1,
+    "url": "https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf"
+  },
+  "H06": {
+    "locator": "Freund and Kohlenbach, introduction and worked bounds",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/2108.08555"
+  },
+  "H07": {
+    "locator": "Gonthier, four-colour proof, unavoidability and reducibility",
+    "slot": 2,
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf"
+  },
+  "H08": {
+    "locator": "Morgan and Tian, correction pp. 8–9",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/1512.00699"
+  },
+  "H09": {
+    "locator": "Gonthier, formal four-colour theorem",
+    "slot": 1,
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf"
+  },
+  "H10": {
+    "locator": "Hales et al., §8",
+    "slot": 1,
+    "url": "https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf"
+  },
+  "H11": {
+    "locator": "Heule, Kullmann and Marek, cube-and-conquer",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1605.00723"
+  },
+  "H12": {
+    "locator": "Morgan and Tian, Lemma 0.4 and final estimates",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1512.00699"
+  },
+  "H13": {
+    "locator": "Tao, Sendov Examples 4–5",
+    "slot": 1,
+    "url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/"
+  },
+  "H14": {
+    "locator": "Avigad, Dean and Mumma, system E §4.2",
+    "slot": 1,
+    "url": "https://www.andrew.cmu.edu/user/avigad/Papers/formal_system_for_euclids_elements.pdf"
+  },
+  "H15": {
+    "locator": "Tao, Sendov digestion, Examples 4–5 and Lemma 6",
+    "slot": 1,
+    "url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/"
+  },
+  "L01": {
+    "locator": "Bransford & Johnson, 1972",
+    "slot": 1,
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022537172800069"
+  },
+  "L02": {
+    "locator": "McNamara, E. Kintsch, Songer & W. Kintsch, 1996",
+    "slot": 1,
+    "url": "https://doi.org/10.1207/s1532690xci1401_1"
+  },
+  "L03": {
+    "locator": "Michaela A. Meier et al., 2023",
+    "slot": 2,
+    "url": "https://doi.org/10.1038/s41598-023-39309-w"
+  },
+  "L04": {
+    "locator": "Butler, 2010",
+    "slot": 1,
+    "url": "https://doi.org/10.1037/a0019902"
+  },
+  "L05": {
+    "locator": "Deslauriers et al., 2019",
+    "slot": 2,
+    "url": "https://doi.org/10.1073/pnas.1821936116"
+  },
+  "L06": {
+    "locator": "Gick & Holyoak, 1983",
+    "slot": 1,
+    "url": "https://doi.org/10.1016/0010-0285%2883%2990002-6"
+  },
+  "L07": {
+    "locator": "Trninic, Kapur & Sinha, 2020",
+    "slot": 2,
+    "url": "https://doi.org/10.1111/cogs.12851"
+  },
+  "L08": {
+    "locator": "Jana T. Beitlich et al., 2014",
+    "slot": 2,
+    "url": "https://eric.ed.gov/?id=ED599716"
+  },
+  "L09": {
+    "locator": "Mitchell J. Nathan et al., 2021",
+    "slot": 2,
+    "url": "https://doi.org/10.1037/edu0000638"
+  },
+  "L10": {
+    "locator": "Rozenblit & Keil, 2002",
+    "slot": 1,
+    "url": "https://doi.org/10.1207/s15516709cog2605_1"
+  },
+  "L11": {
+    "locator": "DuBrow & Davachi, 2013",
+    "slot": 2,
+    "url": "https://doi.org/10.1037/a0034024"
+  },
+  "L12": {
+    "locator": "Ellenbogen et al., 2007",
+    "slot": 1,
+    "url": "https://doi.org/10.1073/pnas.0702503104"
+  },
+  "L13": {
+    "locator": "Evan Fuller et al., 2014",
+    "slot": 1,
+    "url": "https://jieem.pgsscogna.com.br/jieem/article/download/84/74"
+  },
+  "L14": {
+    "locator": "Keith Weber & Juan Pablo Mejía-Ramos, 2011",
+    "slot": 1,
+    "url": "https://doi.org/10.1007/s10649-010-9292-z"
+  },
+  "L15": {
+    "locator": "Mark Hodds, Lara Alcock & Matthew Inglis, 2014",
+    "slot": 1,
+    "url": "https://doi.org/10.5951/jresematheduc.45.1.0062"
+  },
+  "L16": {
+    "locator": "Amalric, Denghien & Dehaene, 2018",
+    "slot": 1,
+    "url": "https://doi.org/10.1016/j.dcn.2017.09.007"
+  },
+  "L17": {
+    "locator": "Rozenblit & Keil, 2002",
+    "slot": 2,
+    "url": "https://doi.org/10.1207/s15516709cog2605_1"
+  },
+  "L18": {
+    "locator": "Schlichting, Mumford & Preston, 2015",
+    "slot": 2,
+    "url": "https://doi.org/10.1038/ncomms9151"
+  },
+  "L19": {
+    "locator": "Baldassano, Hasson & Norman, 2018",
+    "slot": 2,
+    "url": "https://doi.org/10.1523/JNEUROSCI.0251-18.2018"
+  },
+  "L20": {
+    "locator": "Blunt & Karpicke, 2014",
+    "slot": 2,
+    "url": "https://doi.org/10.1037/a0035934"
+  },
+  "L21": {
+    "locator": "Rohrer & Taylor, 2007",
+    "slot": 2,
+    "url": "https://doi.org/10.1007/s11251-007-9015-8"
+  },
+  "L22": {
+    "locator": "Rohrer, Dedrick, Hartwig & Cheung, 2020",
+    "slot": 2,
+    "url": "https://doi.org/10.1037/edu0000367"
+  },
+  "L23": {
+    "locator": "Atkinson, Renkl & Merrill, 2003",
+    "slot": 2,
+    "url": "https://doi.org/10.1037/0022-0663.95.4.774"
+  },
+  "L24": {
+    "locator": "Kapur, 2014",
+    "slot": 1,
+    "url": "https://doi.org/10.1111/cogs.12107"
+  },
+  "L25": {
+    "locator": "Michelle K. Smith et al., 2009",
+    "slot": 1,
+    "url": "https://doi.org/10.1126/science.1165919"
+  },
+  "L26": {
+    "locator": "Brigid Barron, 2003",
+    "slot": 2,
+    "url": "https://doi.org/10.1207/S15327809JLS1203_1"
+  },
+  "L27": {
+    "locator": "Moreno & Mayer, 1999",
+    "slot": 1,
+    "url": "https://doi.org/10.1037/0022-0663.91.2.358"
+  },
+  "L28": {
+    "locator": "Harp & Mayer, 1998",
+    "slot": 1,
+    "url": "https://doi.org/10.1037/0022-0663.90.3.414"
+  },
+  "L29": {
+    "locator": "Frankel, Brownstein & Soiffer, 2017",
+    "slot": 2,
+    "url": "https://doi.org/10.1002/ets2.12132"
+  },
+  "L30": {
+    "locator": "Kambhamettu, Crichton, Welleck, Goldstein & Head, 2026",
+    "slot": 1,
+    "url": "https://doi.org/10.1145/3830398.3830614"
+  },
+  "L31": {
+    "locator": "Ayers, 2021",
+    "slot": 1,
+    "url": "https://doi.org/10.17863/CAM.81869"
+  },
+  "L32": {
+    "locator": "Dehaene et al., 1999",
+    "slot": 1,
+    "url": "https://doi.org/10.1126/science.284.5416.970"
+  },
+  "L33": {
+    "locator": "Lerner et al., 2011",
+    "slot": 1,
+    "url": "https://doi.org/10.1523/JNEUROSCI.3684-10.2011"
+  },
+  "L34": {
+    "locator": "Thiede, Anderson & Therriault, 2003",
+    "slot": 1,
+    "url": "https://doi.org/10.1037/0022-0663.95.1.66"
+  },
+  "L35": {
+    "locator": "Ben Davies & Ian Jones, 2022",
+    "slot": 1,
+    "url": "https://doi.org/10.1007/s40753-021-00157-6"
+  },
+  "L36": {
+    "locator": "Femke Kirschner, Fred Paas & Paul A. Kirschner, 2011",
+    "slot": 1,
+    "url": "https://doi.org/10.1002/acp.1730"
+  },
+  "L37": {
+    "locator": "Riga & Kouroupetroglou, 2024",
+    "slot": 2,
+    "url": "https://doi.org/10.3390/mti8070057"
+  },
+  "L38": {
+    "locator": "Matlen et al., 2026",
+    "slot": 2,
+    "url": "https://escholarship.org/uc/item/9429f5h9"
+  },
+  "L39": {
+    "locator": "Schwonke et al., 2009",
+    "slot": 2,
+    "url": "https://doi.org/10.1016/j.chb.2008.12.011"
+  },
+  "M01": {
+    "locator": "Meyer, A spectral interpretation (2004) · construction and character formula",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/math/0412277"
+  },
+  "M02": {
+    "locator": "Connes, Trace formula in noncommutative geometry (1998) · §VII Thm 4 and §VIII Thm 5",
+    "slot": 1,
+    "url": "https://arxiv.org/pdf/math/9811068"
+  },
+  "M03": {
+    "locator": "Connes & Consani, Weil positivity at the archimedean place (2020) · introduction, Thm 1 and Appendix B, Eq. (150)",
+    "slot": 2,
+    "url": "https://arxiv.org/pdf/2006.13771"
+  },
+  "M04": {
+    "locator": "Connes & Consani, Weil positivity at the archimedean place (2020) · introduction and Appendix B, Eq. (149)",
+    "slot": 2,
+    "url": "https://arxiv.org/pdf/2006.13771"
+  },
+  "M05": {
+    "locator": "Moitra, Super-resolution and the condition number (2014) · main conditioning and impossibility theorems",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/1408.1681"
+  },
+  "M06": {
+    "locator": "Bornemann, Numerical evaluation of Fredholm determinants (2008) · §8, Airy kernel factorization",
+    "slot": 1,
+    "url": "https://arxiv.org/pdf/0804.2543"
+  },
+  "M07": {
+    "locator": "Kudla, Tate’s thesis, §§3–4 · §§3–4, local and global functional equations",
+    "slot": 2,
+    "url": "https://u.cs.biu.ac.il/~reznikov/courses/kudla-1.pdf"
+  },
+  "M08": {
+    "locator": "Cañizo Rincón, Dedekind zeta and the class number formula (2002) · §2, application to quadratic class numbers",
+    "slot": 2,
+    "url": "https://kskedlaya.org/Math254B/zetafunction.pdf"
+  },
+  "M09": {
+    "locator": "Montgomery, The pair correlation of zeros (1973) · theorem and simple-zeros corollary",
+    "slot": 1,
+    "url": "https://www-personal.umich.edu/~hlm/paircor1.pdf"
+  },
+  "M10": {
+    "locator": "Bombieri, Remarks on Weil’s quadratic functional I (2000) · introduction and finite-dimensional part",
+    "slot": 1,
+    "url": "https://www.bdim.eu/item?id=RLIN_2000_9_11_3_183_0"
+  },
+  "M11": {
+    "locator": "Cohn & Elkies, New upper bounds on sphere packings I (2003) · Thm 3.2 and its proof",
+    "slot": 2,
+    "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n2-p09.pdf"
+  },
+  "M12": {
+    "locator": "Steuding, Simple zeros in short intervals (2002) · main result, pp. 259–308",
+    "slot": 2,
+    "url": "https://doi.org/10.1023/A:1019767816190"
+  },
+  "M13": {
+    "locator": "Inoue, Partial sums of Möbius functions (2021) · §1, statements for progressions and abelian number fields",
+    "slot": 2,
+    "url": "https://www.numdam.org/item/JTNB_2021__33_2_273_0.pdf"
+  },
+  "M14": {
+    "locator": "Dunn & Radziwiłł, Bias in cubic Gauss sums (2024) · main theorem and Voronoi-formula byproduct",
+    "slot": 2,
+    "url": "https://annals.math.princeton.edu/2024/200-3/p03"
+  },
+  "M15": {
+    "locator": "Heath-Brown, A mean value estimate for real character sums (1995) · main quadratic large sieve theorem and proof",
+    "slot": 1,
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Ab188b365-d8d1-4267-8548-49f01e6cb6a7"
+  },
+  "M16": {
+    "locator": "Maynard & Pratt, Half-isolated zeros and zero-density estimates (2022) · Appendix C, classical zero-detection argument",
+    "slot": 2,
+    "url": "https://arxiv.org/html/2206.11729"
+  },
+  "M17": {
+    "locator": "Bertsimas & Popescu, Optimal inequalities in probability theory (2005) · §2, moment problem and its dual",
+    "slot": 2,
+    "url": "https://web.mit.edu/~dbertsim/www/papers/ioana/Optimal-inequalities-in-probability-theory-A-convex-optimization-approach-SIAM15.pdf"
+  },
+  "M18": {
+    "locator": "Diaconis & Shahshahani, Generating a random permutation (1981) · upper bound lemma and random-transposition theorem",
+    "slot": 2,
+    "url": "https://www.imo.universite-paris-saclay.fr/~pierre-loic.meliot/symmetric/texts/Diaconis%2C%20Shahshahani%20-%20Generating%20a%20random%20permutation%20with%20random%20transpositions.pdf"
+  },
+  "M19": {
+    "locator": "Kadiri, Explicit zero-free regions for Dirichlet L-functions · positive trigonometric polynomial and zero-free-region argument",
+    "slot": 2,
+    "url": "https://www.cs.uleth.ca/~kadiri/articles/explicit_zerofree_regions_for_dirichlet_l_functions.pdf"
+  },
+  "M20": {
+    "locator": "Flajolet, Gourdon & Dumas, Mellin transforms and asymptotics (1995) · fundamental correspondence and harmonic-sum applications",
+    "slot": 1,
+    "url": "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf"
+  },
+  "R01": {
+    "locator": "Atiyah–Macdonald, Corollary 3.4(i), pp. 38–39",
+    "slot": 1,
+    "url": "https://wstein.org/edu/Fall2003/252/references/Atiyah-MacDonald/Atiyah-McDonald-Commutative_Algebra.pdf"
+  },
+  "R02": {
+    "locator": "Goren, p. 9 before (4)",
+    "slot": 1,
+    "url": "https://www.math.mcgill.ca/goren/PAPERSpublic/Hasse.pdf#page=9"
+  },
+  "R03": {
+    "locator": "EGA I, ch. 0, §§4.1, 5.4.7",
+    "slot": 1,
+    "url": "https://www.numdam.org/item/PMIHES_1960__4__5_0.pdf"
+  },
+  "R04": {
+    "locator": "Macías-Virgós et al., introduction, formula (1)",
+    "slot": 1,
+    "url": "https://arxiv.org/pdf/1612.07142"
+  },
+  "R05": {
+    "locator": "Jacobson, §3, Lemma 2 and Theorem 6",
+    "slot": 1,
+    "url": "https://doi.org/10.1090/S0002-9947-1945-0011680-8"
+  },
+  "R06": {
+    "locator": "Gan–Qiu–Takeda, Propositions 7.2 and 11.2",
+    "slot": 1,
+    "url": "https://arxiv.org/pdf/1207.4709#page=33"
+  },
+  "R07": {
+    "locator": "Smith’s elementary divisors",
+    "slot": 1,
+    "url": "https://www.jstor.org/stable/108738"
+  },
+  "R08": {
+    "locator": "Kisin, §§3.2.1–3.2.2",
+    "slot": 2,
+    "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v170-n3-p03-p.pdf#page=71"
+  },
+  "S01": {
+    "locator": "VanLehn et al., Andes physics tutor",
+    "slot": 1,
+    "url": "https://oli.cmu.edu/wp-content/uploads/2012/05/VanLehn_2005_Andes_Physics_Tutoring_System.pdf"
+  },
+  "S02": {
+    "locator": "Gentner et al., negotiation cases",
+    "slot": 2,
+    "url": "https://doi.org/10.1037/0022-0663.95.2.393"
+  },
+  "S03": {
+    "locator": "Kleinberg, hub and authority computations",
+    "slot": 1,
+    "url": "https://www.cs.cmu.edu/afs/cs/project/pscico-guyb/realworld/www/papers/kleinberg.pdf"
+  },
+  "S04": {
+    "locator": "Rohrer et al., randomized mathematics practice",
+    "slot": 2,
+    "url": "https://doi.org/10.1037/edu0000367"
+  },
+  "S05": {
+    "locator": "Tao, PFR blueprint lemma tour",
+    "slot": 1,
+    "url": "https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/"
+  },
+  "S06": {
+    "locator": "Hales et al., §8 main theorem and computer-assisted components",
+    "slot": 2,
+    "url": "https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf"
+  },
+  "S07": {
+    "locator": "Piper et al., factorial screening experiment",
+    "slot": 1,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4699315/"
+  },
+  "S08": {
+    "locator": "Rittle-Johnson et al., equation-solving comparison",
+    "slot": 1,
+    "url": "https://doi.org/10.1037/a0016026"
+  },
+  "S09": {
+    "locator": "Klein et al., Many Labs 2",
+    "slot": 1,
+    "url": "https://doi.org/10.1177/2515245918810225"
+  },
+  "S10": {
+    "locator": "Macchi et al., time-to-solution analysis",
+    "slot": 2,
+    "url": "https://doi.org/10.3390/jintelligence13030036"
+  },
+  "V01": {
+    "locator": "Hales et al., revised Kepler proof, §8.1, Figs. 3–4",
+    "slot": 2,
+    "url": "https://arxiv.org/pdf/0902.0350"
+  },
+  "V02": {
+    "locator": "Lamport, How to Write a 21st Century Proof",
+    "slot": 1,
+    "url": "https://lamport.org/pubs/proof.pdf"
+  },
+  "V03": {
+    "locator": "Malcolm et al., program evaluation network for Polaris",
+    "slot": 2,
+    "url": "https://doi.org/10.1287/opre.7.5.646"
+  },
+  "V04": {
+    "locator": "JCGM, worked uncertainty budgets, Annex H",
+    "slot": 1,
+    "url": "https://www.iso.org/sites/JCGM/GUM/JCGM100/C045315e-html/C045315e_FILES/MAIN_C045315e/AH_e.html"
+  },
+  "V05": {
+    "locator": "Eilenberg & Mac Lane, natural equivalences",
+    "slot": 1,
+    "url": "https://people.math.osu.edu/cogdell.1/6112-Eilenberg%26MacLane-www.pdf"
+  },
+  "V06": {
+    "locator": "PRISMA 2020 flow diagrams",
+    "slot": 1,
+    "url": "https://www.prisma-statement.org/prisma-2020-flow-diagram"
+  },
+  "V07": {
+    "locator": "Hales et al., revised Kepler proof, §8.1, Figs. 3–4",
+    "slot": 2,
+    "url": "https://arxiv.org/pdf/0902.0350"
+  },
+  "V08": {
+    "locator": "Polynomial Freiman–Ruzsa blueprint, dependency graph",
+    "slot": 1,
+    "url": "https://teorth.github.io/pfr/blueprint/dep_graph_document.html"
+  },
+  "V09": {
+    "locator": "Liquid Tensor Experiment, section 1 dependency graph",
+    "slot": 1,
+    "url": "https://leanprover-community.github.io/liquid/dep_graph_section_1.html"
+  },
+  "V10": {
+    "locator": "Cleveland & McGill, graphical perception experiments",
+    "slot": 1,
+    "url": "https://faculty.washington.edu/aragon/classes/hcde411/w13/readings/cleveland84.pdf"
+  },
+  "V11": {
+    "locator": "Harris, window profiles and spectral leakage",
+    "slot": 1,
+    "url": "https://www.cs.cmu.edu/afs/cs/user/bhiksha/WWW/courses/dsp/spring2013/WWW/schedule/readings/windows_comparison2_harris.pdf"
+  },
+  "V12": {
+    "locator": "Rafelski et al., ultraviolet to near-infrared coverage",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/1505.01160"
+  },
+  "V13": {
+    "locator": "Williams, Waterman & Patterson, Roofline performance model",
+    "slot": 1,
+    "url": "https://escholarship.org/uc/item/5tz795vq"
+  },
+  "V14": {
+    "locator": "Wegert & Semmler, phase plots of complex functions",
+    "slot": 2,
+    "url": "https://arxiv.org/abs/1007.2295"
+  },
+  "V15": {
+    "locator": "Redner, citation distribution and rank plot",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/cond-mat/9804163"
+  },
+  "V16": {
+    "locator": "Hohenwarter & Jones, linking geometry and algebra in GeoGebra",
+    "slot": 1,
+    "url": "https://eprints.soton.ac.uk/50742/2/Hohenwarter_Jones_link_geom_alg_GeoGebra_2007.pdf"
+  },
+  "V17": {
+    "locator": "Polynomial Freiman–Ruzsa blueprint, dependency graph",
+    "slot": 1,
+    "url": "https://teorth.github.io/pfr/blueprint/dep_graph_document.html"
+  },
+  "V18": {
+    "locator": "Malcolm et al., program evaluation network for Polaris",
+    "slot": 2,
+    "url": "https://doi.org/10.1287/opre.7.5.646"
+  },
+  "V19": {
+    "locator": "NodeTrix, adjacency matrices inside a network",
+    "slot": 1,
+    "url": "https://arxiv.org/abs/0705.0599"
+  },
+  "V20": {
+    "locator": "Lex et al., UpSet and its element view",
+    "slot": 2,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26356912/"
+  },
+  "V21": {
+    "locator": "Lex et al., UpSet and its element view",
+    "slot": 1,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26356912/"
+  },
+  "V22": {
+    "locator": "Rousseeuw, silhouettes",
+    "slot": 1,
+    "url": "https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf"
+  },
+  "V23": {
+    "locator": "Shannon et al., Cytoscape",
+    "slot": 2,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC403769/"
+  }
+}

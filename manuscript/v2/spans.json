@@ -1,0 +1,5354 @@
+{
+ "src/CompanionTheory/AutomorphicTheory/HeckeStandardModules/ExistsCen.lean": {
+  "count": 192,
+  "locations": [
+   {
+    "lines": [
+     111,
+     111
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "2ebabf0a744d173ea3298e7bded0664f4c31e0697e5019da1037efb85560683a"
+ },
+ "src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/GrothendieckRingPolynomial/ClassProductIrreducibleCast.lean": {
+  "count": 292,
+  "locations": [
+   {
+    "lines": [
+     77,
+     77
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C13-C16.md"
+    ]
+   }
+  ],
+  "sha256": "a929697e2719f241a98683043accc3d3f3692b8853454175f7548468afaf3f58"
+ },
+ "src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/DiscreteSeriesSU/GapInv.lean": {
+  "count": 16,
+  "locations": [
+   {
+    "lines": [
+     14,
+     14
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "d560ee6d5bee2fd01507894c4bbe1bf298a980bb930f391c74bb26d5fcf49899"
+ },
+ "src/Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/GroupHomPullback.lean": {
+  "count": 388,
+  "locations": [
+   {
+    "lines": [
+     22,
+     22
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   },
+   {
+    "lines": [
+     91,
+     91
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "b1cee76c26648dba5aecdec2676fea980854b3dd492a17a3a30221c92d160ed7"
+ },
+ "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/VpBounds.lean": {
+  "count": 111,
+  "locations": [
+   {
+    "lines": [
+     37,
+     37
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   },
+   {
+    "lines": [
+     69,
+     69
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   }
+  ],
+  "sha256": "6c3216ee1995c1cbf17b5f708386611fd4271e90cd9c6fc87640bcadef037dd5"
+ },
+ "src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean": {
+  "count": 606,
+  "locations": [
+   {
+    "lines": [
+     286,
+     286
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   },
+   {
+    "lines": [
+     288,
+     288
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   },
+   {
+    "lines": [
+     458,
+     458
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   },
+   {
+    "lines": [
+     474,
+     474
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   },
+   {
+    "lines": [
+     493,
+     493
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   },
+   {
+    "lines": [
+     559,
+     559
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   },
+   {
+    "lines": [
+     571,
+     571
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "62209e957e734a32e4a85feb546cb2e8e7e087475d54fe5575b8fa7b4bd80197"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/AmpleOnAbelianBase.lean": {
+  "count": 340,
+  "locations": [
+   {
+    "lines": [
+     140,
+     162
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "62312daac0dbbb9c5adc392a4f94d476d5516c5fa114170832930fed2e66d335"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/IsEqnIffGeneratesAtInv.lean": {
+  "count": 1042,
+  "locations": [
+   {
+    "lines": [
+     777,
+     777
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "ab509bc5680d7c5f83de11a9428f9fd7f821d1b9eca4f514f8720ac707400108"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean": {
+  "count": 294,
+  "locations": [
+   {
+    "lines": [
+     26,
+     49
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "f40c762ed8c2b18311d604540c15613e4a5969b1395dcab59b2854584fb6d3ae"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/DividedWeightUnique.lean": {
+  "count": 565,
+  "locations": [
+   {
+    "lines": [
+     44,
+     67
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "db417c6e6745606d5b568b736cf5debbbca01c35e45cc8b64bb313a11f356e41"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/ExistsFlagModelHermSum.lean": {
+  "count": 530,
+  "locations": [
+   {
+    "lines": [
+     455,
+     468
+    ],
+    "records": [
+     "notes/weighted-height-curvature.md"
+    ]
+   }
+  ],
+  "sha256": "72ea2253217a62a1f3f1522fb19b50a447a4360f27fd58ba1df8b73f73e7684f"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/HermSysHypOneLeLambdaZero.lean": {
+  "count": 276,
+  "locations": [
+   {
+    "lines": [
+     73,
+     73
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   }
+  ],
+  "sha256": "4759f0a59ebbc07f1e4c934ac7ab802183934718edbcabdd1113000e904110de"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean": {
+  "count": 491,
+  "locations": [
+   {
+    "lines": [
+     107,
+     107
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "84d6a67f87f505d4898e86709099a0a133a23c6b922c284084adb6ac63d9fc39"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/IsCorrOpOfAvg.lean": {
+  "count": 131,
+  "locations": [
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C13-C16.md"
+    ]
+   }
+  ],
+  "sha256": "ab1fa61bf877bdb17451ce56e15f02e1f914dad74f58f1bb392049f18e3566c2"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/IsHeightIffOfDegreeEq.lean": {
+  "count": 422,
+  "locations": [
+   {
+    "lines": [
+     189,
+     189
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   }
+  ],
+  "sha256": "4af068aeaa3d5ad804f40c83595e6b312731ca8a5ddd22af9e8887218d0997ed"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/IsHtFunGenericIff.lean": {
+  "count": 201,
+  "locations": [
+   {
+    "lines": [
+     102,
+     158
+    ],
+    "records": [
+     "notes/weighted-height-curvature.md"
+    ]
+   },
+   {
+    "lines": [
+     112,
+     131
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   },
+   {
+    "lines": [
+     143,
+     150
+    ],
+    "records": [
+     "notes/weighted-height-cuts.md"
+    ]
+   },
+   {
+    "lines": [
+     143,
+     160
+    ],
+    "records": [
+     "notes/weighted-height-cuts.md"
+    ]
+   },
+   {
+    "lines": [
+     162,
+     182
+    ],
+    "records": [
+     "notes/weighted-height-curvature.md",
+     "notes/weighted-height-cuts.md"
+    ]
+   }
+  ],
+  "sha256": "1beab79630d63bb4d1c77326f96411cccf16e640bd98d354e283b5322500d2d5"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/JetAnalytic.lean": {
+  "count": 274,
+  "locations": [
+   {
+    "lines": [
+     239,
+     239
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   }
+  ],
+  "sha256": "3851862d4a145f6bd19094ddfdfcdbdad01fc3b2308afd0f45cec1270a1168e6"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/Divisors/QuoIff.lean": {
+  "count": 64,
+  "locations": [
+   {
+    "lines": [
+     33,
+     56
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "748ac9b57e20d311653de7c195259c9dfd6edd2d8cfa6c4e51fb3642780776af"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/PairRowIffQdRows.lean": {
+  "count": 220,
+  "locations": [
+   {
+    "lines": [
+     93,
+     115
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "ce62bded2b02505b79892b0593c99e266bfadfba21574e84470ce1f1957b087f"
+ },
+ "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean": {
+  "count": 552,
+  "locations": [
+   {
+    "lines": [
+     131,
+     131
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "ffc5d3d429e165985333ae15e61e970cf1b6d287b1024306292600993696de63"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CenterLocalUnitaryGroupFinitePlaceScalar.lean": {
+  "count": 226,
+  "locations": [
+   {
+    "lines": [
+     37,
+     37
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   },
+   {
+    "lines": [
+     144,
+     144
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "7ffb88ba2bc5b9168f8a1b84d865e038ceb5acd5b48cbcb93f0e3b75ec153cea"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AnchoredWeightIndefiniteLiftGaps.lean": {
+  "count": 290,
+  "locations": [
+   {
+    "lines": [
+     194,
+     242
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   },
+   {
+    "lines": [
+     268,
+     281
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "55a620ae5058ec75cbfd3bf0b44c748e8c160155a05346597837dc74b9a31000"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArchimedeanValueLimitDegree.lean": {
+  "count": 169,
+  "locations": [
+   {
+    "lines": [
+     145,
+     160
+    ],
+    "records": [
+     "notes/weighted-height-cuts.md"
+    ]
+   }
+  ],
+  "sha256": "aa2140bdb2a984c7eef0be06e0a36e82ca018c2fc3792f3b531e19d3905f6fe5"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BlockCurvaturePeriodFormula.lean": {
+  "count": 95,
+  "locations": [
+   {
+    "lines": [
+     32,
+     94
+    ],
+    "records": [
+     "notes/weighted-height-curvature.md"
+    ]
+   }
+  ],
+  "sha256": "f6bc95e2e13e55784bf9b83cb1caaf97928ae396ac6786b849c40d4789d089dd"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BudgetOfSizeAndWeight.lean": {
+  "count": 323,
+  "locations": [
+   {
+    "lines": [
+     136,
+     147
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "73742d33700c83e7fa5f38cb169152f398af067fecccbdc9094898b3b2e829f2"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DimClosureOfCoheightField.lean": {
+  "count": 244,
+  "locations": [
+   {
+    "lines": [
+     141,
+     175
+    ],
+    "records": [
+     "notes/weighted-height-cuts.md"
+    ]
+   },
+   {
+    "lines": [
+     176,
+     223
+    ],
+    "records": [
+     "notes/weighted-height-cuts.md"
+    ]
+   }
+  ],
+  "sha256": "c4f80d124b5faee04da9aa4b99a9e5c13b455b5b37a450435f366b1ce6918e6b"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsLieFrames.lean": {
+  "count": 108,
+  "locations": [
+   {
+    "lines": [
+     25,
+     78
+    ],
+    "records": [
+     "notes/weighted-height-index.md"
+    ]
+   }
+  ],
+  "sha256": "9c0677bb5577376b2e3e5a5f89a0aa4d509f53e35833876b90be012aaa7ed087"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LbIsoOfCoboundary.lean": {
+  "count": 160,
+  "locations": [
+   {
+    "lines": [
+     112,
+     112
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   },
+   {
+    "lines": [
+     123,
+     123
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "bda0300adbf150514631c5f1392b4969401fe44a53a33ff24a78288e5cb6651a"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PowerValuationLowerBoundSumPowTwelveStatement.lean": {
+  "count": 7,
+  "locations": [
+   {
+    "lines": [
+     6,
+     6
+    ],
+    "records": [
+     "route/chapters/07.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "e3de3340b044f00d8004ab0b99852d7ba30c96cacdb7da1833c0ab89a1663bef"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricDenominatorOfZetaDenominators.lean": {
+  "count": 97,
+  "locations": [
+   {
+    "lines": [
+     39,
+     39
+    ],
+    "records": [
+     "notes/geometric-window.md",
+     "route/chapters/07.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "1b8b835ae76908581b4d9f1c2f6a26b83ea4d276659773ca0bfc9c6fabe6facf"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatements.lean": {
+  "count": 30,
+  "locations": [
+   {
+    "lines": [
+     21,
+     21
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "5b26cb0124e85e9d0af35cfd974c6895ab6edde1b4f07596c56e46fb8604d010"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VandermondeValueTendstoChern.lean": {
+  "count": 96,
+  "locations": [
+   {
+    "lines": [
+     36,
+     65
+    ],
+    "records": [
+     "notes/weighted-height-cuts.md"
+    ]
+   },
+   {
+    "lines": [
+     36,
+     79
+    ],
+    "records": [
+     "notes/weighted-height-curvature.md"
+    ]
+   },
+   {
+    "lines": [
+     62,
+     75
+    ],
+    "records": [
+     "notes/weighted-height-cuts.md"
+    ]
+   }
+  ],
+  "sha256": "8089a62c44d7ac3b68032470447aede68d547f6eded1379dca0a649f565069d4"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ClassTermBoundBetaOfToricDenominator.lean": {
+  "count": 136,
+  "locations": [
+   {
+    "lines": [
+     122,
+     122
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   }
+  ],
+  "sha256": "2d80ba8ef5e0f9ef91b55f2972fbc8ce5bd248533ee9d8b75f0a44847c3aee06"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean": {
+  "count": 286,
+  "locations": [
+   {
+    "lines": [
+     194,
+     194
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   }
+  ],
+  "sha256": "8500d7e09ab94788ca02b8afc4140b5d19af74e4db9d1bb65e6f44266c79f742"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/GlobalInterpolation/ExistsHcParamOfCode.lean": {
+  "count": 243,
+  "locations": [
+   {
+    "lines": [
+     12,
+     39
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   },
+   {
+    "lines": [
+     144,
+     174
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   },
+   {
+    "lines": [
+     204,
+     236
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "ac50448ee094658c2932219757f61d83cbb2005ab1aafc6ad2c8b72047696689"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/BigImageThirdCondition.lean": {
+  "count": 47,
+  "locations": [
+   {
+    "lines": [
+     24,
+     24
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "8da1bdaff745120bae15995fc6249a83e22ae0f294317253526a39ade17f8d92"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsUpUniMulAlt.lean": {
+  "count": 28,
+  "locations": [
+   {
+    "lines": [
+     9,
+     9
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "1eb23403a473ec3dae7ad4104ec68b8698fe2f777bba64a5e945dc36ca38dd06"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/Main.lean": {
+  "count": 24,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "c1cc3aa3aac82659b37b78d34539888cb37626c8af30cb5abd7ffb8dcb6d780b"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean": {
+  "count": 228,
+  "locations": [
+   {
+    "lines": [
+     223,
+     223
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md"
+    ]
+   }
+  ],
+  "sha256": "9499fa43238b9c910e57e94876e38849d72bdf1574dd181258f19651066ac531"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ChernRootSubstitutionWeightLineBundleEqLinRoot.lean": {
+  "count": 77,
+  "locations": [
+   {
+    "lines": [
+     10,
+     44
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md"
+    ]
+   }
+  ],
+  "sha256": "3fc0da1c2942c5416e84300fc5ff1589caac06d7ab862bc2f6fd42342eee7e1f"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/GoodModelTwoScaleOne.lean": {
+  "count": 89,
+  "locations": [
+   {
+    "lines": [
+     18,
+     18
+    ],
+    "records": [
+     "notes/multiplicity-and-two.md"
+    ]
+   }
+  ],
+  "sha256": "3b7e49cbbbfcf761e27e10df4a313014038735c601661cb30fcc54da8f1593ed"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean": {
+  "count": 147,
+  "locations": [
+   {
+    "lines": [
+     103,
+     103
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "45cfa7213d4edf610dac1288d4bb272c1c1078e5c64893e2f293dfc0df2d2f7b"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ConjUInvMemGfC.lean": {
+  "count": 281,
+  "locations": [
+   {
+    "lines": [
+     242,
+     242
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   }
+  ],
+  "sha256": "5b32fd127514a6d4310e4627f8df7c4587a4c1caa4f81a2b440b907c9fdba13e"
+ },
+ "src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/EqSmulOfStableGraph.lean": {
+  "count": 64,
+  "locations": [
+   {
+    "lines": [
+     36,
+     36
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   }
+  ],
+  "sha256": "507543b4fda7bd0d74338829b550f731be7255950686945905d22b2f49bdb12a"
+ },
+ "src/Development/AbelianVarietyTheory/Statements/CuspFrameWeights/DiscreteSpectrumKFiniteDecomposition.lean": {
+  "count": 201,
+  "locations": [
+   {
+    "lines": [
+     15,
+     15
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "1d92be6bd7485239b9550cfd92f200f8c026d202f5e91aecc972dad697a596a2"
+ },
+ "src/Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean": {
+  "count": 47,
+  "locations": [
+   {
+    "lines": [
+     36,
+     36
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md",
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "79dd1e90fb4b6d0171d4931991b315b97c7f776cbbd4de63436a6be6c8eb2a7c"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/AdditiveValuationNorms/ABoundOfIsTower.lean": {
+  "count": 11,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md"
+    ]
+   }
+  ],
+  "sha256": "4249346d3d787ad97c32ccbc0e95b11d72ec30923358bf98246f95f71dbc465d"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicCases/AutomorphyUnramifiedCoefficients.lean": {
+  "count": 31,
+  "locations": [
+   {
+    "lines": [
+     12,
+     13
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   }
+  ],
+  "sha256": "351bfc72503dc420381a188f3311c6856a099507d594549294da2e9e19dac2ff"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/BlochKatoSelmerVanishes.lean": {
+  "count": 148,
+  "locations": [
+   {
+    "lines": [
+     87,
+     114
+    ],
+    "records": [
+     "notes/trace-integer-volume.md"
+    ]
+   },
+   {
+    "lines": [
+     89,
+     92
+    ],
+    "records": [
+     "notes/character-window-moving.md"
+    ]
+   },
+   {
+    "lines": [
+     89,
+     114
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md",
+     "notes/trace-integer-auxiliary.md"
+    ]
+   }
+  ],
+  "sha256": "33de4f2e443f2719745274393c43a1e167ce510963f2d69bd959c49779210b71"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/AutomorphicForms/CongruenceNumberRankThree.lean": {
+  "count": 187,
+  "locations": [
+   {
+    "lines": [
+     33,
+     34
+    ],
+    "records": [
+     "notes/trace-integer-auxiliary.md"
+    ]
+   }
+  ],
+  "sha256": "77f54b0b28f2cf6294160689867cbf3721215c8b8a0b53b37ebbe677a9822efc"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean": {
+  "count": 137,
+  "locations": [
+   {
+    "lines": [
+     100,
+     129
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   },
+   {
+    "lines": [
+     110,
+     110
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "ded642308ff9cd83eed14643f20899986c271c73f2ee900bccf6f7a32f3b350d"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CharacterLevelBounds/VLe.lean": {
+  "count": 60,
+  "locations": [
+   {
+    "lines": [
+     9,
+     12
+    ],
+    "records": [
+     "notes/character-window-level.md",
+     "notes/character-window-moving.md",
+     "notes/trace-integer-general.md",
+     "notes/trace-integer-host.md"
+    ]
+   }
+  ],
+  "sha256": "f8ac4c4ec50f0ad6b72a06f3c4ed33a69aa5bc6be7aea59e313f0571027c79ac"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean": {
+  "count": 274,
+  "locations": [
+   {
+    "lines": [
+     249,
+     249
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "c278bd959026c391463c8df164a6edd54889cc7742ff447339962dd4490c443f"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/MainCotSpan.lean": {
+  "count": 70,
+  "locations": [
+   {
+    "lines": [
+     32,
+     32
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "3b5e97d2ccbc745e59702fffd96bb16f49a9d69e4d4e68a6f194dcdef63472dc"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/LemmaP.lean": {
+  "count": 424,
+  "locations": [
+   {
+    "lines": [
+     256,
+     256
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "220a5b65a2a71f34fed4e026a27833ef8c1c3907b223f058e7c98b2fe60d5995"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean": {
+  "count": 130,
+  "locations": [
+   {
+    "lines": [
+     111,
+     111
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "ba2f665873fc0708b75fcd3ae2cfc5ea127d7f159f58d39d012df5483fc15913"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean": {
+  "count": 119,
+  "locations": [
+   {
+    "lines": [
+     104,
+     104
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "425bd4e7cef263fd37a5b6c46639c3d31df40a9cb91e4894a71c30e313bba3fa"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/GaloisCohomologyLength/ShaLenEqShaInv.lean": {
+  "count": 93,
+  "locations": [
+   {
+    "lines": [
+     75,
+     89
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "7318de124d0f827b4bc8b25c5805fcf14f869b6f2e9989b2c8bd26ee4c6ed9c5"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/CountI.lean": {
+  "count": 102,
+  "locations": [
+   {
+    "lines": [
+     53,
+     70
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "f2f494a5aaa5255477336c119bb6173d7017ab9b5c78b576fb1f2290b63a8e80"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/Counts.lean": {
+  "count": 77,
+  "locations": [
+   {
+    "lines": [
+     8,
+     21
+    ],
+    "records": [
+     "notes/trace-integer-congruences.md"
+    ]
+   },
+   {
+    "lines": [
+     53,
+     58
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md",
+     "notes/trace-integer-selection.md"
+    ]
+   }
+  ],
+  "sha256": "cc00a1a2e38f8dc5a87a0cc5d79ab8100db8c59255d62be12c95931262fc53c2"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/DirichletPrimeToLPartMulLPowerPart.lean": {
+  "count": 237,
+  "locations": [
+   {
+    "lines": [
+     116,
+     118
+    ],
+    "records": [
+     "notes/trace-integer-host.md"
+    ]
+   },
+   {
+    "lines": [
+     148,
+     177
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   },
+   {
+    "lines": [
+     160,
+     192
+    ],
+    "records": [
+     "notes/trace-integer-host.md"
+    ]
+   },
+   {
+    "lines": [
+     179,
+     209
+    ],
+    "records": [
+     "notes/trace-integer-general.md"
+    ]
+   },
+   {
+    "lines": [
+     185,
+     210
+    ],
+    "records": [
+     "notes/trace-integer-auxiliary.md"
+    ]
+   },
+   {
+    "lines": [
+     204,
+     209
+    ],
+    "records": [
+     "notes/trace-integer-host.md"
+    ]
+   }
+  ],
+  "sha256": "581296043e4d3e868e1530db3aa8d36f0af6e95a7345a67967b8508dd54592c0"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean": {
+  "count": 263,
+  "locations": [
+   {
+    "lines": [
+     86,
+     86
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   }
+  ],
+  "sha256": "088c68d9ee2382e5152fde8b4d201b3e6bf197985a18477a8b4da84377c2fb6f"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean": {
+  "count": 35,
+  "locations": [
+   {
+    "lines": [
+     16,
+     16
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   },
+   {
+    "lines": [
+     16,
+     33
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "3c71cf0dabc617e3d1ab9fc04939c311e4242912407cdfbc71c8e0764563d558"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean": {
+  "count": 48,
+  "locations": [
+   {
+    "lines": [
+     22,
+     22
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   }
+  ],
+  "sha256": "248298d006f0013fa87fbee49075d6b750bba77eb403d7b34aeca70feb141e07"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean": {
+  "count": 231,
+  "locations": [
+   {
+    "lines": [
+     50,
+     50
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   },
+   {
+    "lines": [
+     73,
+     73
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/05-obstructions.md",
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     167,
+     167
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/05-obstructions.md"
+    ]
+   }
+  ],
+  "sha256": "4cb9dc9c0dca0804fcb4cb68deeb0cacb0b47c32f8fec59084d240646754bc28"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean": {
+  "count": 42,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   },
+   {
+    "lines": [
+     14,
+     14
+    ],
+    "records": [
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "7bb13ceb4141dea9a35e93dbba8b71b06e44b172584e06c886b0c5a518146cfe"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean": {
+  "count": 78,
+  "locations": [
+   {
+    "lines": [
+     24,
+     24
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   }
+  ],
+  "sha256": "73c1660109e43f18debb3b2fd6ccdd4f7022c79c7c8eb7467ca7385cb5e72eb1"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/SecondBound.lean": {
+  "count": 54,
+  "locations": [
+   {
+    "lines": [
+     19,
+     19
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md"
+    ]
+   }
+  ],
+  "sha256": "d0e3d59ca3196bc37ccf563afbe6829d6497e607c533b7984f27d5b8c91a29d6"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean": {
+  "count": 58,
+  "locations": [
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     23,
+     23
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md"
+    ]
+   }
+  ],
+  "sha256": "9b80fe0dd466a58b0fae61b8d875bce2c40be17d56341c072a95462c41778d88"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/LengthEqAddEigen.lean": {
+  "count": 193,
+  "locations": [
+   {
+    "lines": [
+     127,
+     127
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md"
+    ]
+   }
+  ],
+  "sha256": "b10fd612b8aec69ff4f2839049eb06613d0078d2aeddac738f0f8461eb3151f2"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/AAcrossOf.lean": {
+  "count": 47,
+  "locations": [
+   {
+    "lines": [
+     13,
+     20
+    ],
+    "records": [
+     "notes/trace-integer-amplification.md"
+    ]
+   },
+   {
+    "lines": [
+     15,
+     20
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   },
+   {
+    "lines": [
+     17,
+     20
+    ],
+    "records": [
+     "notes/trace-integer-general.md"
+    ]
+   }
+  ],
+  "sha256": "47635f19bbf2611bc01cb1753bf2aba4bd874605386db1367d3d2da32a1f7628"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/AutomorphyDescent/AutNewformW.lean": {
+  "count": 74,
+  "locations": [
+   {
+    "lines": [
+     10,
+     16
+    ],
+    "records": [
+     "notes/trace-integer-congruences.md"
+    ]
+   },
+   {
+    "lines": [
+     10,
+     20
+    ],
+    "records": [
+     "notes/arithmetic-supply.md"
+    ]
+   },
+   {
+    "lines": [
+     14,
+     20
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md",
+     "notes/trace-integer-amplification.md",
+     "notes/trace-integer-general.md"
+    ]
+   }
+  ],
+  "sha256": "d39f4533c56600fbe2aa18d41a2cb89f92a082294e1bfcd590e264c484b220a2"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/AutomorphyLifting/WeakOfAtt.lean": {
+  "count": 115,
+  "locations": [
+   {
+    "lines": [
+     15,
+     24
+    ],
+    "records": [
+     "notes/trace-integer-congruences.md"
+    ]
+   },
+   {
+    "lines": [
+     19,
+     30
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "b0b4554cb0478d16d54b0fef87bdf244857dfe067d45b678ac3ea7a3ea1c0e8d"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean": {
+  "count": 41,
+  "locations": [
+   {
+    "lines": [
+     33,
+     33
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "7b0b75bee74bfb55a2e0fcd21485f3442e7f9acccf6353830ac1a3f89b92bc9e"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AfStmt.lean": {
+  "count": 50,
+  "locations": [
+   {
+    "lines": [
+     26,
+     30
+    ],
+    "records": [
+     "notes/trace-integer-congruences.md"
+    ]
+   }
+  ],
+  "sha256": "571aab65c00346ec9b62847c76f72a2d3eded9a2734d70ff835db6ff93ca457b"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AutEnd3AltAlt.lean": {
+  "count": 43,
+  "locations": [
+   {
+    "lines": [
+     19,
+     26
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   }
+  ],
+  "sha256": "45f521d3e424d6565ec9716c975e8ebe7a2f3bba8ace1fd78444c8ab60306f77"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AutomorphyU3OfEndoscopy.lean": {
+  "count": 63,
+  "locations": [
+   {
+    "lines": [
+     27,
+     45
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   }
+  ],
+  "sha256": "4a55e2d7b75713a4d0b1694ff789def5f1d7090c8e450a1b8e82136c1be64e92"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AutomorphyUnramifiedCoefficients.lean": {
+  "count": 29,
+  "locations": [
+   {
+    "lines": [
+     16,
+     26
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   }
+  ],
+  "sha256": "714ed6cb403c8a705d71910613c062bae5f947de13f23ed71bdf9641fcd6e609"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FOneCharU.lean": {
+  "count": 96,
+  "locations": [
+   {
+    "lines": [
+     32,
+     76
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md",
+     "notes/trace-integer-deformation.md"
+    ]
+   },
+   {
+    "lines": [
+     75,
+     95
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   }
+  ],
+  "sha256": "7ba4909bace94627f5dab4a28180f53c93b7b8be03b2ec1d33fba9cf5708a2d9"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean": {
+  "count": 173,
+  "locations": [
+   {
+    "lines": [
+     110,
+     110
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   },
+   {
+    "lines": [
+     110,
+     120
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   },
+   {
+    "lines": [
+     130,
+     170
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   },
+   {
+    "lines": [
+     130,
+     172
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   },
+   {
+    "lines": [
+     131,
+     131
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/05-obstructions.md"
+    ]
+   }
+  ],
+  "sha256": "c3f14dafdc1a3657be28733e7924a8d72f6e72cb7a0e1dcd766860597b56b76a"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/GdEndOf.lean": {
+  "count": 96,
+  "locations": [
+   {
+    "lines": [
+     21,
+     32
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   }
+  ],
+  "sha256": "060d7c9c2704728118b6a1f201c82b22b35d2a7cc041058d96189d4aa5217bbb"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean": {
+  "count": 63,
+  "locations": [
+   {
+    "lines": [
+     49,
+     49
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md",
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "107b75233150ebd8a27bd37ae350a295996a79c863f3d469a925c0f1f78fd0a7"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean": {
+  "count": 69,
+  "locations": [
+   {
+    "lines": [
+     27,
+     45
+    ],
+    "records": [
+     "notes/trace-integer-volume.md"
+    ]
+   },
+   {
+    "lines": [
+     27,
+     59
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   },
+   {
+    "lines": [
+     30,
+     45
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   },
+   {
+    "lines": [
+     47,
+     57
+    ],
+    "records": [
+     "notes/flexible-arithmetic.md",
+     "notes/trace-integer-auxiliary.md",
+     "notes/trace-integer-congruences.md"
+    ]
+   },
+   {
+    "lines": [
+     49,
+     59
+    ],
+    "records": [
+     "notes/arithmetic-supply.md",
+     "notes/trace-integer-deformation.md",
+     "notes/trace-integer-general.md"
+    ]
+   }
+  ],
+  "sha256": "2700c8f6ef0f5a9d68f120028d2d70454239c0c70a38da46d83001fb7a4a150f"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/TopMainZj.lean": {
+  "count": 75,
+  "locations": [
+   {
+    "lines": [
+     55,
+     74
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "f824d3f7873a493432bdfcbdc279fa82d70a6a9dbaac44c2a30316cada2eae3e"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean": {
+  "count": 5,
+  "locations": [
+   {
+    "lines": [
+     1,
+     5
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   },
+   {
+    "lines": [
+     3,
+     4
+    ],
+    "records": [
+     "notes/flexible-arithmetic.md"
+    ]
+   },
+   {
+    "lines": [
+     4,
+     4
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "ideas/chapters/G48-G51.md",
+     "methods/04-fields.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "d2df45a5cf337190ae6f885e8e43056ae4e804ae8da250a2ab0abd64b1ca7080"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean": {
+  "count": 35,
+  "locations": [
+   {
+    "lines": [
+     25,
+     25
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   },
+   {
+    "lines": [
+     25,
+     34
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "576e18ba083451bcffe9e94075dc8d22ccfa6995fa8d30d68ea108b1cc910cf0"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/FerreroWashington.lean": {
+  "count": 13,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "1f56d2c4c78367fc7165908ba2a5ae342a24a47e527bae0bc5609ad8e5a9f8c8"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/StmtFields.lean": {
+  "count": 123,
+  "locations": [
+   {
+    "lines": [
+     59,
+     67
+    ],
+    "records": [
+     "notes/trace-integer-general.md",
+     "notes/trace-integer-host.md"
+    ]
+   }
+  ],
+  "sha256": "6504b5c58704921aae65b2651c419051c6f0cf3c040bc517dc663cfa19dce50a"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/BoxPresOf.lean": {
+  "count": 164,
+  "locations": [
+   {
+    "lines": [
+     149,
+     149
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "c41ebd4e77b076dda2250afd8bd9fce8b0e5811d9107fa8c2bda74bcc74a49b0"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/CorGSumLog.lean": {
+  "count": 73,
+  "locations": [
+   {
+    "lines": [
+     37,
+     55
+    ],
+    "records": [
+     "notes/trace-integer-deformation.md"
+    ]
+   },
+   {
+    "lines": [
+     37,
+     73
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "8fb1f7e2de2193d3f0fb8101356b00dc623e86005c101d21b23e1deb0d2b2611"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/CountI.lean": {
+  "count": 136,
+  "locations": [
+   {
+    "lines": [
+     53,
+     76
+    ],
+    "records": [
+     "notes/trace-integer-selection.md"
+    ]
+   }
+  ],
+  "sha256": "99f0cc5f6a6a4e16e00057ccf5eef3b69cc177da858cfea2afa41ad0ed350812"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelEx.lean": {
+  "count": 178,
+  "locations": [
+   {
+    "lines": [
+     156,
+     156
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "698767d92062997aa8f9c533c7996a38e75684901f46d3b3a37174d853ef8df1"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelUpper.lean": {
+  "count": 250,
+  "locations": [
+   {
+    "lines": [
+     103,
+     103
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   },
+   {
+    "lines": [
+     103,
+     119
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "556e9ebbbf6983e2be65a7d647cad666cb96f3d6c0c7eff5aae62b80a947f880"
+ },
+ "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/VlenLe.lean": {
+  "count": 67,
+  "locations": [
+   {
+    "lines": [
+     52,
+     67
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   }
+  ],
+  "sha256": "c52a30320988ce20b653bb6bc17d23ed2cd58105982cd5b50bfae048392c6fb7"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": {
+  "count": 104,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "notes/endpoint-appendix.md",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   },
+   {
+    "lines": [
+     12,
+     12
+    ],
+    "records": [
+     "route/chapters/10.md"
+    ]
+   },
+   {
+    "lines": [
+     23,
+     23
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md",
+     "route/chapters/10.md"
+    ]
+   },
+   {
+    "lines": [
+     35,
+     35
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   },
+   {
+    "lines": [
+     42,
+     42
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   },
+   {
+    "lines": [
+     67,
+     67
+    ],
+    "records": [
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "74498552f19df4bd5b3c296ed247d25d40cabd1057647dd4db1ee7ba1c57ea03"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean": {
+  "count": 35,
+  "locations": [
+   {
+    "lines": [
+     23,
+     23
+    ],
+    "records": [
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "655762e90a0d7aae940774b631286a6cb942e59f68d7a3c350c05274487bf6ec"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean": {
+  "count": 81,
+  "locations": [
+   {
+    "lines": [
+     10,
+     43
+    ],
+    "records": [
+     "notes/arithmetic-window-bridge.md",
+     "notes/odd-weight-quotient.md",
+     "notes/trace-integer-reflection.md"
+    ]
+   },
+   {
+    "lines": [
+     10,
+     47
+    ],
+    "records": [
+     "notes/arithmetic-cost-regulators.md",
+     "notes/character-window-length.md"
+    ]
+   },
+   {
+    "lines": [
+     10,
+     49
+    ],
+    "records": [
+     "notes/arithmetic-cost-dyadic.md"
+    ]
+   },
+   {
+    "lines": [
+     11,
+     55
+    ],
+    "records": [
+     "notes/common-field-pages.md"
+    ]
+   },
+   {
+    "lines": [
+     12,
+     12
+    ],
+    "records": [
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     12,
+     49
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md",
+     "notes/arithmetic-supply.md"
+    ]
+   },
+   {
+    "lines": [
+     16,
+     34
+    ],
+    "records": [
+     "notes/common-field-local-conditions.md"
+    ]
+   },
+   {
+    "lines": [
+     19,
+     49
+    ],
+    "records": [
+     "notes/arithmetic-supply.md"
+    ]
+   },
+   {
+    "lines": [
+     23,
+     34
+    ],
+    "records": [
+     "notes/arithmetic-cost-dyadic.md"
+    ]
+   },
+   {
+    "lines": [
+     27,
+     37
+    ],
+    "records": [
+     "notes/arithmetic-cost-source.md"
+    ]
+   },
+   {
+    "lines": [
+     36,
+     43
+    ],
+    "records": [
+     "notes/common-field-local-conditions.md"
+    ]
+   }
+  ],
+  "sha256": "732c3347fb02e410cf9af8831afdbba1d230fc522c3dbbccdb4b708e5dde73db"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean": {
+  "count": 59,
+  "locations": [
+   {
+    "lines": [
+     16,
+     22
+    ],
+    "records": [
+     "notes/remaining-prime-depths.md"
+    ]
+   },
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     24,
+     24
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md"
+    ]
+   }
+  ],
+  "sha256": "784b9d6aed0292547065a98f2577d41f82269332559815f38fc85da4f69369b3"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean": {
+  "count": 23,
+  "locations": [
+   {
+    "lines": [
+     8,
+     8
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   },
+   {
+    "lines": [
+     17,
+     17
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   }
+  ],
+  "sha256": "cd70757dd71088386ae322de0a4ce80adaeec30c2fcfe5f2ae03ae2b69e515b9"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean": {
+  "count": 35,
+  "locations": [
+   {
+    "lines": [
+     5,
+     5
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "8de85415d0d139f23b2b50ba56c18ab3b3e29740f41e2d86eaf99b95765f512e"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean": {
+  "count": 14,
+  "locations": [
+   {
+    "lines": [
+     6,
+     10
+    ],
+    "records": [
+     "notes/flexible-arithmetic.md"
+    ]
+   },
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "a5f71e107087e37b2c598709795b0f56c0a6741cf1e8ab99ee1f97e2fce0fe34"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/PairGood.lean": {
+  "count": 46,
+  "locations": [
+   {
+    "lines": [
+     9,
+     36
+    ],
+    "records": [
+     "notes/trace-integer-primes.md"
+    ]
+   },
+   {
+    "lines": [
+     15,
+     26
+    ],
+    "records": [
+     "notes/common-field-local-conditions.md"
+    ]
+   },
+   {
+    "lines": [
+     15,
+     36
+    ],
+    "records": [
+     "notes/common-field-pages.md"
+    ]
+   },
+   {
+    "lines": [
+     18,
+     30
+    ],
+    "records": [
+     "notes/trace-integer-general.md"
+    ]
+   }
+  ],
+  "sha256": "e5ddbc7f4573275caad502b8414dc3579ed904d1fa6c5f3848080bbd94fb3abb"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/Supply.lean": {
+  "count": 47,
+  "locations": [
+   {
+    "lines": [
+     31,
+     31
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "c57b63c82b55380b31aabae74ba797be099cd0edaba3de88387995fea2cfe31f"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/TwistForm.lean": {
+  "count": 30,
+  "locations": [
+   {
+    "lines": [
+     14,
+     14
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   },
+   {
+    "lines": [
+     17,
+     24
+    ],
+    "records": [
+     "notes/common-field-local-conditions.md",
+     "notes/common-field-pages.md"
+    ]
+   }
+  ],
+  "sha256": "f6fcb4d6d30327b91dc81247a280070efc3196de2053cad36cbf14ec1daae2c3"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean": {
+  "count": 81,
+  "locations": [
+   {
+    "lines": [
+     4,
+     34
+    ],
+    "records": [
+     "notes/common-field-pages.md",
+     "report/manuscript.md"
+    ]
+   },
+   {
+    "lines": [
+     5,
+     5
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   },
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   },
+   {
+    "lines": [
+     27,
+     27
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "notes/arithmetic-supply.md",
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     32,
+     79
+    ],
+    "records": [
+     "notes/common-field-local-conditions.md"
+    ]
+   },
+   {
+    "lines": [
+     58,
+     58
+    ],
+    "records": [
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     74,
+     74
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "41c1edf737bb6e1a4791d4440488a885889209db750698359ab4d1e237dc2f6e"
+ },
+ "src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean": {
+  "count": 38,
+  "locations": [
+   {
+    "lines": [
+     26,
+     26
+    ],
+    "records": [
+     "route/README.md",
+     "route/chapters/08.md"
+    ]
+   },
+   {
+    "lines": [
+     30,
+     30
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md"
+    ]
+   }
+  ],
+  "sha256": "349d9eafe63952c2fa4ccb2055bef7de0144d442c552196183fe48f01958f033"
+ },
+ "src/Development/AutomorphicArithmetic/CoprimeRanks/AdmChi.lean": {
+  "count": 24,
+  "locations": [
+   {
+    "lines": [
+     11,
+     11
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G48-G51.md",
+     "methods/08-assembly.md"
+    ]
+   }
+  ],
+  "sha256": "07a9e8180f7aa508f38b841bac2742bfa707053e10a4bb291f68b495f24a0716"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/CharFamily.lean": {
+  "count": 49,
+  "locations": [
+   {
+    "lines": [
+     10,
+     22
+    ],
+    "records": [
+     "notes/weighted-height-window.md"
+    ]
+   }
+  ],
+  "sha256": "ca0ca8acb80ff4ffc36896204650f9ca16167193a22c36a140402b27cfc8c336"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean": {
+  "count": 264,
+  "locations": [
+   {
+    "lines": [
+     122,
+     122
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     200,
+     200
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "502b43ca1aa951cad0f60719ea17e17912db992ee8371f6d88cdd2d496159911"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean": {
+  "count": 446,
+  "locations": [
+   {
+    "lines": [
+     56,
+     56
+    ],
+    "records": [
+     "route/chapters/10.md"
+    ]
+   },
+   {
+    "lines": [
+     283,
+     283
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     343,
+     343
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "80ceae1e3c5728267fe7e7848342ca2d754c5363e9b6d8ae2d628c70f26772e0"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean": {
+  "count": 76,
+  "locations": [
+   {
+    "lines": [
+     11,
+     11
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "9be04f7335746cae6bbdf52a813ae6713a90bf2a555eefc56f538bfd96af954f"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/CharFamilyLFunctionNeZeroOfOneLeRe.lean": {
+  "count": 24,
+  "locations": [
+   {
+    "lines": [
+     9,
+     9
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   }
+  ],
+  "sha256": "bd25dd6f7b19d2683b3cb937b3cca4edfe798a492e3dcedeade371f0e3ff48b3"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/IteratedDerivLaplace.lean": {
+  "count": 109,
+  "locations": [
+   {
+    "lines": [
+     84,
+     84
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "3beee9b6dbdb25ae9e3c6fecb83e21cfee34c01e2065b5c5c383ce725f85189b"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean": {
+  "count": 32,
+  "locations": [
+   {
+    "lines": [
+     10,
+     10
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/08.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "e8bd6a4a51c2299ccdd213fd7b99a67c7a2968b14cd8752cf15ab3aa14874543"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean": {
+  "count": 91,
+  "locations": [
+   {
+    "lines": [
+     24,
+     24
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "f358ff8aecbe34019afe20224ae9a5890c99d55f6b6f7d838c1277e3b1d255ad"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauFinite.lean": {
+  "count": 30,
+  "locations": [
+   {
+    "lines": [
+     9,
+     9
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/02-moments.md"
+    ]
+   }
+  ],
+  "sha256": "1c24afcda94b779f176b3e46a2cad08e32414bd41aeee9d890e187391479129a"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean": {
+  "count": 44,
+  "locations": [
+   {
+    "lines": [
+     9,
+     9
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/02-moments.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "2f3e6d7a5d2e7b1cf2b0b92c82f50b2ebb661ab8fb519092795fcade18f88df5"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauNearest.lean": {
+  "count": 113,
+  "locations": [
+   {
+    "lines": [
+     36,
+     36
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   }
+  ],
+  "sha256": "ae084dbb3f161d2dd369ff224f2117b818243b501ca596d3da2c92d83b65a67c"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean": {
+  "count": 83,
+  "locations": [
+   {
+    "lines": [
+     19,
+     19
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "c70dba4115698a4ee22654f0aaf213b886afe28a2d1d44a8e4370aec72fc3944"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LogDerivLocal.lean": {
+  "count": 43,
+  "locations": [
+   {
+    "lines": [
+     9,
+     9
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   }
+  ],
+  "sha256": "5b7228c12addef3e12bc5665819fccaf5bdc9845bf29578614e7cfa409a515b0"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean": {
+  "count": 61,
+  "locations": [
+   {
+    "lines": [
+     33,
+     33
+    ],
+    "records": [
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "f9238ed2d6c67f1cbe383a33cc3759c00bed31b97a10253fbee59279290c6a5c"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean": {
+  "count": 60,
+  "locations": [
+   {
+    "lines": [
+     29,
+     29
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "2e4ac8197f1fda900ba710cef10627ebd0576d2bc4207d919f0a8a769ba13c98"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean": {
+  "count": 18,
+  "locations": [
+   {
+    "lines": [
+     11,
+     11
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "3252473ba2654b05e9d2ea0781ea91b4c7eadcca0def18b0f21d20212c2f0316"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean": {
+  "count": 135,
+  "locations": [
+   {
+    "lines": [
+     18,
+     18
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   },
+   {
+    "lines": [
+     19,
+     19
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md"
+    ]
+   },
+   {
+    "lines": [
+     80,
+     80
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "5700277144d95eea3d90d3d4e2efa3743c3d892753ed41ed27f6f38a2e92708c"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean": {
+  "count": 170,
+  "locations": [
+   {
+    "lines": [
+     40,
+     40
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   },
+   {
+    "lines": [
+     58,
+     58
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     83,
+     83
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "ideas/chapters/A12-A22.md",
+     "methods/02-moments.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/02.md"
+    ]
+   },
+   {
+    "lines": [
+     86,
+     86
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/02-moments.md"
+    ]
+   }
+  ],
+  "sha256": "57f49606e6ffd8cab45672d8d4b9c7ded6c0b6b0d140821cc51b5baeb4f67ab5"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean": {
+  "count": 115,
+  "locations": [
+   {
+    "lines": [
+     27,
+     27
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/02-moments.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "e3d5d760bcefe1242d4f5b0ced44fc055f1fa8dfe048a2222cf2c39ae812e59c"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean": {
+  "count": 26,
+  "locations": [
+   {
+    "lines": [
+     13,
+     13
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "ideas/chapters/A12-A22.md",
+     "methods/01-windows.md",
+     "methods/02-moments.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/02.md",
+     "route/chapters/08.md"
+    ]
+   },
+   {
+    "lines": [
+     17,
+     17
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     18,
+     18
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "4ce94b876b46e0a3b038c4bfe9ade933c7225170bf07421109ee862fd5941e3d"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiModOne.lean": {
+  "count": 203,
+  "locations": [
+   {
+    "lines": [
+     115,
+     115
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   }
+  ],
+  "sha256": "57054bee6a57d89958d6a4d862f74083e68afea8ce0af701b49881e2043767c5"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean": {
+  "count": 146,
+  "locations": [
+   {
+    "lines": [
+     65,
+     65
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   },
+   {
+    "lines": [
+     116,
+     116
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "22192caa33f0e9b840298329573ca3ea15e3e5d9e60624efcda3562f8ddff26a"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean": {
+  "count": 404,
+  "locations": [
+   {
+    "lines": [
+     22,
+     22
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   },
+   {
+    "lines": [
+     137,
+     137
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   },
+   {
+    "lines": [
+     149,
+     149
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     168,
+     168
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     191,
+     191
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     229,
+     229
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     248,
+     248
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/08.md"
+    ]
+   },
+   {
+    "lines": [
+     315,
+     380
+    ],
+    "records": [
+     "notes/analytic-reconstruction.md"
+    ]
+   },
+   {
+    "lines": [
+     335,
+     335
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md"
+    ]
+   }
+  ],
+  "sha256": "78fb8ae795a01ad687440b035c377a9fde71088c726d1ac862ba0fd8bb1fc3c0"
+ },
+ "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauZeroFreeCriterion.lean": {
+  "count": 66,
+  "locations": [
+   {
+    "lines": [
+     25,
+     29
+    ],
+    "records": [
+     "notes/analytic-reconstruction.md"
+    ]
+   }
+  ],
+  "sha256": "d4c5a8ba961bb0e91121212b697217904bf0ba56c2e89c00435fb7ee416a22d7"
+ },
+ "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean": {
+  "count": 33,
+  "locations": [
+   {
+    "lines": [
+     26,
+     26
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G48-G51.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     28,
+     28
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "ideas/chapters/G48-G51.md",
+     "methods/04-fields.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "eecf2f98834f098f5c20b839a36ee2078014b7a25a2c90f88481831bd73f8eb2"
+ },
+ "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean": {
+  "count": 141,
+  "locations": [
+   {
+    "lines": [
+     127,
+     127
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "a5cf2b557f264868eb1179b6cc2ad0bf826cae78bdf7429e615d269c569e8a29"
+ },
+ "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean": {
+  "count": 33,
+  "locations": [
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md",
+     "route/chapters/08.md"
+    ]
+   },
+   {
+    "lines": [
+     27,
+     27
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "b78ea71866812c4d1f3df65f1f3f3e702fa65ec2bb1ea61ca1a250b6fdd536bd"
+ },
+ "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean": {
+  "count": 8,
+  "locations": [
+   {
+    "lines": [
+     6,
+     6
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "0cfbca6cb7d1da543ee9d24c30faeeb3f68838f91c4f6c2c0e682e025c8b9a44"
+ },
+ "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThkBaseEisCont.lean": {
+  "count": 58,
+  "locations": [
+   {
+    "lines": [
+     17,
+     17
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "7ada9293b75b6e67007ccfe8c00925b6dadca4578d9ce4130fe399c56e3a88a8"
+ },
+ "src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean": {
+  "count": 88,
+  "locations": [
+   {
+    "lines": [
+     54,
+     54
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   },
+   {
+    "lines": [
+     69,
+     69
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "e3020031e884beef2eff18275019b7213a16f3c721242e9a79891b5396955719"
+ },
+ "src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/RecTExists.lean": {
+  "count": 66,
+  "locations": [
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "2411dd4cb455607d3f39761258ccde5c9e945443c421e69a626e4148a79824ab"
+ },
+ "src/Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean": {
+  "count": 171,
+  "locations": [
+   {
+    "lines": [
+     112,
+     112
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md",
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "8af18345e99c599e185472a0221b84acf33455b19ea1d77fe5bed311236f9890"
+ },
+ "src/Development/AutomorphicArithmetic/OrbitLabellings/FInertSubEatILeOrbitAverageSubErrors.lean": {
+  "count": 71,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "696c9ae7422707d3ded86b0994ff5e9154adfbb3a5965a81e4743b952e958d92"
+ },
+ "src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean": {
+  "count": 74,
+  "locations": [
+   {
+    "lines": [
+     61,
+     61
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "73abeaad38ed40bde0c2f974f53cae9d851e72d23ae389dea129b2bbddc58bc8"
+ },
+ "src/Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean": {
+  "count": 19,
+  "locations": [
+   {
+    "lines": [
+     8,
+     8
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   }
+  ],
+  "sha256": "9d38c47879d3c02199f747433f009ba4cf6eb44d7480f031e5763a2ee271950e"
+ },
+ "src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean": {
+  "count": 52,
+  "locations": [
+   {
+    "lines": [
+     22,
+     46
+    ],
+    "records": [
+     "notes/analytic-reconstruction.md",
+     "report/manuscript.md"
+    ]
+   },
+   {
+    "lines": [
+     41,
+     41
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "99ab2af08664a9d1cf3afbe5113894d2b56bb64eb052a378f62d027d0f74354e"
+ },
+ "src/Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean": {
+  "count": 60,
+  "locations": [
+   {
+    "lines": [
+     38,
+     38
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "88689d3064a0a824da4109d4c183a4cffed8953acffe6eeacb75b088b4f78f55"
+ },
+ "src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean": {
+  "count": 36,
+  "locations": [
+   {
+    "lines": [
+     14,
+     28
+    ],
+    "records": [
+     "notes/endpoint-appendix.md",
+     "report/manuscript.md"
+    ]
+   },
+   {
+    "lines": [
+     17,
+     17
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "route/chapters/10.md"
+    ]
+   },
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     20,
+     25
+    ],
+    "records": [
+     "route/README.md"
+    ]
+   },
+   {
+    "lines": [
+     25,
+     25
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "02d09bb042cbcb56956053a9a4ca75302f5a2cc93583f299005078f4656826aa"
+ },
+ "src/Development/AutomorphicArithmetic/ShortNorms/Primes.lean": {
+  "count": 7,
+  "locations": [
+   {
+    "lines": [
+     5,
+     5
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "72822189c30c2430ce881e1d303294bdc397829b286a4e281b0ac451164b02e1"
+ },
+ "src/Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean": {
+  "count": 255,
+  "locations": [
+   {
+    "lines": [
+     173,
+     173
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "ideas/chapters/G13-G23.md",
+     "methods/04-fields.md",
+     "methods/06-matching.md",
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "fb75c6141fe635f8afd236416d423a493548ce9e834da1b839686331d5d40489"
+ },
+ "src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean": {
+  "count": 135,
+  "locations": [
+   {
+    "lines": [
+     13,
+     13
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "ideas/chapters/G13-G23.md",
+     "methods/04-fields.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md",
+     "route/chapters/04.md"
+    ]
+   },
+   {
+    "lines": [
+     20,
+     35
+    ],
+    "records": [
+     "notes/common-field-local-conditions.md"
+    ]
+   },
+   {
+    "lines": [
+     95,
+     95
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     97,
+     97
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     100,
+     124
+    ],
+    "records": [
+     "notes/common-field-pages.md"
+    ]
+   },
+   {
+    "lines": [
+     110,
+     110
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     122,
+     135
+    ],
+    "records": [
+     "notes/arithmetic-supply.md"
+    ]
+   },
+   {
+    "lines": [
+     125,
+     125
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     129,
+     129
+    ],
+    "records": [
+     "route/chapters/09.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "b70c2177d57dfcd03f82784741813b7c6e6b525c69ffec5cae5527f03013a364"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean": {
+  "count": 13,
+  "locations": [
+   {
+    "lines": [
+     11,
+     11
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "a3a74ae81a392a3a1157a3acee46f547f20e70a7a51bbe502be107f0c336b506"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean": {
+  "count": 15,
+  "locations": [
+   {
+    "lines": [
+     13,
+     13
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "b83b5954a3f280e16c6fc539f3ea671256c182c6792684e9fd94311c63b5652f"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean": {
+  "count": 77,
+  "locations": [
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   },
+   {
+    "lines": [
+     37,
+     37
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md"
+    ]
+   },
+   {
+    "lines": [
+     54,
+     54
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md"
+    ]
+   }
+  ],
+  "sha256": "1642bcd6e2e6694f5cda23b60ed932a58924d9648484cb4f9c5f63cab16adec6"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean": {
+  "count": 13,
+  "locations": [
+   {
+    "lines": [
+     10,
+     10
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G48-G51.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "83ebe746ecfa5c7411e8728e33c247cfdb783fa7bf02a011867fc1665e2ecc47"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/WeilHeightInequality.lean": {
+  "count": 32,
+  "locations": [
+   {
+    "lines": [
+     12,
+     12
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md"
+    ]
+   }
+  ],
+  "sha256": "4c0dc994b825da28861792a762d557548cfe56aff8588a1a193a74d85a41fcb5"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SeesawFirstReductionLevel.lean": {
+  "count": 130,
+  "locations": [
+   {
+    "lines": [
+     25,
+     25
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "bbbc078465d33aeba3ad0e35112cfbfd6d43a28be033b8bce361a2846bda3896"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean": {
+  "count": 204,
+  "locations": [
+   {
+    "lines": [
+     79,
+     79
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   },
+   {
+    "lines": [
+     94,
+     94
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   },
+   {
+    "lines": [
+     150,
+     150
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   },
+   {
+    "lines": [
+     189,
+     189
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "4483ebcc8829884c0cbf29b70ba8226feb35e4436b743cf748d7d07a2f479e68"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean": {
+  "count": 50,
+  "locations": [
+   {
+    "lines": [
+     28,
+     28
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   },
+   {
+    "lines": [
+     35,
+     35
+    ],
+    "records": [
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "46ab513870a3412794c7277c0ef3017c40ea2116ead1b437a01cd8ade88bfb6a"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean": {
+  "count": 230,
+  "locations": [
+   {
+    "lines": [
+     76,
+     76
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "cada291603d03df7ad4243db7115b6f4731978ac6da2378a5e3c1fd7eafb00be"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean": {
+  "count": 814,
+  "locations": [
+   {
+    "lines": [
+     561,
+     561
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md"
+    ]
+   },
+   {
+    "lines": [
+     810,
+     810
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "246b74eeb03dae250c45b46c155b3590cb53c2bac86f5e35f4b74338db487068"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HeightLowerBoundGeneral.lean": {
+  "count": 25,
+  "locations": [
+   {
+    "lines": [
+     21,
+     21
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   }
+  ],
+  "sha256": "1af1d51cff0167b78f535722cc18e73e094b96f69c4a79d0dababa20a357444a"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsExtraTer.lean": {
+  "count": 21,
+  "locations": [
+   {
+    "lines": [
+     13,
+     13
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "56dda0896364ff664664abf323a576689a1c4849fe64fd43a2b56424424f7184"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean": {
+  "count": 72,
+  "locations": [
+   {
+    "lines": [
+     43,
+     43
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "notes/flexible-geometry.md",
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "8115bc1c4fc9df8eac928acb5f04bc966f0448f4619585d633cd5d1f1614786a"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean": {
+  "count": 76,
+  "locations": [
+   {
+    "lines": [
+     44,
+     44
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   },
+   {
+    "lines": [
+     57,
+     57
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "notes/flexible-geometry.md",
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     69,
+     69
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "e761e876e3236895eec1b67b5a2118846ddfcc6883eed367ac6cc78523da15f2"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolG.lean": {
+  "count": 61,
+  "locations": [
+   {
+    "lines": [
+     39,
+     39
+    ],
+    "records": [
+     "notes/geometric-window.md"
+    ]
+   }
+  ],
+  "sha256": "f29362501bf62b9b6a7eb933aa0bdf9065414ecca014cf4a9da2970d791b4928"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean": {
+  "count": 25,
+  "locations": [
+   {
+    "lines": [
+     16,
+     16
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   },
+   {
+    "lines": [
+     21,
+     21
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md"
+    ]
+   }
+  ],
+  "sha256": "545f4dbcc8b67e0d001951fcad7abaa8250d335a64a6950adf5ce69fee5f30a0"
+ },
+ "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean": {
+  "count": 57,
+  "locations": [
+   {
+    "lines": [
+     50,
+     50
+    ],
+    "records": [
+     "route/chapters/08.md"
+    ]
+   }
+  ],
+  "sha256": "9647d4cbe444f79de90c7a5371801e83c58a040499bf03fd61faf37be9e6eaa3"
+ },
+ "src/Development/AutomorphicSpectrum/Definitions/CommutativeAlgebra/DualTopTwoNeTop.lean": {
+  "count": 149,
+  "locations": [
+   {
+    "lines": [
+     51,
+     51
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "1c29ff0129dbdb8b81359a790beb20f715049e83978b71b2bbf62afa28f123a3"
+ },
+ "src/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean": {
+  "count": 10,
+  "locations": [
+   {
+    "lines": [
+     8,
+     8
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/07-height.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "fcfc50f0151ae18442a877ab9193933f99b922a5d812aa7569ccc4665156f1dd"
+ },
+ "src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean": {
+  "count": 21,
+  "locations": [
+   {
+    "lines": [
+     13,
+     13
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   },
+   {
+    "lines": [
+     18,
+     18
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/05-obstructions.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/03.md"
+    ]
+   }
+  ],
+  "sha256": "f5ed6740be7890f37d9601452e52ecf1e820edb4be40ef8c5342afc30ed67edd"
+ },
+ "src/Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean": {
+  "count": 115,
+  "locations": [
+   {
+    "lines": [
+     101,
+     101
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "d73a7120fc8aa16f6a4f9f0d9f986455044454b274c9a391844811e145aea188"
+ },
+ "src/Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean": {
+  "count": 237,
+  "locations": [
+   {
+    "lines": [
+     200,
+     200
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   },
+   {
+    "lines": [
+     220,
+     220
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "84a3fa8a8acc391b522d9d3371d5cb2111b7a2aa84930e141f145b224abaf22c"
+ },
+ "src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean": {
+  "count": 61,
+  "locations": [
+   {
+    "lines": [
+     43,
+     43
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "9442475672e92bbdf1a1aa1e4e8d0489c8d30a24ea1477bb846867a61caf8538"
+ },
+ "src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean": {
+  "count": 25,
+  "locations": [
+   {
+    "lines": [
+     11,
+     11
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "b510de45ddc13f556f389989d2400bc6fcf33b1ef1267e9fcd2fd38df0dd3570"
+ },
+ "src/Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean": {
+  "count": 29,
+  "locations": [
+   {
+    "lines": [
+     26,
+     26
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/05.md"
+    ]
+   }
+  ],
+  "sha256": "9db3d1af3aac449a4142cbd146a4bcb7b12fbb1fe3b1c73115a4fa274a87b6bf"
+ },
+ "src/Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean": {
+  "count": 336,
+  "locations": [
+   {
+    "lines": [
+     34,
+     34
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md"
+    ]
+   },
+   {
+    "lines": [
+     85,
+     85
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   },
+   {
+    "lines": [
+     181,
+     181
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G13-G23.md",
+     "methods/06-matching.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/04.md"
+    ]
+   }
+  ],
+  "sha256": "11c1323153c7b6ef41e28f8b384bff07d3de68f080f10fc44371c6d293da7010"
+ },
+ "src/Formalism/GaloisCohomology/Statement.lean": {
+  "count": 186,
+  "locations": [
+   {
+    "lines": [
+     46,
+     75
+    ],
+    "records": [
+     "notes/common-field-local-conditions.md"
+    ]
+   },
+   {
+    "lines": [
+     46,
+     76
+    ],
+    "records": [
+     "notes/arithmetic-cost-dyadic.md",
+     "notes/trace-integer-reflection.md"
+    ]
+   },
+   {
+    "lines": [
+     50,
+     78
+    ],
+    "records": [
+     "notes/arithmetic-window-bridge.md",
+     "notes/odd-weight-quotient.md"
+    ]
+   }
+  ],
+  "sha256": "67dc5835eb4b337dfbbbf7f0accd1198b59793ae70f5af34421a7c35410d632c"
+ },
+ "src/Formalism/GammaFactorNonvanishing/CritLine.lean": {
+  "count": 32,
+  "locations": [
+   {
+    "lines": [
+     29,
+     29
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md",
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "5b1552ac13442150f6900f37b9b44eff1491fad1bebe2ec07a959eecb9bcfe02"
+ },
+ "src/Formalism/GammaFactorNonvanishing/RhOfRight.lean": {
+  "count": 62,
+  "locations": [
+   {
+    "lines": [
+     5,
+     5
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "notes/endpoint-appendix.md",
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "7e2c0b519ee420192cad8fb281c2d2bfebae2ba553342fd579c81c2aa0bd3dc5"
+ },
+ "src/Formalism/HermitianCurvature/HeisenbergConjugationMeasurePreserving.lean": {
+  "count": 2178,
+  "locations": [
+   {
+    "lines": [
+     766,
+     766
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "82d51f9bae340201ccf6fb12a88948cfa2427ea27d91338449ea459d58b877b8"
+ },
+ "src/Formalism/HermitianCurvature/PrimeToDifferent.lean": {
+  "count": 274,
+  "locations": [
+   {
+    "lines": [
+     90,
+     90
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "e59821d2efeba73b60b1c58ffc4db272c6f0b690ceabbba81d3b2aa1aa3507e9"
+ },
+ "src/Formalism/LatticeSlopes/LatticeSlopesProofs/OrthSum.lean": {
+  "count": 218,
+  "locations": [
+   {
+    "lines": [
+     84,
+     84
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "05be8d70faf779c99be10ae64bb01634f2db5f094b9b06a358bdc571c36a78fc"
+ },
+ "src/Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeInequality.lean": {
+  "count": 193,
+  "locations": [
+   {
+    "lines": [
+     111,
+     111
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "e004beada3d947be96ee4598e1c60bdc20bdb3d318b9b06b365622c2cb414422"
+ },
+ "src/Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeLeMuMaxOf.lean": {
+  "count": 17,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md"
+    ]
+   }
+  ],
+  "sha256": "6c33e1f4e2f6279912475e28a0108b894e2531ae469d57dd737a484c6bc374a4"
+ },
+ "src/Formalism/LocalRingCardinality/DataKernels.lean": {
+  "count": 247,
+  "locations": [
+   {
+    "lines": [
+     55,
+     71
+    ],
+    "records": [
+     "notes/character-window-history.md",
+     "notes/character-window-lineage.md",
+     "notes/flexible-geometry.md"
+    ]
+   }
+  ],
+  "sha256": "3123dccc838fa3cf946698eb1ce3b92963ab2c3a3adc368c42a270d09733246f"
+ },
+ "src/Formalism/LocalRingCardinality/DataSpaces.lean": {
+  "count": 168,
+  "locations": [
+   {
+    "lines": [
+     59,
+     87
+    ],
+    "records": [
+     "notes/character-window-lineage.md"
+    ]
+   },
+   {
+    "lines": [
+     119,
+     132
+    ],
+    "records": [
+     "notes/character-window-lineage.md"
+    ]
+   }
+  ],
+  "sha256": "4a2a530b7639a10052a905d17d27984a2a2765e2f9742112fa0c6901281ffa1b"
+ },
+ "src/Formalism/LocalRingCardinality/Params.lean": {
+  "count": 125,
+  "locations": [
+   {
+    "lines": [
+     6,
+     6
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G48-G51.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     28,
+     46
+    ],
+    "records": [
+     "notes/character-window-lineage.md"
+    ]
+   }
+  ],
+  "sha256": "1de4e5a1230e9d93b5ace3e4f7e112f65e3d5264d75db227476986d179881e17"
+ },
+ "src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean": {
+  "count": 393,
+  "locations": [
+   {
+    "lines": [
+     76,
+     76
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G48-G51.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "b31bcce565741e65c97db0341916d5fafcf416c19a1b02515143c9537ed11691"
+ },
+ "src/Formalism/LocalToGlobal/Columns/StdLatUnimodular.lean": {
+  "count": 725,
+  "locations": [
+   {
+    "lines": [
+     558,
+     558
+    ],
+    "records": [
+     "route/chapters/07.md"
+    ]
+   }
+  ],
+  "sha256": "5e8750f4338f19d051b89afa8bbb851ceb82fed462c615efb68ae610798a5d39"
+ },
+ "src/Formalism/LocalToGlobal/Divisibility/NumbersLemmas.lean": {
+  "count": 1154,
+  "locations": [
+   {
+    "lines": [
+     376,
+     377
+    ],
+    "records": [
+     "notes/weighted-height-coefficients.md",
+     "notes/weighted-height-curvature.md"
+    ]
+   }
+  ],
+  "sha256": "8cc85488553d1f7d99129ad7fef83bbd3fb2a8689677241372125a81b598aba8"
+ },
+ "src/Formalism/LocalToGlobal/TorsionIntegrality/UniformGaussModels/GoodModelAll.lean": {
+  "count": 62,
+  "locations": [
+   {
+    "lines": [
+     16,
+     16
+    ],
+    "records": [
+     "notes/multiplicity-and-two.md"
+    ]
+   }
+  ],
+  "sha256": "3567b4af2e31648e63d923d74dfba1cc80f61010da6b56da36dda9688f0ca0c9"
+ },
+ "src/Formalism/LocalToGlobal/TorsionIntegrality/UniformGaussModels/StatementH.lean": {
+  "count": 28,
+  "locations": [
+   {
+    "lines": [
+     13,
+     13
+    ],
+    "records": [
+     "notes/multiplicity-and-two.md"
+    ]
+   }
+  ],
+  "sha256": "9830b85fba1c16d8a509244cd8f5fd80294caee84f400021b3ea8f6c43c3207d"
+ },
+ "src/Formalism/SharpRestriction/GlobalSchurBounds/QuadraticLogDerivCongr.lean": {
+  "count": 1892,
+  "locations": [
+   {
+    "lines": [
+     76,
+     76
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   },
+   {
+    "lines": [
+     87,
+     87
+    ],
+    "records": [
+     "route/chapters/11.md"
+    ]
+   }
+  ],
+  "sha256": "3c863264dc9f4fd63a46d3ee2b5ae5fd6fba7d64a572466ef5388b76830618bf"
+ },
+ "src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean": {
+  "count": 127,
+  "locations": [
+   {
+    "lines": [
+     97,
+     97
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     97,
+     106
+    ],
+    "records": [
+     "notes/character-window-lineage.md",
+     "notes/flexible-geometry.md"
+    ]
+   }
+  ],
+  "sha256": "065799d1ade7de2b196ce5fc384596059f85f5ea952b5582f5040b2807c65b6d"
+ },
+ "src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean": {
+  "count": 228,
+  "locations": [
+   {
+    "lines": [
+     132,
+     132
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "notes/flexible-geometry.md",
+     "report/matrix.md",
+     "route/chapters/06.md",
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     157,
+     157
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   }
+  ],
+  "sha256": "ce2c768520127f97fb6432e2cb6088f493ecd1b34c468644d4dcf681e6d6f409"
+ },
+ "src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean": {
+  "count": 168,
+  "locations": [
+   {
+    "lines": [
+     105,
+     105
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   },
+   {
+    "lines": [
+     105,
+     125
+    ],
+    "records": [
+     "notes/analytic-reconstruction.md",
+     "notes/weighted-height-window.md"
+    ]
+   },
+   {
+    "lines": [
+     121,
+     121
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   }
+  ],
+  "sha256": "d6b12bcbdc15c1b717c33a712474f9fca18c577a65c41fff2b2937534e5447ba"
+ },
+ "src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean": {
+  "count": 140,
+  "locations": [
+   {
+    "lines": [
+     59,
+     93
+    ],
+    "records": [
+     "notes/analytic-reconstruction.md"
+    ]
+   },
+   {
+    "lines": [
+     68,
+     68
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md",
+     "route/chapters/08.md"
+    ]
+   },
+   {
+    "lines": [
+     83,
+     83
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A01-A11.md",
+     "methods/01-windows.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/01.md"
+    ]
+   },
+   {
+    "lines": [
+     93,
+     93
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G01-G12.md",
+     "methods/04-fields.md",
+     "route/chapters/09.md"
+    ]
+   }
+  ],
+  "sha256": "afbbf8ec0a8aca08b7935c6118c76eef06b2eee896805e7de277b9d4e09fc52b"
+ },
+ "src/Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean": {
+  "count": 993,
+  "locations": [
+   {
+    "lines": [
+     507,
+     507
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "notes/flexible-geometry.md",
+     "report/matrix.md",
+     "route/chapters/06.md",
+     "route/chapters/09.md"
+    ]
+   },
+   {
+    "lines": [
+     534,
+     534
+    ],
+    "records": [
+     "notes/multiplicity-and-two.md"
+    ]
+   },
+   {
+    "lines": [
+     551,
+     551
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md"
+    ]
+   },
+   {
+    "lines": [
+     580,
+     580
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md"
+    ]
+   }
+  ],
+  "sha256": "90e749885560a742ca12305e0f028da32a95ef10bb42580986306387be48894d"
+ },
+ "src/Formalism/SizeWindowBrackets/ChainSlopeWindows/PChain.lean": {
+  "count": 1659,
+  "locations": [
+   {
+    "lines": [
+     613,
+     613
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md"
+    ]
+   }
+  ],
+  "sha256": "be3c0f0ead3ebf13bc147c927c79aa5470d45a67739249d3b04a40d17281bf0d"
+ },
+ "src/Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean": {
+  "count": 769,
+  "locations": [
+   {
+    "lines": [
+     274,
+     274
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     311,
+     311
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     332,
+     332
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/08-assembly.md"
+    ]
+   }
+  ],
+  "sha256": "8871c7b007650900936033e9d830127bdd116de6fe04ce5f567a996714eea5a3"
+ },
+ "src/Formalism/SizeWindowBrackets/SChain.lean": {
+  "count": 252,
+  "locations": [
+   {
+    "lines": [
+     17,
+     17
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md",
+     "methods/07-height.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "notes/multiplicity-and-two.md",
+     "report/matrix.md",
+     "route/chapters/06.md"
+    ]
+   },
+   {
+    "lines": [
+     17,
+     35
+    ],
+    "records": [
+     "notes/character-window-history.md",
+     "notes/character-window-lineage.md",
+     "notes/flexible-geometry.md"
+    ]
+   }
+  ],
+  "sha256": "fbd9601bd93a72f7004d6de3f67737755a588631035c760f3e7f063c4c4a197f"
+ },
+ "src/Formalism/ThetaLiftIndependence/Statement.lean": {
+  "count": 301,
+  "locations": [
+   {
+    "lines": [
+     40,
+     40
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/G24-G35.md"
+    ]
+   }
+  ],
+  "sha256": "152e9f5bc1edaaa4f87f9d744808443e06e84c6f943938d03193729d2629255e"
+ },
+ "src/GroundTheory/AutomorphicForms/AdelicDixmierMalliavinProduct.lean": {
+  "count": 409,
+  "locations": [
+   {
+    "lines": [
+     67,
+     67
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C13-C16.md"
+    ]
+   }
+  ],
+  "sha256": "f91035bc48960a5b86b6d593b321ee659ce2ba5616df834cfcfe83c9007e5adc"
+ },
+ "src/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean": {
+  "count": 72,
+  "locations": [
+   {
+    "lines": [
+     30,
+     30
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "fe0315daadc59bc5e90cbc1dbbb6872d72724c53462ab865d4ff0d0051d1a05e"
+ },
+ "src/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/C2ConvergenceHypothesesNonempty.lean": {
+  "count": 65,
+  "locations": [
+   {
+    "lines": [
+     20,
+     20
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "615657346e33947c437b87e43059b031d0535d5c9a83afdd11a41133a2e9ae37"
+ },
+ "src/GroundTheory/ProfiniteCohomology/AdditiveHilbert.lean": {
+  "count": 101,
+  "locations": [
+   {
+    "lines": [
+     72,
+     72
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C13-C16.md"
+    ]
+   }
+  ],
+  "sha256": "0423045b8ba6b603105d927022785b4204c0a9280f725ab890fb770cf1903375"
+ },
+ "src/Main.lean": {
+  "count": 12,
+  "locations": [
+   {
+    "lines": [
+     4,
+     4
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "route/chapters/10.md"
+    ]
+   },
+   {
+    "lines": [
+     4,
+     12
+    ],
+    "records": [
+     "notes/analytic-reconstruction.md",
+     "notes/endpoint-appendix.md",
+     "report/graph.md",
+     "route/README.md"
+    ]
+   },
+   {
+    "lines": [
+     8,
+     8
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   }
+  ],
+  "sha256": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939"
+ },
+ "src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ArakelovVolumes/UpperBounds/DivStatementPfLC.lean": {
+  "count": 91,
+  "locations": [
+   {
+    "lines": [
+     26,
+     26
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/C01-C12.md"
+    ]
+   }
+  ],
+  "sha256": "88575ec7656e40439c78c9fa128c3946ee2ffa2463572cc451f69182a7f20a01"
+ },
+ "src/Statements.lean": {
+  "count": 16,
+  "locations": [
+   {
+    "lines": [
+     3,
+     16
+    ],
+    "records": [
+     "notes/analytic-reconstruction.md",
+     "notes/endpoint-appendix.md",
+     "report/graph.md"
+    ]
+   },
+   {
+    "lines": [
+     10,
+     10
+    ],
+    "records": [
+     "route/chapters/10.md"
+    ]
+   }
+  ],
+  "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf"
+ },
+ "src/Supplements/Kernels/MainTheorems.lean": {
+  "count": 16,
+  "locations": [
+   {
+    "lines": [
+     7,
+     7
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   },
+   {
+    "lines": [
+     9,
+     9
+    ],
+    "records": [
+     "ideas/catalogue.json",
+     "ideas/chapters/A12-A22.md",
+     "methods/03-endpoints.md",
+     "methods/frozen.json",
+     "methods/register.json",
+     "report/matrix.md",
+     "route/chapters/02.md"
+    ]
+   },
+   {
+    "lines": [
+     15,
+     15
+    ],
+    "records": [
+     "notes/endpoint-appendix.md"
+    ]
+   }
+  ],
+  "sha256": "1e734200b9b6a6d2a968743bd0c433d614bd6606cf538ac6d4f0ff70044dde53"
+ }
+}

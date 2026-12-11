@@ -1,0 +1,272 @@
+{
+  "label": "Artificial scoring example only, no observed model responses",
+  "synthetic": true,
+  "problems": [
+    "toy-1",
+    "toy-2"
+  ],
+  "models": [
+    "example-I",
+    "example-II"
+  ],
+  "replicates": 1,
+  "active_minutes": 15,
+  "assignments": [
+    {
+      "problem": "toy-1",
+      "model": "example-I",
+      "arm": "A",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "A",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-I",
+      "arm": "B",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "B",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-I",
+      "arm": "N",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "A",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-I",
+      "arm": "S",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-I",
+      "arm": "W",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-I",
+      "arm": "C",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-I",
+      "arm": "O",
+      "replicate": 0,
+      "result": "fail",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-II",
+      "arm": "A",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "A",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-II",
+      "arm": "B",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "B",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-II",
+      "arm": "N",
+      "replicate": 0,
+      "result": "abstain",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-II",
+      "arm": "S",
+      "replicate": 0,
+      "result": "abstain",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-II",
+      "arm": "W",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-II",
+      "arm": "C",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-1",
+      "model": "example-II",
+      "arm": "O",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-I",
+      "arm": "A",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "B",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-I",
+      "arm": "B",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "B",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-I",
+      "arm": "N",
+      "replicate": 0,
+      "result": "timeout",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-I",
+      "arm": "S",
+      "replicate": 0,
+      "result": "timeout",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-I",
+      "arm": "W",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-I",
+      "arm": "C",
+      "replicate": 0,
+      "result": "timeout",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-I",
+      "arm": "O",
+      "replicate": 0,
+      "result": "timeout",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-II",
+      "arm": "A",
+      "replicate": 0,
+      "result": "fail",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-II",
+      "arm": "B",
+      "replicate": 0,
+      "result": "fail",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-II",
+      "arm": "N",
+      "replicate": 0,
+      "result": "fail",
+      "signature": "neither",
+      "expert_minutes": 0
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-II",
+      "arm": "S",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-II",
+      "arm": "W",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-II",
+      "arm": "C",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 15
+    },
+    {
+      "problem": "toy-2",
+      "model": "example-II",
+      "arm": "O",
+      "replicate": 0,
+      "result": "pass",
+      "signature": "neither",
+      "expert_minutes": 0
+    }
+  ],
+  "availability": {
+    "toy-1": 1,
+    "toy-2": 0
+  }
+}

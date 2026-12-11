@@ -1,0 +1,3771 @@
+{
+ "declarations": {
+  "1022210": {
+   "file": "Main.lean",
+   "line": 4,
+   "name": "riemannHypothesis"
+  },
+  "1022211": {
+   "file": "Main.lean",
+   "line": 6,
+   "name": "riemannZeta_eq_zero_re"
+  },
+  "1022212": {
+   "file": "Main.lean",
+   "line": 8,
+   "name": "LFunction_ne_zero_of_half_lt_re"
+  },
+  "1022213": {
+   "file": "Main.lean",
+   "line": 10,
+   "name": "LFunction_eq_zero_re"
+  },
+  "1022214": {
+   "file": "Main.lean",
+   "line": 12,
+   "name": "LFunction_eq_zero_re_of_isPrimitive"
+  },
+  "105004": {
+   "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CenterLocalUnitaryGroupFinitePlaceScalar.lean",
+   "line": 37,
+   "name": "GlobalTheory.CenterLocU.cayley_unitary"
+  },
+  "105008": {
+   "file": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CenterLocalUnitaryGroupFinitePlaceScalar.lean",
+   "line": 144,
+   "name": "GlobalTheory.CenterLocU.scalar_of_comm_UJ"
+  },
+  "1063434": {
+   "file": "Statements.lean",
+   "line": 10,
+   "name": "DirichletLZerosOnLine"
+  },
+  "1063436": {
+   "file": "Supplements/Kernels/MainTheorems.lean",
+   "line": 7,
+   "name": "allChi"
+  },
+  "1063437": {
+   "file": "Supplements/Kernels/MainTheorems.lean",
+   "line": 9,
+   "name": "rhOfAll"
+  },
+  "15253": {
+   "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+   "line": 286,
+   "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.theta"
+  },
+  "15274": {
+   "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+   "line": 458,
+   "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.IsFinMaps"
+  },
+  "15278": {
+   "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+   "line": 493,
+   "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.IsMatched"
+  },
+  "15286": {
+   "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+   "line": 559,
+   "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.StepBeta"
+  },
+  "15287": {
+   "file": "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean",
+   "line": 571,
+   "name": "GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.StepAlpha"
+  },
+  "213414": {
+   "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/LbIsoOfCoboundary.lean",
+   "line": 112,
+   "name": "GlobalTheory.FlagHodge.isUnit_allDet"
+  },
+  "213415": {
+   "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/LbIsoOfCoboundary.lean",
+   "line": 123,
+   "name": "GlobalTheory.FlagHodge.lbIso_detOm_Llam"
+  },
+  "232335": {
+   "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/PowerValuationLowerBoundSumPowTwelveStatement.lean",
+   "line": 6,
+   "name": "GlobalTheory.T.powerValuationLowerBound_sum_pow_twelve"
+  },
+  "254339": {
+   "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricDenominatorOfZetaDenominators.lean",
+   "line": 39,
+   "name": "GlobalTheory.ToricDenomRow.toricDenominator"
+  },
+  "254347": {
+   "file": "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatements.lean",
+   "line": 21,
+   "name": "GlobalTheory.JoinFun.joinOut_of_lat"
+  },
+  "289846": {
+   "file": "Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean",
+   "line": 194,
+   "name": "GlobalTheory.LocalData.isLocalField"
+  },
+  "318097": {
+   "file": "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/BigImageThirdCondition.lean",
+   "line": 24,
+   "name": "GlobalTheory.AdmGThreeRest.litBurnside_host"
+  },
+  "425235": {
+   "file": "Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean",
+   "line": 103,
+   "name": "GlobalTheory.SquareComm.finRel"
+  },
+  "46433": {
+   "file": "Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean",
+   "line": 107,
+   "name": "GlobalTheory.WeilM.thetaSum"
+  },
+  "468538": {
+   "file": "Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean",
+   "line": 36,
+   "name": "GlobalTheory.SquareSt.ThetaIntegralsAgree"
+  },
+  "474831": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean",
+   "line": 41,
+   "name": "UpperTheory.V.vwinAt_of_joint"
+  },
+  "475198": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean",
+   "line": 249,
+   "name": "UpperTheory.V.Alg.LemmaP"
+  },
+  "475433": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/MainCotSpan.lean",
+   "line": 32,
+   "name": "UpperTheory.V.Alg.M.main_holds"
+  },
+  "475612": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/LemmaP.lean",
+   "line": 256,
+   "name": "UpperTheory.V.Alg.lemmaP"
+  },
+  "475689": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean",
+   "line": 111,
+   "name": "UpperTheory.V.Alg.LemmaM"
+  },
+  "479514": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean",
+   "line": 104,
+   "name": "UpperTheory.V.FW.ferreroWashington"
+  },
+  "482631": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean",
+   "line": 86,
+   "name": "UpperTheory.V.HV.sumIn"
+  },
+  "482677": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean",
+   "line": 16,
+   "name": "UpperTheory.V.HV.pointHV_of_counts"
+  },
+  "482687": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean",
+   "line": 22,
+   "name": "UpperTheory.V.HV.PlusLe"
+  },
+  "482731": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean",
+   "line": 50,
+   "name": "UpperTheory.V.HV.sumOut"
+  },
+  "484240": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean",
+   "line": 7,
+   "name": "UpperTheory.V.Win.exc"
+  },
+  "484259": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean",
+   "line": 24,
+   "name": "UpperTheory.V.Win.partA"
+  },
+  "484278": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean",
+   "line": 6,
+   "name": "UpperTheory.V.Win.window1"
+  },
+  "499756": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean",
+   "line": 33,
+   "name": "UpperTheory.V.HV.DescentVanishingReductions.countII_and_countIII_of_printsH_of_sp4In"
+  },
+  "500262": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean",
+   "line": 110,
+   "name": "UpperTheory.V.Z.J.propGK_of_numberU3U_of_oneCharU"
+  },
+  "500574": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean",
+   "line": 49,
+   "name": "UpperTheory.V.Z.J.count_i_of_printed_bound_k_kato_automorphy"
+  },
+  "502037": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean",
+   "line": 4,
+   "name": "UpperTheory.One.vwin_of_row"
+  },
+  "502100": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean",
+   "line": 25,
+   "name": "UpperTheory.V.HV.DescentVanishingReductions.vwin_of_hypotheses_H_E_alt"
+  },
+  "508304": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/FerreroWashington.lean",
+   "line": 7,
+   "name": "UpperTheory.V.Published.FerreroWashington"
+  },
+  "511432": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/BoxPresOf.lean",
+   "line": 149,
+   "name": "UpperTheory.V.U3.boxPres"
+  },
+  "511737": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelEx.lean",
+   "line": 156,
+   "name": "UpperTheory.V.U3.exists_model"
+  },
+  "511795": {
+   "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelUpper.lean",
+   "line": 103,
+   "name": "UpperTheory.V.U3.model_upper"
+  },
+  "514581": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+   "line": 7,
+   "name": "Claim.factor_ne_zero"
+  },
+  "514582": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+   "line": 23,
+   "name": "Claim.prim_zero"
+  },
+  "514583": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+   "line": 35,
+   "name": "Claim.gamma_ne_zero"
+  },
+  "514584": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+   "line": 42,
+   "name": "Claim.prim_reflect"
+  },
+  "514585": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean",
+   "line": 59,
+   "name": "Claim.strip"
+  },
+  "514589": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean",
+   "line": 11,
+   "name": "UpperTheory.Top.topDesWin"
+  },
+  "514602": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+   "line": 12,
+   "name": "UpperTheory.Top.VVle"
+  },
+  "514612": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean",
+   "line": 20,
+   "name": "UpperTheory.Top.fieldChi"
+  },
+  "514616": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean",
+   "line": 8,
+   "name": "UpperTheory.Top.hostOfField"
+  },
+  "514617": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean",
+   "line": 17,
+   "name": "UpperTheory.Top.supplyOfAdm"
+  },
+  "514623": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean",
+   "line": 5,
+   "name": "UpperTheory.Top.imprimitive"
+  },
+  "514632": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+   "line": 7,
+   "name": "UpperTheory.FinalTheorems.everyCharacter_of_row"
+  },
+  "514688": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/Supply.lean",
+   "line": 25,
+   "name": "UpperTheory.Top.FReq.at_of_from"
+  },
+  "514702": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/TwistForm.lean",
+   "line": 14,
+   "name": "UpperTheory.Top.TwistForm"
+  },
+  "514704": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean",
+   "line": 5,
+   "name": "UpperTheory.Top.winPairs"
+  },
+  "514708": {
+   "file": "Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+   "line": 26,
+   "name": "UpperTheory.Top.zeroFreeAll_of_topG"
+  },
+  "519413": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean",
+   "line": 122,
+   "name": "Deduction.CharacterBalance.askExp"
+  },
+  "519414": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean",
+   "line": 200,
+   "name": "Deduction.ch_balance"
+  },
+  "519419": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean",
+   "line": 56,
+   "name": "Deduction.CharacterBalanceMoves.sum_Th"
+  },
+  "519426": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean",
+   "line": 283,
+   "name": "Deduction.CharacterBalanceMoves.core"
+  },
+  "519427": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean",
+   "line": 343,
+   "name": "Deduction.ch_core"
+  },
+  "519428": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean",
+   "line": 11,
+   "name": "Deduction.ch_top_main_eq"
+  },
+  "519430": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/CharFamilyLFunctionNeZeroOfOneLeRe.lean",
+   "line": 9,
+   "name": "Deduction.charFamily_LFunction_ne_zero_of_one_le_re"
+  },
+  "519441": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/IteratedDerivLaplace.lean",
+   "line": 84,
+   "name": "Deduction.iteratedDeriv_laplace"
+  },
+  "519452": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean",
+   "line": 10,
+   "name": "Deduction.landau_coeff"
+  },
+  "519454": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean",
+   "line": 24,
+   "name": "Deduction.landau_dichotomy"
+  },
+  "519456": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean",
+   "line": 9,
+   "name": "Deduction.landau_growth_contra"
+  },
+  "519459": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauNearest.lean",
+   "line": 36,
+   "name": "Deduction.landau_nearest"
+  },
+  "519461": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean",
+   "line": 19,
+   "name": "Deduction.landau_pole_asym"
+  },
+  "519464": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LogDerivLocal.lean",
+   "line": 9,
+   "name": "Deduction.logDeriv_local"
+  },
+  "519467": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean",
+   "line": 27,
+   "name": "Deduction.windowHyp_of_rpow"
+  },
+  "519470": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean",
+   "line": 29,
+   "name": "Deduction.windowHypU_of_windowHyp"
+  },
+  "519471": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean",
+   "line": 11,
+   "name": "Deduction.zeroFree_of_rpow_window"
+  },
+  "519474": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean",
+   "line": 18,
+   "name": "Deduction.landau_tails_chernoff"
+  },
+  "519476": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean",
+   "line": 80,
+   "name": "Deduction.landau_tails"
+  },
+  "519478": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean",
+   "line": 40,
+   "name": "Deduction.landau_window_key"
+  },
+  "519480": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean",
+   "line": 83,
+   "name": "Deduction.landau_window"
+  },
+  "519482": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean",
+   "line": 27,
+   "name": "Deduction.landau_window_ineq"
+  },
+  "519483": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean",
+   "line": 13,
+   "name": "Deduction.lemmaL"
+  },
+  "519492": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiModOne.lean",
+   "line": 115,
+   "name": "Deduction.mellin_Gchi_modOne"
+  },
+  "519497": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean",
+   "line": 65,
+   "name": "Deduction.mellin_Gchi_of_ne_one_ramp"
+  },
+  "519498": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean",
+   "line": 116,
+   "name": "Deduction.mellin_Gchi_of_ne_one"
+  },
+  "519505": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean",
+   "line": 22,
+   "name": "Deduction.poleData_abstract"
+  },
+  "519508": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean",
+   "line": 137,
+   "name": "Deduction.poleData_char"
+  },
+  "519510": {
+   "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean",
+   "line": 248,
+   "name": "Deduction.poleData"
+  },
+  "531298": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean",
+   "line": 26,
+   "name": "UpperTheory.Gal.Desc.weakAll"
+  },
+  "531299": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean",
+   "line": 28,
+   "name": "UpperTheory.Gal.Desc.desc"
+  },
+  "531305": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean",
+   "line": 127,
+   "name": "UpperTheory.Gal.Desc.desc_of"
+  },
+  "532846": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+   "line": 20,
+   "name": "UpperTheory.Gal.Int.coreAll_of"
+  },
+  "532848": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean",
+   "line": 27,
+   "name": "UpperTheory.Gal.Int.galoisLocalGlobal_of_geometry_lift"
+  },
+  "533517": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean",
+   "line": 6,
+   "name": "UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter"
+  },
+  "544069": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThkBaseEisCont.lean",
+   "line": 17,
+   "name": "GlobalTheory.ThK.Dbl.eisContinues_of_k"
+  },
+  "545101": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean",
+   "line": 54,
+   "name": "UpperTheory.GalStar.PropsB"
+  },
+  "545102": {
+   "file": "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean",
+   "line": 69,
+   "name": "UpperTheory.GalStar.Row0b"
+  },
+  "546375": {
+   "file": "Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/RecTExists.lean",
+   "line": 20,
+   "name": "UpperTheory.Zero.LLC.recTExists"
+  },
+  "551907": {
+   "file": "Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean",
+   "line": 112,
+   "name": "QH.pairEx"
+  },
+  "552448": {
+   "file": "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean",
+   "line": 12,
+   "name": "UpperTheory.Comparison₂.core_gm"
+  },
+  "552455": {
+   "file": "Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean",
+   "line": 8,
+   "name": "UpperTheory.Comparison₂.formB"
+  },
+  "552460": {
+   "file": "Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean",
+   "line": 41,
+   "name": "UpperTheory.Comparison₂.level_family"
+  },
+  "552477": {
+   "file": "Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean",
+   "line": 38,
+   "name": "UpperTheory.Comparison₂.sigA_le"
+  },
+  "552487": {
+   "file": "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean",
+   "line": 17,
+   "name": "UpperTheory.Comparison₂.windowInequality_of_artinInputs"
+  },
+  "552897": {
+   "file": "Development/AutomorphicArithmetic/ShortNorms/Primes.lean",
+   "line": 5,
+   "name": "UpperTheory.T3.shortNorm"
+  },
+  "552913": {
+   "file": "Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean",
+   "line": 159,
+   "name": "UpperTheory.T3.hostOfFieldOf"
+  },
+  "552922": {
+   "file": "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+   "line": 13,
+   "name": "UpperTheory.T3.supplyOfAdmOf"
+  },
+  "553980": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean",
+   "line": 11,
+   "name": "ChowFormHeightComparison₂.chow_form_height_comparison"
+  },
+  "554288": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean",
+   "line": 13,
+   "name": "PositivityTheory.Xj7N.small_sections_injective"
+  },
+  "554289": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean",
+   "line": 20,
+   "name": "PositivityTheory.Xj7N.Inj.small_sections_injective_of_self_intersection_bound"
+  },
+  "554318": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean",
+   "line": 10,
+   "name": "SelfIntersectionVolumeEstimates.SmallSectionsInject"
+  },
+  "555072": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SeesawFirstReductionLevel.lean",
+   "line": 25,
+   "name": "GlobalTheory.SqStepK.seesaw_first_reduction"
+  },
+  "555221": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean",
+   "line": 79,
+   "name": "GlobalTheory.SquareAgree.theta_kernels_agree_up_to_scalar"
+  },
+  "555222": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean",
+   "line": 189,
+   "name": "GlobalTheory.T.twisted_theta_kernels_agree_up_to_scalar"
+  },
+  "555481": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean",
+   "line": 17,
+   "name": "GlobalTheory.SquareAgree.twisted_theta_integrals_agree"
+  },
+  "555558": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean",
+   "line": 76,
+   "name": "GlobalTheory.SqStepBig.theta_tower_step_norm_identity"
+  },
+  "556496": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+   "line": 810,
+   "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin"
+  },
+  "557167": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsExtraTer.lean",
+   "line": 13,
+   "name": "GlobalTheory.AdmGThreeRest.main_alt_alt"
+  },
+  "557958": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+   "line": 34,
+   "name": "GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt"
+  },
+  "559048": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+   "line": 44,
+   "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound"
+  },
+  "559049": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+   "line": 69,
+   "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching"
+  },
+  "559312": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean",
+   "line": 16,
+   "name": "SelfIntersectionVolumeEstimates.topCovolSlim2_use_alt_alt"
+  },
+  "559334": {
+   "file": "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean",
+   "line": 33,
+   "name": "UpperTheory.Top.shape_closed_link_n_of_green"
+  },
+  "655523": {
+   "file": "Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean",
+   "line": 8,
+   "name": "PositivityTheory.SiegelWeilFormula.Fin.siegelWeilStd"
+  },
+  "66978": {
+   "file": "Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean",
+   "line": 131,
+   "name": "GlobalTheory.TopStep.mem_stdAt"
+  },
+  "673387": {
+   "file": "Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean",
+   "line": 13,
+   "name": "PositivityTheory.Lit1.PTN.nineAddFS_V"
+  },
+  "673388": {
+   "file": "Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean",
+   "line": 18,
+   "name": "PositivityTheory.Lit1.PTN.poitouTateNormalised_holds"
+  },
+  "685973": {
+   "file": "Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean",
+   "line": 101,
+   "name": "PositivityTheory.RgEis.Hd.eisBL"
+  },
+  "698202": {
+   "file": "Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean",
+   "line": 200,
+   "name": "PositivityTheory.ThKG.Leaves.kBeta"
+  },
+  "698203": {
+   "file": "Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean",
+   "line": 220,
+   "name": "PositivityTheory.ThKG.Leaves.kAlpha"
+  },
+  "700169": {
+   "file": "Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean",
+   "line": 43,
+   "name": "GlobalTheory.ThK.Dbl.IsGrowForm"
+  },
+  "700172": {
+   "file": "Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean",
+   "line": 11,
+   "name": "GlobalTheory.ThK.Dbl.SiegelWeilStd"
+  },
+  "702927": {
+   "file": "Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean",
+   "line": 26,
+   "name": "PositivityTheory.ThKR.theoremK_head2"
+  },
+  "715358": {
+   "file": "Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean",
+   "line": 85,
+   "name": "Formalism.FrobeniusOrbits.ThickExists.noRel_image"
+  },
+  "715360": {
+   "file": "Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean",
+   "line": 181,
+   "name": "Formalism.FrobeniusOrbits.hostThickExists"
+  },
+  "719873": {
+   "file": "Formalism/GammaFactorNonvanishing/CritLine.lean",
+   "line": 29,
+   "name": "Formalism.VW.rh_of_every"
+  },
+  "719874": {
+   "file": "Formalism/GammaFactorNonvanishing/RhOfRight.lean",
+   "line": 5,
+   "name": "Formalism.VW.rh_of_right"
+  },
+  "759669": {
+   "file": "Formalism/LatticeSlopes/LatticeSlopesProofs/OrthSum.lean",
+   "line": 84,
+   "name": "Formalism.F.degree_le_rank_mul_maxSlope_of_injective"
+  },
+  "759684": {
+   "file": "Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeInequality.lean",
+   "line": 111,
+   "name": "Formalism.F.slopeInequality_of"
+  },
+  "760896": {
+   "file": "Formalism/LocalRingCardinality/Params.lean",
+   "line": 6,
+   "name": "Formalism.BasicNotions.Ranks"
+  },
+  "761091": {
+   "file": "Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean",
+   "line": 76,
+   "name": "Formalism.BasicNotions.D7"
+  },
+  "773447": {
+   "file": "Formalism/LocalToGlobal/Columns/StdLatUnimodular.lean",
+   "line": 558,
+   "name": "Formalism.L2.Col.mem_localization_standardLattice"
+  },
+  "903102": {
+   "file": "Formalism/SharpRestriction/GlobalSchurBounds/QuadraticLogDerivCongr.lean",
+   "line": 76,
+   "name": "Formalism.MainNotions.Lnk.eqTT"
+  },
+  "903103": {
+   "file": "Formalism/SharpRestriction/GlobalSchurBounds/QuadraticLogDerivCongr.lean",
+   "line": 87,
+   "name": "Formalism.MainNotions.Lnk.sum_TT"
+  },
+  "904346": {
+   "file": "Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean",
+   "line": 97,
+   "name": "Formalism.MainNotions.ChainTied"
+  },
+  "906884": {
+   "file": "Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean",
+   "line": 132,
+   "name": "Formalism.MainNotions.ColumnSystems.Pf.key_minor_dvd"
+  },
+  "906885": {
+   "file": "Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean",
+   "line": 157,
+   "name": "Formalism.MainNotions.ColumnSystems.Pf.kW_ord"
+  },
+  "932730": {
+   "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean",
+   "line": 105,
+   "name": "Formalism.HC.Level.ofSub"
+  },
+  "932732": {
+   "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean",
+   "line": 121,
+   "name": "Formalism.HC.Level.cyc"
+  },
+  "933521": {
+   "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+   "line": 68,
+   "name": "Formalism.HC.level_of_tiedWin"
+  },
+  "933522": {
+   "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+   "line": 83,
+   "name": "Formalism.HC.zeroFreeOn_of_tiedWin"
+  },
+  "933523": {
+   "file": "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean",
+   "line": 90,
+   "name": "Formalism.HC.zeroFreeOn_of_tiedWin_cyc"
+  },
+  "935564": {
+   "file": "Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean",
+   "line": 507,
+   "name": "Formalism.LFunctionChainParameters.ThickSetMeanBounds.proposition_size_bound"
+  },
+  "935992": {
+   "file": "Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean",
+   "line": 274,
+   "name": "Formalism.LFunctionChainParameters.characterSumData.ortho_coset"
+  },
+  "935993": {
+   "file": "Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean",
+   "line": 311,
+   "name": "Formalism.LFunctionChainParameters.characterSumData.orthogonality_ramified"
+  },
+  "936646": {
+   "file": "Formalism/SizeWindowBrackets/SChain.lean",
+   "line": 17,
+   "name": "Formalism.LFunctionChainParameters.LChain.SizeData₂"
+  }
+ },
+ "inputs": {
+  "reconstruction-audit/flexible-map.json": "0c8ad5d5aeb7e5b7cfa45954fce038d1adbabcc367c9e47b5e7599f5ea70063e",
+  "reconstruction-v2/junction-routes.json": "d364e6f61cc07438bbe667733953569465e56a7071c53ceac709c870e8b2a4d0",
+  "reconstruction-v3-1/additional-operations-v31.csv": "2679b32d46038b56098fda72d05551a3d9511da4db3ffbb8d6a0ef8dc0cc44de",
+  "reconstruction-v3-1/junctions-v31.csv": "f903408a5995b3998402fef1e1f59e214ff68bca3ba754153eb9aac15f8bf89f",
+  "reconstruction-v3-1/operations-v31.csv": "97de24e66b56796702593cff20981d7041daeb15508d762d06a4a986532076ab",
+  "reconstruction-v3-4-followup/ledger-3-4a.csv": "d301cbbf90b59aa0fa0782f0f84ecb7ba6205dd9aed44da7e48e7ce247fce6f7"
+ },
+ "pair_masks": {
+  "A01": 2,
+  "A02": 2,
+  "A03": 2,
+  "A04": 2,
+  "A05": 2,
+  "A06": 2,
+  "A07": 2,
+  "A08": 2,
+  "A09": 2,
+  "A10": 2,
+  "A11": 2,
+  "A12": 2,
+  "A13": 2,
+  "A14": 2,
+  "A15": 2,
+  "A16": 2,
+  "A17": 2,
+  "A18": 2,
+  "A19": 2,
+  "A20": 2,
+  "A21": 2,
+  "G01": 2,
+  "G02": 2,
+  "G03": 2,
+  "G04": 2,
+  "G05": 2,
+  "G06": 2,
+  "G07": 2,
+  "G08": 2,
+  "G09": 3,
+  "G10": 2,
+  "G11": 2,
+  "G12": 2,
+  "G13": 2,
+  "G14": 2,
+  "G15": 2,
+  "G16": 2,
+  "G17": 2,
+  "G18": 2,
+  "G19": 2,
+  "G20": 2,
+  "G21": 2,
+  "G22": 2,
+  "G23": 3,
+  "G24": 2,
+  "G25": 2,
+  "G26": 2,
+  "G27": 2,
+  "G29": 2,
+  "G30": 2,
+  "G31": 2,
+  "G32": 2,
+  "G33": 2,
+  "G34": 2,
+  "G35": 2,
+  "G49": 2,
+  "G50": 2,
+  "G51": 2,
+  "R01": 2,
+  "R02": 2,
+  "R03": 2,
+  "R04": 2,
+  "R05": 2
+ },
+ "release": "40e56bab026552e089d7afcfeff08d2defb9c005",
+ "rows": [
+  {
+   "argument": "Assume a fixed finite family, 0<θ<1, λ=1+δ>1 and a single C. For each lower threshold choose Y beyond it with G(y)≤Cy^θ for every Y≤y≤Y^λ. For any η>0 use R(y)=|C|y^θ. Its weighted integral is |C|δ log Y, eventually ≤Y^η. Thus each η has arbitrarily late integral windows. Tied data may produce different hosts at different y. The fixed family identity in A07 is what makes this one hypothesis about G. The consumer formB uses C=1 and δ=λ−1.",
+   "id": "A01",
+   "kind": "operation",
+   "left": [
+    [
+     519471,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Whole good windows at arbitrarily late scales",
+   "pin_basis": "register",
+   "right": [
+    [
+     552455,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Fix a proposed zero s with β=Re s>½. Set m=min(β−½,½)>0 and θ=½+m/2. For K=e_D+e_L+7 and a construction ceiling ε₁>0 set ε=min(ε₁/2,m/(2(|K|+1))). Then 0<ε<ε₁ and Kε≤m/2. Obtain the ε-family only now. At y≥max(1,x₁), exponent monotonicity upgrades its y^(½+Kε) estimate to y^θ; ½<θ<min(1,β). The contradiction uses θ<β.",
+   "id": "A02",
+   "kind": "operation",
+   "left": [
+    [
+     933521,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Choose the loss after seeing the alleged zero",
+   "pin_basis": "register",
+   "right": [
+    [
+     933522,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Let Pχ(y)=ΣΛ(n)χ(n)(y/n−1)₊. The n-th Mellin integral on y≥n is n^(−s)[1/(s−1)−1/s]. For q=Re s>1 absolute summation costs ΣΛ(n)n^(−q)/[q(q−1)], finite. Expanding the absolutely convergent Euler product yields M Pχ(s)=−(L′/L)(s,χ)/[s(s−1)]. Integrals after centering feed A04 and the pole calculation.",
+   "id": "A03",
+   "kind": "operation",
+   "left": [
+    [
+     519497,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Smooth a prime-power cutoff and transform the ramp",
+   "pin_basis": "register",
+   "right": [
+    [
+     519498,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For nonprincipal χ write D=L′/L, analytic at 1 by boundary nonvanishing. Add yD(1), contributing D(1)/(s−1) to the transform. Its residue cancels −D(1). For modulus one write h=s−1 and ζ=h⁻¹+γ+O(h), so −(ζ′/ζ)/[s(s−1)]=h⁻²−(1+γ)h⁻¹+O(1). Subtract y log y and add (1+γ)y. The continuations now have removable singularities at one. Zeros elsewhere keep their residues.",
+   "id": "A04",
+   "kind": "operation",
+   "left": [
+    [
+     519492,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Center the sum to cancel the unwanted pole at one",
+   "pin_basis": "register",
+   "right": [
+    [
+     519508,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Away from s=0,1 suppose L(s) has a zero of order m at ρ. Factor L=(s−ρ)^m h with h(ρ)≠0. Hence D=m/(s−ρ)+h′/h and the transform residue is −m/[ρ(ρ−1)]. A regular nonzero value gives m=0. Finiteness of the family and isolated zeros of nonidentically-zero holomorphic functions give a locally finite pole set in Re s>0, including after removal at one.",
+   "id": "A05",
+   "kind": "operation",
+   "left": [
+    [
+     519464,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Read a zero and its multiplicity as a simple pole",
+   "pin_basis": "register",
+   "right": [
+    [
+     519505,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For real y, conjugating Gχ(y) gives Gχ⁻¹(y). Its real part is their half-sum. The continued family transform is Σᵢ(aᵢ/2)(Φχᵢ+Φχᵢ⁻¹). Multiplicities are nonnegative, and a zero at one index gives one positive integer in the sum. The residue is a common nonzero factor −1/[ρ(ρ−1)] times a positive real S. For real ρ in the open strip its residue is positive. The real-axis branch in A14 uses that sign.",
+   "id": "A06",
+   "kind": "operation",
+   "left": [
+    [
+     519510,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Keep shared zeros visible in a positive character combination",
+   "pin_basis": "register",
+   "right": [
+    [
+     519483,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Fix the primitive target ψ of modulus N and let H=⟨ψ⟩ in the finite character group of level N. K is the finite SET image of H under primitive induction; duplicate images are removed. For χ=ψ, its conductor is N, its change of level is the identity and its primitive representative is ψ itself. Thus exponent one supplies ψ∈K. Inversion commutes with primitive induction because induction commutes with inversion and the two conductors divide one another. The trivial element maps to the unique conductor-one character. Write o=|H|. Level.ofSub has psK=none, which makes the weights a₁=1 and aχ=1/(3o+1)>0 for χ≠1. All these depend only on ψ.\n\nFor every y, separate the conductor-one term of the finite sum. On 1≤n≤⌊y⌋ the ramp (y/n−1)₊ equals y/n−1. The zero index contributes zero. For ψ′∈K nonprincipal the two definitions have identical logarithmic-derivative corrections. For a primitive principal ψ′ its level is one, so ψ′(n)=1 at every integer and the principal corrections agree. This proves both the real identity G_F(y)=G_Λ(y) and ZeroFree(F,θ)↔∀ψ′∈K, ZeroFreeAbove(ψ′,θ). It is an equality of the observable at all arguments, including its weights, before any window is selected.\n\nAssume the arithmetic producer gives a window for this level. At each y its bound on G_Λ(y) transfers to this same G_F(y). If L(ρ,ψ)=0 with θ<Re ρ<1, the index ⟨ψ,ψ∈K⟩ gives mψ(ρ)≥1. The half-sum of χ and χ⁻¹ in A06 yields Sρ=½Σaχ(mχ(ρ)+mχ⁻¹(ρ))≥aψ/2>0. The nonzero residue −Sρ/[ρ(ρ−1)] and its positive real sign for real ρ feed respectively both branches of A14. The output on K therefore applies to the named ψ. The nonprincipal weights alone need no lower bound uniform over varying target ψ. A07 establishes identity and noncancellation for each fixed target. G01/G17 and the arithmetic bounds must supply the host and window to which that identity is applied.",
+   "id": "A07",
+   "kind": "operation",
+   "left": [
+    [
+     932730,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Keep one target inside a family and return to it",
+   "pin_basis": "register",
+   "right": [
+    [
+     932732,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Write g(u)=G_F(eᵘ), u≥0. The Jacobian dy/y=du takes [Y,Y^(1+δ)] exactly to [U,(1+δ)U]. Each summand of the ramp has absolute value ≤y for y≥1 using Λ(n)≤n, giving |g(u)|≤C₀e^(2u) after the centered terms and finite sum. For Re s>2, dominated differentiation uses uʲe^(−hu) on any closed sub-half-plane Re s≥2+h. Hence A_k(s)=(−1)^kΦ⁽ᵏ⁾(s)/k! equals the integral of g(u)uᵏe^(−su)/k!. The same k works for both centers.",
+   "id": "A08",
+   "kind": "operation",
+   "left": [
+    [
+     519470,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Move to log scale and differentiate a Laplace transform",
+   "pin_basis": "register",
+   "right": [
+    [
+     519483,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Fix δ>0 before U. Choose ℓ=2+6/δ, M=ℓ(1+δ), σ=M(ℓ+2), K=(1+δ/2)σ and k=⌈KU⌉ for U≥1. The weight w=uᵏe^(−σu)/k! peaks at u=k/σ, within 1/σ of the target center. Also k≥U. For any θ<σ, the exponential series gives w≤(σ−θ)^(−k)e^(−θu). This produces the interior estimate using the chosen U; tail estimates determine how large the fixed σ needs to be.",
+   "id": "A09",
+   "kind": "operation",
+   "left": [
+    [
+     519478,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Aim the peak of a high moment at the middle of the window",
+   "pin_basis": "register",
+   "right": [
+    [
+     519480,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Put b₋=σ−2−ℓ, b₊=σ−2+ℓ, both positive. Tilt the exterior integrand by exp(ℓ(U−u)) to the left, exp(ℓ(u−(1+δ)U)) to the right. Integrate on the full positive half-line using ∫uᵏe^(−bu)du/k!=b^(−k−1). The resulting costs are e^(ℓU)/b₊^(k+1) and e^(−MU)/b₋^(k+1). To compare with σ^(−k), use log(σ/b)≤(σ−b)/b. For b₋ the exponent is ≤1 because (σ−b₋)/b₋=1/(M−1), K=M(M−1), k<KU+1. For b₊ it is ≤0 since (1+δ/2)(ℓ−2)=ℓ+1 and ℓb₊≤(ℓ+1)σ. Both terms together cost ≤(1/b₊+e/b₋)σ^(−k), uniform in U. This absorbs the e^(2u) growth.",
+   "id": "A10",
+   "kind": "operation",
+   "left": [
+    [
+     519474,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Budget both tails separately from the favorable interval",
+   "pin_basis": "register",
+   "right": [
+    [
+     519476,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "With real g and w≥0, |∫gwe^(−itu)|+∫gw≤∫(|g|+g)w=2∫max(g,0)w. On the good interval g₊≤R; outside it g₊≤C₀e^(2u). Combining A08–A10 yields |A_k(σ+it)|+Re A_k(σ)≤C₁e^(ηU)/(σ−θ)^k simultaneously for every t, with C₁ independent of η,U,k,t. No absolute bound on g on the good interval is required.",
+   "id": "A11",
+   "kind": "operation",
+   "left": [
+    [
+     519452,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Use an upper bound even when negative excursions are huge",
+   "pin_basis": "register",
+   "right": [
+    [
+     519478,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Let E=σ−θ<σ. Let D be the smaller of E and the nearest pole distance at σ, taking D=E when that closed disk is empty. Every pole lies strictly left of σ. If some pole p has horizontal distance h=σ−Re p<D, a center σ+i Im p is distance h from p. Perturb its height by less than (D−h)/2 and (σ−D)/2. Only finitely many poles matter in the resulting compact positive-real-part disk. The difference of squared distances to two poles is affine in the height with nonzero slope if the ordinates differ. At equal ordinate unequal real parts strictly left of σ make equality impossible. Avoid the finitely many ties. The unique nearest pole then has distance d<D. Choose a radius between d and the lesser of D and the next pole distance.",
+   "id": "A12",
+   "kind": "operation",
+   "left": [
+    [
+     519459,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Move the center to separate competing poles",
+   "pin_basis": "register",
+   "right": [
+    [
+     519480,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "At a unique nearest simple pole ρ to z, subtract c/(s−ρ), fill in its removable singularity, and take any circle centered at z of radius e strictly between d=|z−ρ| and the next obstruction. Cauchy gives |A_k(z)−c/(z−ρ)^(k+1)|≤M/e^k. Here e denotes a radius. The source uses e=(d+r)/2 inside the available open disk of radius r. A pole-free disk at the real center yields the same order bound M′/e^k there. Constants are independent of k.",
+   "id": "A13",
+   "kind": "operation",
+   "left": [
+    [
+     519461,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Subtract the nearest principal part and bound the analytic remainder",
+   "pin_basis": "register",
+   "right": [
+    [
+     519480,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "If A12’s horizontal strict inequality fails, a pole with real part >θ forces the disk of radius E about σ to meet a pole. For one at nearest distance D, D=|σ−ρ|≥σ−Re ρ≥D; equality forces the unique point ρ=σ−D on the real axis and D<E. For that ρ the residue c is positive, and Re A_k(σ)≥(c/D)D^(−k)−M/e^k. In the displaced case use the reverse triangle inequality at z and Re A_k(σ)≥−|A_k(σ)| at the pole-free real center. Both branches produce one fixed height, and |A_k(z)|+Re A_k(σ)≥b d^(−k)−B/e^k for every k, with 0<d<e<E and b>0.",
+   "id": "A14",
+   "kind": "operation",
+   "left": [
+    [
+     519454,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Handle a real pole and an off-axis pole separately",
+   "pin_basis": "register",
+   "right": [
+    [
+     519480,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Fix σ, the selected center, and radii d<e≤E=σ−θ. Set η=½ log(e/d)>0 before selecting U and k. For arbitrarily late U the upper bound holds for that k≥U at every height; the pole lower bound holds there for every k. Multiplication by e^k (radius e to the kth power) gives b exp(2ηU)≤b exp(2ηk)≤B+C₁exp(ηU), impossible as U→∞. Thus the interior pole cannot exist. Applying this at the retained index and joining the Re s≥1 branch yields the primitive conclusion.",
+   "id": "A15",
+   "kind": "operation",
+   "left": [
+    [
+     519480,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Make both estimates concern the same order and compare rates",
+   "pin_basis": "register",
+   "right": [
+    [
+     519483,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For Re s>1 the Euler-product logarithm converges absolutely. At Re s=1, t≠0, the product ζ(q)^3|L(q+it,χ)|⁴|L(q+2it,χ²)|≥1 for q>1 because 3+4cos v+cos 2v=2(1+cos v)²≥0 termwise at unramified prime powers. A zero gives O(q−1), contradicting the inequality. The same comparison covers nonreal χ at 1 since χ² is nonprincipal. For real nonprincipal χ, if L(1,χ)=0 then ζL is entire. Its coefficients aₙ=Σ_{d|n}χ(d) are nonnegative, and a_{m²}≥1 by inspecting the geometric sum at each prime. Taylor expansion from 2 to ½ with nonnegative coefficients would give Σaₙ/√n<∞ whereas the square subsequence dominates Σ1/m. This establishes nonvanishing at each ordinary point on the boundary. Internally the modulus-one branch also uses Mathlib’s totalized value ζ(1)=(γ−log(4π))/2≠0, since γ<2/3 and log(4π)>1. The public meromorphic assertion omits that pair.",
+   "id": "A16",
+   "kind": "operation",
+   "left": [
+    [
+     519430,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Give the boundary at real part one its own argument",
+   "pin_basis": "register",
+   "right": [
+    [
+     519483,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Let N>0 and let ψ be the primitive inducer of χ with f=cond χ dividing N. Restore the omitted Euler factors in absolute convergence and continue. If χ≠1 and s=1 then ψ≠1, since induction sends the principal character to the principal character. Thus the regular-point identity is valid under exactly χ≠1 or s≠1. For p|N each ψ(p)p^(−s) has modulus ≤p^(−Re s)<1 at Re s>0; if p|f it is zero. Therefore a zero with Re s>0 at an ordinary point descends to the primitive inducer, and a primitive nonvanishing value implies imprimitive nonvanishing at the same s.",
+   "id": "A17",
+   "kind": "operation",
+   "left": [
+    [
+     514581,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Descend to the conductor and restore nonzero Euler factors",
+   "pin_basis": "register",
+   "right": [
+    [
+     514582,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For primitive ψ the conductor of ψ⁻¹ is the same f: descent modulo a divisor commutes with inversion in both directions. If 0<Re s<1 and L(s,ψ)=0, use the completed equation for ψ⁻¹ at s. Its right side contains the known completed zero for ψ and hence vanishes. Its left side is the completion at 1−s for ψ⁻¹. Division by a nonzero archimedean factor recovers L(1−s,ψ⁻¹)=0. Inversion at 1−s is essential for nonreal characters.",
+   "id": "A18",
+   "kind": "operation",
+   "left": [
+    [
+     514583,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Reflect a primitive zero and keep track of its character",
+   "pin_basis": "register",
+   "right": [
+    [
+     514584,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "With a=0 for even ψ or a=1 for odd ψ, the archimedean factor is Γℝ(s+a)=π^(−(s+a)/2)Γ((s+a)/2). In the strip both (s+a)/2 and (1−s+a)/2 have positive real part. Gamma has neither poles there nor zeros, exponential factors never vanish, and |τ(ψ)|=√f ensures a nonzero root number. The primitive FE can therefore be read as a statement about ordinary zero sets on precisely that domain. Lean can apply the inverse FE in the direction multiplying a known zero, avoiding any division by a root number.",
+   "id": "A19",
+   "kind": "operation",
+   "left": [
+    [
+     514583,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Check the completion factor on the exact domain",
+   "pin_basis": "register",
+   "right": [
+    [
+     514584,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "At N=1 the sole Dirichlet L is ζ. Exclude s=1, and if ζ(s)=0 then s≠0 because ζ(0)=−½. For Re s<½ take t=1−s, so Re t>½ and t≠1. The functional equation gives ζ(1−t)=2(2π)^(−t)Γ(t)cos(πt/2)ζ(t). Its gamma and conductor factors are nonzero. A cosine zero would require t=2k+1 real; since Re t>½ and t≠1 this means t=3,5,…, so s is one of the excluded negative even integers. The right half-plane rules out the remaining zero. A right-hand zero directly contradicts N=1 nonvanishing.",
+   "id": "A20",
+   "kind": "operation",
+   "left": [
+    [
+     719873,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Specialize at modulus one and inspect ζ’s boundary exceptions",
+   "pin_basis": "register",
+   "right": [
+    [
+     1063437,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Start from the primitive result Hₚ for every primitive character obtained at the end of A15/16. For an arbitrary χ mod N let ψ be its primitive inducer of conductor f. Comparing the factors of the Euler products gives L(s,χ)=L(s,ψ)∏_{p|N,p∤f}(1−ψ(p)p^(−s)) at all regular points by continuation. The factor modulus bound from A17 applies in Re s>0. As induction sends 1 to 1, χ≠1 implies ψ≠1 even when s=1. Thus Hₚ implies H: for N≠0, Re s>½ and (χ≠1 or s≠1), L(s,χ)≠0. A principal character of any modulus has a simple meromorphic pole at 1; its finite factors there are positive and nonzero.\n\nFor any alleged open-strip zero of χ, the right half is handled by H itself. If 0<Re s<½ then s≠0,1; descend at that s to ψ. For parity a, define the classical completion (f/π)^((s+a)/2)Γ((s+a)/2)L(s,ψ). Its FE equals εψ times the completion of ψ⁻¹ at 1−s, with εψ=τ(ψ)/(iᵃ√f). One derivation is to apply Poisson summation in the residue classes to nᵃψ(n)exp(−πn²y/f). Its finite Fourier sum is ψ⁻¹(m)τ(ψ): multiplication by a unit proves it on the units, while primitivity gives a unit b≡1 mod f/p with ψ(b)≠1 for p|(m,f), forcing the nonunit coefficient to vanish. Parseval yields |τ|²=f. Mellin integration gives the stated gamma factor. At f=1 split the theta constant term; the elementary contribution is 1/(s−1)−1/s. Both gamma arguments have positive real part in the open-strip use, and all conductor factors are nonzero. Thus L(1−s,ψ⁻¹)=0 with Re(1−s)>½ and 1−s≠1, contradicting H. The pinned implementation uses the normalization with f^(s−½) on the right of the inverse’s FE, multiplying the already known zero. For a primitive target this same deduction omits descent.\n\nFor ζ, restrict H to the sole character at N=1. The case Re s>½ is immediate except at the public exclusion s=1. On the left, ζ(0)=−½ deals with the origin. The cosine calculation in A20 excludes every s other than −2(n+1), n∈ℕ, including the imaginary axis outside the strip. The public ζ exceptions thereby match exactly. The open-strip Dirichlet statements have no conclusion about new imprimitive zeros on Re s=0 (consider the factor 1−p^(−s)).\n\nDirect export check in Main.lean. Lines 4 and 6 use the identical term rhOfAll for the Mathlib RiemannHypothesis and the explicit ζ proposition. Line 8 uses allChi for H. Line 10 uses claimAll.2.1, including descent, for arbitrary-character strip zeros. Line 12 uses critAll, the direct primitive reflection, for primitive-character strip zeros. These are five declarations. Each implication after Hₚ now has a checked hypothesis and target.",
+   "id": "A21",
+   "kind": "operation",
+   "left": [
+    [
+     1063436,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Recover the five target statements from a common half-plane",
+   "pin_basis": "register",
+   "right": [
+    [
+     1022212,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Pull the fixed primitive character back through the level quotient and identify the four kernel conditions under the chosen cyclotomic host.",
+   "id": "G01",
+   "kind": "operation",
+   "left": [
+    [
+     514702,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Keep ψ while the cyclotomic host changes",
+   "pin_basis": "register",
+   "right": [
+    [
+     552922,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Average within the two congruence-restricted prime families. Control the weighted twists by the nested second moments and exclude the zero-density exceptions. Two Perron cutoffs handle the sum and logarithmic derivative tests. The conclusion is PairEx at these tests. It does not estimate the independent cohomology cost.",
+   "id": "G02",
+   "kind": "operation",
+   "left": [
+    [
+     551907,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Select auxiliary primes with several simultaneous requirements",
+   "pin_basis": "register",
+   "right": [
+    [
+     552922,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Use the identity class of the ray class field of ℚ(√−d) modulo M. With B=4dM², Chebotarev's parameter is ≤B, degree over the base is ≪B, and a possible exceptional zero has 1−β≫B⁻³. Subtract estimates at X and X(1+h), remove degree-two and ramified ideals, then select a generator equal to 1 modulo M. Writing 2α=a+b√−d gives 4p=a²+db², M∣b and 2M∣a−2−b, with ≫hX/(B⁴log X) primes. Linnik supplies the separate small progression prime. The supplement checks the absolute thresholds and the two Lean calls. The mathematical transfer closes for both prime estimates. G02's weighted twist requirements and G17's common design are audited separately.",
+   "id": "G03",
+   "kind": "operation",
+   "left": [
+    [
+     552897,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Supply prime norms and controlling estimates over short intervals",
+   "pin_basis": "register",
+   "right": [
+    [
+     514616,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "One pure definite unitary group, quasi-split at the finite places, carries the required simultaneous descent. The determinant of the restricted extended parameter gives the stable spherical image condition also in even rank.",
+   "id": "G04",
+   "kind": "operation",
+   "left": [
+    [
+     531305,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Realize many local specifications in one automorphic representation",
+   "pin_basis": "register",
+   "right": [
+    [
+     531299,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "A single global representation for each polarized cusp has the prescribed jumps, calculations at every required unramified place, crystallinity and the restricted WD tests for every admissible local-law dictionary.",
+   "id": "G05",
+   "kind": "operation",
+   "left": [
+    [
+     545101,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Attach an ℓ-adic Galois representation and compare it place by place",
+   "pin_basis": "register",
+   "right": [
+    [
+     545102,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Reduce the required Satake powers to a finite list and impose the integral spectral congruences simultaneously on the enlarged local test set. The definite rank change and approximation use the same seed at coreAll_of. This comparison alone never supplies the later moving-field estimate.",
+   "id": "G06",
+   "kind": "operation",
+   "left": [
+    [
+     532846,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Use congruences and integral realizations to pass between automorphic weights",
+   "pin_basis": "register",
+   "right": [
+    [
+     532848,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The criterion called OpenImageCondition contains a supplied RowT. The window construction applies the same row twice, once by packaging it as that condition. This is transport of representation compatibility, with no conclusion about an open subgroup. The distinct residual spanning argument is R05. The inherited name is retained to expose the classification error.",
+   "historical_example": {
+    "comparison": "Wiles takes a nonzero cohomology class, chooses a residual matrix detecting it and realizes the test by Frobenius. Repeating makes localization injective.",
+    "level": "Same operation",
+    "source": "Wiles (1995), proof of Thm 3.1, pp. 522–524",
+    "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+   },
+   "id": "G07",
+   "kind": "operation",
+   "left": [
+    [
+     502037,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Extract usable local information from a large Galois image",
+   "pin_basis": "register",
+   "right": [
+    [
+     514632,
+     null
+    ]
+   ],
+   "status": "scope"
+  },
+  {
+   "argument": "Use duality to express a strict localization kernel as a dual kernel with the complementary twist. On fixed inputs the finite support and tower stabilization arguments control individual pieces. On the top dyadic core the strict 2-primary group vanishes at every weight. The full moving group has additional components, so fixed-field finiteness does not imply the required uniform estimate.",
+   "historical_example": {
+    "comparison": "Wiles turns localization into a Selmer bound via Poitou–Tate. Validire identifies the relevant twisted wild kernel in a fixed field.",
+    "level": "Same operation",
+    "source": "Validire (2009), §2 and Thm 3.1, pp. 445–446",
+    "url": "https://www.numdam.org/article/JTNB_2009__21_2_439_0.pdf#page=8"
+   },
+   "id": "G08",
+   "kind": "operation",
+   "left": [
+    [
+     673387,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Bound a locally trivial global cohomology group by duality",
+   "pin_basis": "register",
+   "remaining": "For the surviving sign, bound the length uniformly after the dyadic field pair varies and before the coefficient primes are specified.",
+   "right": [
+    [
+     673388,
+     null
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "In the cyclotomic ℤℓ-tower over the abelian field K take X=lim Cl(Kₙ)[ℓ∞] under norm. The structure theorem and μ=0 make X finitely generated over ℤℓ. Beyond a finite layer, a prime over ℓ is totally ramified, so the next layer is disjoint from the Hilbert ℓ-class field. Reciprocity makes its class norm onto. Projection from X is then onto every sufficiently late class group. Thus dim over 𝔽ℓ of Cl(Kₙ)/ℓ is at most dim X/ℓX. Enlarge r for the finitely many earlier layers. Cardinality is at most ℓʳ. The specified roots, including i at 2, put K(μ_{ℓⁿ}) in the cyclotomic tower. The uniform exponent is a rank bound. The full class number may grow. This derivation supplies the tower-rank ingredient only; the conversion to ABound requires additional cohomology.",
+   "id": "G09",
+   "kind": "operation",
+   "left": [
+    [
+     508304,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Control every layer by passing to a cyclotomic tower",
+   "pin_basis": "register",
+   "right": [
+    [
+     479514,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Separate parity and the dyadic contribution. On the critical odd sign, the tower and finite small-twist estimates supply the corresponding budget. Add the separate dyadic bound. Recombination still takes the opposite odd-sign estimate in G14 as an input.",
+   "id": "G10",
+   "kind": "operation",
+   "left": [
+    [
+     482687,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Split the obstruction by parity and treat 2 separately",
+   "pin_basis": "register",
+   "right": [
+    [
+     482631,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Let a=⌊logℓ Z⌋ for Z≥1. If two distinct integers in [1,Z] are within the strict ball of radius ℓ⁻ᵃ about the same center, their difference is divisible by ℓ^(a+1)>Z, impossible. The union over R centers has at most R integers. Outside it every distance is at least ℓ⁻ᵃ, so substitution in ABound yields the FirstBound used by partA. Empty intervals and repeated centers only reduce the count. ABound and its centers are the input. Replacing < by ≤ in the ball would lose the extra power of ℓ.",
+   "id": "G11",
+   "kind": "operation",
+   "left": [
+    [
+     484240,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "At most one bounded integer can approach a fixed ℓ-adic center this closely",
+   "pin_basis": "register",
+   "right": [
+    [
+     484259,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "A uniform bound on the number of exceptions leaves a whole late interval on which each exceptional h with h≤x^Ct already satisfies h≤x^η. The forbidden middle range is avoided at every scale. Transport both endpoints to the required window.",
+   "id": "G12",
+   "kind": "operation",
+   "left": [
+    [
+     484240,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Choose an entire good interval after excluding exceptional twists",
+   "pin_basis": "register",
+   "right": [
+    [
+     484259,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "At a separating element, a product of nonzero integral trace differences can pay the valuations of its factors. The missing inequality must first relate those valuations to the strict length for the actual representation. At the level-602 example over the field of discriminant −11, four rank-three adjoints account for 2,940 of 3,780 abelian classes. That is a class count and does not give a density for the remaining refined Frobenius conditions.",
+   "historical_example": {
+    "comparison": "For any odd good prime r, the positive determinant of (r+1)I−Tᵣ bounds every primary part of rational torsion by divisibility.",
+    "level": "Same operation",
+    "source": "Lui (2019), eq. and Algorithm 4.3.1",
+    "url": "https://kevinlui.org/resources/thesis.pdf#page=40"
+   },
+   "id": "G13",
+   "kind": "operation",
+   "later": "On growing levels, for the two studied conductor-301 cubic orientations and their admitted fixed twists, a preassigned finite set of ordinary primes can be treated simultaneously at all the required weights and separating marks. The all-ordinary-prime version restricts the weight range. These quantifiers cannot be combined by taking a union.",
+   "left": [
+    [
+     500262,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Pay for all coefficient primes with one nonzero integer",
+   "pin_basis": "register",
+   "remaining": "For one marked element obtain finite weight-zero algebra, automorphy of the required characteristic-zero points and a sufficient sum of valuations at the same separating element. The positive GD progression rules out empty witnesses.",
+   "right": [
+    [
+     500574,
+     null
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "Partition primes according to the exceptional divisibility of the weight index. On the other part charge the sum of valuations to a nonzero integer. This gives a total estimate only with uniform control of both parts. Restriction and transfer handle a specified invariant piece, leaving components with varying conductor.",
+   "historical_example": {
+    "comparison": "On one discriminant interval, Ellenberg, Pierce and Wood split fields by the supply of small split primes. A worst-case charge covers exceptions and an improved bound covers the rest.",
+    "level": "Same reasoning",
+    "source": "Ellenberg–Pierce–Wood (2016), §2.1, pp. 5–6",
+    "url": "https://arxiv.org/pdf/1606.06103#page=5"
+   },
+   "id": "G14",
+   "kind": "operation",
+   "left": [
+    [
+     482731,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Separate the exceptional coefficient primes and sum the complementary cases",
+   "pin_basis": "register",
+   "remaining": "Control the complementary dyadic characters and the full range of weights, for all coefficient primes on the same growing pages. Computing an individual Selmer length can terminate with no suitable uniform rate.",
+   "right": [
+    [
+     482677,
+     null
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "With c≥1 and ν=2+8ε put κ=c^(1/ν)≥1, M≥max(1,y,Y₁,κ³,κ⁴⁰⁰), and X≥max(X₀,Mᴶ). Choose the pair at X^(1/J) first and receive W for that pair. Set Z=κW. For Z≤x≤Z^(3/2) put z=x/κ. Because W≥κ³, (κW)^(3/2)≤W². Thus W≤z≤W². Because z≥κ⁴⁰⁰, x⁴⁰⁰≤z⁴⁰¹. Since x≥z the exponential allowance increases, and x^ν=cz^ν aligns the frame order. These facts establish the monotone VVle transport for the same E. This is the local rescaling deduction from VWin and PairEx. Their production is separately recorded.",
+   "id": "G15",
+   "kind": "operation",
+   "left": [
+    [
+     514704,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Transport a window, its rank scale and its cutoff together",
+   "pin_basis": "register",
+   "right": [
+    [
+     552922,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For digits 0≤vᵢ<d use base B=4Ld. A forbidden relation j(b₂−b₁)=i(b₃−b₁) with 0<|i|,|j|≤L has digit coefficients of size <B. Reduction mod B and division, iterated, force the corresponding vector relation. On a common sphere, writing λ=i/j gives λ(λ−1)‖v₃−v₁‖²=0, contradicting distinctness. Pigeonhole among at most S(d−1)²+1 squared radii gives ≥dˢ/(S(d−1)²+1) encoded vectors. The range choice and translation of this density into frame data use the finite bounds in the source. Credit is recorded for the sphere idea. The coefficient-dependent base follows from the displayed estimate; the existence of an arithmetic host on this frame is G17.",
+   "id": "G16",
+   "kind": "operation",
+   "left": [
+    [
+     715358,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Build a dense progression-free set by encoding a sphere",
+   "pin_basis": "register",
+   "right": [
+    [
+     715360,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Keep the level, character, exponent and admissible family fixed for the given estimate. At each scale x use the geometric index i(x) and specialize the arithmetic inequality to that same index. The index may vary with x. The underlying windows and the constants must be the ones allowed by the theorem.",
+   "historical_example": {
+    "comparison": "Poonen requires a single hypersurface to be smooth, to contain specified points and to meet the given variety smoothly.",
+    "level": "Same reasoning",
+    "source": "Poonen (2002), Thms 1.3 and 3.3",
+    "url": "https://math.mit.edu/~poonen/papers/bertini.pdf#page=10"
+   },
+   "id": "G17",
+   "kind": "operation",
+   "later": "For a fixed character, one can instead seek the exact fixed observable on arbitrarily late power windows at every required exponent above one half. A bounded numerical window does not supply this quantifier.",
+   "left": [
+    [
+     552922,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Use one arithmetic host to satisfy both estimates",
+   "pin_basis": "register",
+   "remaining": "Give the simultaneous arithmetic inequality and design closure on the chosen family, or bound its fixed-character sampled sum on arbitrarily late full windows. A finite window or GRH-conditional estimate is insufficient.",
+   "right": [
+    [
+     514617,
+     null
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "At a finite place P of a number field, completion is a finite extension of ℚₚ. Its valuation ring is compact from its inverse system of finite residue quotients. This gives local compactness, the discrete valuation gives a nontrivial nonarchimedean topology, and the completion is complete. Its valuation agrees on the original field. recTExists uses this same completion as the input local field to local Langlands. The local-field assertion is obtained here; the existence and normalization of the local correspondence is a separate imported theorem.",
+   "id": "G18",
+   "kind": "operation",
+   "left": [
+    [
+     289846,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Use the local field attached to a place",
+   "pin_basis": "register",
+   "right": [
+    [
+     546375,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "At every fixed datum the large integral converges and the supported small integral has rapid quotient-height decay. Both maps are globally nonzero on the actual tests. Strict Jacquet exponents give square integrability, the unique global head gives factorization, and the stable auxiliary multiplicity inequality gives a single realization in the original discrete spectrum. The two periods therefore agree up to one nonzero scalar on every matched pair.",
+   "id": "G19",
+   "kind": "operation",
+   "left": [
+    [
+     46433,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Transfer a form through a theta kernel and identify its period",
+   "pin_basis": "register",
+   "right": [
+    [
+     15253,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Construct a common normalized GL induction at split finite places using the exact pinned zeta integrals when ramified; normalize spherical integrals when unramified. At inert places the target is hyperbolic and the two unimodular source spaces are complementary, so Yamana 1.4 gives the required quotient map and a nonzero common vacuum. At infinity Paul–Trapa 4.1 gives the same ordered Levi and the same two inducing weights after the specified determinant twists.",
+   "id": "G20",
+   "kind": "operation",
+   "left": [
+    [
+     15274,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Match test functions in a common quotient, place by place",
+   "pin_basis": "register",
+   "right": [
+    [
+     15278,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Full-rank tests at the split place surject on the small-source coinvariant. In a source Witt polarization the untransformed component of each expanding row is nonzero on the rational support. Adelic reduction, conjugated Heisenberg lattice/Schwartz bounds and lattice summation give |Θ| ≤ C_R H(h)^N T^(-R) on the reduced domain, proving ModInt for the same representative.",
+   "id": "G21",
+   "kind": "operation",
+   "left": [
+    [
+     425235,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Regularize a representative while preserving the information tested downstream",
+   "pin_basis": "register",
+   "right": [
+    [
+     468538,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Given both matched systems, historical real and finite Howe theorems imply the two actual global quotient kernels equal the finite-tensor kernels. PolMatch is onto on both sides. The graph is an automorphism, and Dixmier gives one nonzero scalar; So and constant approximants yield Match.",
+   "id": "G22",
+   "kind": "operation",
+   "left": [
+    [
+     555221,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Turn the graph of matched pairs into a single nonzero scalar",
+   "pin_basis": "register",
+   "right": [
+    [
+     555222,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Rational Darboux intertwiner on Schwartz; l is c times evaluation, c nonzero; the same c calibrates the lattice theta distribution. Both splittings coincide by invariant evaluation and rank-one generation. Base.IsGood is everywhere unramified, so the actual hyperbolic compact is hyperspecial, and its Iwasawa height yields precisely the historical flat family. Theorem 7.1 gives normalized probability average times 1 or 2.",
+   "id": "G23",
+   "kind": "operation",
+   "left": [
+    [
+     700172,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Compute a theta average from an Eisenstein special value, with its normalization",
+   "pin_basis": "register",
+   "right": [
+    [
+     702927,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The flat family's inducing module agrees with the pinned determinant character. Pass to a common compact at infinity and finitely many compact-open levels at finite places. Each summand is a standard flat section times an entire scalar. A rational hyperbolic flag and exterior powers bound the absolute determinant and its inverse on a j-block by Cⱼ ht₂(g)^(2j). Every exponential weight in a fixed Bernstein–Lapid stage is therefore dominated by an integer power of ht₂. A Lean growth test is continuous on the resulting stage. After clearing a common polar order, composition with this test is holomorphic; the right-half-plane series supplies the required initial family. This proves meromorphic continuation and weak holomorphy under the specified tests. Identifying a particular special value is the separate G23 comparison.",
+   "id": "G24",
+   "kind": "operation",
+   "left": [
+    [
+     700169,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Continue an Eisenstein family past its half-plane of convergence",
+   "pin_basis": "register",
+   "right": [
+    [
+     544069,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Weak separation holds on each supplied eligible grid. At a nonzero row, the fixed-grid comparison gives one archimedean test pair for that row space. The formal condition FunctionalsSeparate is used on that grid. No cross-grid identification, quantitative lower bound for the periods or uniformly small basis follows. See J18.",
+   "id": "G25",
+   "kind": "operation",
+   "left": [
+    [
+     559048,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Choose a common grid and ensure that its tests separate the required data",
+   "pin_basis": "register",
+   "right": [
+    [
+     559049,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For the stated integral model and full lattice, pull a Fubini–Study bundle back to the model of the image. Generically generating ratios give degree one on function fields. Bost–Gillet–Soulé's finite content and archimedean sphere formula yields the normalized Chow height. Projecting each of D+1 sphere blocks changes the integral by the difference of harmonic sums that occurs in the Chow correction. The constant metric shift contributes (D+1)d′t. The comparison supplies the requested bound with the factor [K:ℚ]. Full calculation and hypotheses are in the G26/G27 supplement. Model existence, generic generation, positivity and the metric data are inputs; they are used again in the grid and volume joins.",
+   "id": "G26",
+   "kind": "operation",
+   "left": [
+    [
+     553980,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Compare a self-intersection with a height via a Chow form",
+   "pin_basis": "register",
+   "right": [
+    [
+     559312,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Systems of parameters specialize any violating valuation to a horizontal trait. Semistable reduction supplies an adapted integral eigenframe and a primitive theta generator. Subcanonical bundle and Fourier–Jacobi comparison with the exact rational isotropic tests identifies the bounded cuspidal space at each embedding. The Gram extremum then controls the same model section.",
+   "id": "G27",
+   "kind": "operation",
+   "left": [
+    [
+     554289,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Count small lattice elements by small sections",
+   "pin_basis": "register",
+   "right": [
+    [
+     554288,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "In A/(w), from w²=p we get p=0. Every nonzero-index entry of u,u′ vanishes and M₀ₐ^(pᵉ)=N′₀ₐ. Writing Uₐ=ΣuᵦMᵦₐ and Vₐ=Σu′ᵦN′ᵦₐ gives V𝑐U₀^(pᵉ)=V₀U𝑐^(pᵉ) in the quotient, by commutativity. Hence w divides their difference. kW_ord uses precisely the divisibility of this minor. This gives one local factor. Repeating the calculation does not prove compatibility of denominators and places along the chain.",
+   "id": "G29",
+   "kind": "operation",
+   "left": [
+    [
+     906884,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Force a divisor in a minor by reducing the two products",
+   "pin_basis": "register",
+   "right": [
+    [
+     906885,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "An integral injective map sends a rank-r nonzero lattice L isomorphically to its image N⊆M. A norm bound C on L extends to its real span by integer dilation, rational homogeneity and continuity. The r-fold determinant norm is at most Cʳ, so covol(N)≤Cʳ covol(L). Thus μ(L)≤μ(N)+log C≤μmax(M)+log C. Nonzero L and injectivity force C>0. The numerical bound on the operator along the particular chain belongs to G31. The general lattice inequality follows without that estimate.",
+   "id": "G30",
+   "kind": "operation",
+   "left": [
+    [
+     759684,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Convert divisibility and metric size into a slope inequality",
+   "pin_basis": "register",
+   "right": [
+    [
+     759669,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Each extra differentiated transfer can add local orders and archimedean losses. The comparison uses a signed mean and an integral determinant on one chain. Relative determinant, finite tests and a normalized Bergman estimate on an admitted cover do not determine the absolute signed cost. A nonzero period alone gives no uniform divisibility.",
+   "historical_example": {
+    "comparison": "In CRT decoding every extra local order increases the guaranteed prime power while adding constraints to the very lattice used to bound size. The degree and multiplicities are chosen together.",
+    "level": "Same reasoning",
+    "source": "Guruswami–Sahai–Sudan (2000), §3.2, Thm 3 and Fig. 1",
+    "url": "https://people.csail.mit.edu/madhu/papers/2000/gss-conf.pdf#page=5"
+   },
+   "id": "G31",
+   "kind": "operation",
+   "later": "In the decoding comparison, each order buys one prime factor in evaluation while the lattice index pays a triangular exponent. In the orthogonal modular example a primitive coefficient survives repeated restriction. Neither fact gives the required theta-period gain.",
+   "left": [
+    [
+     936646,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Repeat lifts to buy multiplicity, balancing two opposing costs",
+   "pin_basis": "register",
+   "remaining": "Place the actual integral period, its derivative and signed global heights in a single moving chain and prove the uniform slope comparison on that same realization.",
+   "right": [
+    [
+     904346,
+     null
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "Fix the equivalences Top≃TT and Fin f≃Φ, and the equalities in IdentU. They give f=|Φ|, identify each logarithmic weight and test value, and transport the finite sums. Interchange t,j,ρ, then take real parts, obtaining D.Main(u)=Σt,j Re MAIN. The analogous ASK expansion uses Λ(n) and the positive part cut off at N≥a/w. Subtract on the same translation u to get the exact gap in ch_top. The identity follows from explicitly listed identification hypotheses. The geometric estimate on this gap is separately tested in G31; historical matching of coefficients is not a bound.",
+   "id": "G32",
+   "kind": "operation",
+   "left": [
+    [
+     519413,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Identify the main term under two descriptions before bounding excess",
+   "pin_basis": "register",
+   "right": [
+    [
+     519414,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For finite abelian A and inertia I, a primitive character value at pʲ is the mean over jfₚ+I by the inertia rule. Character orthogonality gives |A| when g equals the summation class and zero otherwise. Dividing by |Φ|=|A|/2 and |I| yields 2/|I| on that coset. Trivial inertia gives a mass of two at one point. Insert this termwise only for prime powers; Λ vanishes elsewhere. The resulting real weighted sum is consumed by ch_balance. The group calculation requires the Artin local-value identification for the host. That identification is a separately named source hypothesis.",
+   "id": "G33",
+   "kind": "operation",
+   "left": [
+    [
+     935992,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Fourier-invert a Frobenius class indicator and separate bad primes",
+   "pin_basis": "register",
+   "right": [
+    [
+     935993,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Averaging over the subgroup cancels each character that is nontrivial there. On the surplus in its annihilator, PrimRead identifies GPsi with that host’s primitive gχ. Apply EAtH.bdG at this same x. The annihilator has size 4o from the quotient decomposition; at most 4o terms each cost x^(1/2+ε). Thus the correction is at most 4o x^(1/2+ε). Take 1+4o≤x^ε for fixed level o. G02 and G17 carry the upstream estimate for the selected host. The projection, character count and readback at the G34 boundary close without an additional assumption.",
+   "id": "G34",
+   "kind": "operation",
+   "left": [
+    [
+     519426,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Average over a subgroup, keep its annihilator and bound extra survivors",
+   "pin_basis": "register",
+   "right": [
+    [
+     519427,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For Q=|TT|mb divide the four terms by Q, applying the frame and density bounds. Their total is ≤10 x^(1/2+13ε/8). After multiplying by x^(Cε) and using inverse density ≤x^ε, the coefficient is at most 26 at exponent 1/2+(C+21/8)ε. Demand x^(3ε/8)≥26 and absorb. The 4o extra survivors cost one more ε for 1+4o≤x^ε. C=eD+eL+3=5 yields 1/2+9ε. This is the scalar implication from explicit size, density, comparison and survivor inputs. The proofs producing them, including the per-index geometric bound, are tested separately.",
+   "id": "G35",
+   "kind": "operation",
+   "left": [
+    [
+     935564,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Normalize a bracket and account for every ε loss",
+   "pin_basis": "register",
+   "right": [
+    [
+     519427,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "On a supplied host with a fixed frame, the same-character finite oscillator and rational unitary pullback give the descended kernels and integral row and column maps. Under the embedded period identification these concern the same admissible words. Choosing such a host and keeping the comparison uniform are G17 and G31.",
+   "id": "G49",
+   "kind": "operation",
+   "left": [
+    [
+     761091,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Package one coherent system of spaces, lattices, periods and local valuations",
+   "pin_basis": "register",
+   "right": [
+    [
+     554318,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Ranks extends the given frame with k,m even, t odd, m≥2, m+3≤k, k+m−1+5≤t, 3m<t, m≤2ord≤k and m²≤k+m(t+1). The rank construction chooses even integers inside the scale bounds and t with the prescribed frame identity. Transport H₀ across R.toFrame=φ before applying the host-admission theorem. This preserves the original frame and the rank value. This verdict concerns the integer and parity schedule. Existence of the geometric objects at those ranks belongs to G17/G31; an admissible dual-pair range by itself gives no chain.",
+   "id": "G50",
+   "kind": "operation",
+   "left": [
+    [
+     760896,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Enforce permissible ranks, parities and signatures before a lift",
+   "pin_basis": "register",
+   "right": [
+    [
+     554318,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Transfer on the very same group, including split and spherical places, archimedean and central data, and the unnormalized Speh submodule exponent (a−1)e_j.",
+   "id": "G51",
+   "kind": "operation",
+   "left": [
+    [
+     531298,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Use base change to transfer automorphic information between fields",
+   "pin_basis": "register",
+   "right": [
+    [
+     531299,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Choose one coordinate denominator at a time and clear their finite product. The resulting equivalence is used by the successor-coordinate and extension calculations.",
+   "id": "R01",
+   "kind": "operation",
+   "left": [
+    [
+     773447,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Coordinatewise localization of a finite free lattice",
+   "pin_basis": "register",
+   "right": [
+    [
+     66978,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Use the two-ideal Fourier series with its fixed ordinary ideal class and inverse different. Evaluate at all cusps and cancel the scale factors, including the elliptic correction. The common local valuation then passes to the twelfth power and its integral ceiling. This step passes a single-lattice denominator, without giving the whole theta-chain slope.",
+   "id": "R02",
+   "kind": "operation",
+   "left": [
+    [
+     232335,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Common denominator in the twelfth-power toric period",
+   "pin_basis": "register",
+   "right": [
+    [
+     254339,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Restriction and germ maps preserve units. Glue the inverses by uniqueness to obtain invertibility on the chart, as required for determinant-bundle transition maps.",
+   "id": "R03",
+   "kind": "operation",
+   "left": [
+    [
+     213414,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Determinant units from germs in local frames",
+   "pin_basis": "register",
+   "right": [
+    [
+     213415,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Choose a scalar away from the finite spectrum; commute with the Cayley transform to commute with skew elements. A unit skew scalar and invertibility of two give the full matrix algebra.",
+   "id": "R04",
+   "kind": "operation",
+   "left": [
+    [
+     105004,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Cayley transfer for a unitary centralizer",
+   "pin_basis": "register",
+   "right": [
+    [
+     105008,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Apply density after scalar extension to an absolutely irreducible residual summand and descend the matrix-span dimension to its residue field. The large nonexceptional coefficient-prime branch consumes this conclusion.",
+   "id": "R05",
+   "kind": "operation",
+   "left": [
+    [
+     318097,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Full residual matrix span over the original residue field",
+   "pin_basis": "register",
+   "right": [
+    [
+     557167,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Adapted upper and lower planes and real matching systems, arbitrary admissible finite models and characters, and both fixed-datum comparison constants The two rank changes satisfy the uniform complex cross-product identities. Positive Mellin unfolding gives e and e+1; explicit supported finite tests give ideal powers (+,+) and (−,−), the positive epsilon sign in both cases and the incomplete Hecke factors. Lower injectivity fixes one real scalar before the finite twist. No remaining inference at the two adjacent-rank consumers.",
+   "id": "R06",
+   "kind": "operation",
+   "left": [
+    [
+     15286,
+     null
+    ],
+    [
+     15287,
+     null
+    ],
+    [
+     698202,
+     null
+    ],
+    [
+     698203,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Transport the complex theta-period ratio across a rank change and a twist",
+   "passages": "Gan–Qiu–Takeda (first public 2012) Proposition 7.2 and Proposition 11.2, https://arxiv.org/pdf/1207.4709 ; Chen (2024), section 2.4, equations (2.4.4)–(2.4.7), https://arxiv.org/pdf/2405.01429 ; Tate (1950), sections 2.4 and 4.4–4.5",
+   "pin_basis": "multi-anchor",
+   "right": [
+    [
+     555072,
+     null
+    ],
+    [
+     555558,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Complete DVR, integral graded algebra, marked point, equations of weights -2,-1,0,1,2, smooth and rigid mixed-locus conditions M1--M5. Closed at M1--M5. Smith reduction, two sign cones and the leading trigraded lattice give lower multiplicity 2^(r+r') times the length. The generic mixed orbits give upper multiplicity 2^(r+1+r') times the valuation sum. No open step in the algebraic implication. Construct its arithmetic model and verify M1--M5 at every actual application under G13.",
+   "id": "R07",
+   "kind": "operation",
+   "left": [
+    [
+     475433,
+     null
+    ],
+    [
+     475689,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Bound the weight-minus-one cotangent length by valuations at mixed orbits",
+   "passages": "Pinned MainCotSpan.lean line 32; OrbitVanishingLocal.lean lines 111-119; LinkedUnlE.lean lines 49-60; primary historical passages in orbit-length.md.",
+   "pin_basis": "multi-anchor",
+   "right": [
+    [
+     511795,
+     null
+    ],
+    [
+     500574,
+     null
+    ],
+    [
+     499756,
+     null
+    ],
+    [
+     502100,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Odd residual characteristic, a blockwise form, a fixed marked frame, finite local data, a complete weighted base and the stated local lifting and tangent conditions. The integral representation and its homogeneous coordinate kernel follow by testing on finite group algebras for quotients of the weight lattice. The pullback over its universal small extension supplies admissible homogeneous references. The obstruction injection and restoration of the marked identity frame give the required relation counts. No open inference in this relative presentation at 475198. The arithmetic application still needs its additional cohomology, orbit and valuation hypotheses.",
+   "id": "R08",
+   "kind": "operation",
+   "left": [
+    [
+     475612,
+     null
+    ],
+    [
+     475198,
+     null
+    ]
+   ],
+   "linked_cards": [],
+   "name": "Present a framed Galois deformation ring weight by weight over its local data",
+   "passages": "Mazur 1989 sections 1.2 and 1.6; Kisin 2009 sections 3.2.1--2; Galatius--Venkatesh first public 2016, cited 2018 version, Def 5.4, Example 5.6 and sections 7.3--7.4.",
+   "pin_basis": "multi-anchor",
+   "right": [
+    [
+     511432,
+     null
+    ],
+    [
+     511737,
+     null
+    ],
+    [
+     500574,
+     null
+    ],
+    [
+     502100,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Choose the cyclic level of the allegedly zero primitive ψ. Place ψ in the actual finite family with its generator witness and positive weight, then identify the prime sums for all y by the family identity. The same zero is available to poleData.",
+   "id": "J01",
+   "kind": "junction",
+   "left": [
+    [
+     514708,
+     26
+    ]
+   ],
+   "linked_cards": [
+    "A06",
+    "A07",
+    "G01"
+   ],
+   "name": "Target",
+   "pin_basis": "register",
+   "right": [
+    [
+     552460,
+     41
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Given β>1/2 choose 1/2<θ<min(β,1), when β<1. For the geometric constant g=9 take 0<ε<min(1/52,ε₁,ε₃,(θ−1/2)/g) and enlarge the late threshold until x≥1. Then x^(1/2+9ε)≤x^θ. The β≥1 branch uses boundary nonvanishing.",
+   "id": "J02",
+   "kind": "junction",
+   "left": [
+    [
+     933521,
+     68
+    ]
+   ],
+   "linked_cards": [
+    "A02",
+    "G35"
+   ],
+   "name": "Slack",
+   "pin_basis": "register",
+   "right": [
+    [
+     559334,
+     50
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For Re s≥1 use character nonvanishing there with the principal pair at s=1 handled explicitly. After this split the pole contradiction needs only 1/2<Re s<1. The two source anchors lie in the same declaration.",
+   "id": "J03",
+   "kind": "junction",
+   "left": [
+    [
+     519483,
+     18
+    ]
+   ],
+   "linked_cards": [
+    "A16"
+   ],
+   "name": "Analytic boundary",
+   "pin_basis": "register",
+   "right": [
+    [
+     519483,
+     13
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The Mellin transform of the ramp gives n^(−s)/[s(s−1)]. Logarithmic differentiation gives the weighted prime-power coefficients. The modulus-one centering removes the unwanted pole at 1. At the target zero the nonzero common denominator leaves a residue proportional to a positive sum of multiplicities.",
+   "id": "J04",
+   "kind": "junction",
+   "left": [
+    [
+     519498,
+     116
+    ]
+   ],
+   "linked_cards": [
+    "A03",
+    "A04",
+    "A05"
+   ],
+   "name": "Transform",
+   "pin_basis": "register",
+   "right": [
+    [
+     519510,
+     248
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "At the chosen common order k the complex moment is bounded in modulus by the integral of |g| with a positive real kernel. Adding the signed real-axis moment gives |g|+g=2g₊. A large negative excursion contributes zero to this upper bound. The companion coefficient must be at the same order and real part.",
+   "id": "J05",
+   "kind": "junction",
+   "left": [
+    [
+     519452,
+     10
+    ]
+   ],
+   "linked_cards": [
+    "A11",
+    "A14"
+   ],
+   "name": "Signed moment",
+   "pin_basis": "register",
+   "right": [
+    [
+     519482,
+     27
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "On log scale use the selected width δ, place the peak of uᵏe^(−σu) inside [U,(1+δ)U], and use separately tilted exponential majorants on both complements. The saddle and integer k depend on the chosen window. The resulting bound is on the same sum of signed and absolute coefficients as the pole lower bound.",
+   "id": "J06",
+   "kind": "junction",
+   "left": [
+    [
+     519467,
+     33
+    ]
+   ],
+   "linked_cards": [
+    "A09",
+    "A10"
+   ],
+   "name": "Tails",
+   "pin_basis": "register",
+   "right": [
+    [
+     519476,
+     80
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Keep σ fixed and vary the imaginary height near the ordinate of a competing pole. In a compact disk only finitely many poles occur. For unequal ordinates the squared-distance difference is affine with nonzero slope in the height. Equal ordinates and unequal real parts to the left of σ cannot tie. Choose a height avoiding all ties. If no displacement is needed the nearest real pole has positive residue. Subtract the principal part and bound the remainder by Cauchy at a larger radius.",
+   "id": "J07",
+   "kind": "junction",
+   "left": [
+    [
+     519454,
+     24
+    ]
+   ],
+   "linked_cards": [
+    "A12",
+    "A13",
+    "A14"
+   ],
+   "name": "Isolated pole",
+   "pin_basis": "register",
+   "right": [
+    [
+     519461,
+     19
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Use the common k supplied in the late-window order band. After constants, the lower bound contains (r/d)ᵏ with r>d and k≥U. Choose η<log(r/d), then take U large so exp(ηU) times the fixed constants is beaten. An estimate at an independently chosen k would not suffice.",
+   "id": "J08",
+   "kind": "junction",
+   "left": [
+    [
+     519456,
+     9
+    ]
+   ],
+   "linked_cards": [
+    "A15"
+   ],
+   "name": "Rates",
+   "pin_basis": "register",
+   "right": [
+    [
+     519483,
+     13
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The representation row supplies the literature hypotheses and the window construction through the same input. This identifies the two occurrences of the row. Supplying the numerical bound for the varying signed obstruction, with the required characters, is a separate premise.",
+   "historical_example": {
+    "comparison": "Ribet constructs an unramified extension from a modular congruence. For each eligible even k with p dividing Bₖ, the class-group conclusion is in the χ^(1−k) component.",
+    "level": "Same reasoning",
+    "source": "Ribet (1976), §1, pp. 151–152",
+    "url": "https://math.berkeley.edu/~ribet/Articles/invent_34.pdf#page=3"
+   },
+   "id": "J09",
+   "kind": "junction",
+   "left": [
+    [
+     532846,
+     20
+    ]
+   ],
+   "linked_cards": [
+    "G04",
+    "G05",
+    "G07",
+    "G51"
+   ],
+   "name": "Galois row",
+   "pin_basis": "register",
+   "remaining": "Carry the signed moving-field obstruction bound through the every-character endpoint.",
+   "right": [
+    [
+     514632,
+     7
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "The intersection of four kernels defines the field; generator and conductor data, including ψ itself, are needed to recover the original character. The explicit CRT and sign choice in the G01 test preserve all the conditions. A kernel equality without this generator witness cannot distinguish powers sharing that kernel.",
+   "id": "J10",
+   "kind": "junction",
+   "left": [
+    [
+     514612,
+     20
+    ]
+   ],
+   "linked_cards": [
+    "G01",
+    "A07"
+   ],
+   "name": "Target membership",
+   "pin_basis": "register",
+   "right": [
+    [
+     933523,
+     93
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Select the auxiliary pair satisfying the joint tests, apply the assumed VWinAt to that very pair, and rescale at x/κ. The pair is not replaced after specializing VWinAt.",
+   "id": "J11",
+   "kind": "junction",
+   "left": [
+    [
+     551907,
+     112
+    ]
+   ],
+   "linked_cards": [
+    "G02",
+    "G03"
+   ],
+   "name": "Auxiliary primes",
+   "pin_basis": "register",
+   "right": [
+    [
+     514704,
+     27
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "A common threshold exists for a preassigned finite list of fields and odd primes. A maximum over that list depends on the list. When the pair is chosen later and the coefficient primes vary, the same maximum is unavailable without a uniform bound.",
+   "historical_example": {
+    "comparison": "Poonen proves restriction onto any finite subscheme of length b is surjective for degree d ≥ b−1. A bound b ≤ B gives one threshold B−1 for all such tests.",
+    "level": "Same operation",
+    "source": "Poonen (2002), Lemma 2.1",
+    "url": "https://math.mit.edu/~poonen/papers/bertini.pdf#page=3"
+   },
+   "id": "J12",
+   "kind": "junction",
+   "later": "The fixed-list estimate permits all required weights and depths, but its interval-selection exponent and constants depend on the list.",
+   "left": [
+    [
+     514602,
+     12
+    ]
+   ],
+   "linked_cards": [
+    "G08",
+    "G09"
+   ],
+   "name": "Obstructions",
+   "pin_basis": "register",
+   "remaining": "Obtain thresholds uniform in the subsequently chosen pair and the full coefficient-prime set.",
+   "right": [
+    [
+     552922,
+     129
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "A strict ℓ-adic ball supplies at most one bounded twist. Remove the forbidden scale bands for all such twists at once by G12's finite packing, with the multiplicative width fixed in advance. Make W arbitrarily late and exponentiate the entire safe interval. The proof uses a fixed finite cap on the number of obstructions.",
+   "id": "J13",
+   "kind": "junction",
+   "left": [
+    [
+     484240,
+     14
+    ]
+   ],
+   "linked_cards": [
+    "G11",
+    "G12"
+   ],
+   "name": "Common interval",
+   "pin_basis": "register",
+   "right": [
+    [
+     484278,
+     20
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The dyadic part and the critical odd sign can be added. The complementary part still needs a uniform weighted estimate. A count of exceptional indices controls the sum only after bounding their depths on that very interval.",
+   "historical_example": {
+    "comparison": "Ellenberg, Pierce and Wood add the bounds for both classes of fields on the same dyadic interval. A count of the exceptions becomes useful only after multiplication by a size bound.",
+    "level": "Same reasoning",
+    "source": "Ellenberg–Pierce–Wood (2016), §2.1 and Lemma 3.1",
+    "url": "https://arxiv.org/pdf/1606.06103#page=5"
+   },
+   "id": "J14",
+   "kind": "junction",
+   "left": [
+    [
+     482731,
+     73
+    ]
+   ],
+   "linked_cards": [
+    "G10",
+    "G13",
+    "G14"
+   ],
+   "name": "Prime budget",
+   "pin_basis": "register",
+   "remaining": "Sum the complementary obstruction over all primes and weights on the same late pages.",
+   "right": [
+    [
+     474831,
+     110
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "Set Z=κW, z=x/κ and require W≥max(κ³,κ⁴⁰⁰). Then W≤z≤W² for all Z≤x≤Z^(3/2), x⁴⁰⁰≤z⁴⁰¹, and x^(2+8ε)=c z^(2+8ε). The same q,d and frame are usable after the change. Both anchors refer to winPairs.",
+   "id": "J15",
+   "kind": "junction",
+   "left": [
+    [
+     514704,
+     58
+    ]
+   ],
+   "linked_cards": [
+    "G15"
+   ],
+   "name": "Change of scale",
+   "pin_basis": "register",
+   "right": [
+    [
+     514704,
+     74
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Conditional on the incoming geometric and arithmetic estimates, take the maximum of their common thresholds and the core threshold. On the chosen window specialize the universal arithmetic assertion at the geometric witness for each x. Proving that the same family supplies these inputs is the remaining step.",
+   "historical_example": {
+    "comparison": "Poonen proves positive limiting density in degree for combined local requirements. Removing a zero-density reducible locus still leaves a choice in every sufficiently large degree in the stated setting.",
+    "level": "Same reasoning",
+    "source": "Poonen (2002), Thm 1.3, Prop. 2.7 and Thm 3.3",
+    "url": "https://math.mit.edu/~poonen/papers/bertini.pdf#page=7"
+   },
+   "id": "J16",
+   "kind": "junction",
+   "left": [
+    [
+     552913,
+     173
+    ]
+   ],
+   "linked_cards": [
+    "G16",
+    "G17"
+   ],
+   "name": "Host existence",
+   "pin_basis": "register",
+   "remaining": "Derive the same-index design and arithmetic window estimates, including the two thresholds. The selection logic itself closes.",
+   "right": [
+    [
+     552922,
+     110
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "For arbitrary allowed source Haar measures and fundamental domains, fix the single-datum scalar and the universal G22 scalar before the small input. Replace any small algebraic test by a full-rank representative in its finite source class using G21. For every later large test with the same quotient image, the product of the two scalars gives equality of functions and the representative satisfies ModInt.",
+   "id": "J17",
+   "kind": "junction",
+   "left": [
+    [
+     468538,
+     36
+    ]
+   ],
+   "linked_cards": [
+    "G19",
+    "G20",
+    "G21",
+    "G22"
+   ],
+   "name": "Uniform scalar",
+   "pin_basis": "register",
+   "right": [
+    [
+     555481,
+     35
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Weak separation on an admitted grid and the identification of a literal period on a fixed host are available. Quantitative covolume and short-section bounds are needed on the same arithmetic grid. Linear independence alone does not bound the size of a basis.",
+   "historical_example": {
+    "comparison": "Zhang and Cheng compute the covolume of an integral kernel from its maximal minors and bound independent solutions in that same kernel.",
+    "level": "Same operation",
+    "source": "Zhang–Cheng (2017), Thms 2.4, 2.6 and 2.7",
+    "url": "https://arxiv.org/pdf/1707.05941#page=3"
+   },
+   "id": "J18",
+   "kind": "junction",
+   "left": [
+    [
+     559048,
+     57
+    ]
+   ],
+   "linked_cards": [
+    "G25",
+    "G26",
+    "G27"
+   ],
+   "name": "Grid and existence",
+   "pin_basis": "register",
+   "remaining": "Identify the grid used by the arithmetic and period constructions and establish the quantitative comparison and covolume there. Weak separation is now available on each eligible grid.",
+   "right": [
+    [
+     557958,
+     43
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "Once F is fixed, the geometry supplies i(x) and the native-image equality identifies TT=H.TT. The arithmetic assertion is universal in i and applies at that i(x). Take the maximum of the arithmetic, geometric and core thresholds. The index can change with x; F, Λ and ε cannot.",
+   "id": "J19",
+   "kind": "junction",
+   "left": [
+    [
+     514589,
+     23
+    ]
+   ],
+   "linked_cards": [
+    "G17",
+    "G25"
+   ],
+   "name": "Common witness",
+   "pin_basis": "register",
+   "right": [
+    [
+     552487,
+     20
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The local orders of minors and derivative costs enter the weighted sum with a fixed sign and normalization. Summing the local inequalities presupposes a common period and metrics for the composite. Relative height comparisons alone leave its absolute signed height unknown.",
+   "historical_example": {
+    "comparison": "Chen inserts local evaluation orders at several primes into the signed slope inequality for one global evaluation map. A contradiction to injectivity yields a containing hypersurface.",
+    "level": "Same operation",
+    "source": "Chen (2012), Thm 3.1 and Prop. 3.4",
+    "url": "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifII.pdf#page=9"
+   },
+   "id": "J20",
+   "kind": "junction",
+   "left": [
+    [
+     906884,
+     132
+    ]
+   ],
+   "linked_cards": [
+    "G28",
+    "G30",
+    "G31"
+   ],
+   "name": "Chain costs",
+   "pin_basis": "register",
+   "remaining": "Pass from all-frame local integral tests to the signed global height and slope estimate with the same period and word-dependent normalizations.",
+   "right": [
+    [
+     935564,
+     507
+    ]
+   ],
+   "status": "open"
+  },
+  {
+   "argument": "Transport both main expressions across Top≃TT and Fin f≃Φ, including the same scaling and logarithms. For the finite cutoff expand ASK via Artin values and inertia-coset orthogonality; subtract only after the expression agrees translation by translation. These are G32/G33 on their explicit inputs.",
+   "id": "J21",
+   "kind": "junction",
+   "left": [
+    [
+     519428,
+     11
+    ]
+   ],
+   "linked_cards": [
+    "G32",
+    "G33",
+    "G34"
+   ],
+   "name": "Main terms",
+   "pin_basis": "register",
+   "right": [
+    [
+     519419,
+     56
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Averaging leaves A₀⊥. The host’s already stipulated EAtH estimates |gχ|≤X=x^(1/2+ε) for each extra primitive character. PrimRead transfers the sum on this very host to that gχ. The character group of E₀×(A/A₀) has order 4o, so Σ≤4oX; 1+4o≤x^ε absorbs the surplus. G02/G17 carry the upstream obligation to produce EAtH; this join introduces no second independent estimate.",
+   "id": "J22",
+   "kind": "junction",
+   "left": [
+    [
+     552477,
+     38
+    ]
+   ],
+   "linked_cards": [
+    "G34",
+    "G35"
+   ],
+   "name": "Discarded survivors",
+   "pin_basis": "register",
+   "right": [
+    [
+     552448,
+     61
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For a specified lower cutoff b enlarge it past xE,xG and x₁. Choose [Z,Z^(3/2)] inside F.Win after that cutoff. At every x use common-index specialization then the fixed-sum identity to get a one-sided bound for the same G. This gluing is conditional on F having the stated properties.",
+   "id": "J23",
+   "kind": "junction",
+   "left": [
+    [
+     552487,
+     17
+    ]
+   ],
+   "linked_cards": [
+    "A01",
+    "G17",
+    "G35"
+   ],
+   "name": "Full window",
+   "pin_basis": "register",
+   "right": [
+    [
+     519471,
+     11
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Induce from the primitive character of the conductor. In Re s>0 the removed Euler factors have p^(−Re s)<1 and |χ*(p)|≤1 and hence are nonzero. The principal case at s=1 has its own guard. Apply the primitive assertion on the right and use the induction formula for χ.",
+   "id": "J24",
+   "kind": "junction",
+   "left": [
+    [
+     514581,
+     12
+    ]
+   ],
+   "linked_cards": [
+    "A17",
+    "A21"
+   ],
+   "name": "All characters",
+   "pin_basis": "register",
+   "right": [
+    [
+     514623,
+     5
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "For primitive χ reflect by the completed functional equation to 1−s and the inverse character. In the open strip the gamma factors and conductor powers are finite and nonzero. A zero strictly left of 1/2 would give a zero strictly right for the inverse character. Then use the conductor identity for the imprimitive case.",
+   "id": "J25",
+   "kind": "junction",
+   "left": [
+    [
+     514582,
+     23
+    ]
+   ],
+   "linked_cards": [
+    "A17",
+    "A18",
+    "A19"
+   ],
+   "name": "Left-hand strip",
+   "pin_basis": "register",
+   "right": [
+    [
+     514585,
+     67
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "At modulus one, right-half-plane nonvanishing and reflection handle nontrivial zeros in the strip. Outside it check the zeros contributed by the gamma/reflection factors, ζ(0), and the excluded point 1. The negative even integers are exactly the specified trivial exceptions; the explicit statement excludes them.",
+   "id": "J26",
+   "kind": "junction",
+   "left": [
+    [
+     719873,
+     29
+    ]
+   ],
+   "linked_cards": [
+    "A19",
+    "A20"
+   ],
+   "name": "ζ outside the strip",
+   "pin_basis": "register",
+   "right": [
+    [
+     719874,
+     5
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Main.lean uses rhOfAll for both zeta wrappers, allChi for the guarded right half-plane, claimAll.2.1 for the general open-strip statement and critAll for the primitive open-strip statement. The definitions in Statements.lean supply the actual predicates. The two zeta endpoints share their proof term.",
+   "id": "J27",
+   "kind": "junction",
+   "left": [
+    [
+     1022210,
+     4
+    ]
+   ],
+   "linked_cards": [
+    "A21"
+   ],
+   "name": "Exports",
+   "pin_basis": "register",
+   "right": [
+    [
+     1063434,
+     10
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Fill g(1)=1 in (s−1)ζ(s), obtain g′(1)=γ from the Laurent expansion, and check the equivalence of nonvanishing predicates at the value assigned to ζ(1) in Lean. This is used by the principal-character pole branch.",
+   "id": "J-Aζ",
+   "kind": "junction",
+   "left": [
+    [
+     519508,
+     149
+    ],
+    [
+     519508,
+     168
+    ]
+   ],
+   "linked_cards": [
+    "A04",
+    "A05"
+   ],
+   "name": "Remove the pole of totalized ζ",
+   "pin_basis": "supplementary",
+   "right": [
+    [
+     519508,
+     191
+    ],
+    [
+     519508,
+     229
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "Transport exactly the centered observable via x=eᵘ, justify differentiation under the tilted integral in its convergence half-plane, then use continuation of the derivative formula. A08, A09 and A11 use the same order and real-part center; A15 consumes the bound.",
+   "id": "J-log",
+   "kind": "junction",
+   "left": [
+    [
+     519470,
+     29
+    ],
+    [
+     519441,
+     null
+    ],
+    [
+     519452,
+     null
+    ]
+   ],
+   "linked_cards": [
+    "A08",
+    "A09",
+    "A11",
+    "A15"
+   ],
+   "name": "Mellin to a signed derivative of the same family",
+   "pin_basis": "supplementary",
+   "right": [
+    [
+     519478,
+     58
+    ],
+    [
+     519483,
+     17
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The projection is injective on the fixed frame. Its asserted image identity gives TT=H.TT in both directions. Standard substitution identifies both finite sums and instantiates EAtH on the witness selected by geometry.",
+   "id": "J-native",
+   "kind": "junction",
+   "left": [
+    [
+     514688,
+     31
+    ],
+    [
+     903102,
+     76
+    ]
+   ],
+   "linked_cards": [
+    "G17",
+    "G32"
+   ],
+   "name": "Chain TT to host TT",
+   "pin_basis": "supplementary",
+   "right": [
+    [
+     903103,
+     87
+    ],
+    [
+     552487,
+     25
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The reciprocity sign and central determinant, rank-one identifications, geometric Frobenius and the period-ring normalization give the same characteristic polynomial and jumps used in the restricted local comparison.",
+   "id": "J-local",
+   "kind": "junction",
+   "left": [
+    [
+     546375,
+     null
+    ]
+   ],
+   "linked_cards": [
+    "G18",
+    "G05",
+    "G06"
+   ],
+   "name": "Local completion to the Galois row",
+   "pin_basis": "supplementary",
+   "right": [
+    [
+     533517,
+     null
+    ],
+    [
+     556496,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "G23 has the actual distinguished functional, splittings, compact, height, measure and nonzero common scale. One-variable meromorphic uniqueness identifies G24 with that same family.",
+   "id": "J-Eis",
+   "kind": "junction",
+   "left": [
+    [
+     655523,
+     null
+    ],
+    [
+     685973,
+     null
+    ]
+   ],
+   "linked_cards": [
+    "G23",
+    "G24"
+   ],
+   "name": "Continued series to a normalized theta period",
+   "pin_basis": "supplementary",
+   "right": [
+    [
+     556496,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "R02 supplies single-lattice valuation uniformly in Q, κ and ℓ, passed through the twelfth-power threshold to the actual toric denominator projection.",
+   "id": "J-toric",
+   "kind": "junction",
+   "left": [
+    [
+     232335,
+     null
+    ]
+   ],
+   "linked_cards": [
+    "R02",
+    "G31"
+   ],
+   "name": "Bad-prime denominator and the slope input",
+   "pin_basis": "supplementary",
+   "right": [
+    [
+     254339,
+     null
+    ],
+    [
+     254347,
+     null
+    ]
+   ],
+   "status": "derived"
+  },
+  {
+   "argument": "The rank producer gives an equality R.toFrame = φ. Substitute it before transporting H₀ and before projecting the field, lattice and valuation data. The bounded-twist and field tests then refer to that same frame. Constructing eligible hosts remains G17.",
+   "id": "J-frame",
+   "kind": "junction",
+   "left": [
+    [
+     552922,
+     95
+    ],
+    [
+     552922,
+     97
+    ]
+   ],
+   "linked_cards": [
+    "G50",
+    "G49",
+    "G17"
+   ],
+   "name": "Rank record and coherent data",
+   "pin_basis": "supplementary",
+   "right": [
+    [
+     552922,
+     125
+    ],
+    [
+     552922,
+     129
+    ]
+   ],
+   "status": "derived"
+  }
+ ],
+ "source_files": {
+  "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean": {
+   "lines": 606,
+   "sha256": "62209e957e734a32e4a85feb546cb2e8e7e087475d54fe5575b8fa7b4bd80197"
+  },
+  "Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean": {
+   "lines": 491,
+   "sha256": "84d6a67f87f505d4898e86709099a0a133a23c6b922c284084adb6ac63d9fc39"
+  },
+  "Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean": {
+   "lines": 552,
+   "sha256": "ffc5d3d429e165985333ae15e61e970cf1b6d287b1024306292600993696de63"
+  },
+  "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CenterLocalUnitaryGroupFinitePlaceScalar.lean": {
+   "lines": 226,
+   "sha256": "7ffb88ba2bc5b9168f8a1b84d865e038ceb5acd5b48cbcb93f0e3b75ec153cea"
+  },
+  "Development/AbelianVarietyTheory/Proofs/DivisorProofs/LbIsoOfCoboundary.lean": {
+   "lines": 160,
+   "sha256": "bda0300adbf150514631c5f1392b4969401fe44a53a33ff24a78288e5cb6651a"
+  },
+  "Development/AbelianVarietyTheory/Proofs/DivisorProofs/PowerValuationLowerBoundSumPowTwelveStatement.lean": {
+   "lines": 7,
+   "sha256": "e3de3340b044f00d8004ab0b99852d7ba30c96cacdb7da1833c0ab89a1663bef"
+  },
+  "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricDenominatorOfZetaDenominators.lean": {
+   "lines": 97,
+   "sha256": "1b8b835ae76908581b4d9f1c2f6a26b83ea4d276659773ca0bfc9c6fabe6facf"
+  },
+  "Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatements.lean": {
+   "lines": 30,
+   "sha256": "5b26cb0124e85e9d0af35cfd974c6895ab6edde1b4f07596c56e46fb8604d010"
+  },
+  "Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean": {
+   "lines": 286,
+   "sha256": "8500d7e09ab94788ca02b8afc4140b5d19af74e4db9d1bb65e6f44266c79f742"
+  },
+  "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/BigImageThirdCondition.lean": {
+   "lines": 47,
+   "sha256": "8da1bdaff745120bae15995fc6249a83e22ae0f294317253526a39ade17f8d92"
+  },
+  "Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean": {
+   "lines": 147,
+   "sha256": "45cfa7213d4edf610dac1288d4bb272c1c1078e5c64893e2f293dfc0df2d2f7b"
+  },
+  "Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean": {
+   "lines": 47,
+   "sha256": "79dd1e90fb4b6d0171d4931991b315b97c7f776cbbd4de63436a6be6c8eb2a7c"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean": {
+   "lines": 137,
+   "sha256": "ded642308ff9cd83eed14643f20899986c271c73f2ee900bccf6f7a32f3b350d"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean": {
+   "lines": 274,
+   "sha256": "c278bd959026c391463c8df164a6edd54889cc7742ff447339962dd4490c443f"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/MainCotSpan.lean": {
+   "lines": 70,
+   "sha256": "3b5e97d2ccbc745e59702fffd96bb16f49a9d69e4d4e68a6f194dcdef63472dc"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/LemmaP.lean": {
+   "lines": 424,
+   "sha256": "220a5b65a2a71f34fed4e026a27833ef8c1c3907b223f058e7c98b2fe60d5995"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean": {
+   "lines": 130,
+   "sha256": "ba2f665873fc0708b75fcd3ae2cfc5ea127d7f159f58d39d012df5483fc15913"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean": {
+   "lines": 119,
+   "sha256": "425bd4e7cef263fd37a5b6c46639c3d31df40a9cb91e4894a71c30e313bba3fa"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean": {
+   "lines": 263,
+   "sha256": "088c68d9ee2382e5152fde8b4d201b3e6bf197985a18477a8b4da84377c2fb6f"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean": {
+   "lines": 35,
+   "sha256": "3c71cf0dabc617e3d1ab9fc04939c311e4242912407cdfbc71c8e0764563d558"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean": {
+   "lines": 48,
+   "sha256": "248298d006f0013fa87fbee49075d6b750bba77eb403d7b34aeca70feb141e07"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean": {
+   "lines": 231,
+   "sha256": "4cb9dc9c0dca0804fcb4cb68deeb0cacb0b47c32f8fec59084d240646754bc28"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean": {
+   "lines": 42,
+   "sha256": "7bb13ceb4141dea9a35e93dbba8b71b06e44b172584e06c886b0c5a518146cfe"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean": {
+   "lines": 78,
+   "sha256": "73c1660109e43f18debb3b2fd6ccdd4f7022c79c7c8eb7467ca7385cb5e72eb1"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean": {
+   "lines": 58,
+   "sha256": "9b80fe0dd466a58b0fae61b8d875bce2c40be17d56341c072a95462c41778d88"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean": {
+   "lines": 41,
+   "sha256": "7b0b75bee74bfb55a2e0fcd21485f3442e7f9acccf6353830ac1a3f89b92bc9e"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean": {
+   "lines": 173,
+   "sha256": "c3f14dafdc1a3657be28733e7924a8d72f6e72cb7a0e1dcd766860597b56b76a"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean": {
+   "lines": 63,
+   "sha256": "107b75233150ebd8a27bd37ae350a295996a79c863f3d469a925c0f1f78fd0a7"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean": {
+   "lines": 5,
+   "sha256": "d2df45a5cf337190ae6f885e8e43056ae4e804ae8da250a2ab0abd64b1ca7080"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean": {
+   "lines": 35,
+   "sha256": "576e18ba083451bcffe9e94075dc8d22ccfa6995fa8d30d68ea108b1cc910cf0"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/FerreroWashington.lean": {
+   "lines": 13,
+   "sha256": "1f56d2c4c78367fc7165908ba2a5ae342a24a47e527bae0bc5609ad8e5a9f8c8"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/BoxPresOf.lean": {
+   "lines": 164,
+   "sha256": "c41ebd4e77b076dda2250afd8bd9fce8b0e5811d9107fa8c2bda74bcc74a49b0"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelEx.lean": {
+   "lines": 178,
+   "sha256": "698767d92062997aa8f9c533c7996a38e75684901f46d3b3a37174d853ef8df1"
+  },
+  "Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelUpper.lean": {
+   "lines": 250,
+   "sha256": "556e9ebbbf6983e2be65a7d647cad666cb96f3d6c0c7eff5aae62b80a947f880"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": {
+   "lines": 104,
+   "sha256": "74498552f19df4bd5b3c296ed247d25d40cabd1057647dd4db1ee7ba1c57ea03"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean": {
+   "lines": 35,
+   "sha256": "655762e90a0d7aae940774b631286a6cb942e59f68d7a3c350c05274487bf6ec"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean": {
+   "lines": 81,
+   "sha256": "732c3347fb02e410cf9af8831afdbba1d230fc522c3dbbccdb4b708e5dde73db"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean": {
+   "lines": 59,
+   "sha256": "784b9d6aed0292547065a98f2577d41f82269332559815f38fc85da4f69369b3"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean": {
+   "lines": 23,
+   "sha256": "cd70757dd71088386ae322de0a4ce80adaeec30c2fcfe5f2ae03ae2b69e515b9"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean": {
+   "lines": 35,
+   "sha256": "8de85415d0d139f23b2b50ba56c18ab3b3e29740f41e2d86eaf99b95765f512e"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean": {
+   "lines": 14,
+   "sha256": "a5f71e107087e37b2c598709795b0f56c0a6741cf1e8ab99ee1f97e2fce0fe34"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/Supply.lean": {
+   "lines": 47,
+   "sha256": "c57b63c82b55380b31aabae74ba797be099cd0edaba3de88387995fea2cfe31f"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/TwistForm.lean": {
+   "lines": 30,
+   "sha256": "f6fcb4d6d30327b91dc81247a280070efc3196de2053cad36cbf14ec1daae2c3"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean": {
+   "lines": 81,
+   "sha256": "41c1edf737bb6e1a4791d4440488a885889209db750698359ab4d1e237dc2f6e"
+  },
+  "Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean": {
+   "lines": 38,
+   "sha256": "349d9eafe63952c2fa4ccb2055bef7de0144d442c552196183fe48f01958f033"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean": {
+   "lines": 264,
+   "sha256": "502b43ca1aa951cad0f60719ea17e17912db992ee8371f6d88cdd2d496159911"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean": {
+   "lines": 446,
+   "sha256": "80ceae1e3c5728267fe7e7848342ca2d754c5363e9b6d8ae2d628c70f26772e0"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean": {
+   "lines": 76,
+   "sha256": "9be04f7335746cae6bbdf52a813ae6713a90bf2a555eefc56f538bfd96af954f"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/CharFamilyLFunctionNeZeroOfOneLeRe.lean": {
+   "lines": 24,
+   "sha256": "bd25dd6f7b19d2683b3cb937b3cca4edfe798a492e3dcedeade371f0e3ff48b3"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/IteratedDerivLaplace.lean": {
+   "lines": 109,
+   "sha256": "3beee9b6dbdb25ae9e3c6fecb83e21cfee34c01e2065b5c5c383ce725f85189b"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean": {
+   "lines": 32,
+   "sha256": "e8bd6a4a51c2299ccdd213fd7b99a67c7a2968b14cd8752cf15ab3aa14874543"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean": {
+   "lines": 91,
+   "sha256": "f358ff8aecbe34019afe20224ae9a5890c99d55f6b6f7d838c1277e3b1d255ad"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean": {
+   "lines": 44,
+   "sha256": "2f3e6d7a5d2e7b1cf2b0b92c82f50b2ebb661ab8fb519092795fcade18f88df5"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauNearest.lean": {
+   "lines": 113,
+   "sha256": "ae084dbb3f161d2dd369ff224f2117b818243b501ca596d3da2c92d83b65a67c"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean": {
+   "lines": 83,
+   "sha256": "c70dba4115698a4ee22654f0aaf213b886afe28a2d1d44a8e4370aec72fc3944"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LogDerivLocal.lean": {
+   "lines": 43,
+   "sha256": "5b7228c12addef3e12bc5665819fccaf5bdc9845bf29578614e7cfa409a515b0"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean": {
+   "lines": 61,
+   "sha256": "f9238ed2d6c67f1cbe383a33cc3759c00bed31b97a10253fbee59279290c6a5c"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean": {
+   "lines": 60,
+   "sha256": "2e4ac8197f1fda900ba710cef10627ebd0576d2bc4207d919f0a8a769ba13c98"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean": {
+   "lines": 18,
+   "sha256": "3252473ba2654b05e9d2ea0781ea91b4c7eadcca0def18b0f21d20212c2f0316"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean": {
+   "lines": 135,
+   "sha256": "5700277144d95eea3d90d3d4e2efa3743c3d892753ed41ed27f6f38a2e92708c"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean": {
+   "lines": 170,
+   "sha256": "57f49606e6ffd8cab45672d8d4b9c7ded6c0b6b0d140821cc51b5baeb4f67ab5"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean": {
+   "lines": 115,
+   "sha256": "e3d5d760bcefe1242d4f5b0ced44fc055f1fa8dfe048a2222cf2c39ae812e59c"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean": {
+   "lines": 26,
+   "sha256": "4ce94b876b46e0a3b038c4bfe9ade933c7225170bf07421109ee862fd5941e3d"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiModOne.lean": {
+   "lines": 203,
+   "sha256": "57054bee6a57d89958d6a4d862f74083e68afea8ce0af701b49881e2043767c5"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean": {
+   "lines": 146,
+   "sha256": "22192caa33f0e9b840298329573ca3ea15e3e5d9e60624efcda3562f8ddff26a"
+  },
+  "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean": {
+   "lines": 404,
+   "sha256": "78fb8ae795a01ad687440b035c377a9fde71088c726d1ac862ba0fd8bb1fc3c0"
+  },
+  "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean": {
+   "lines": 33,
+   "sha256": "eecf2f98834f098f5c20b839a36ee2078014b7a25a2c90f88481831bd73f8eb2"
+  },
+  "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean": {
+   "lines": 141,
+   "sha256": "a5cf2b557f264868eb1179b6cc2ad0bf826cae78bdf7429e615d269c569e8a29"
+  },
+  "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean": {
+   "lines": 33,
+   "sha256": "b78ea71866812c4d1f3df65f1f3f3e702fa65ec2bb1ea61ca1a250b6fdd536bd"
+  },
+  "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean": {
+   "lines": 8,
+   "sha256": "0cfbca6cb7d1da543ee9d24c30faeeb3f68838f91c4f6c2c0e682e025c8b9a44"
+  },
+  "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThkBaseEisCont.lean": {
+   "lines": 58,
+   "sha256": "7ada9293b75b6e67007ccfe8c00925b6dadca4578d9ce4130fe399c56e3a88a8"
+  },
+  "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean": {
+   "lines": 88,
+   "sha256": "e3020031e884beef2eff18275019b7213a16f3c721242e9a79891b5396955719"
+  },
+  "Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/RecTExists.lean": {
+   "lines": 66,
+   "sha256": "2411dd4cb455607d3f39761258ccde5c9e945443c421e69a626e4148a79824ab"
+  },
+  "Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean": {
+   "lines": 171,
+   "sha256": "8af18345e99c599e185472a0221b84acf33455b19ea1d77fe5bed311236f9890"
+  },
+  "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean": {
+   "lines": 74,
+   "sha256": "73abeaad38ed40bde0c2f974f53cae9d851e72d23ae389dea129b2bbddc58bc8"
+  },
+  "Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean": {
+   "lines": 19,
+   "sha256": "9d38c47879d3c02199f747433f009ba4cf6eb44d7480f031e5763a2ee271950e"
+  },
+  "Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean": {
+   "lines": 52,
+   "sha256": "99ab2af08664a9d1cf3afbe5113894d2b56bb64eb052a378f62d027d0f74354e"
+  },
+  "Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean": {
+   "lines": 60,
+   "sha256": "88689d3064a0a824da4109d4c183a4cffed8953acffe6eeacb75b088b4f78f55"
+  },
+  "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean": {
+   "lines": 36,
+   "sha256": "02d09bb042cbcb56956053a9a4ca75302f5a2cc93583f299005078f4656826aa"
+  },
+  "Development/AutomorphicArithmetic/ShortNorms/Primes.lean": {
+   "lines": 7,
+   "sha256": "72822189c30c2430ce881e1d303294bdc397829b286a4e281b0ac451164b02e1"
+  },
+  "Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean": {
+   "lines": 255,
+   "sha256": "fb75c6141fe635f8afd236416d423a493548ce9e834da1b839686331d5d40489"
+  },
+  "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean": {
+   "lines": 135,
+   "sha256": "b70c2177d57dfcd03f82784741813b7c6e6b525c69ffec5cae5527f03013a364"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean": {
+   "lines": 13,
+   "sha256": "a3a74ae81a392a3a1157a3acee46f547f20e70a7a51bbe502be107f0c336b506"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean": {
+   "lines": 15,
+   "sha256": "b83b5954a3f280e16c6fc539f3ea671256c182c6792684e9fd94311c63b5652f"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean": {
+   "lines": 77,
+   "sha256": "1642bcd6e2e6694f5cda23b60ed932a58924d9648484cb4f9c5f63cab16adec6"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean": {
+   "lines": 13,
+   "sha256": "83ebe746ecfa5c7411e8728e33c247cfdb783fa7bf02a011867fc1665e2ecc47"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SeesawFirstReductionLevel.lean": {
+   "lines": 130,
+   "sha256": "bbbc078465d33aeba3ad0e35112cfbfd6d43a28be033b8bce361a2846bda3896"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean": {
+   "lines": 204,
+   "sha256": "4483ebcc8829884c0cbf29b70ba8226feb35e4436b743cf748d7d07a2f479e68"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean": {
+   "lines": 50,
+   "sha256": "46ab513870a3412794c7277c0ef3017c40ea2116ead1b437a01cd8ade88bfb6a"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean": {
+   "lines": 230,
+   "sha256": "cada291603d03df7ad4243db7115b6f4731978ac6da2378a5e3c1fd7eafb00be"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean": {
+   "lines": 814,
+   "sha256": "246b74eeb03dae250c45b46c155b3590cb53c2bac86f5e35f4b74338db487068"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsExtraTer.lean": {
+   "lines": 21,
+   "sha256": "56dda0896364ff664664abf323a576689a1c4849fe64fd43a2b56424424f7184"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean": {
+   "lines": 72,
+   "sha256": "8115bc1c4fc9df8eac928acb5f04bc966f0448f4619585d633cd5d1f1614786a"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean": {
+   "lines": 76,
+   "sha256": "e761e876e3236895eec1b67b5a2118846ddfcc6883eed367ac6cc78523da15f2"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean": {
+   "lines": 25,
+   "sha256": "545f4dbcc8b67e0d001951fcad7abaa8250d335a64a6950adf5ce69fee5f30a0"
+  },
+  "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean": {
+   "lines": 57,
+   "sha256": "9647d4cbe444f79de90c7a5371801e83c58a040499bf03fd61faf37be9e6eaa3"
+  },
+  "Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean": {
+   "lines": 10,
+   "sha256": "fcfc50f0151ae18442a877ab9193933f99b922a5d812aa7569ccc4665156f1dd"
+  },
+  "Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean": {
+   "lines": 21,
+   "sha256": "f5ed6740be7890f37d9601452e52ecf1e820edb4be40ef8c5342afc30ed67edd"
+  },
+  "Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean": {
+   "lines": 115,
+   "sha256": "d73a7120fc8aa16f6a4f9f0d9f986455044454b274c9a391844811e145aea188"
+  },
+  "Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean": {
+   "lines": 237,
+   "sha256": "84a3fa8a8acc391b522d9d3371d5cb2111b7a2aa84930e141f145b224abaf22c"
+  },
+  "Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean": {
+   "lines": 61,
+   "sha256": "9442475672e92bbdf1a1aa1e4e8d0489c8d30a24ea1477bb846867a61caf8538"
+  },
+  "Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean": {
+   "lines": 25,
+   "sha256": "b510de45ddc13f556f389989d2400bc6fcf33b1ef1267e9fcd2fd38df0dd3570"
+  },
+  "Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean": {
+   "lines": 29,
+   "sha256": "9db3d1af3aac449a4142cbd146a4bcb7b12fbb1fe3b1c73115a4fa274a87b6bf"
+  },
+  "Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean": {
+   "lines": 336,
+   "sha256": "11c1323153c7b6ef41e28f8b384bff07d3de68f080f10fc44371c6d293da7010"
+  },
+  "Formalism/GammaFactorNonvanishing/CritLine.lean": {
+   "lines": 32,
+   "sha256": "5b1552ac13442150f6900f37b9b44eff1491fad1bebe2ec07a959eecb9bcfe02"
+  },
+  "Formalism/GammaFactorNonvanishing/RhOfRight.lean": {
+   "lines": 62,
+   "sha256": "7e2c0b519ee420192cad8fb281c2d2bfebae2ba553342fd579c81c2aa0bd3dc5"
+  },
+  "Formalism/LatticeSlopes/LatticeSlopesProofs/OrthSum.lean": {
+   "lines": 218,
+   "sha256": "05be8d70faf779c99be10ae64bb01634f2db5f094b9b06a358bdc571c36a78fc"
+  },
+  "Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeInequality.lean": {
+   "lines": 193,
+   "sha256": "e004beada3d947be96ee4598e1c60bdc20bdb3d318b9b06b365622c2cb414422"
+  },
+  "Formalism/LocalRingCardinality/Params.lean": {
+   "lines": 125,
+   "sha256": "1de4e5a1230e9d93b5ace3e4f7e112f65e3d5264d75db227476986d179881e17"
+  },
+  "Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean": {
+   "lines": 393,
+   "sha256": "b31bcce565741e65c97db0341916d5fafcf416c19a1b02515143c9537ed11691"
+  },
+  "Formalism/LocalToGlobal/Columns/StdLatUnimodular.lean": {
+   "lines": 725,
+   "sha256": "5e8750f4338f19d051b89afa8bbb851ceb82fed462c615efb68ae610798a5d39"
+  },
+  "Formalism/SharpRestriction/GlobalSchurBounds/QuadraticLogDerivCongr.lean": {
+   "lines": 1892,
+   "sha256": "3c863264dc9f4fd63a46d3ee2b5ae5fd6fba7d64a572466ef5388b76830618bf"
+  },
+  "Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean": {
+   "lines": 127,
+   "sha256": "065799d1ade7de2b196ce5fc384596059f85f5ea952b5582f5040b2807c65b6d"
+  },
+  "Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean": {
+   "lines": 228,
+   "sha256": "ce2c768520127f97fb6432e2cb6088f493ecd1b34c468644d4dcf681e6d6f409"
+  },
+  "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean": {
+   "lines": 168,
+   "sha256": "d6b12bcbdc15c1b717c33a712474f9fca18c577a65c41fff2b2937534e5447ba"
+  },
+  "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean": {
+   "lines": 140,
+   "sha256": "afbbf8ec0a8aca08b7935c6118c76eef06b2eee896805e7de277b9d4e09fc52b"
+  },
+  "Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean": {
+   "lines": 993,
+   "sha256": "90e749885560a742ca12305e0f028da32a95ef10bb42580986306387be48894d"
+  },
+  "Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean": {
+   "lines": 769,
+   "sha256": "8871c7b007650900936033e9d830127bdd116de6fe04ce5f567a996714eea5a3"
+  },
+  "Formalism/SizeWindowBrackets/SChain.lean": {
+   "lines": 252,
+   "sha256": "fbd9601bd93a72f7004d6de3f67737755a588631035c760f3e7f063c4c4a197f"
+  },
+  "Main.lean": {
+   "lines": 12,
+   "sha256": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939"
+  },
+  "Statements.lean": {
+   "lines": 16,
+   "sha256": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf"
+  },
+  "Supplements/Kernels/MainTheorems.lean": {
+   "lines": 16,
+   "sha256": "1e734200b9b6a6d2a968743bd0c433d614bd6606cf538ac6d4f0ff70044dde53"
+  }
+ }
+}
