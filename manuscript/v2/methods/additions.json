@@ -1,0 +1,393 @@
+{
+  "new_comparisons": [
+    {
+      "id": "A13",
+      "date": "1994",
+      "locator": "Wilf, generatingfunctionology, 2nd ed., §5.2, (5.2.9)–(5.2.10), pp. 176–177",
+      "url": "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf#page=181",
+      "comparison": "Subtract the pole at one in the generating function for permutations without short cycles. The remainder is entire, giving an exponentially small coefficient error. This example is distinct from the surjection example in the earlier record.",
+      "date_evidence_url": "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf#page=181"
+    },
+    {
+      "id": "A17",
+      "date": "2018",
+      "locator": "Inoue, §3.1, (3.2) and Theorem 5, pp. 278–279",
+      "url": "https://numdam.org/item/10.5802/jtnb.1162.pdf#page=7",
+      "comparison": "Separating the primitive inducer from the finite Euler product in a twisted Möbius formula preserves orders of zeros in the open strip. A removed factor cannot vanish for positive real part. Boundary poles are handled separately.",
+      "date_evidence_url": "https://arxiv.org/abs/1805.05015"
+    },
+    {
+      "id": "G13",
+      "date": "1971",
+      "locator": "Gallagher, larger sieve, Theorem 1, pp. 77–78",
+      "url": "https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf",
+      "comparison": "Charge prime powers dividing nonzero differences of survivors against their logarithmic sizes. Combining the charges gives the log of a single positive product over unordered pairs. This restatement supplies no comparison between trace valuations and the required cohomology length.",
+      "date_evidence_url": "https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf"
+    },
+    {
+      "id": "A01",
+      "date": "1987",
+      "locator": "Kaczorowski and Pintz, (1.7)–(1.8) and Corollary 2",
+      "url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf#page=3",
+      "comparison": "For irreducible algebraic integers counted by norm, they obtain oscillation in each late power interval, assuming the indicated Hilbert class field zeta function has no real zero in [1/2,1) and has a simple zero to the right of the critical line. This is a second problem in the same tradition.",
+      "date_evidence_url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf#page=3"
+    },
+    {
+      "id": "A06",
+      "date": "2001",
+      "locator": "Balog and Ono, §3 before Lemma 3.2, (3.2)",
+      "url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=9",
+      "comparison": "For a cyclic subgroup, the Dedekind zeta product counts all the constituent zero orders when bounding a sum over zeros of Hecke functions. Holomorphy in the strip rules out cancellation of orders.",
+      "date_evidence_url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=9"
+    },
+    {
+      "id": "A10",
+      "date": "2011",
+      "locator": "Galé, Martínez and Miana, proof of Theorem 2.1, pp. 165–166",
+      "url": "https://www.impan.pl/shop/publication/transaction/download/product/90907#page=5",
+      "comparison": "In Laplace inversion a gamma kernel concentrates at one. Lebesgue-point control in the center and separate treatment of each tail give convergence. The growth of the moments on the RH route requires its own bounds.",
+      "date_evidence_url": "https://www.impan.pl/shop/publication/transaction/download/product/90907#page=5"
+    },
+    {
+      "id": "A11",
+      "date": "2016",
+      "locator": "Bhowmik, Ramaré and Schlage-Puchta, Theorem 1.2, §§2–3",
+      "url": "https://archive.numdam.org/articles/10.5802/jtnb.940/",
+      "comparison": "For weighted Goldbach errors compare a nonreal Mellin singularity with the transform of the positive part and a real-axis bound. The conditional arithmetic estimate elsewhere in that paper cannot serve as an unconditional input here.",
+      "date_evidence_url": "https://archive.numdam.org/articles/10.5802/jtnb.940/"
+    },
+    {
+      "id": "G03",
+      "date": "2001",
+      "locator": "Balog and Ono, Theorems 2–3",
+      "url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=3",
+      "comparison": "Short-interval supply for a conjugacy class in a fixed Galois extension gives nonvanishing Fourier coefficients. Constants may depend on the field. This application concerns prime supply, distinct from the zero accounting in A06.",
+      "date_evidence_url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=3"
+    },
+    {
+      "id": "G06",
+      "date": "1974",
+      "locator": "Deligne and Serre, §§6.8–6.12",
+      "url": "https://numdam.org/item/10.24033/asens.1277.pdf#page=17",
+      "comparison": "Raise weight with a form congruent to one, lift residual eigenvalues after scalar extension and reduce a stable lattice. An arbitrary chosen eigenvector need not lift.",
+      "date_evidence_url": "https://numdam.org/item/10.24033/asens.1277.pdf#page=17"
+    },
+    {
+      "id": "G25",
+      "date": "2019",
+      "locator": "Schembri, §4, Theorem 4.4",
+      "url": "https://link.springer.com/article/10.1007/s40993-018-0150-x",
+      "comparison": "A common finite Frobenius set compares the representations of an abelian surface and a Bianchi form after ramification, determinant and residual checks. It does not give the volume of the RH grid.",
+      "date_evidence_url": "https://link.springer.com/article/10.1007/s40993-018-0150-x"
+    },
+    {
+      "id": "G30",
+      "date": "2012",
+      "locator": "Chen, Proposition 2.11 and (15)",
+      "url": "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf#page=9",
+      "comparison": "An evaluation ideal records the finite-place charges. Metric control at infinity gives a height and minimal-slope comparison used to bound the number of contributing large prime ideals. This follows Bost’s method.",
+      "date_evidence_url": "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf#page=9"
+    },
+    {
+      "id": "G32",
+      "date": "2022",
+      "locator": "Rouse and Thompson, Theorems 1, 2 and 4",
+      "url": "https://arxiv.org/pdf/2206.00412#page=3",
+      "comparison": "For positive quaternary forms the theta coefficient counts representations. Siegel identifies the Eisenstein coefficient by local densities for that same integer and form. Subtraction isolates the cusp coefficient for a norm estimate.",
+      "date_evidence_url": "https://arxiv.org/pdf/2206.00412#page=3"
+    },
+    {
+      "id": "G34",
+      "date": "1949",
+      "locator": "Weil, equations (3)–(6)",
+      "url": "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+      "comparison": "Scaling all variables of a finite-field diagonal equation kills tuples whose product character is nontrivial. Jacobi sums and Gauss sums bound the surviving discrepancy.",
+      "date_evidence_url": "https://doi.org/10.1090/S0002-9904-1949-09219-4"
+    },
+    {
+      "id": "G49",
+      "date": "2011",
+      "locator": "Flach, equivariant Tamagawa comparison, §§2, 5 and the dyadic result",
+      "url": "https://authors.library.caltech.edu/records/jhnm6-zqs39",
+      "comparison": "For Tate motives over abelian extensions a real regulator and integral local complexes compare the same leading special-value element. The absolutely abelian case includes a dyadic comparison. See also https://math.stanford.edu/~conrad/BSDseminar/refs/equivariant.pdf for the choices in §§2 and 5.",
+      "date_evidence_url": "https://authors.library.caltech.edu/records/jhnm6-zqs39"
+    },
+    {
+      "id": "G12",
+      "date": "2013",
+      "locator": "R. Zhang, proof of Lemma 2.3 after (7), pp. 4–5",
+      "url": "https://arxiv.org/pdf/1309.2373#page=4",
+      "comparison": "A degree-n polynomial can spoil at most n of n+1 disjoint pairs of annuli around reflected centers. One entire annulus is clear at both centers. Passing to reciprocal scales is our change of variable.",
+      "date_evidence_url": "https://arxiv.org/pdf/1309.2373#page=4"
+    },
+    {
+      "id": "G12",
+      "date": "2021",
+      "locator": "Barker and Prange, Proposition 6.5, Lemma 6.6, Corollary 6.7",
+      "url": "https://prange.perso.math.cnrs.fr/papers/quantconc.pdf#page=56",
+      "comparison": "Summing velocity and pressure powers over disjoint annuli forces one annulus below a regularity threshold. Local estimates then hold on an interior annulus over a time interval. The journal publication supplies the date.",
+      "date_evidence_url": "https://doi.org/10.1007/s00220-021-04122-x"
+    },
+    {
+      "id": "G21",
+      "date": "1980",
+      "locator": "Casselman and Shalika, Corollary 1.8, Proposition 2.1, Lemma 2.2",
+      "url": "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf#page=9",
+      "comparison": "Vanishing on the complementary cells allows an averaged representative supported on the open Bruhat cell modulo the parabolic. The Whittaker integral converges there and varies holomorphically at fixed level.",
+      "date_evidence_url": "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf#page=9"
+    },
+    {
+      "id": "G21",
+      "date": "2017",
+      "locator": "Brubaker, Buciumas, Bump and Friedberg, §2, (17), Proposition 2.1 and Theorem 2.2",
+      "url": "https://arxiv.org/pdf/1704.00701#page=11",
+      "comparison": "The same open-cell extension defines a functional on the twisted quotient. Intertwining operators descend and their scalar gives a Hecke action. The reuse within one tradition is explicit.",
+      "date_evidence_url": "https://arxiv.org/pdf/1704.00701#page=11"
+    },
+    {
+      "id": "G10",
+      "date": "2015",
+      "locator": "Yu, Main Theorem, §2, (2)",
+      "url": "https://koreascience.or.kr/article/JAKO201510534325800.pdf#page=2",
+      "comparison": "For a biquadratic extension, the sign projectors split the regular module after inverting two. The integral formula under finiteness of Tate–Shafarevich groups accounts separately for the powers of two. Describing the integral twist by sign projectors is our interpretation.",
+      "date_evidence_url": "https://koreascience.or.kr/article/JAKO201510534325800.pdf#page=2"
+    },
+    {
+      "id": "G10",
+      "date": "2010",
+      "locator": "Qiu, Theorem 4.1 and (4.1)–(4.2)",
+      "url": "https://arxiv.org/pdf/1003.4393#page=18",
+      "comparison": "Restriction and corestriction separate the odd-primary parts of a curve and its quadratic twist. Local and global norm indices account for the dyadic correction on the same Heegner field. This refines the earlier quadratic work of Yu.",
+      "date_evidence_url": "https://arxiv.org/abs/1003.4393"
+    },
+    {
+      "id": "G22",
+      "date": "2008",
+      "locator": "Gurevich and Hadani, §3.1, p. 906",
+      "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gurevichhadani2.pdf#page=13",
+      "comparison": "The intertwiner between transverse Heisenberg models and a composite through a third model differ by one Gauss-sum multiplier. Both maps are invertible, a stronger hypothesis than is given on the RH route.",
+      "date_evidence_url": "https://arxiv.org/abs/0808.1664"
+    },
+    {
+      "id": "G22",
+      "date": "2009",
+      "locator": "Sun and Zhu, Lemmas 3.7 and 4.1, proof of Theorem 2.3(a)",
+      "url": "https://arxiv.org/pdf/0903.1409#page=12",
+      "comparison": "Smoothing maps defined by two nonzero distribution vectors have the same kernel. Passing to the common quotient gives two identifications with an irreducible space. They differ by one scalar, giving multiplicity one.",
+      "date_evidence_url": "https://arxiv.org/pdf/0903.1409#page=12"
+    },
+    {
+      "id": "A07",
+      "date": "2004",
+      "locator": "Iwaniec and Kowalski, Theorems 11.8, 11.11, 11.13 and Lemmas 11.21–22, pp. 287–288",
+      "url": "https://people.math.ethz.ch/~kowalske/ik-ant-exp-sums.pdf#page=21",
+      "comparison": "Trace lifts of additive characters express point counts for the Artin–Schreier curve as a family of Kloosterman sums. Bounds on all extension degrees and positive multiplicity bound the reciprocal roots of the original character.",
+      "date_evidence_url": "https://people.math.ethz.ch/~kowalske/ik-ant-exp-sums.pdf#page=21"
+    },
+    {
+      "id": "A07",
+      "date": "2021",
+      "locator": "Kowalski, §4.2, Proposition 4.14, Lemma 4.15 and Theorem 4.17, pp. 50–52",
+      "url": "https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf#page=52",
+      "comparison": "Norm lifts of multiplicative characters count the points of yᵈ=g(x). Bounds on even extension degrees control the power sums of squared roots, recovering the bound for the original polynomial sum.",
+      "date_evidence_url": "https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf#page=52"
+    },
+    {
+      "id": "G17",
+      "date": "2002",
+      "locator": "Elkies, Howe, Kresch, Poonen, Wetherell and Zieve, Theorem 1.3, Lemmas 4.1–4.2 and Proposition 4.3",
+      "url": "https://arxiv.org/pdf/math/0208060#page=11",
+      "comparison": "A double cover chosen for each sufficiently large genus has enough rational points and large rational Jacobian torsion rank simultaneously. The torsion estimate has the opposite direction to the desired cost upper bound.",
+      "date_evidence_url": "https://arxiv.org/pdf/math/0208060#page=11"
+    },
+    {
+      "id": "G17",
+      "date": "2012",
+      "locator": "Cascudo, Cramer and Xing, Theorems 5.16 and 5.18, Lemma 5.17, pp. 21–22",
+      "url": "https://arxiv.org/pdf/1207.2936#page=21",
+      "comparison": "For every large extension degree one function field supplies the places, genus, class number and torsion estimate needed to solve Riemann–Roch conditions for multiplication. A subsequence alone would not give the required range.",
+      "date_evidence_url": "https://arxiv.org/pdf/1207.2936#page=21"
+    },
+    {
+      "id": "A21",
+      "date": "2014",
+      "locator": "Reck, §2.5, Theorems 2.5.1–2.5.4 and p. 36",
+      "url": "https://d-nb.info/1049238613/34#page=36",
+      "comparison": "In a study of Möbius exponential sums, induction, pole conventions and zeta reduce the all-character assertion to exclusion in the right half of the strip. That equivalence is used as a hypothesis.",
+      "date_evidence_url": "https://d-nb.info/1049238613/34#page=36"
+    },
+    {
+      "id": "A21",
+      "date": "2017",
+      "locator": "Bhowmik, Halupczok, Matsumoto and Suzuki, Theorem 1(2), Remark 2 and Lemma 5",
+      "url": "https://arxiv.org/pdf/1704.06103#page=3",
+      "comparison": "Under the distinct-zero assumption a prescribed Goldbach error forces the common half-plane assertion. Modulus one recovers zeta, and primitive induction preserves the strip zeros. This is an endpoint conversion, not an unconditional error estimate.",
+      "date_evidence_url": "https://arxiv.org/pdf/1704.06103#page=3"
+    },
+    {
+      "id": "G14",
+      "date": "2007",
+      "locator": "Kellner, Corollary 7.3, p. 434",
+      "url": "https://doi.org/10.1090/S0025-5718-06-01887-4",
+      "comparison": "For ζ(1−2e) the exceptional primes satisfy p−1 dividing 2e. Their powers account for the denominator. The other nonunit factors account together for the numerator. Summing both logarithmic costs over a weight range is a deduction from the paper’s per-weight formula.",
+      "date_evidence_url": "https://doi.org/10.1090/S0025-5718-06-01887-4"
+    },
+    {
+      "id": "G14",
+      "date": "2008",
+      "locator": "Voight, Lemma 1.1, Propositions 1.3 and 2.2, (7)–(14)",
+      "url": "https://jvoight.github.io/articles/higherrel-062618.pdf#page=4",
+      "comparison": "For higher relative class numbers of absolutely abelian CM fields, higher roots of unity and a special-value numerator account for exceptional and ordinary primes together. Voight fixes the weight in the asymptotic. Summation over varying weights is our deduction.",
+      "date_evidence_url": "https://jvoight.github.io/articles/higherrel-062618.pdf#page=4"
+    },
+    {
+      "id": "G01",
+      "date": "2011",
+      "locator": "Ohshita, Definitions 4.7–4.10 and Proposition 5.3(2)",
+      "url": "https://arxiv.org/pdf/1103.3384#page=24",
+      "comparison": "A named character on a real cyclotomic tower is kept in circular-unit derivative relations as auxiliary factors vary. For a cubic character of conductor 13 and p=7, adjoining two auxiliary cyclotomic factors yields four fixing restrictions. The parameters are our specialization.",
+      "date_evidence_url": "https://arxiv.org/pdf/1103.3384#page=24"
+    },
+    {
+      "id": "G01",
+      "date": "2003",
+      "locator": "Kurihara, §§1.1–1.2 and Lemmas 4.3–4.4",
+      "url": "https://ems.press/content/book-chapter-files/27328#page=14",
+      "comparison": "A specified character acts by scalars in an auxiliary extension in a Stickelberger calculation. Taking the third power of the Teichmüller character at 11 and fields at 23, 67 and 89 gives four tests. This is our specialization. Ohshita credits Kurihara’s methods.",
+      "date_evidence_url": "https://ems.press/content/book-chapter-files/27328#page=14"
+    },
+    {
+      "id": "G31",
+      "date": "1982",
+      "locator": "Cantor and Straus, pp. 98–99, with the 1983 correction",
+      "url": "https://doi.org/10.4064/aa-42-1-97-100",
+      "comparison": "Repeated vanishing at conjugates gives a repeated prime-power contribution to the determinant. The column bound also charges the chosen order in the lower bound for Mahler measure. Consult the correction at https://doi.org/10.4064/aa-42-3-327.",
+      "date_evidence_url": "https://doi.org/10.4064/aa-42-1-97-100"
+    },
+    {
+      "id": "G31",
+      "date": "1996",
+      "locator": "Voutier, §3, equation (1), Acta Arith. 74, 81–95",
+      "url": "https://arxiv.org/pdf/1211.3110#page=12",
+      "comparison": "An explicit lower bound for heights uses the same determinant tradition, with discriminant and factorial refinements. Multiplicity gains local divisibility and costs column size in the same calculation. No transfer to the changing theta spaces follows.",
+      "date_evidence_url": "https://arxiv.org/abs/1211.3110"
+    }
+  ],
+  "locator_extensions": {
+    "G02": [
+      "Proposition 2 and the sets Qₙ, PDF pp. 10–11",
+      "Proposition 4.1 and its proof, §§4–6"
+    ],
+    "G03": [
+      "Theorem 1.1"
+    ],
+    "G04": [
+      "",
+      "Theorems 2.5.1, 2.5.2 and 2.5.4"
+    ],
+    "G05": [
+      "",
+      "Theorem A, Theorem 1.1 and Corollary 1.2"
+    ],
+    "G06": [
+      "§3, Theorem 3.1 and discussion of (3.6)"
+    ],
+    "G07": [
+      "",
+      "Theorem 1.2 in the revised text, §4.2"
+    ],
+    "G09": [
+      "main vanishing theorem, Annals of Mathematics 109, pp. 377–395"
+    ],
+    "G11": [
+      "Lemmas 4.2–4.3",
+      "evaluation determinant, PDF pp. 18–20"
+    ],
+    "G13": [
+      "§1, Lemma 1.4 and use on PDF pp. 11–12"
+    ],
+    "G15": [
+      "§4, Proposition 4.1",
+      "§2, Lemma 2 and Main Lemma, proof of Theorem 1, pp. 3, 5–7"
+    ],
+    "G16": [
+      "pp. 331–332, conditions (i)–(ii)",
+      "§§3–4"
+    ],
+    "G18": [
+      "Chapter II, Local Theory",
+      "§1, Propositions 1.1–1.2 and §5"
+    ],
+    "G19": [
+      "Lemma 5.2, seesaw identity, PDF p. 13",
+      "§5.6, PDF p. 19"
+    ],
+    "G20": [
+      "",
+      "Theorem 2.6, also Theorem 3.14"
+    ],
+    "G23": [
+      "Theorems 1.1–1.3 and §§2–5",
+      "Theorems 1.2(ii), 1.3 and 8.1"
+    ],
+    "G24": [
+      "§2 and §§7–8",
+      "§5, Proposition 5.3 and (5.17)"
+    ],
+    "G25": [
+      "Theorems 0.2 and 0.4"
+    ],
+    "G26": [
+      "",
+      "Lemma 2.14, Theorem 4.11"
+    ],
+    "G27": [
+      "",
+      "Theorem 1.3, PDF p. 7"
+    ],
+    "G29": [
+      "evaluation determinant, PDF pp. 18–20",
+      "§1, Lemma 1.4 and use on PDF pp. 11–12"
+    ],
+    "G30": [
+      "algebraicity criterion, Theorem 6.1 and its proof"
+    ],
+    "G33": [
+      "§4 and Lemma 4.1",
+      "§2, prime-counting error and character zeros"
+    ],
+    "G35": [
+      "§§5–6 and Theorem 6.1",
+      "§5.18"
+    ],
+    "G50": [
+      "Theorems 5.4 and 6.7",
+      "Theorem 1.10"
+    ],
+    "G51": [
+      "Chapter 3, Theorems 4.2 and 5.1"
+    ]
+  },
+  "scope_updates": {
+    "A07": "The two root bounds concern families of finite-field sums. The target identity and the number-field interval bound have their own inputs.",
+    "A21": "These precedents convert a common zero exclusion into other formulations. Their assumptions supply no unconditional exclusion.",
+    "G01": "The precedents preserve a named character through four restrictions in other fields. The actual dyadic factor, two quadratic conditions and later analytic use are project-specific.",
+    "G10": "A decomposition after inverting two leaves a separate integral problem at two. Neither order formula bounds the required moving obstruction.",
+    "G12": "These selections use a finite root count or an energy bound. The target must supply its own budget for exceptional twists and its own interval width.",
+    "G14": "The precedent is the prime accounting in each special-value formula. Its use over a range is our consequence. Neither formula bounds the actual noncritical cohomology.",
+    "G17": "Both examples select one field with two estimates at a prescribed size. Neither supplies the project’s simultaneous estimate on its number fields. The analytic interface permits a different compatible host at each scale.",
+    "G21": "Open-cell support and coinvariants preserve specified tests in these examples. The kernel and domain assertions of the actual theta setting must be checked on their own.",
+    "G22": "The common quotient supplies a scalar after kernel tests. The exact test maps and recovery of representatives remain specific to the application.",
+    "G31": "The two determinant examples belong to one tradition. They preserve multiplicity gain and cost together, without a differentiated theta chain. A stricter requirement for two independent comparable transfers remains unmet here.",
+    "G07": "These precedents concern upstream information about the image. The named wrapper consumes that input. Crediting the wrapper itself with its proof would be circular.",
+    "G16": "The two three-term constructions are indirect at the bounded-ratio scope. The worked comparison adds Alon and Shapira for a family of weighted triples. A separate quantitative substitution and deletion of zero use the host margin.",
+    "G27": "The historical section counts do not identify the integral automorphic injection. It is a separate local deduction on a specified model. The uniform supply on the moving grid still requires J18.",
+    "A11": "The precedent concerns a one-sided estimate. The specific moment bound here also needs the good interval and its tail bounds."
+  },
+  "role_updates": {
+    "G02": "Fix M, ε and A before choosing the primes. Take the maximum of the analytic pair threshold, auxiliary growth threshold and exp(1+log(8M)). For each eligible Y insert Yᴬ and Y^(ε/5)(log Y)² in pair_exists. Nested congruence-conditioned second moments, zero-density exclusions and two Perron cutoffs supply the twist estimates for the same q,d satisfying the progression tests. The further simultaneous design condition belongs to G17.",
+    "G10": "Over odd primes the projectors (1±c)/2 separate the conjugation signs. The dyadic contribution requires a separate integral bound. The recombination uses the two-adic base estimate, the bound for exceptional centers, small-twist control and the critical-sign odd budget. The opposite odd budget is an input from G14.",
+    "G25": "Take C=max(CF₀,CF₁). The two comparisons apply to every larger threshold, placing evaluation and the compatible extensions on GridA(C). Finite test selection and the weak separation argument hold conditional on the indicated grid data. Identifying the arithmetic grid and proving the required quantitative covolume bound on it are J18, a separate open step.",
+    "G49": "On an admitted host with its original frame and permitted retwists, the finite oscillator for the same character, rational pull, descended kernels, integral row and column maps and embedded period agree. Existence of the required moving hosts and uniform cost bounds remain with G17, G31, J16, J18 and J20."
+  }
+}

@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "A01",
+    "name": "Whole good windows at arbitrarily late scales",
+    "status": "derived",
+    "chapter": "01-windows",
+    "frozen": "1",
+    "prerequisite": "519471",
+    "consumer": "552455",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean#L11",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean#L8",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean#L11",
+      "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean#L17"
+    ],
+    "argument": "Assume a fixed finite family, 0<θ<1, λ=1+δ>1 and a single C. For each lower threshold choose Y beyond it with G(y)≤Cy^θ for every Y≤y≤Y^λ. For any η>0 use R(y)=|C|y^θ. Its weighted integral is |C|δ log Y, eventually ≤Y^η. Thus each η has arbitrarily late integral windows. Tied data may produce different hosts at different y. The fixed family identity in A07 is what makes this one hypothesis about G. The consumer formB uses C=1 and δ=λ−1.",
+    "comparisons": [
+      {
+        "locator": "Kaczorowski & Pintz, Oscillatory properties I (1986), Theorem 1, (2.2)–(2.3), Corollary 1",
+        "url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "date": "1986",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "comparison": "Under their Mellin-continuation and real-axis hypotheses, Kaczorowski and Pintz force a sign change with oscillation of size x^(Θ−ε) in every sufficiently late [Y^(1−ε), Y]. A positive excursion contradicts a sufficiently small uniform upper bound. Their hypothesis at the real boundary needs its own treatment here.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "1987",
+        "locator": "Kaczorowski and Pintz, (1.7)–(1.8) and Corollary 2",
+        "url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf#page=3",
+        "comparison": "For irreducible algebraic integers counted by norm, they obtain oscillation in each late power interval, assuming the indicated Hilbert class field zeta function has no real zero in [1/2,1) and has a simple zero to the right of the critical line. This is a second problem in the same tradition.",
+        "date_evidence_url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf#page=3",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "A signed oscillation in each sufficiently late power interval contradicts an everywhere-small upper bound there. Kaczorowski–Pintz establish this implication under their own Mellin and real-axis assumptions. The construction that supplies favorable windows for the same arithmetic sum is separate."
+  },
+  {
+    "id": "A02",
+    "name": "Choose the loss after seeing the alleged zero",
+    "status": "derived",
+    "chapter": "01-windows",
+    "frozen": "2+",
+    "prerequisite": "933521",
+    "consumer": "933522",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L68",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L83",
+    "anchors": [
+      "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L68",
+      "Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean#L30"
+    ],
+    "argument": "Fix a proposed zero s with β=Re s>½. Set m=min(β−½,½)>0 and θ=½+m/2. For K=e_D+e_L+7 and a construction ceiling ε₁>0 set ε=min(ε₁/2,m/(2(|K|+1))). Then 0<ε<ε₁ and Kε≤m/2. Obtain the ε-family only now. At y≥max(1,x₁), exponent monotonicity upgrades its y^(½+Kε) estimate to y^θ; ½<θ<min(1,β). The contradiction uses θ<β.",
+    "comparisons": [
+      {
+        "locator": "Kaczorowski & Pintz, Oscillatory properties I (1986), Theorem 1 and proof (3.29)–(3.33)",
+        "url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "date": "1986",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "comparison": "An arbitrarily small exponent loss in their oscillation theorem allows a threshold strictly below the singularity exponent. The minimum in the project additionally respects the geometric construction’s admissibility ceiling.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Bombieri & Lagarias, Complements to Li’s criterion (1999), Theorem 1(c) and its converse",
+        "url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+        "date": "1999",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+        "comparison": "For any fixed exponential allowance ε, a multiset point in the forbidden half-plane can generate exponential growth exceeding that allowance when ε is chosen small enough. The test sequence consists of Li-type coefficients.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Choosing the allowable loss after fixing a hypothetical singularity appears in earlier oscillation proofs. The geometric admissibility ceiling and the numeric loss in this proof must still be checked."
+  },
+  {
+    "id": "A03",
+    "name": "Smooth a prime-power cutoff and transform the ramp",
+    "status": "derived",
+    "chapter": "01-windows",
+    "frozen": "2+",
+    "prerequisite": "519497",
+    "consumer": "519498",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean#L65",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean#L116",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean#L65",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean#L116"
+    ],
+    "argument": "Let Pχ(y)=ΣΛ(n)χ(n)(y/n−1)₊. The n-th Mellin integral on y≥n is n^(−s)[1/(s−1)−1/s]. For q=Re s>1 absolute summation costs ΣΛ(n)n^(−q)/[q(q−1)], finite. Expanding the absolutely convergent Euler product yields M Pχ(s)=−(L′/L)(s,χ)/[s(s−1)]. Integrals after centering feed A04 and the pole calculation.",
+    "comparisons": [
+      {
+        "locator": "Languasco & Zaccagnini, A Cesàro average for an additive problem, §1, main theorem",
+        "url": "https://arxiv.org/abs/1806.04930",
+        "date": "2018-06",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1806.04930",
+        "comparison": "Cesàro weights on counts of representations as sums of two prime powers lead to an explicit expansion over ζ zeros. The additive counting problem and the order of smoothing change.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Bombieri & Lagarias, Complements to Li’s criterion (1999), §3, especially (3.5)",
+        "url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+        "date": "1999",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+        "comparison": "A cut-off Mellin test in the Guinand–Weil formula produces a weighted von Mangoldt sum and explicit archimedean terms for Li coefficients. Its weight differs from this ramp.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Smoothing a prime or prime-power sum and transforming its weight to expose zeros has comparable arithmetic uses. The particular linear ramp and its exact rational multiplier depend on this choice of weight."
+  },
+  {
+    "id": "A04",
+    "name": "Center the sum to cancel the unwanted pole at one",
+    "status": "derived",
+    "chapter": "01-windows",
+    "frozen": "2+",
+    "prerequisite": "519492",
+    "consumer": "519508",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiModOne.lean#L115",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#L137",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiModOne.lean#L115",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean#L116"
+    ],
+    "argument": "For nonprincipal χ write D=L′/L, analytic at 1 by boundary nonvanishing. Add yD(1), contributing D(1)/(s−1) to the transform. Its residue cancels −D(1). For modulus one write h=s−1 and ζ=h⁻¹+γ+O(h), so −(ζ′/ζ)/[s(s−1)]=h⁻²−(1+γ)h⁻¹+O(1). Subtract y log y and add (1+γ)y. The continuations now have removable singularities at one. Zeros elsewhere keep their residues.",
+    "comparisons": [
+      {
+        "locator": "Mahatab & Mukhopadhyay, Measure-theoretic aspects of oscillations of error terms, §2, Theorem 1",
+        "url": "https://arxiv.org/abs/1512.03144",
+        "date": "2015-12",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1512.03144",
+        "comparison": "Their error-term transform separates residues producing main terms from the summatory function before studying the singularities of the remainder. It applies to several arithmetic error distributions.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Kuo & Murty, On a conjecture of Birch and Swinnerton-Dyer (2005), introduction and §4",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf",
+        "date": "2005",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf",
+        "comparison": "For an elliptic curve Kuo and Murty isolate an explicit logarithmic main term and constant, then use analytic continuation and Landau oscillation on the remaining error, conditionally on their stated Birch–Swinnerton-Dyer hypothesis.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Removing the residue terms from an arithmetic sum before studying its remaining transform is already a number-theoretic method. Each observable requires its own centering constants."
+  },
+  {
+    "id": "A05",
+    "name": "Read a zero and its multiplicity as a simple pole",
+    "status": "derived",
+    "chapter": "01-windows",
+    "frozen": "2+",
+    "prerequisite": "519464",
+    "consumer": "519505",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LogDerivLocal.lean#L9",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#L22",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LogDerivLocal.lean#L9",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#L137"
+    ],
+    "argument": "Away from s=0,1 suppose L(s) has a zero of order m at ρ. Factor L=(s−ρ)^m h with h(ρ)≠0. Hence D=m/(s−ρ)+h′/h and the transform residue is −m/[ρ(ρ−1)]. A regular nonzero value gives m=0. Finiteness of the family and isolated zeros of nonidentically-zero holomorphic functions give a locally finite pole set in Re s>0, including after removal at one.",
+    "comparisons": [
+      {
+        "locator": "Thorner & Zaman, Least prime ideal in Chebotarev (2017), §2B, Lemmas 2.1–2.2",
+        "url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "date": "2017",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "comparison": "For Hecke L-functions a logarithmic derivative counts zeros with their multiplicities and the differentiated formula equates prime-ideal sums to inverse powers of distances from zeros.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Riemann, On the number of primes (1859), completed ξ and zero-count contour",
+        "url": "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf",
+        "date": "1859",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf",
+        "comparison": "Riemann integrates d log ξ around a contour to count roots and relates their positions to prime counting. A zero of order m contributes m to the argument-principle count.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "The logarithmic derivative turns a zero of order m into a pole of residue m in previous zero-counting and explicit-formula arguments. The extra multiplier changes that residue in this application."
+  },
+  {
+    "id": "A06",
+    "name": "Keep shared zeros visible in a positive character combination",
+    "status": "derived",
+    "chapter": "01-windows",
+    "frozen": "1",
+    "prerequisite": "519510",
+    "consumer": "519483",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#L248",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#L248",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean#L335"
+    ],
+    "argument": "For real y, conjugating Gχ(y) gives Gχ⁻¹(y). Its real part is their half-sum. The continued family transform is Σᵢ(aᵢ/2)(Φχᵢ+Φχᵢ⁻¹). Multiplicities are nonnegative, and a zero at one index gives one positive integer in the sum. The residue is a common nonzero factor −1/[ρ(ρ−1)] times a positive real S. For real ρ in the open strip its residue is positive. The real-axis branch in A14 uses that sign.",
+    "comparisons": [
+      {
+        "locator": "McCurley, Explicit zero-free regions for Dirichlet L-functions (1984), Theorem 1",
+        "url": "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "date": "1984",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "comparison": "McCurley’s family product retains the zeros of its holomorphic factors in the interior strip. When logarithmically differentiated, integer multiplicities add. The project allows positive real weights without needing a globally single-valued product to those powers.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2001",
+        "locator": "Balog and Ono, §3 before Lemma 3.2, (3.2)",
+        "url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=9",
+        "comparison": "For a cyclic subgroup, the Dedekind zeta product counts all the constituent zero orders when bounding a sum over zeros of Hecke functions. Holomorphy in the strip rules out cancellation of orders.",
+        "date_evidence_url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=9",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "In a product of L-functions the log derivative adds zero multiplicities without cancellation at a shared interior zero. Using positive real weights extends the same arithmetic observation."
+  },
+  {
+    "id": "A07",
+    "name": "Keep one target inside a family and return to it",
+    "status": "derived",
+    "chapter": "01-windows",
+    "frozen": "0",
+    "prerequisite": "932730",
+    "consumer": "932732",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean#L105",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean#L121",
+    "anchors": [
+      "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean#L105",
+      "Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean#L41"
+    ],
+    "argument": "Fix the primitive target ψ of modulus N and let H=⟨ψ⟩ in the finite character group of level N. K is the finite SET image of H under primitive induction; duplicate images are removed. For χ=ψ, its conductor is N, its change of level is the identity and its primitive representative is ψ itself. Thus exponent one supplies ψ∈K. Inversion commutes with primitive induction because induction commutes with inversion and the two conductors divide one another. The trivial element maps to the unique conductor-one character. Write o=|H|. Level.ofSub has psK=none, which makes the weights a₁=1 and aχ=1/(3o+1)>0 for χ≠1. All these depend only on ψ.\n\nFor every y, separate the conductor-one term of the finite sum. On 1≤n≤⌊y⌋ the ramp (y/n−1)₊ equals y/n−1. The zero index contributes zero. For ψ′∈K nonprincipal the two definitions have identical logarithmic-derivative corrections. For a primitive principal ψ′ its level is one, so ψ′(n)=1 at every integer and the principal corrections agree. This proves both the real identity G_F(y)=G_Λ(y) and ZeroFree(F,θ)↔∀ψ′∈K, ZeroFreeAbove(ψ′,θ). It is an equality of the observable at all arguments, including its weights, before any window is selected.\n\nAssume the arithmetic producer gives a window for this level. At each y its bound on G_Λ(y) transfers to this same G_F(y). If L(ρ,ψ)=0 with θ<Re ρ<1, the index ⟨ψ,ψ∈K⟩ gives mψ(ρ)≥1. The half-sum of χ and χ⁻¹ in A06 yields Sρ=½Σaχ(mχ(ρ)+mχ⁻¹(ρ))≥aψ/2>0. The nonzero residue −Sρ/[ρ(ρ−1)] and its positive real sign for real ρ feed respectively both branches of A14. The output on K therefore applies to the named ψ. The nonprincipal weights alone need no lower bound uniform over varying target ψ. A07 establishes identity and noncancellation for each fixed target. G01/G17 and the arithmetic bounds must supply the host and window to which that identity is applied.",
+    "comparisons": [
+      {
+        "date": "2004",
+        "locator": "Iwaniec and Kowalski, Theorems 11.8, 11.11, 11.13 and Lemmas 11.21–22, pp. 287–288",
+        "url": "https://people.math.ethz.ch/~kowalske/ik-ant-exp-sums.pdf#page=21",
+        "comparison": "Trace lifts of additive characters express point counts for the Artin–Schreier curve as a family of Kloosterman sums. Bounds on all extension degrees and positive multiplicity bound the reciprocal roots of the original character.",
+        "date_evidence_url": "https://people.math.ethz.ch/~kowalske/ik-ant-exp-sums.pdf#page=21",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2021",
+        "locator": "Kowalski, §4.2, Proposition 4.14, Lemma 4.15 and Theorem 4.17, pp. 50–52",
+        "url": "https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf#page=52",
+        "comparison": "Norm lifts of multiplicative characters count the points of yᵈ=g(x). Bounds on even extension degrees control the power sums of squared roots, recovering the bound for the original polynomial sum.",
+        "date_evidence_url": "https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf#page=52",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "The two root bounds concern families of finite-field sums. The target identity and the number-field interval bound have their own inputs."
+  },
+  {
+    "id": "A08",
+    "name": "Move to log scale and differentiate a Laplace transform",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "2+",
+    "prerequisite": "519470",
+    "consumer": "519483",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean#L29",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean#L29",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/IteratedDerivLaplace.lean#L84",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean#L10"
+    ],
+    "argument": "Write g(u)=G_F(eᵘ), u≥0. The Jacobian dy/y=du takes [Y,Y^(1+δ)] exactly to [U,(1+δ)U]. Each summand of the ramp has absolute value ≤y for y≥1 using Λ(n)≤n, giving |g(u)|≤C₀e^(2u) after the centered terms and finite sum. For Re s>2, dominated differentiation uses uʲe^(−hu) on any closed sub-half-plane Re s≥2+h. Hence A_k(s)=(−1)^kΦ⁽ᵏ⁾(s)/k! equals the integral of g(u)uᵏe^(−su)/k!. The same k works for both centers.",
+    "comparisons": [
+      {
+        "locator": "Flajolet, Gourdon & Dumas, Mellin transforms and asymptotics (1995), introduction, (1), and harmonic-sum factorization",
+        "url": "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+        "date": "1995",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+        "comparison": "In harmonic sums from algorithm analysis, logarithmic coordinates link Mellin to Laplace and Fourier transforms. The transform converts scale-dependent sums into a product amenable to asymptotic analysis.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Thorner & Zaman, Least prime ideal in Chebotarev (2017), Lemma 2.2",
+        "url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "date": "2017",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "comparison": "Differentiating −L′/L of a Hecke character gives prime-ideal weights (log Norm)^k and a zero-side expansion for the same derivative. Here differentiation acts after the ramp and centering.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Mellin-to-Laplace reparametrization and high derivatives recast an arithmetic observable as a log-weighted sum. The effect of the ramp and the chosen physical window is additional."
+  },
+  {
+    "id": "A09",
+    "name": "Aim the peak of a high moment at the middle of the window",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "2+",
+    "prerequisite": "519478",
+    "consumer": "519480",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L40",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L40",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean#L80"
+    ],
+    "argument": "Fix δ>0 before U. Choose ℓ=2+6/δ, M=ℓ(1+δ), σ=M(ℓ+2), K=(1+δ/2)σ and k=⌈KU⌉ for U≥1. The weight w=uᵏe^(−σu)/k! peaks at u=k/σ, within 1/σ of the target center. Also k≥U. For any θ<σ, the exponential series gives w≤(σ−θ)^(−k)e^(−θu). This produces the interior estimate using the chosen U; tail estimates determine how large the fixed σ needs to be.",
+    "comparisons": [
+      {
+        "locator": "Draganov & Ivanov, Weighted approximations by Gamma and Post–Widder operators (2005), §1, definition of the Post–Widder operator",
+        "url": "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+        "date": "2005",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+        "comparison": "Draganov and Ivanov use the gamma-shaped Post–Widder kernels for approximation and characterize weighted Lp approximation errors. Their scale and normalization target a specified evaluation point.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Belomestny, Mai & Schoenmakers, Generalized Post–Widder inversion, Propositions 2.2–2.3 and §3",
+        "url": "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf",
+        "date": "2015-11-30",
+        "date_basis": "arXiv first submission; Prop. 2.3 verified in v1",
+        "date_evidence_url": "https://arxiv.org/abs/1511.09298v1",
+        "comparison": "Belomestny, Mai and Schoenmakers approximate a mixing density using high Laplace derivatives. Their kernel concentrates around the rescaled point 1, including observations on a complex curve.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Previous Laplace inversion methods tune gamma-shaped moment kernels to a prescribed location. Bounding both tails against this prime sum is a further estimate."
+  },
+  {
+    "id": "A10",
+    "name": "Budget both tails separately from the favorable interval",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "1",
+    "prerequisite": "519474",
+    "consumer": "519476",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean#L18",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean#L80",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean#L19",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean#L80"
+    ],
+    "argument": "Put b₋=σ−2−ℓ, b₊=σ−2+ℓ, both positive. Tilt the exterior integrand by exp(ℓ(U−u)) to the left, exp(ℓ(u−(1+δ)U)) to the right. Integrate on the full positive half-line using ∫uᵏe^(−bu)du/k!=b^(−k−1). The resulting costs are e^(ℓU)/b₊^(k+1) and e^(−MU)/b₋^(k+1). To compare with σ^(−k), use log(σ/b)≤(σ−b)/b. For b₋ the exponent is ≤1 because (σ−b₋)/b₋=1/(M−1), K=M(M−1), k<KU+1. For b₊ it is ≤0 since (1+δ/2)(ℓ−2)=ℓ+1 and ℓb₊≤(ℓ+1)σ. Both terms together cost ≤(1/b₊+e/b₋)σ^(−k), uniform in U. This absorbs the e^(2u) growth.",
+    "comparisons": [
+      {
+        "locator": "Révész, Oscillation of the remainder term in Beurling’s PNT, §4, especially (33)–(37)",
+        "url": "https://arxiv.org/abs/2202.01837",
+        "date": "2022-02",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/2202.01837",
+        "comparison": "Révész splits a log-localized weighted prime-error integral into a central portion and two tails, controlling them despite crude estimates outside. The smoothing of generalized Beurling primes uses a Gaussian in log x.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2011",
+        "locator": "Galé, Martínez and Miana, proof of Theorem 2.1, pp. 165–166",
+        "url": "https://www.impan.pl/shop/publication/transaction/download/product/90907#page=5",
+        "comparison": "In Laplace inversion a gamma kernel concentrates at one. Lebesgue-point control in the center and separate treatment of each tail give convergence. The growth of the moments on the RH route requires its own bounds.",
+        "date_evidence_url": "https://www.impan.pl/shop/publication/transaction/download/product/90907#page=5",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Révész actually splits a localized prime-error calculation into a favorable region and two tails and controls those outside contributions. The present kernel and its growth allowance differ."
+  },
+  {
+    "id": "A11",
+    "name": "Use an upper bound even when negative excursions are huge",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "1",
+    "prerequisite": "519452",
+    "consumer": "519478",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean#L10",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L40",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean#L10",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean#L27"
+    ],
+    "argument": "With real g and w≥0, |∫gwe^(−itu)|+∫gw≤∫(|g|+g)w=2∫max(g,0)w. On the good interval g₊≤R; outside it g₊≤C₀e^(2u). Combining A08–A10 yields |A_k(σ+it)|+Re A_k(σ)≤C₁e^(ηU)/(σ−θ)^k simultaneously for every t, with C₁ independent of η,U,k,t. No absolute bound on g on the good interval is required.",
+    "comparisons": [
+      {
+        "locator": "Mahatab & Mukhopadhyay, Measure-theoretic aspects of oscillations of error terms, §3.1, proof of Theorem 3, (11)",
+        "url": "https://arxiv.org/abs/1512.03144",
+        "date": "2015-12",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1512.03144",
+        "comparison": "Mahatab and Mukhopadhyay split a shifted arithmetic error into positive and negative parts, compare their Mellin transforms on and off the real axis, and prove positive-measure excursions of prescribed sign.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2016",
+        "locator": "Bhowmik, Ramaré and Schlage-Puchta, Theorem 1.2, §§2–3",
+        "url": "https://archive.numdam.org/articles/10.5802/jtnb.940/",
+        "comparison": "For weighted Goldbach errors compare a nonreal Mellin singularity with the transform of the positive part and a real-axis bound. The conditional arithmetic estimate elsewhere in that paper cannot serve as an unconditional input here.",
+        "date_evidence_url": "https://archive.numdam.org/articles/10.5802/jtnb.940/",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "The precedent concerns a one-sided estimate. The specific moment bound here also needs the good interval and its tail bounds."
+  },
+  {
+    "id": "A12",
+    "name": "Move the center to separate competing poles",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "2+",
+    "prerequisite": "519459",
+    "consumer": "519480",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauNearest.lean#L36",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauNearest.lean#L36",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauFinite.lean#L9"
+    ],
+    "argument": "Let E=σ−θ<σ. Let D be the smaller of E and the nearest pole distance at σ, taking D=E when that closed disk is empty. Every pole lies strictly left of σ. If some pole p has horizontal distance h=σ−Re p<D, a center σ+i Im p is distance h from p. Perturb its height by less than (D−h)/2 and (σ−D)/2. Only finitely many poles matter in the resulting compact positive-real-part disk. The difference of squared distances to two poles is affine in the height with nonzero slope if the ordinates differ. At equal ordinate unequal real parts strictly left of σ make equality impossible. Avoid the finitely many ties. The unique nearest pole then has distance d<D. Choose a radius between d and the lesser of D and the next pole distance.",
+    "comparisons": [
+      {
+        "locator": "Bøgvad & Hägg (2017), A refinement for rational functions of Pólya’s method to construct Voronoi diagrams, pole cells and iterated derivatives",
+        "url": "https://doi.org/10.1016/j.jmaa.2017.02.071",
+        "date": "2017",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://doi.org/10.1016/j.jmaa.2017.02.071",
+        "comparison": "The asymptotics of derivatives inside a Voronoi cell single out its unique closest pole. The authors distinguish this regime from the equidistance locus between poles.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Schlage-Puchta, Oscillations of the error term (2019 preprint), §2, exposed zero and Lemmas 1–2",
+        "url": "https://arxiv.org/abs/1912.00853",
+        "date": "2019",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://arxiv.org/abs/1912.00853",
+        "comparison": "Schlage-Puchta replaces the original zero by a more exposed zero when proving a prime-error oscillation. Residual competitors are managed by a power sum. The project needs a strict nearest-pole gap.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "For high derivatives of a rational function, restricting evaluation to the interior of a pole’s Voronoi cell isolates that pole. The allowed line of centers and the real-axis exceptions are additional restrictions here."
+  },
+  {
+    "id": "A13",
+    "name": "Subtract the nearest principal part and bound the analytic remainder",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "1",
+    "prerequisite": "519461",
+    "consumer": "519480",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean#L19",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean#L19",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83"
+    ],
+    "argument": "At a unique nearest simple pole ρ to z, subtract c/(s−ρ), fill in its removable singularity, and take any circle centered at z of radius e strictly between d=|z−ρ| and the next obstruction. Cauchy gives |A_k(z)−c/(z−ρ)^(k+1)|≤M/e^k. Here e denotes a radius. The source uses e=(d+r)/2 inside the available open disk of radius r. A pole-free disk at the real center yields the same order bound M′/e^k there. Constants are independent of k.",
+    "comparisons": [
+      {
+        "locator": "Flajolet & Sedgewick, Analytic Combinatorics, Chapter IV, meromorphic asymptotics, Theorem IV.10, surjections",
+        "url": "https://algo.inria.fr/flajolet/Publications/book.pdf",
+        "date": "2009-01-15",
+        "date_basis": "print publication date from Cambridge for the first edition",
+        "date_evidence_url": "https://www.cambridge.org/core/books/analytic-combinatorics/7E37474C43E9B95C90BEDE082CF28708",
+        "comparison": "In counting surjections, the exponential generating function 1/(2−exp z) has its nearest pole at log 2. Subtracting that pole and taking a radius smaller than the next pole yields an exponentially smaller coefficient error.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "1994",
+        "locator": "Wilf, generatingfunctionology, 2nd ed., §5.2, (5.2.9)–(5.2.10), pp. 176–177",
+        "url": "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf#page=181",
+        "comparison": "Subtract the pole at one in the generating function for permutations without short cycles. The remainder is entire, giving an exponentially small coefficient error. This example is distinct from the surjection example in the earlier record.",
+        "date_evidence_url": "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf#page=181",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Subtracting the closest pole and estimating the analytic remainder by a larger contour gives exponential separation of Taylor coefficients in earlier meromorphic asymptotics."
+  },
+  {
+    "id": "A14",
+    "name": "Handle a real pole and an off-axis pole separately",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "2+",
+    "prerequisite": "519454",
+    "consumer": "519480",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean#L24",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean#L24",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L86"
+    ],
+    "argument": "If A12’s horizontal strict inequality fails, a pole with real part >θ forces the disk of radius E about σ to meet a pole. For one at nearest distance D, D=|σ−ρ|≥σ−Re ρ≥D; equality forces the unique point ρ=σ−D on the real axis and D<E. For that ρ the residue c is positive, and Re A_k(σ)≥(c/D)D^(−k)−M/e^k. In the displaced case use the reverse triangle inequality at z and Re A_k(σ)≥−|A_k(σ)| at the pole-free real center. Both branches produce one fixed height, and |A_k(z)|+Re A_k(σ)≥b d^(−k)−B/e^k for every k, with 0<d<e<E and b>0.",
+    "comparisons": [
+      {
+        "locator": "McCurley, Explicit zero-free regions for Dirichlet L-functions (1984), Theorem 1",
+        "url": "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "date": "1984",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "comparison": "McCurley’s family region restricts the possible exception to a simple real zero of a real character. The proof and resulting exceptional-zero allowance differ from the real-residue argument here.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Mahatab & Mukhopadhyay, Measure-theoretic aspects of oscillations of error terms, §3, Assumptions 2 and Theorem 3",
+        "url": "https://arxiv.org/abs/1512.03144",
+        "date": "2015-12",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1512.03144",
+        "comparison": "Mahatab and Mukhopadhyay compare the size at a nonreal boundary singularity with upper and lower real-axis limits before concluding signed oscillation for divisor-type remainders. Those hypotheses explain why a real-axis contribution must be tracked.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Earlier arithmetic oscillation arguments already distinguish singularities on the real axis from nonreal ones and treat real-axis limits separately. The sign of this ramp’s real residue and the auxiliary disk do not transfer automatically."
+  },
+  {
+    "id": "A15",
+    "name": "Make both estimates concern the same order and compare rates",
+    "status": "derived",
+    "chapter": "02-moments",
+    "frozen": "2+",
+    "prerequisite": "519480",
+    "consumer": "519483",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean#L83",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean#L9"
+    ],
+    "argument": "Fix σ, the selected center, and radii d<e≤E=σ−θ. Set η=½ log(e/d)>0 before selecting U and k. For arbitrarily late U the upper bound holds for that k≥U at every height; the pole lower bound holds there for every k. Multiplication by e^k (radius e to the kth power) gives b exp(2ηU)≤b exp(2ηk)≤B+C₁exp(ηU), impossible as U→∞. Thus the interior pole cannot exist. Applying this at the retained index and joining the Re s≥1 branch yields the primitive conclusion.",
+    "comparisons": [
+      {
+        "locator": "Bombieri & Lagarias, Complements to Li’s criterion (1999), Theorem 1, proof of (c) ⇒ (a)",
+        "url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+        "date": "1999",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://websites.umich.edu/~lagarias/doc/bombieri.pdf",
+        "comparison": "An off-line multiset element forces a subsequence of exponentially negative Li-type coefficients. A bound required at every order then applies to that very subsequence. Here it is the lower estimate that is available at every large order.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Schlage-Puchta, Oscillations of the error term (2019 preprint), §2, two evaluations of U",
+        "url": "https://arxiv.org/abs/1912.00853",
+        "date": "2019",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://arxiv.org/abs/1912.00853",
+        "comparison": "In his prime-error argument Schlage-Puchta bounds one weighted integral U using the assumed window and evaluates the same U through zeros, choosing a parameter to extract a large contribution. The integral replaces the project’s normalized derivative.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Bombieri–Lagarias align an all-orders condition with the subsequence where an off-line point forces growth. The two estimates must meet at the same integer. The RH window chooses its order on the other side of the comparison."
+  },
+  {
+    "id": "A16",
+    "name": "Give the boundary at real part one its own argument",
+    "status": "derived",
+    "chapter": "03-endpoints",
+    "frozen": "2+",
+    "prerequisite": "519430",
+    "consumer": "519483",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/CharFamilyLFunctionNeZeroOfOneLeRe.lean#L9",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/CharFamilyLFunctionNeZeroOfOneLeRe.lean#L9",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean#L18"
+    ],
+    "argument": "For Re s>1 the Euler-product logarithm converges absolutely. At Re s=1, t≠0, the product ζ(q)^3|L(q+it,χ)|⁴|L(q+2it,χ²)|≥1 for q>1 because 3+4cos v+cos 2v=2(1+cos v)²≥0 termwise at unramified prime powers. A zero gives O(q−1), contradicting the inequality. The same comparison covers nonreal χ at 1 since χ² is nonprincipal. For real nonprincipal χ, if L(1,χ)=0 then ζL is entire. Its coefficients aₙ=Σ_{d|n}χ(d) are nonnegative, and a_{m²}≥1 by inspecting the geometric sum at each prime. Taylor expansion from 2 to ½ with nonnegative coefficients would give Σaₙ/√n<∞ whereas the square subsequence dominates Σ1/m. This establishes nonvanishing at each ordinary point on the boundary. Internally the modulus-one branch also uses Mathlib’s totalized value ζ(1)=(γ−log(4π))/2≠0, since γ<2/3 and log(4π)>1. The public meromorphic assertion omits that pair.",
+    "comparisons": [
+      {
+        "locator": "Newman, Simple analytic proof of the prime number theorem (1980), opening facts and first proof of the prime number theorem",
+        "url": "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf",
+        "date": "1980",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf",
+        "comparison": "Newman uses the absence of zeros of ζ on Re s = 1 in his analytic proof of the prime number theorem. Absolute convergence of an Euler product already handles Re s > 1.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Dirichlet, Primes in arithmetic progressions (1837), translation, nonprincipal values at 1 and final progression argument",
+        "url": "https://arxiv.org/abs/0808.1408",
+        "date": "1837",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://arxiv.org/abs/0808.1408",
+        "comparison": "Dirichlet’s progression theorem needs finiteness and nonvanishing at 1 for nonprincipal character L-series, alongside the divergence of the principal contribution. This covers a specific boundary point for a family.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Newman explicitly uses nonvanishing on the boundary line separately from the Euler-product half-plane. Dirichlet supplies an earlier character application at the boundary point 1."
+  },
+  {
+    "id": "A17",
+    "name": "Descend to the conductor and restore nonzero Euler factors",
+    "status": "derived",
+    "chapter": "03-endpoints",
+    "frozen": "1",
+    "prerequisite": "514581",
+    "consumer": "514582",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L7",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L23",
+    "anchors": [
+      "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L7",
+      "Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean#L5"
+    ],
+    "argument": "Let N>0 and let ψ be the primitive inducer of χ with f=cond χ dividing N. Restore the omitted Euler factors in absolute convergence and continue. If χ≠1 and s=1 then ψ≠1, since induction sends the principal character to the principal character. Thus the regular-point identity is valid under exactly χ≠1 or s≠1. For p|N each ψ(p)p^(−s) has modulus ≤p^(−Re s)<1 at Re s>0; if p|f it is zero. Therefore a zero with Re s>0 at an ordinary point descends to the primitive inducer, and a primitive nonvanishing value implies imprimitive nonvanishing at the same s.",
+    "comparisons": [
+      {
+        "locator": "McCurley, Explicit estimates for primes in progressions (1984), §2, (2.1) and the definition of N(T,χ)",
+        "url": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+        "date": "1984",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+        "comparison": "McCurley identifies open-strip zero counts for a character with those for its primitive inducer using the finite Euler product before estimating primes in arithmetic progressions.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2018",
+        "locator": "Inoue, §3.1, (3.2) and Theorem 5, pp. 278–279",
+        "url": "https://numdam.org/item/10.5802/jtnb.1162.pdf#page=7",
+        "comparison": "Separating the primitive inducer from the finite Euler product in a twisted Möbius formula preserves orders of zeros in the open strip. A removed factor cannot vanish for positive real part. Boundary poles are handled separately.",
+        "date_evidence_url": "https://arxiv.org/abs/1805.05015",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Removing the finite Euler factors of an imprimitive character to preserve the zero count in the open strip is directly used by McCurley."
+  },
+  {
+    "id": "A18",
+    "name": "Reflect a primitive zero and keep track of its character",
+    "status": "derived",
+    "chapter": "03-endpoints",
+    "frozen": "2+",
+    "prerequisite": "514583",
+    "consumer": "514584",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L35",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L42",
+    "anchors": [
+      "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L35",
+      "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L42"
+    ],
+    "argument": "For primitive ψ the conductor of ψ⁻¹ is the same f: descent modulo a divisor commutes with inversion in both directions. If 0<Re s<1 and L(s,ψ)=0, use the completed equation for ψ⁻¹ at s. Its right side contains the known completed zero for ψ and hence vanishes. Its left side is the completion at 1−s for ψ⁻¹. Division by a nonzero archimedean factor recovers L(1−s,ψ⁻¹)=0. Inversion at 1−s is essential for nonreal characters.",
+    "comparisons": [
+      {
+        "locator": "McCurley, Explicit estimates for primes in progressions (1984), §2, proof of Theorem 2.1, (2.5)–(2.7)",
+        "url": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+        "date": "1984",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf",
+        "comparison": "McCurley applies the completed primitive functional equation on a contour to evaluate the count of interior zeros from part of the contour. The character-conjugation relation supplies the symmetry.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Booker, Artin’s conjecture, Turing’s method and the Riemann hypothesis, §1.3, (1.2)–(1.3) and zero-computation method",
+        "url": "https://arxiv.org/abs/math/0507502",
+        "date": "2005-07-25",
+        "date_basis": "arXiv first submission",
+        "date_evidence_url": "https://arxiv.org/abs/math/0507502",
+        "comparison": "Booker uses the relation between a completed L-function at s and its dual at 1−s to obtain a real-valued normalization on the critical line for rigorous zero computations, including Artin examples.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "The primitive functional equation moves a zero of one character to the point 1−s for its dual. It has earlier uses in zero counting and verification with the dual character tracked."
+  },
+  {
+    "id": "A19",
+    "name": "Check the completion factor on the exact domain",
+    "status": "derived",
+    "chapter": "03-endpoints",
+    "frozen": "2+",
+    "prerequisite": "514583",
+    "consumer": "514584",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L35",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L42",
+    "anchors": [
+      "Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean#L35",
+      "Formalism/GammaFactorNonvanishing/RhOfRight.lean#L5"
+    ],
+    "argument": "With a=0 for even ψ or a=1 for odd ψ, the archimedean factor is Γℝ(s+a)=π^(−(s+a)/2)Γ((s+a)/2). In the strip both (s+a)/2 and (1−s+a)/2 have positive real part. Gamma has neither poles there nor zeros, exponential factors never vanish, and |τ(ψ)|=√f ensures a nonzero root number. The primitive FE can therefore be read as a statement about ordinary zero sets on precisely that domain. Lean can apply the inverse FE in the direction multiplying a known zero, avoiding any division by a root number.",
+    "comparisons": [
+      {
+        "locator": "Platt, Numerical computations concerning the GRH, §1, definition of the completed function",
+        "url": "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf",
+        "date": "2013-05-14",
+        "date_basis": "first public preprint of the same work; journal text 2016",
+        "date_evidence_url": "https://arxiv.org/abs/1305.3087",
+        "comparison": "Platt selects parity-dependent gamma factors in the completed primitive Dirichlet L-function, giving the real critical-line function used for finite verification.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Thorner & Zaman, Least prime ideal in Chebotarev (2017), §2B, (2-4)–(2-8)",
+        "url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "date": "2017",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "comparison": "Thorner and Zaman identify trivial-zero multiplicities of primitive Hecke L-functions from archimedean gamma factors and separate these from the nontrivial zeros of their explicit formula.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Earlier rigorous zero computations use the correct parity-dependent archimedean completion and work where its factors preserve the zeros under consideration."
+  },
+  {
+    "id": "A20",
+    "name": "Specialize at modulus one and inspect ζ’s boundary exceptions",
+    "status": "derived",
+    "chapter": "03-endpoints",
+    "frozen": "2+",
+    "prerequisite": "719873",
+    "consumer": "1063437",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/GammaFactorNonvanishing/CritLine.lean#L29",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L9",
+    "anchors": [
+      "Formalism/GammaFactorNonvanishing/CritLine.lean#L29",
+      "Formalism/GammaFactorNonvanishing/RhOfRight.lean#L5"
+    ],
+    "argument": "At N=1 the sole Dirichlet L is ζ. Exclude s=1, and if ζ(s)=0 then s≠0 because ζ(0)=−½. For Re s<½ take t=1−s, so Re t>½ and t≠1. The functional equation gives ζ(1−t)=2(2π)^(−t)Γ(t)cos(πt/2)ζ(t). Its gamma and conductor factors are nonzero. A cosine zero would require t=2k+1 real; since Re t>½ and t≠1 this means t=3,5,…, so s is one of the excluded negative even integers. The right half-plane rules out the remaining zero. A right-hand zero directly contradicts N=1 nonvanishing.",
+    "comparisons": [
+      {
+        "locator": "Riemann, On the number of primes (1859), functional equation and definition of ξ",
+        "url": "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf",
+        "date": "1859",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf",
+        "comparison": "Riemann completes ζ using its gamma factor, obtains an even entire function of the centered variable and restricts the possible zeros of that function to the critical strip. Completion accounts for the trivial zeros of the uncompleted ζ.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Thorner & Zaman, Least prime ideal in Chebotarev (2017), §2B, (2-7)",
+        "url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "date": "2017",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "comparison": "In estimating sums over zeros of primitive Hecke L-functions, (2-7) records the trivial orders at 0 and negative integers by signature. For the trivial character of ℚ this gives the negative even sequence and order zero at 0.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Riemann and the Hecke explicit formula distinguish the ordinary zeta function, its pole and the extra zeros or orders accounted for by completion. The duplicate formal formulations are an artifact of the present challenge."
+  },
+  {
+    "id": "A21",
+    "name": "Recover the five target statements from a common half-plane",
+    "status": "derived",
+    "chapter": "03-endpoints",
+    "frozen": "0",
+    "prerequisite": "1063436",
+    "consumer": "1022212",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L7",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L8",
+    "anchors": [
+      "Supplements/Kernels/MainTheorems.lean#L7",
+      "Main.lean#L4"
+    ],
+    "argument": "Start from the primitive result Hₚ for every primitive character obtained at the end of A15/16. For an arbitrary χ mod N let ψ be its primitive inducer of conductor f. Comparing the factors of the Euler products gives L(s,χ)=L(s,ψ)∏_{p|N,p∤f}(1−ψ(p)p^(−s)) at all regular points by continuation. The factor modulus bound from A17 applies in Re s>0. As induction sends 1 to 1, χ≠1 implies ψ≠1 even when s=1. Thus Hₚ implies H: for N≠0, Re s>½ and (χ≠1 or s≠1), L(s,χ)≠0. A principal character of any modulus has a simple meromorphic pole at 1; its finite factors there are positive and nonzero.\n\nFor any alleged open-strip zero of χ, the right half is handled by H itself. If 0<Re s<½ then s≠0,1; descend at that s to ψ. For parity a, define the classical completion (f/π)^((s+a)/2)Γ((s+a)/2)L(s,ψ). Its FE equals εψ times the completion of ψ⁻¹ at 1−s, with εψ=τ(ψ)/(iᵃ√f). One derivation is to apply Poisson summation in the residue classes to nᵃψ(n)exp(−πn²y/f). Its finite Fourier sum is ψ⁻¹(m)τ(ψ): multiplication by a unit proves it on the units, while primitivity gives a unit b≡1 mod f/p with ψ(b)≠1 for p|(m,f), forcing the nonunit coefficient to vanish. Parseval yields |τ|²=f. Mellin integration gives the stated gamma factor. At f=1 split the theta constant term; the elementary contribution is 1/(s−1)−1/s. Both gamma arguments have positive real part in the open-strip use, and all conductor factors are nonzero. Thus L(1−s,ψ⁻¹)=0 with Re(1−s)>½ and 1−s≠1, contradicting H. The pinned implementation uses the normalization with f^(s−½) on the right of the inverse’s FE, multiplying the already known zero. For a primitive target this same deduction omits descent.\n\nFor ζ, restrict H to the sole character at N=1. The case Re s>½ is immediate except at the public exclusion s=1. On the left, ζ(0)=−½ deals with the origin. The cosine calculation in A20 excludes every s other than −2(n+1), n∈ℕ, including the imaginary axis outside the strip. The public ζ exceptions thereby match exactly. The open-strip Dirichlet statements have no conclusion about new imprimitive zeros on Re s=0 (consider the factor 1−p^(−s)).\n\nDirect export check in Main.lean. Lines 4 and 6 use the identical term rhOfAll for the Mathlib RiemannHypothesis and the explicit ζ proposition. Line 8 uses allChi for H. Line 10 uses claimAll.2.1, including descent, for arbitrary-character strip zeros. Line 12 uses critAll, the direct primitive reflection, for primitive-character strip zeros. These are five declarations. Each implication after Hₚ now has a checked hypothesis and target.",
+    "comparisons": [
+      {
+        "date": "2014",
+        "locator": "Reck, §2.5, Theorems 2.5.1–2.5.4 and p. 36",
+        "url": "https://d-nb.info/1049238613/34#page=36",
+        "comparison": "In a study of Möbius exponential sums, induction, pole conventions and zeta reduce the all-character assertion to exclusion in the right half of the strip. That equivalence is used as a hypothesis.",
+        "date_evidence_url": "https://d-nb.info/1049238613/34#page=36",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2017",
+        "locator": "Bhowmik, Halupczok, Matsumoto and Suzuki, Theorem 1(2), Remark 2 and Lemma 5",
+        "url": "https://arxiv.org/pdf/1704.06103#page=3",
+        "comparison": "Under the distinct-zero assumption a prescribed Goldbach error forces the common half-plane assertion. Modulus one recovers zeta, and primitive induction preserves the strip zeros. This is an endpoint conversion, not an unconditional error estimate.",
+        "date_evidence_url": "https://arxiv.org/pdf/1704.06103#page=3",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "These precedents convert a common zero exclusion into other formulations. Their assumptions supply no unconditional exclusion."
+  },
+  {
+    "id": "G01",
+    "name": "Keep ψ while the cyclotomic host changes",
+    "status": "derived",
+    "chapter": "04-fields",
+    "frozen": "0",
+    "prerequisite": "514702",
+    "consumer": "552922",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/TwistForm.lean#L14",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/CharacterBoxes/TwistForm.lean#L14",
+      "Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean#L24",
+      "Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean#L93"
+    ],
+    "argument": "Pull the fixed primitive character back through the level quotient and identify the four kernel conditions under the chosen cyclotomic host.",
+    "comparisons": [
+      {
+        "date": "2011",
+        "locator": "Ohshita, Definitions 4.7–4.10 and Proposition 5.3(2)",
+        "url": "https://arxiv.org/pdf/1103.3384#page=24",
+        "comparison": "A named character on a real cyclotomic tower is kept in circular-unit derivative relations as auxiliary factors vary. For a cubic character of conductor 13 and p=7, adjoining two auxiliary cyclotomic factors yields four fixing restrictions. The parameters are our specialization.",
+        "date_evidence_url": "https://arxiv.org/pdf/1103.3384#page=24",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2003",
+        "locator": "Kurihara, §§1.1–1.2 and Lemmas 4.3–4.4",
+        "url": "https://ems.press/content/book-chapter-files/27328#page=14",
+        "comparison": "A specified character acts by scalars in an auxiliary extension in a Stickelberger calculation. Taking the third power of the Teichmüller character at 11 and fields at 23, 67 and 89 gives four tests. This is our specialization. Ohshita credits Kurihara’s methods.",
+        "date_evidence_url": "https://ems.press/content/book-chapter-files/27328#page=14",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "The precedents preserve a named character through four restrictions in other fields. The actual dyadic factor, two quadratic conditions and later analytic use are project-specific."
+  },
+  {
+    "id": "G02",
+    "name": "Select auxiliary primes with several simultaneous requirements",
+    "status": "derived",
+    "chapter": "04-fields",
+    "frozen": "2+",
+    "prerequisite": "551907",
+    "consumer": "552922",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean#L112",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean#L112",
+      "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L27"
+    ],
+    "argument": "Fix M, ε and A before choosing the primes. Take the maximum of the analytic pair threshold, auxiliary growth threshold and exp(1+log(8M)). For each eligible Y insert Yᴬ and Y^(ε/5)(log Y)² in pair_exists. Nested congruence-conditioned second moments, zero-density exclusions and two Perron cutoffs supply the twist estimates for the same q,d satisfying the progression tests. The further simultaneous design condition belongs to G17.",
+    "comparisons": [
+      {
+        "locator": "Taylor–Wiles, auxiliary sets Q, Proposition 2 and the sets Qₙ, PDF pp. 10–11",
+        "url": "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf",
+        "date": "1995",
+        "date_basis": "version-of-record publication; author's preprint dated 1994-10-07 without documented public deposit",
+        "date_evidence_url": "https://annals.math.princeton.edu/1995/141-3/p02",
+        "comparison": "Taylor and Wiles choose sets of auxiliary primes with prescribed congruence and residual Frobenius behavior to patch Hecke algebras.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Maynard, proof of the main proposition, Proposition 4.1 and its proof, §§4–6",
+        "url": "https://arxiv.org/abs/1311.4600",
+        "date": "2013-11",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1311.4600",
+        "comparison": "Maynard imposes admissible shifts and one common congruence class before applying a multidimensional sieve to find many primes in one tuple.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Taylor–Wiles choose auxiliary primes meeting several local conditions simultaneously. The analytic estimates and common cohomological window here add other requirements."
+  },
+  {
+    "id": "G03",
+    "name": "Supply prime norms and controlling estimates over short intervals",
+    "status": "derived",
+    "chapter": "04-fields",
+    "frozen": "1",
+    "prerequisite": "552897",
+    "consumer": "514616",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/Primes.lean#L5",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean#L8",
+    "anchors": [
+      "Development/AutomorphicArithmetic/ShortNorms/Primes.lean#L5",
+      "Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean#L173"
+    ],
+    "argument": "Use the identity class of the ray class field of ℚ(√−d) modulo M. With B=4dM², Chebotarev's parameter is ≤B, degree over the base is ≪B, and a possible exceptional zero has 1−β≫B⁻³. Subtract estimates at X and X(1+h), remove degree-two and ramified ideals, then select a generator equal to 1 modulo M. Writing 2α=a+b√−d gives 4p=a²+db², M∣b and 2M∣a−2−b, with ≫hX/(B⁴log X) primes. Linnik supplies the separate small progression prime. The supplement checks the absolute thresholds and the two Lean calls. The mathematical transfer closes for both prime estimates. G02's weighted twist requirements and G17's common design are audited separately.",
+    "comparisons": [
+      {
+        "locator": "Thorner, main theorem, Theorem 1.1",
+        "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C",
+        "date": "2014-05-21",
+        "date_basis": "first public preprint of the same work under earlier title; journal online 2016-02-22",
+        "date_evidence_url": "https://arxiv.org/abs/1405.5486",
+        "comparison": "Thorner proves a short-interval Bombieri–Vinogradov theorem for Chebotarev sets, combining splitting conditions and interval length.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2001",
+        "locator": "Balog and Ono, Theorems 2–3",
+        "url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=3",
+        "comparison": "Short-interval supply for a conjugacy class in a fixed Galois extension gives nonvanishing Fourier coefficients. Constants may depend on the field. This application concerns prime supply, distinct from the zero accounting in A06.",
+        "date_evidence_url": "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf#page=3",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Short-interval Chebotarev estimates already count prime norms under splitting conditions with a limited interval length. The range and uniformity in the actual field parameters require separate estimates."
+  },
+  {
+    "id": "G04",
+    "name": "Realize many local specifications in one automorphic representation",
+    "status": "derived",
+    "chapter": "04-fields",
+    "frozen": "2+",
+    "prerequisite": "531305",
+    "consumer": "531299",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean#L127",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean#L28",
+    "anchors": [
+      "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean#L127",
+      "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L20"
+    ],
+    "argument": "One pure definite unitary group, quasi-split at the finite places, carries the required simultaneous descent. The determinant of the restricted extended parameter gives the stable spherical image condition also in even rank.",
+    "comparisons": [
+      {
+        "locator": "Labesse, §§5–6",
+        "url": "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf",
+        "date": "2011",
+        "date_basis": "original chapter publication year from the volume contents",
+        "date_evidence_url": "https://academic.hep.com.cn/fed/CN/chapter/9781571462275/chapter06",
+        "comparison": "Labesse obtains CM base change and descent in the discrete spectrum under his stated hypotheses using a stabilized trace formula.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Mok, main classification theorems, Theorems 2.5.1, 2.5.2 and 2.5.4",
+        "url": "https://arxiv.org/abs/1206.0882",
+        "date": "2012-06",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1206.0882",
+        "comparison": "Mok classifies tempered local packets and the discrete spectrum of quasi-split unitary groups, organizing local components via a common parameter.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "The local-to-global realization method already appears in unitary-group base change and packet classification. The inner form and exceptional local data demanded here have to satisfy those theorems’ hypotheses."
+  },
+  {
+    "id": "G05",
+    "name": "Attach an ℓ-adic Galois representation and compare it place by place",
+    "status": "derived",
+    "chapter": "04-fields",
+    "frozen": "2+",
+    "prerequisite": "545101",
+    "consumer": "545102",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean#L54",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean#L69",
+    "anchors": [
+      "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean#L54",
+      "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean#L69"
+    ],
+    "argument": "A single global representation for each polarized cusp has the prescribed jumps, calculations at every required unramified place, crystallinity and the restricted WD tests for every admissible local-law dictionary.",
+    "comparisons": [
+      {
+        "locator": "Shin, Theorem 1.2 and Corollary 1.3",
+        "url": "https://math.berkeley.edu/~swshin/StableGal.pdf",
+        "date": "2011-05-01",
+        "date_basis": "version-of-record online date; 2008 seminar and submission separate",
+        "date_evidence_url": "https://annals.math.princeton.edu/2011/173-3/p09",
+        "comparison": "Shin uses cohomology of compact Shimura varieties to construct Galois representations over CM fields and compare their local data away from ℓ.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "BLGGT, main theorem, Theorem A, Theorem 1.1 and Corollary 1.2",
+        "url": "https://arxiv.org/abs/1105.2242",
+        "date": "2011-05",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1105.2242",
+        "comparison": "Barnet-Lamb, Gee, Geraghty and Taylor establish local–global compatibility at places dividing ℓ, with distinct semisimplification conclusions under different weight hypotheses.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Attaching Galois representations to automorphic representations and checking local parameters is an earlier construction for CM fields. The different places and crystallinity clauses retain their original hypotheses."
+  },
+  {
+    "id": "G06",
+    "name": "Use congruences and integral realizations to pass between automorphic weights",
+    "status": "derived",
+    "chapter": "04-fields",
+    "frozen": "1",
+    "prerequisite": "532846",
+    "consumer": "532848",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L20",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L27",
+    "anchors": [
+      "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean#L20",
+      "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean#L6"
+    ],
+    "argument": "A permitted normalization from Newton identities reduces all positive and negative Satake powers to at most (2a+1)|W| tests, uniformly in every later Hecke family. The seed, polynomial estimate and compact archimedean rank-change formula are also reconstructed. The seed, simultaneous spectral approximation and definite rank change now meet at coreAll_of.",
+    "comparisons": [
+      {
+        "locator": "Hida (1986), Iwasawa modules attached to congruences of cusp forms, §3, Theorem 3.1 and discussion of (3.6)",
+        "url": "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/",
+        "date": "1986",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/",
+        "comparison": "Ordinary p-adic families and their congruence modules relate forms at varying weights through integral Hecke algebras.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "1974",
+        "locator": "Deligne and Serre, §§6.8–6.12",
+        "url": "https://numdam.org/item/10.24033/asens.1277.pdf#page=17",
+        "comparison": "Raise weight with a form congruent to one, lift residual eigenvalues after scalar extension and reduce a stable lattice. An arbitrary chosen eigenvector need not lift.",
+        "date_evidence_url": "https://numdam.org/item/10.24033/asens.1277.pdf#page=17",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Integral p-adic variation across modular weights and reduction/lifting of residual representations are earlier automorphic methods. The specific odd-rank seed, limiting step and theta lift form a more restrictive sequence here."
+  },
+  {
+    "id": "G07",
+    "name": "Extract usable local information from a large Galois image",
+    "status": "scope",
+    "chapter": "04-fields",
+    "frozen": "2+",
+    "prerequisite": "502037",
+    "consumer": "514632",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean#L4",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L7",
+    "anchors": [
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean#L4",
+      "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L7"
+    ],
+    "argument": "The single field of OpenImageCondition is RowT. VwinOfRow passes h twice, once as OpenImageCondition.mk h and again directly. RowT requires a continuous semisimple representation, weights and placewise compatibility. Its local IsQpBig(w,n) condition requires E_w ≃ ℚ_p and either n=1 or p>16n², where p is the residue characteristic at w. The cited edge carries no open-subgroup conclusion. Review of the window proof found a separate Burnside spanning argument in a different coefficient-prime branch, now R05. The frozen label conflated openness with representation compatibility. Retain the row for replication and reassign its genuine content to G05 and the window junction. R05 has its own source, conclusion and historical evidence.",
+    "comparisons": [
+      {
+        "locator": "Serre, Théorème 2",
+        "url": "https://www.college-de-france.fr/media/jean-pierre-serre/UPL5874918517843398173_Serre_proprie_te_s_galoisiennes_des_courbes_elliptiques.pdf",
+        "date": "1972",
+        "date_basis": "journal volume date printed on duplicate primary scan",
+        "date_evidence_url": "https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf",
+        "comparison": "Serre proves adelic openness for the torsion representation of a non-CM elliptic curve over a number field, giving large image away from finitely many primes.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Hui–Larsen, abstract and main theorems, Theorem 1.2 in the revised text, §4.2",
+        "url": "https://arxiv.org/abs/1707.07366",
+        "date": "2017-07",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1707.07366",
+        "comparison": "Hui and Larsen obtain maximality statements for compatible systems under a criterion on their monodromy and applications to abelian and hyper-Kähler varieties.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "These precedents concern upstream information about the image. The named wrapper consumes that input. Crediting the wrapper itself with its proof would be circular."
+  },
+  {
+    "id": "G08",
+    "name": "Bound a locally trivial global cohomology group by duality",
+    "status": "open",
+    "chapter": "05-obstructions",
+    "frozen": "2+",
+    "prerequisite": "673387",
+    "consumer": "673388",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean#L13",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean#L18",
+    "anchors": [
+      "Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean#L13",
+      "Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean#L223"
+    ],
+    "argument": "For finite ℓ-primary modules, prescribed continuous action and local data, form the normalized nine-term sequence. Kernels of localization are paired with dual kernels. Finiteness and the product of local factors can then bound a global kernel after the local terms and chosen twist are identified. At ℓ=2 the real places require the specified treatment or totally complex base. The exact sequence and duality have historical inputs. A duality pairing alone leaves the sizes of the dual and local kernels uncontrolled. The remaining inference is the particular negative-twist inequality uniformly over the fields of the arithmetic window.",
+    "comparisons": [
+      {
+        "locator": "Geisser–Schmidt, Theorems A–B",
+        "url": "https://arxiv.org/abs/1709.06913",
+        "date": "2017-09",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1709.06913",
+        "comparison": "Geisser and Schmidt prove Poitou–Tate exact sequences for arithmetic schemes, pairing global groups with local conditions and dual coefficients.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Mazur–Rubin, §§1–2 and dual Selmer group",
+        "url": "https://www.numdam.org/item/10.5802/jtnb.933.pdf",
+        "date": "2013-12-14",
+        "date_basis": "first public preprint of the same work; journal text 2016",
+        "date_evidence_url": "https://arxiv.org/abs/1312.4052",
+        "comparison": "Mazur and Rubin use global duality for Selmer structures and Kolyvagin systems to bound the dual Selmer group in higher core rank.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Selmer bounds obtained by Poitou–Tate duality and local conditions provide a comparable arithmetic application. The particular negative twist and uniformity across fields remain specific."
+  },
+  {
+    "id": "G09",
+    "name": "Control every layer by passing to a cyclotomic tower",
+    "status": "derived",
+    "chapter": "05-obstructions",
+    "frozen": "2+",
+    "prerequisite": "508304",
+    "consumer": "479514",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/FerreroWashington.lean#L7",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean#L104",
+    "anchors": [
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/FerreroWashington.lean#L7",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/AdditiveValuationNorms/ABoundOfIsTower.lean#L7"
+    ],
+    "argument": "In the cyclotomic ℤℓ-tower over the abelian field K take X=lim Cl(Kₙ)[ℓ∞] under norm. The structure theorem and μ=0 make X finitely generated over ℤℓ. Beyond a finite layer, a prime over ℓ is totally ramified, so the next layer is disjoint from the Hilbert ℓ-class field. Reciprocity makes its class norm onto. Projection from X is then onto every sufficiently late class group. Thus dim over 𝔽ℓ of Cl(Kₙ)/ℓ is at most dim X/ℓX. Enlarge r for the finitely many earlier layers. Cardinality is at most ℓʳ. The specified roots, including i at 2, put K(μ_{ℓⁿ}) in the cyclotomic tower. The uniform exponent is a rank bound. The full class number may grow. This derivation supplies the tower-rank ingredient only; the conversion to ABound requires additional cohomology.",
+    "comparisons": [
+      {
+        "locator": "Ferrero–Washington, main theorem, main vanishing theorem, Annals of Mathematics 109, pp. 377–395",
+        "url": "https://annals.math.princeton.edu/1979/190-2/p05",
+        "date": "1979-03",
+        "date_basis": "original print issue date from the Annals",
+        "date_evidence_url": "https://annals.math.princeton.edu/1979/109-2",
+        "comparison": "Ferrero and Washington prove vanishing of the cyclotomic μ-invariant for abelian number fields, the named tower input.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Kida, introduction and §4",
+        "url": "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en",
+        "date": "1979",
+        "date_basis": "original publication year on the first page of the journal facsimile",
+        "date_evidence_url": "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en",
+        "comparison": "Kida studies inverse limits under norm and computes the λ-invariant and onset of stable class-number growth in cyclotomic ℤ₂-extensions of imaginary quadratic fields.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Cyclotomic Iwasawa theory already controls class-group behavior across a tower. The precise assertion used here is a rank bound, which permits growth in the full class number."
+  },
+  {
+    "id": "G10",
+    "name": "Split the obstruction by parity and treat 2 separately",
+    "status": "derived",
+    "chapter": "05-obstructions",
+    "frozen": "0",
+    "prerequisite": "482687",
+    "consumer": "482631",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean#L22",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean#L86",
+    "anchors": [
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean#L22",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/LengthEqAddEigen.lean#L127",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean#L110"
+    ],
+    "argument": "Over odd primes the projectors (1±c)/2 separate the conjugation signs. The dyadic contribution requires a separate integral bound. The recombination uses the two-adic base estimate, the bound for exceptional centers, small-twist control and the critical-sign odd budget. The opposite odd budget is an input from G14.",
+    "comparisons": [
+      {
+        "date": "2015",
+        "locator": "Yu, Main Theorem, §2, (2)",
+        "url": "https://koreascience.or.kr/article/JAKO201510534325800.pdf#page=2",
+        "comparison": "For a biquadratic extension, the sign projectors split the regular module after inverting two. The integral formula under finiteness of Tate–Shafarevich groups accounts separately for the powers of two. Describing the integral twist by sign projectors is our interpretation.",
+        "date_evidence_url": "https://koreascience.or.kr/article/JAKO201510534325800.pdf#page=2",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2010",
+        "locator": "Qiu, Theorem 4.1 and (4.1)–(4.2)",
+        "url": "https://arxiv.org/pdf/1003.4393#page=18",
+        "comparison": "Restriction and corestriction separate the odd-primary parts of a curve and its quadratic twist. Local and global norm indices account for the dyadic correction on the same Heegner field. This refines the earlier quadratic work of Yu.",
+        "date_evidence_url": "https://arxiv.org/abs/1003.4393",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "A decomposition after inverting two leaves a separate integral problem at two. Neither order formula bounds the required moving obstruction."
+  },
+  {
+    "id": "G11",
+    "name": "At most one bounded integer can approach a fixed ℓ-adic center this closely",
+    "status": "derived",
+    "chapter": "05-obstructions",
+    "frozen": "2+",
+    "prerequisite": "484240",
+    "consumer": "484259",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean#L7",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean#L24",
+    "anchors": [
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean#L7",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/SecondBound.lean#L19"
+    ],
+    "argument": "Let a=⌊logℓ Z⌋ for Z≥1. If two distinct integers in [1,Z] are within the strict ball of radius ℓ⁻ᵃ about the same center, their difference is divisible by ℓ^(a+1)>Z, impossible. The union over R centers has at most R integers. Outside it every distance is at least ℓ⁻ᵃ, so substitution in ABound yields the FirstBound used by partA. Empty intervals and repeated centers only reduce the count. ABound and its centers are the input. Replacing < by ≤ in the ball would lose the extra power of ℓ.",
+    "comparisons": [
+      {
+        "locator": "Böhm–Decker–Fieker–Pfister, rational reconstruction, Lemmas 4.2–4.3",
+        "url": "https://arxiv.org/abs/1207.1651",
+        "date": "2012-07",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1207.1651",
+        "comparison": "rational reconstruction identifies a bounded fraction from modular information using divisibility of a bounded cross-difference, including a version tolerant of bad primes.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Heath-Brown, determinant method for rational points, evaluation determinant, PDF pp. 18–20",
+        "url": "https://arxiv.org/abs/math/0405392",
+        "date": "2002-03",
+        "date_basis": "original print issue date precedes the 2004 arXiv upload of the published version",
+        "date_evidence_url": "https://annals.math.princeton.edu/articles/category/2002/155/155-2",
+        "comparison": "Heath-Brown's determinant method forces an integer determinant to vanish by comparing its p-adic divisibility with its archimedean size.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Rational reconstruction proves uniqueness by making a bounded integer difference divisible by a modulus larger than its absolute value. This is the same local-to-global uniqueness test with a different parametrization."
+  },
+  {
+    "id": "G12",
+    "name": "Choose an entire good interval after excluding exceptional twists",
+    "status": "derived",
+    "chapter": "05-obstructions",
+    "frozen": "0",
+    "prerequisite": "484240",
+    "consumer": "484259",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean#L7",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean#L24",
+    "anchors": [
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean#L7",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean#L23"
+    ],
+    "argument": "A uniform bound on the number of exceptions leaves a whole late interval on which each exceptional h with h≤x^Ct already satisfies h≤x^η. The forbidden middle range is avoided at every scale. Transport both endpoints to the required window.",
+    "comparisons": [
+      {
+        "date": "2013",
+        "locator": "R. Zhang, proof of Lemma 2.3 after (7), pp. 4–5",
+        "url": "https://arxiv.org/pdf/1309.2373#page=4",
+        "comparison": "A degree-n polynomial can spoil at most n of n+1 disjoint pairs of annuli around reflected centers. One entire annulus is clear at both centers. Passing to reciprocal scales is our change of variable.",
+        "date_evidence_url": "https://arxiv.org/pdf/1309.2373#page=4",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2021",
+        "locator": "Barker and Prange, Proposition 6.5, Lemma 6.6, Corollary 6.7",
+        "url": "https://prange.perso.math.cnrs.fr/papers/quantconc.pdf#page=56",
+        "comparison": "Summing velocity and pressure powers over disjoint annuli forces one annulus below a regularity threshold. Local estimates then hold on an interior annulus over a time interval. The journal publication supplies the date.",
+        "date_evidence_url": "https://doi.org/10.1007/s00220-021-04122-x",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "These selections use a finite root count or an energy bound. The target must supply its own budget for exceptional twists and its own interval width."
+  },
+  {
+    "id": "G13",
+    "name": "Pay for all coefficient primes with one nonzero integer",
+    "status": "open",
+    "chapter": "05-obstructions",
+    "frozen": "1",
+    "prerequisite": "500262",
+    "consumer": "500574",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean#L110",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean#L49",
+    "anchors": [
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean#L131",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean#L167"
+    ],
+    "argument": "Choose the finite orbit of characters with given kernel H. Complex automorphisms preserve the kernel and permute the orbit. hC yields N≠0, a size bound and local divisibility before ℓ is quantified. Therefore Σℓ∈P vℓ(N)logℓ ≤ log|N| for every finite P, by factorization. The count consumer needs valuations controlling the cohomology lengths on this very orbit. The determinant precedent already aggregates valuations of one integer. The orbit-specific nonzero integer with size and local length bounds still needs the Kato, rigidity and automorphic hypotheses in CountI; separate nonzero integers for each ℓ are insufficient.",
+    "comparisons": [
+      {
+        "locator": "Salberger, global determinant method, §1, Lemma 1.4 and use on PDF pp. 11–12",
+        "url": "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf",
+        "date": "2023",
+        "date_basis": "journal version of the exact cited work; earlier similar titles kept separate",
+        "date_evidence_url": "https://londmathsoc.onlinelibrary.wiley.com/doi/abs/10.1112/plms.12508",
+        "comparison": "Salberger's global determinant method combines divisibility from multiple primes into a single determinant and bounds its size in counting rational points.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "1971",
+        "locator": "Gallagher, larger sieve, Theorem 1, pp. 77–78",
+        "url": "https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf",
+        "comparison": "Charge prime powers dividing nonzero differences of survivors against their logarithmic sizes. Combining the charges gives the log of a single positive product over unordered pairs. This restatement supplies no comparison between trace valuations and the required cohomology length.",
+        "date_evidence_url": "https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Global determinant methods already charge local divisibility at many primes against one fixed nonzero integer. The connection from that integer to this cohomology length is additional."
+  },
+  {
+    "id": "G14",
+    "name": "Separate the exceptional coefficient primes and sum the complementary cases",
+    "status": "open",
+    "chapter": "05-obstructions",
+    "frozen": "0",
+    "prerequisite": "482731",
+    "consumer": "482677",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean#L50",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean#L16",
+    "anchors": [
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean#L73",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean#L50",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean#L167"
+    ],
+    "argument": "The coefficient-prime partition and its sum close with uniform constants. The joint orbit budget and the interior layer-to-obstruction estimates remain open.",
+    "comparisons": [
+      {
+        "date": "2007",
+        "locator": "Kellner, Corollary 7.3, p. 434",
+        "url": "https://doi.org/10.1090/S0025-5718-06-01887-4",
+        "comparison": "For ζ(1−2e) the exceptional primes satisfy p−1 dividing 2e. Their powers account for the denominator. The other nonunit factors account together for the numerator. Summing both logarithmic costs over a weight range is a deduction from the paper’s per-weight formula.",
+        "date_evidence_url": "https://doi.org/10.1090/S0025-5718-06-01887-4",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2008",
+        "locator": "Voight, Lemma 1.1, Propositions 1.3 and 2.2, (7)–(14)",
+        "url": "https://jvoight.github.io/articles/higherrel-062618.pdf#page=4",
+        "comparison": "For higher relative class numbers of absolutely abelian CM fields, higher roots of unity and a special-value numerator account for exceptional and ordinary primes together. Voight fixes the weight in the asymptotic. Summation over varying weights is our deduction.",
+        "date_evidence_url": "https://jvoight.github.io/articles/higherrel-062618.pdf#page=4",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "The precedent is the prime accounting in each special-value formula. Its use over a range is our consequence. Neither formula bounds the actual noncritical cohomology."
+  },
+  {
+    "id": "G15",
+    "name": "Transport a window, its rank scale and its cutoff together",
+    "status": "derived",
+    "chapter": "06-matching",
+    "frozen": "2+",
+    "prerequisite": "514704",
+    "consumer": "552922",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L5",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L7",
+      "Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean#L74"
+    ],
+    "argument": "With c≥1 and ν=2+8ε put κ=c^(1/ν)≥1, M≥max(1,y,Y₁,κ³,κ⁴⁰⁰), and X≥max(X₀,Mᴶ). Choose the pair at X^(1/J) first and receive W for that pair. Set Z=κW. For Z≤x≤Z^(3/2) put z=x/κ. Because W≥κ³, (κW)^(3/2)≤W². Thus W≤z≤W². Because z≥κ⁴⁰⁰, x⁴⁰⁰≤z⁴⁰¹. Since x≥z the exponential allowance increases, and x^ν=cz^ν aligns the frame order. These facts establish the monotone VVle transport for the same E. This is the local rescaling deduction from VWin and PairEx. Their production is separately recorded.",
+    "comparisons": [
+      {
+        "locator": "Bourgain–Demeter, parabolic rescaling, §4, Proposition 4.1",
+        "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "date": "2015",
+        "date_basis": "journal issue",
+        "date_evidence_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "comparison": "Bourgain and Demeter use parabolic rescaling to turn estimates on a restricted frequency cap into estimates at a new spatial scale, tracking changes in admissible scales.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Bombieri–Pila, determinant argument on short arcs, §2, Lemma 2 and Main Lemma, proof of Theorem 1, pp. 3, 5–7",
+        "url": "https://people.maths.ox.ac.uk/pila/Ovals.pdf",
+        "date": "1989-10-01",
+        "date_basis": "journal issue; author institutional bibliography",
+        "date_evidence_url": "https://www.maths.ox.ac.uk/node?1669_name=9a&destination=node&page=639",
+        "comparison": "Bombieri and Pila subdivide and rescale curve arcs so a local determinant estimate applies, choosing the scale from both the derivative and integer-grid bounds.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Earlier determinant estimates and decoupling proofs explicitly rescale several restrictions together before reusing an estimate. The specific simultaneous rank and conductor thresholds here do not recur."
+  },
+  {
+    "id": "G16",
+    "name": "Build a dense progression-free set by encoding a sphere",
+    "status": "derived",
+    "chapter": "06-matching",
+    "frozen": "2+",
+    "prerequisite": "715358",
+    "consumer": "715360",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean#L85",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean#L181",
+    "anchors": [
+      "Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean#L85",
+      "Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean#L34",
+      "Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean#L173"
+    ],
+    "argument": "For digits 0≤vᵢ<d use base B=4Ld. A forbidden relation j(b₂−b₁)=i(b₃−b₁) with 0<|i|,|j|≤L has digit coefficients of size <B. Reduction mod B and division, iterated, force the corresponding vector relation. On a common sphere, writing λ=i/j gives λ(λ−1)‖v₃−v₁‖²=0, contradicting distinctness. Pigeonhole among at most S(d−1)²+1 squared radii gives ≥dˢ/(S(d−1)²+1) encoded vectors. The range choice and translation of this density into frame data use the finite bounds in the source. Credit is recorded for the sphere idea. The coefficient-dependent base follows from the displayed estimate; the existence of an arithmetic host on this frame is G17.",
+    "comparisons": [
+      {
+        "locator": "Behrend, original construction, pp. 331–332, conditions (i)–(ii)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+        "date": "1946-12",
+        "date_basis": "journal issue",
+        "date_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1078964/",
+        "comparison": "Behrend embeds lattice points on one sphere into the integers to build a dense set with no three-term arithmetic progression.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Elkin, improved progression-free construction, §§3–4",
+        "url": "https://www.cs.bgu.ac.il/~elkinm/progfree_math.pdf",
+        "date": "2008-01-28",
+        "date_basis": "first located public version on author arXiv record",
+        "date_evidence_url": "https://arxiv.org/abs/0801.4310v1",
+        "comparison": "Elkin improves the construction's density by taking a thin annulus and bounding then removing the resulting progressions.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "The two three-term constructions are indirect at the bounded-ratio scope. The worked comparison adds Alon and Shapira for a family of weighted triples. A separate quantitative substitution and deletion of zero use the host margin."
+  },
+  {
+    "id": "G17",
+    "name": "Use one arithmetic host to satisfy both estimates",
+    "status": "open",
+    "chapter": "06-matching",
+    "frozen": "0",
+    "prerequisite": "552922",
+    "consumer": "514617",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L13",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean#L17",
+    "anchors": [
+      "Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean#L110",
+      "Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean#L20"
+    ],
+    "argument": "Fix the family and exponent. Specialize the uniform arithmetic assertion to the geometric index selected at each scale and transport its native finite set. The simultaneous supply of eligible hosts and the uniform arithmetic estimates for them remain open.",
+    "comparisons": [
+      {
+        "date": "2002",
+        "locator": "Elkies, Howe, Kresch, Poonen, Wetherell and Zieve, Theorem 1.3, Lemmas 4.1–4.2 and Proposition 4.3",
+        "url": "https://arxiv.org/pdf/math/0208060#page=11",
+        "comparison": "A double cover chosen for each sufficiently large genus has enough rational points and large rational Jacobian torsion rank simultaneously. The torsion estimate has the opposite direction to the desired cost upper bound.",
+        "date_evidence_url": "https://arxiv.org/pdf/math/0208060#page=11",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2012",
+        "locator": "Cascudo, Cramer and Xing, Theorems 5.16 and 5.18, Lemma 5.17, pp. 21–22",
+        "url": "https://arxiv.org/pdf/1207.2936#page=21",
+        "comparison": "For every large extension degree one function field supplies the places, genus, class number and torsion estimate needed to solve Riemann–Roch conditions for multiplication. A subsequence alone would not give the required range.",
+        "date_evidence_url": "https://arxiv.org/pdf/1207.2936#page=21",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Both examples select one field with two estimates at a prescribed size. Neither supplies the project’s simultaneous estimate on its number fields. The analytic interface permits a different compatible host at each scale."
+  },
+  {
+    "id": "G18",
+    "name": "Use the local field attached to a place",
+    "status": "derived",
+    "chapter": "06-matching",
+    "frozen": "2+",
+    "prerequisite": "289846",
+    "consumer": "546375",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean#L194",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/RecTExists.lean#L20",
+    "anchors": [
+      "Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean#L194"
+    ],
+    "argument": "At a finite place P of a number field, completion is a finite extension of ℚₚ. Its valuation ring is compact from its inverse system of finite residue quotients. This gives local compactness, the discrete valuation gives a nontrivial nonarchimedean topology, and the completion is complete. Its valuation agrees on the original field. recTExists uses this same completion as the input local field to local Langlands. The local-field assertion is obtained here; the existence and normalization of the local correspondence is a separate imported theorem.",
+    "comparisons": [
+      {
+        "locator": "Tate's thesis, local theory, Chapter II, Local Theory",
+        "url": "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf",
+        "date": "1967",
+        "date_basis": "first printed publication of the original 1950 Princeton thesis",
+        "date_evidence_url": "https://webusers.imj-prg.fr/~julien.marche/Ref_GL_GT/Introduction_to_Langlands_program.pdf",
+        "comparison": "Tate constructs local zeta integrals and Fourier transforms with respect to Haar measures on completions, then assembles them adelically.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Gan–Ichino, local Gross–Prasad theorem, §1, Propositions 1.1–1.2 and §5",
+        "url": "https://arxiv.org/pdf/1409.6824",
+        "date": "2014-09",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/pdf/1409.6824",
+        "comparison": "Gan and Ichino work with local unitary theta correspondence over nonarchimedean local fields to prove a Fourier–Jacobi branching result.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Tate’s global-to-local construction actually uses completions of number fields as local fields for harmonic analysis. This is a reusable foundation for local calculations."
+  },
+  {
+    "id": "G19",
+    "name": "Transfer a form through a theta kernel and identify its period",
+    "status": "derived",
+    "chapter": "06-matching",
+    "frozen": "2+",
+    "prerequisite": "46433",
+    "consumer": "15253",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean#L107",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean#L286",
+    "anchors": [
+      "Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean#L107",
+      "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean#L288"
+    ],
+    "argument": "At every fixed datum the large integral converges and the supported small integral has rapid quotient-height decay. Both maps are globally nonzero on the actual tests. Strict Jacquet exponents give square integrability, the unique global head gives factorization, and the stable auxiliary multiplicity inequality gives a single realization in the original discrete spectrum. The two periods therefore agree up to one nonzero scalar on every matched pair.",
+    "comparisons": [
+      {
+        "locator": "Harris–Kudla, On a conjecture of Jacquet, Lemma 5.2, seesaw identity, PDF p. 13",
+        "url": "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf",
+        "date": "2001-11-21",
+        "date_basis": "first located public version of the argument on author arXiv record",
+        "date_evidence_url": "https://arxiv.org/abs/math/0111238v1",
+        "comparison": "Harris and Kudla use a seesaw and the Siegel–Weil formula to relate the trilinear period on a quaternion algebra to the central triple-product L-value.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Gan–Ichino, proof by local theta correspondence, §5.6, PDF p. 19",
+        "url": "https://arxiv.org/pdf/1409.6824",
+        "date": "2014-09",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/pdf/1409.6824",
+        "comparison": "Gan and Ichino use local seesaw identities to transfer the Bessel case of Gross–Prasad to the Fourier–Jacobi case for unitary groups.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Theta seesaw comparisons of two periods have earlier automorphic applications. Chaining the comparisons requires further compatibility."
+  },
+  {
+    "id": "G20",
+    "name": "Match test functions in a common quotient, place by place",
+    "status": "derived",
+    "chapter": "06-matching",
+    "frozen": "2+",
+    "prerequisite": "15274",
+    "consumer": "15278",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean#L458",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean#L493",
+    "anchors": [
+      "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean#L458",
+      "Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean#L474"
+    ],
+    "argument": "Construct a common normalized GL induction at split finite places using the exact pinned zeta integrals when ramified; normalize spherical integrals when unramified. At inert places the target is hyperbolic and the two unimodular source spaces are complementary, so Yamana 1.4 gives the required quotient map and a nonzero common vacuum. At infinity Paul–Trapa 4.1 gives the same ordered Levi and the same two inducing weights after the specified determinant twists.",
+    "comparisons": [
+      {
+        "locator": "Du–Yang, §§2–5",
+        "url": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+        "date": "2012-08-03",
+        "date_basis": "arXiv first submission",
+        "date_evidence_url": "https://arxiv.org/abs/1208.0670",
+        "comparison": "Du and Yang match local Schwartz functions for distinct quaternion algebras by mapping both to the same induced representation. Their global theta coefficients compare representation numbers and degrees of Hecke correspondences.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "W. Zhang, smooth transfer theorem, Theorem 2.6, also Theorem 3.14",
+        "url": "https://annals.math.princeton.edu/2014/180-3/p04",
+        "date": "2014-11-01",
+        "date_basis": "version-of-record online date",
+        "date_evidence_url": "https://annals.math.princeton.edu/2014/180-3/p04",
+        "comparison": "Zhang matches orbital integrals on different spaces to compare relative trace formulas for the unitary Gan–Gross–Prasad problem, proving smooth transfer in its setting.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Du–Yang match local Schwartz data by mapping both choices to a common induced representation; the global matching then has arithmetic consequences. The target’s archimedean approximation is extra."
+  },
+  {
+    "id": "G21",
+    "name": "Regularize a representative while preserving the information tested downstream",
+    "status": "derived",
+    "chapter": "06-matching",
+    "frozen": "0",
+    "prerequisite": "425235",
+    "consumer": "468538",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean#L103",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean#L36",
+    "anchors": [
+      "Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean#L103",
+      "Development/AbelianVarietyTheory/Proofs/TwistedOperators/ConjUInvMemGfC.lean#L242",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean#L28"
+    ],
+    "argument": "Full-rank tests at the split place surject on the small-source coinvariant. In a source Witt polarization the untransformed component of each expanding row is nonzero on the rational support. Adelic reduction, conjugated Heisenberg lattice/Schwartz bounds and lattice summation give |Θ| ≤ C_R H(h)^N T^(-R) on the reduced domain, proving ModInt for the same representative.",
+    "comparisons": [
+      {
+        "date": "1980",
+        "locator": "Casselman and Shalika, Corollary 1.8, Proposition 2.1, Lemma 2.2",
+        "url": "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf#page=9",
+        "comparison": "Vanishing on the complementary cells allows an averaged representative supported on the open Bruhat cell modulo the parabolic. The Whittaker integral converges there and varies holomorphically at fixed level.",
+        "date_evidence_url": "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf#page=9",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2017",
+        "locator": "Brubaker, Buciumas, Bump and Friedberg, §2, (17), Proposition 2.1 and Theorem 2.2",
+        "url": "https://arxiv.org/pdf/1704.00701#page=11",
+        "comparison": "The same open-cell extension defines a functional on the twisted quotient. Intertwining operators descend and their scalar gives a Hecke action. The reuse within one tradition is explicit.",
+        "date_evidence_url": "https://arxiv.org/pdf/1704.00701#page=11",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Open-cell support and coinvariants preserve specified tests in these examples. The kernel and domain assertions of the actual theta setting must be checked on their own."
+  },
+  {
+    "id": "G22",
+    "name": "Turn the graph of matched pairs into a single nonzero scalar",
+    "status": "derived",
+    "chapter": "06-matching",
+    "frozen": "0",
+    "prerequisite": "555221",
+    "consumer": "555222",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean#L79",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean#L189",
+    "anchors": [
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean#L94",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean#L150",
+      "Development/AbelianVarietyTheory/Proofs/TwistedOperators/EqSmulOfStableGraph.lean#L36"
+    ],
+    "argument": "Given both matched systems, historical real and finite Howe theorems imply the two actual global quotient kernels equal the finite-tensor kernels. PolMatch is onto on both sides. The graph is an automorphism, and Dixmier gives one nonzero scalar; So and constant approximants yield Match.",
+    "comparisons": [
+      {
+        "date": "2008",
+        "locator": "Gurevich and Hadani, §3.1, p. 906",
+        "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gurevichhadani2.pdf#page=13",
+        "comparison": "The intertwiner between transverse Heisenberg models and a composite through a third model differ by one Gauss-sum multiplier. Both maps are invertible, a stronger hypothesis than is given on the RH route.",
+        "date_evidence_url": "https://arxiv.org/abs/0808.1664",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "2009",
+        "locator": "Sun and Zhu, Lemmas 3.7 and 4.1, proof of Theorem 2.3(a)",
+        "url": "https://arxiv.org/pdf/0903.1409#page=12",
+        "comparison": "Smoothing maps defined by two nonzero distribution vectors have the same kernel. Passing to the common quotient gives two identifications with an irreducible space. They differ by one scalar, giving multiplicity one.",
+        "date_evidence_url": "https://arxiv.org/pdf/0903.1409#page=12",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "The common quotient supplies a scalar after kernel tests. The exact test maps and recovery of representatives remain specific to the application."
+  },
+  {
+    "id": "G23",
+    "name": "Compute a theta average from an Eisenstein special value, with its normalization",
+    "status": "derived",
+    "chapter": "07-height",
+    "frozen": "2+",
+    "prerequisite": "700172",
+    "consumer": "702927",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean#L11",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean#L26",
+    "anchors": [
+      "Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean#L11",
+      "Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean#L8",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L561"
+    ],
+    "argument": "Rational Darboux intertwiner on Schwartz; l is c times evaluation, c nonzero; the same c calibrates the lattice theta distribution. Both splittings coincide by invariant evaluation and rank-one generation. Base.IsGood is everywhere unramified, so the actual hyperbolic compact is hyperspecial, and its Iwasawa height yields precisely the historical flat family. Theorem 7.1 gives normalized probability average times 1 or 2.",
+    "comparisons": [
+      {
+        "locator": "Du–Yang, matching principle and applications, Theorems 1.1–1.3 and §§2–5",
+        "url": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+        "date": "2012-08-03",
+        "date_basis": "arXiv first submission",
+        "date_evidence_url": "https://arxiv.org/abs/1208.0670",
+        "comparison": "Du and Yang use the Siegel–Weil formula, with matching local data, to identify weighted quaternionic representation numbers across genera.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Gan–Qiu–Takeda, second-term and inner-product formulas, Theorems 1.2(ii), 1.3 and 8.1",
+        "url": "https://arxiv.org/pdf/1207.4709",
+        "date": "2012-07",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/pdf/1207.4709",
+        "comparison": "Gan, Qiu and Takeda compare coefficients in the regularized Siegel–Weil formula and use them to compute global theta inner products.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "The Siegel–Weil and Rallis formulas already evaluate normalized theta integrals via Eisenstein values or Laurent coefficients. The model-change scalar, measures and boundary multiplier have to be tracked anew."
+  },
+  {
+    "id": "G24",
+    "name": "Continue an Eisenstein family past its half-plane of convergence",
+    "status": "derived",
+    "chapter": "07-height",
+    "frozen": "2+",
+    "prerequisite": "700169",
+    "consumer": "544069",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean#L43",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThkBaseEisCont.lean#L17",
+    "anchors": [
+      "Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean#L43",
+      "Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean#L101",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L561"
+    ],
+    "argument": "The flat family's inducing module agrees with the pinned determinant character. Pass to a common compact at infinity and finitely many compact-open levels at finite places. Each summand is a standard flat section times an entire scalar. A rational hyperbolic flag and exterior powers bound the absolute determinant and its inverse on a j-block by Cⱼ ht₂(g)^(2j). Every exponential weight in a fixed Bernstein–Lapid stage is therefore dominated by an integer power of ht₂. A Lean growth test is continuous on the resulting stage. After clearing a common polar order, composition with this test is holomorphic; the right-half-plane series supplies the required initial family. This proves meromorphic continuation and weak holomorphy under the specified tests. Identifying a particular special value is the separate G23 comparison.",
+    "comparisons": [
+      {
+        "locator": "Bernstein–Lapid, main theorem, §2 and §§7–8",
+        "url": "https://arxiv.org/abs/1911.02342",
+        "date": "2019-11",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1911.02342",
+        "comparison": "Bernstein and Lapid obtain meromorphic continuation from automorphy, controlled constant terms and functional equations for Eisenstein series.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Harris–Kudla, Eisenstein series and special value, §5, Proposition 5.3 and (5.17)",
+        "url": "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf",
+        "date": "2001-11-21",
+        "date_basis": "first located public version of the argument on author arXiv record",
+        "date_evidence_url": "https://arxiv.org/abs/math/0111238v1",
+        "comparison": "Harris and Kudla evaluate continued Eisenstein series in a triple-product integral representation, allowing a central value outside the original convergent-sum argument.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Meromorphic continuation past the half-plane of absolute convergence is already established and used for Eisenstein series. An additional identity identifies the coefficient consumed here."
+  },
+  {
+    "id": "G25",
+    "name": "Choose a common grid and ensure that its tests separate the required data",
+    "status": "derived",
+    "chapter": "07-height",
+    "frozen": "1",
+    "prerequisite": "559048",
+    "consumer": "559049",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L44",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L69",
+    "anchors": [
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L57",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean#L43"
+    ],
+    "argument": "Take C=max(CF₀,CF₁). The two comparisons apply to every larger threshold, placing evaluation and the compatible extensions on GridA(C). Finite test selection and the weak separation argument hold conditional on the indicated grid data. Identifying the arithmetic grid and proving the required quantitative covolume bound on it are J18, a separate open step.",
+    "comparisons": [
+      {
+        "locator": "Armana–Wei, main Sturm bounds, Theorems 0.2 and 0.4",
+        "url": "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf",
+        "date": "2020-03-02",
+        "date_basis": "arXiv first submission",
+        "date_evidence_url": "https://arxiv.org/abs/2003.00815",
+        "comparison": "Armana and Wei obtain Sturm-type bounds for function-field modular forms. Finitely many coefficient tests distinguish a form under the theorem's hypotheses.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2019",
+        "locator": "Schembri, §4, Theorem 4.4",
+        "url": "https://link.springer.com/article/10.1007/s40993-018-0150-x",
+        "comparison": "A common finite Frobenius set compares the representations of an abelian surface and a Bianchi form after ramification, determinant and residual checks. It does not give the volume of the RH grid.",
+        "date_evidence_url": "https://link.springer.com/article/10.1007/s40993-018-0150-x",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Sturm-type bounds provide earlier fixed finite tests separating every form in a prescribed space. The fitted row functionals and the simultaneous volume controls belong to this implementation."
+  },
+  {
+    "id": "G26",
+    "name": "Compare a self-intersection with a height via a Chow form",
+    "status": "derived",
+    "chapter": "07-height",
+    "frozen": "2+",
+    "prerequisite": "553980",
+    "consumer": "559312",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean#L11",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean#L16",
+    "anchors": [
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean#L11",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/WeilHeightInequality.lean#L12",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean#L16"
+    ],
+    "argument": "For the stated integral model and full lattice, pull a Fubini–Study bundle back to the model of the image. Generically generating ratios give degree one on function fields. Bost–Gillet–Soulé's finite content and archimedean sphere formula yields the normalized Chow height. Projecting each of D+1 sphere blocks changes the integral by the difference of harmonic sums that occurs in the Chow correction. The constant metric shift contributes (D+1)d′t. The comparison supplies the requested bound with the factor [K:ℚ]. Full calculation and hypotheses are in the G26/G27 supplement. Model existence, generic generation, positivity and the metric data are inputs; they are used again in the grid and volume joins.",
+    "comparisons": [
+      {
+        "locator": "Bost–Gillet–Soulé, §§3–4",
+        "url": "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+        "date": "1994-10",
+        "date_basis": "journal issue",
+        "date_evidence_url": "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+        "comparison": "Bost, Gillet and Soulé compare heights defined by arithmetic intersection with projective and Chow data, including the effect of changing metrics.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "D’Andrea–Krick–Sombra, mixed heights and resultants, Lemma 2.14, Theorem 4.11",
+        "url": "https://www.numdam.org/item/ASENS_2013_4_46_4_549_0/",
+        "date": "2013",
+        "date_basis": "journal volume",
+        "date_evidence_url": "https://www.numdam.org/item/ASENS_2013_4_46_4_549_0/",
+        "comparison": "D'Andrea, Krick and Sombra use resultants and mixed heights to bound degrees and heights in an arithmetic Nullstellensatz.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Arithmetic intersection theory already compares projective heights with self-intersections through Chow data. Verifying the specific shifted model and dimension-dependent bound is another matter."
+  },
+  {
+    "id": "G27",
+    "name": "Count small lattice elements by small sections",
+    "status": "derived",
+    "chapter": "07-height",
+    "frozen": "2+",
+    "prerequisite": "554289",
+    "consumer": "554288",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean#L20",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean#L13",
+    "anchors": [
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean#L37",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean#L54",
+      "Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean#L21"
+    ],
+    "argument": "Systems of parameters specialize any violating valuation to a horizontal trait. Semistable reduction supplies an adapted integral eigenframe and a primitive theta generator. Subcanonical bundle and Fourier–Jacobi comparison with the exact rational isotropic tests identifies the bounded cuspidal space at each embedding. The Gram extremum then controls the same model section.",
+    "comparisons": [
+      {
+        "locator": "Chinburg, Guignard & Soulé (2021 version), On the slopes of the lattice of sections of Hermitian line bundles, §3",
+        "url": "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf",
+        "date": "2021",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf",
+        "comparison": "Studying integral cusp forms by viewing them as sections of powers of a metrized bundle gives successive minima and information about how many independent small elements there are.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Yuan–Zhang, arithmetic effective bounds, Theorem 1.3, PDF p. 7",
+        "url": "https://arxiv.org/abs/1401.5772",
+        "date": "2014-01",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1401.5772",
+        "comparison": "Yuan and Zhang bound the number of small sections of Hermitian line bundles using arithmetic linear series and intersection invariants.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "The historical section counts do not identify the integral automorphic injection. It is a separate local deduction on a specified model. The uniform supply on the moving grid still requires J18."
+  },
+  {
+    "id": "G29",
+    "name": "Force a divisor in a minor by reducing the two products",
+    "status": "derived",
+    "chapter": "07-height",
+    "frozen": "2+",
+    "prerequisite": "906884",
+    "consumer": "906885",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean#L132",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean#L157",
+    "anchors": [
+      "Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean#L132",
+      "Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean#L157"
+    ],
+    "argument": "In A/(w), from w²=p we get p=0. Every nonzero-index entry of u,u′ vanishes and M₀ₐ^(pᵉ)=N′₀ₐ. Writing Uₐ=ΣuᵦMᵦₐ and Vₐ=Σu′ᵦN′ᵦₐ gives V𝑐U₀^(pᵉ)=V₀U𝑐^(pᵉ) in the quotient, by commutativity. Hence w divides their difference. kW_ord uses precisely the divisibility of this minor. This gives one local factor. Repeating the calculation does not prove compatibility of denominators and places along the chain.",
+    "comparisons": [
+      {
+        "locator": "Heath-Brown, p-adic determinant construction, evaluation determinant, PDF pp. 18–20",
+        "url": "https://arxiv.org/abs/math/0405392",
+        "date": "2002-03",
+        "date_basis": "original print issue date precedes the 2004 arXiv upload of the published version",
+        "date_evidence_url": "https://annals.math.princeton.edu/articles/category/2002/155/155-2",
+        "comparison": "Heath-Brown combines reduction of evaluation rows modulo a prime with higher p-adic congruences to force divisibility of determinants for rational points.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Salberger, global determinant theorem, §1, Lemma 1.4 and use on PDF pp. 11–12",
+        "url": "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf",
+        "date": "2023",
+        "date_basis": "journal version of the exact cited work; earlier similar titles kept separate",
+        "date_evidence_url": "https://londmathsoc.onlinelibrary.wiley.com/doi/abs/10.1112/plms.12508",
+        "comparison": "Salberger bounds local valuations of an evaluation determinant at small primes and assembles the bounds globally.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Determinant methods force divisibility of minors by showing local rows coincide to sufficient order. The precise congruence in the target and its gain over repeated lifts are further assertions."
+  },
+  {
+    "id": "G30",
+    "name": "Convert divisibility and metric size into a slope inequality",
+    "status": "derived",
+    "chapter": "07-height",
+    "frozen": "1",
+    "prerequisite": "759684",
+    "consumer": "759669",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeInequality.lean#L111",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LatticeSlopes/LatticeSlopesProofs/OrthSum.lean#L84",
+    "anchors": [
+      "Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeInequality.lean#L111",
+      "Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeLeMuMaxOf.lean#L7"
+    ],
+    "argument": "An integral injective map sends a rank-r nonzero lattice L isomorphically to its image N⊆M. A norm bound C on L extends to its real span by integer dilation, rational homogeneity and continuity. The r-fold determinant norm is at most Cʳ, so covol(N)≤Cʳ covol(L). Thus μ(L)≤μ(N)+log C≤μmax(M)+log C. Nonzero L and injectivity force C>0. The numerical bound on the operator along the particular chain belongs to G31. The general lattice inequality follows without that estimate.",
+    "comparisons": [
+      {
+        "locator": "Bost, evaluation maps and slope inequalities, algebraicity criterion, Theorem 6.1 and its proof",
+        "url": "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf",
+        "date": "2007-05-15",
+        "date_basis": "publisher release of ICM 2006 proceedings",
+        "date_evidence_url": "https://ems.press/books/standalone/21/408",
+        "comparison": "Bost applies slope inequalities to evaluation maps with controlled local norms to prove algebraicity criteria for formal leaves.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2012",
+        "locator": "Chen, Proposition 2.11 and (15)",
+        "url": "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf#page=9",
+        "comparison": "An evaluation ideal records the finite-place charges. Metric control at infinity gives a height and minimal-slope comparison used to bound the number of contributing large prime ideals. This follows Bost’s method.",
+        "date_evidence_url": "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf#page=9",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Bost’s slope method uses integral evaluation maps and bounded local and archimedean norms to derive an arithmetic slope inequality. The numerical operator cost here depends on the chosen family."
+  },
+  {
+    "id": "G31",
+    "name": "Repeat lifts to buy multiplicity, balancing two opposing costs",
+    "status": "open",
+    "chapter": "07-height",
+    "frozen": "0",
+    "prerequisite": "936646",
+    "consumer": "904346",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SizeWindowBrackets/SChain.lean#L17",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean#L97",
+    "anchors": [
+      "Formalism/SizeWindowBrackets/SChain.lean#L17",
+      "Formalism/SizeWindowBrackets/ChainSlopeWindows/PChain.lean#L613",
+      "Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean#L507"
+    ],
+    "argument": "One local congruence, admissible ranks, four normalized errors, density loss and surplus-character contribution yield exponent 1/2+9ε. The uniform gain and height cost on one chain with all required period data remain open.",
+    "comparisons": [
+      {
+        "date": "1982",
+        "locator": "Cantor and Straus, pp. 98–99, with the 1983 correction",
+        "url": "https://doi.org/10.4064/aa-42-1-97-100",
+        "comparison": "Repeated vanishing at conjugates gives a repeated prime-power contribution to the determinant. The column bound also charges the chosen order in the lower bound for Mahler measure. Consult the correction at https://doi.org/10.4064/aa-42-3-327.",
+        "date_evidence_url": "https://doi.org/10.4064/aa-42-1-97-100",
+        "basis": "supplement",
+        "slot": 1
+      },
+      {
+        "date": "1996",
+        "locator": "Voutier, §3, equation (1), Acta Arith. 74, 81–95",
+        "url": "https://arxiv.org/pdf/1211.3110#page=12",
+        "comparison": "An explicit lower bound for heights uses the same determinant tradition, with discriminant and factorial refinements. Multiplicity gains local divisibility and costs column size in the same calculation. No transfer to the changing theta spaces follows.",
+        "date_evidence_url": "https://arxiv.org/abs/1211.3110",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "The two determinant examples belong to one tradition. They preserve multiplicity gain and cost together, without a differentiated theta chain. A stricter requirement for two independent comparable transfers remains unmet here."
+  },
+  {
+    "id": "G32",
+    "name": "Identify the main term under two descriptions before bounding excess",
+    "status": "derived",
+    "chapter": "08-assembly",
+    "frozen": "1",
+    "prerequisite": "519413",
+    "consumer": "519414",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean#L122",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean#L200",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean#L122",
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean#L11"
+    ],
+    "argument": "Fix the equivalences Top≃TT and Fin f≃Φ, and the equalities in IdentU. They give f=|Φ|, identify each logarithmic weight and test value, and transport the finite sums. Interchange t,j,ρ, then take real parts, obtaining D.Main(u)=Σt,j Re MAIN. The analogous ASK expansion uses Λ(n) and the positive part cut off at N≥a/w. Subtract on the same translation u to get the exact gap in ch_top. The identity follows from explicitly listed identification hypotheses. The geometric estimate on this gap is separately tested in G31; historical matching of coefficients is not a bound.",
+    "comparisons": [
+      {
+        "locator": "Du–Yang, Theorems 1.1–1.3",
+        "url": "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf",
+        "date": "2012-08-03",
+        "date_basis": "arXiv first submission",
+        "date_evidence_url": "https://arxiv.org/abs/1208.0670",
+        "comparison": "Du and Yang identify theta Fourier coefficients from quaternion lattices with degrees of geometric Hecke correspondences.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2022",
+        "locator": "Rouse and Thompson, Theorems 1, 2 and 4",
+        "url": "https://arxiv.org/pdf/2206.00412#page=3",
+        "comparison": "For positive quaternary forms the theta coefficient counts representations. Siegel identifies the Eisenstein coefficient by local densities for that same integer and form. Subtraction isolates the cusp coefficient for a norm estimate.",
+        "date_evidence_url": "https://arxiv.org/pdf/2206.00412#page=3",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Matching an arithmetic main term through a geometric identity before subtracting is familiar from comparisons of Fourier coefficients and correspondences. The target's signed bound on the resulting excess is extra."
+  },
+  {
+    "id": "G33",
+    "name": "Fourier-invert a Frobenius class indicator and separate bad primes",
+    "status": "derived",
+    "chapter": "08-assembly",
+    "frozen": "2+",
+    "prerequisite": "935992",
+    "consumer": "935993",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean#L274",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean#L311",
+    "anchors": [
+      "Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean#L274",
+      "Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean#L332"
+    ],
+    "argument": "For finite abelian A and inertia I, a primitive character value at pʲ is the mean over jfₚ+I by the inertia rule. Character orthogonality gives |A| when g equals the summation class and zero otherwise. Dividing by |Φ|=|A|/2 and |I| yields 2/|I| on that coset. Trivial inertia gives a mass of two at one point. Insert this termwise only for prime powers; Λ vanishes elsewhere. The resulting real weighted sum is consumed by ch_balance. The group calculation requires the Artin local-value identification for the host. That identification is a separately named source hypothesis.",
+    "comparisons": [
+      {
+        "locator": "Lagarias–Odlyzko, reduction to Hecke L-functions, §4 and Lemma 4.1",
+        "url": "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+        "date": "1977",
+        "date_basis": "original volume publication year from the coauthor bibliography",
+        "date_evidence_url": "https://www-users.cse.umn.edu/~odlyzko/doc/zeta.html",
+        "comparison": "Lagarias and Odlyzko turn class-restricted prime-ideal counts into character-weighted sums and then Hecke L-functions.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Rubinstein–Sarnak, explicit-formula construction, §2, prime-counting error and character zeros",
+        "url": "https://www.math.uwaterloo.ca/~mrubinst/publications/Chebyshev.pdf",
+        "date": "1994",
+        "date_basis": "journal volume date; publisher's digitization date is later",
+        "date_evidence_url": "https://doi.org/10.1080/10586458.1994.10504289",
+        "comparison": "Rubinstein and Sarnak expand residue-class prime-count differences in Dirichlet characters in studying prime number races.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Character orthogonality converts class-restricted prime counts into character sums, with exceptional or ramified primes handled separately. The factor 2 here comes from the target normalization."
+  },
+  {
+    "id": "G34",
+    "name": "Average over a subgroup, keep its annihilator and bound extra survivors",
+    "status": "derived",
+    "chapter": "08-assembly",
+    "frozen": "1",
+    "prerequisite": "519426",
+    "consumer": "519427",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean#L283",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean#L343",
+    "anchors": [
+      "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean#L283",
+      "Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean#L38",
+      "Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean#L61"
+    ],
+    "argument": "Averaging over the subgroup cancels each character that is nontrivial there. On the surplus in its annihilator, PrimRead identifies GPsi with that host’s primitive gχ. Apply EAtH.bdG at this same x. The annihilator has size 4o from the quotient decomposition; at most 4o terms each cost x^(1/2+ε). Thus the correction is at most 4o x^(1/2+ε). Take 1+4o≤x^ε for fixed level o. G02 and G17 carry the upstream estimate for the selected host. The projection, character count and readback at the G34 boundary close without an additional assumption.",
+    "comparisons": [
+      {
+        "locator": "Thorner & Zaman (2017), An explicit bound for the least prime ideal, §9B, Lemmas 9.2–9.3 and following estimates",
+        "url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "date": "2017",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "comparison": "Orthogonality on a ray class quotient expresses a smoothed prime count for one coset using characters trivial on its defining subgroup. Estimates on the surviving character sums control the error.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "1949",
+        "locator": "Weil, equations (3)–(6)",
+        "url": "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+        "comparison": "Scaling all variables of a finite-field diagonal equation kills tuples whose product character is nontrivial. Jacobi sums and Gauss sums bound the surviving discrepancy.",
+        "date_evidence_url": "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Subgroup orthogonality followed by individual treatment of the remaining character sums already appears for cosets of ray class groups. This proof has a smaller distinguished level inside the annihilator and a particular budget for the surplus."
+  },
+  {
+    "id": "G35",
+    "name": "Normalize a bracket and account for every ε loss",
+    "status": "derived",
+    "chapter": "08-assembly",
+    "frozen": "2+",
+    "prerequisite": "935564",
+    "consumer": "519427",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean#L507",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean#L343",
+    "anchors": [
+      "Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean#L507",
+      "Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean#L551",
+      "Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean#L580"
+    ],
+    "argument": "For Q=|TT|mb divide the four terms by Q, applying the frame and density bounds. Their total is ≤10 x^(1/2+13ε/8). After multiplying by x^(Cε) and using inverse density ≤x^ε, the coefficient is at most 26 at exponent 1/2+(C+21/8)ε. Demand x^(3ε/8)≥26 and absorb. The 4o extra survivors cost one more ε for 1+4o≤x^ε. C=eD+eL+3=5 yields 1/2+9ε. This is the scalar implication from explicit size, density, comparison and survivor inputs. The proofs producing them, including the per-index geometric bound, are tested separately.",
+    "comparisons": [
+      {
+        "locator": "Bourgain–Demeter, induction on scales, §§5–6 and Theorem 6.1",
+        "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "date": "2015",
+        "date_basis": "journal issue",
+        "date_evidence_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "comparison": "Bourgain and Demeter organize scale-dependent estimates in an ε-loss induction to recover sharp leading decoupling exponents.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Michel–Venkatesh, amplification and local estimates, §5.18",
+        "url": "https://arxiv.org/abs/0903.3591",
+        "date": "2009-03",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/0903.3591",
+        "comparison": "Michel and Venkatesh balance savings from amplification against the sizes of local test vectors and conductor parameters in subconvex estimates.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Amplification and scale induction already track multiple losses against a target exponent and optimize parameters. This historical result is for the accounting operation. The particular 9ε loss follows from the four inequalities in this proof."
+  },
+  {
+    "id": "G49",
+    "name": "Package one coherent system of spaces, lattices, periods and local valuations",
+    "status": "derived",
+    "chapter": "08-assembly",
+    "frozen": "1",
+    "prerequisite": "761091",
+    "consumer": "554318",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean#L76",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean#L10",
+    "anchors": [
+      "Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean#L76"
+    ],
+    "argument": "On an admitted host with its original frame and permitted retwists, the finite oscillator for the same character, rational pull, descended kernels, integral row and column maps and embedded period agree. Existence of the required moving hosts and uniform cost bounds remain with G17, G31, J16, J18 and J20.",
+    "comparisons": [
+      {
+        "locator": "Bloch & Kato (1990), L-functions and Tamagawa numbers of motives, §5, Definition 5.5 and subsequent Tamagawa number construction",
+        "url": "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf",
+        "date": "1990",
+        "date_basis": "year in frozen bibliography; consult primary locator",
+        "date_evidence_url": "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf",
+        "comparison": "A motivic pair fixes compatible rational and local data, integral lattices and comparison maps so that its global period and its p-adic arithmetic factors pertain to the same object.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "date": "2011",
+        "locator": "Flach, equivariant Tamagawa comparison, §§2, 5 and the dyadic result",
+        "url": "https://authors.library.caltech.edu/records/jhnm6-zqs39",
+        "comparison": "For Tate motives over abelian extensions a real regulator and integral local complexes compare the same leading special-value element. The absolutely abelian case includes a dyadic comparison. See also https://math.stanford.edu/~conrad/BSDseminar/refs/equivariant.pdf for the choices in §§2 and 5.",
+        "date_evidence_url": "https://authors.library.caltech.edu/records/jhnm6-zqs39",
+        "basis": "supplement",
+        "slot": 2
+      }
+    ],
+    "limit": "Bloch–Kato’s motivic-pair formalism fixes comparable real and p-adic realizations and compatible integral lattices to define a global Tamagawa number. It is a substantial predecessor for packaging coherent data at all places, although the target uses different periods and constraints."
+  },
+  {
+    "id": "G50",
+    "name": "Enforce permissible ranks, parities and signatures before a lift",
+    "status": "derived",
+    "chapter": "08-assembly",
+    "frozen": "2+",
+    "prerequisite": "760896",
+    "consumer": "554318",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/Params.lean#L6",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean#L10",
+    "anchors": [
+      "Formalism/LocalRingCardinality/Params.lean#L6",
+      "Development/AutomorphicArithmetic/CoprimeRanks/AdmChi.lean#L11"
+    ],
+    "argument": "Ranks extends the given frame with k,m even, t odd, m≥2, m+3≤k, k+m−1+5≤t, 3m<t, m≤2ord≤k and m²≤k+m(t+1). The rank construction chooses even integers inside the scale bounds and t with the prescribed frame identity. Transport H₀ across R.toFrame=φ before applying the host-admission theorem. This preserves the original frame and the rank value. This verdict concerns the integer and parity schedule. Existence of the geometric objects at those ranks belongs to G17/G31; an admissible dual-pair range by itself gives no chain.",
+    "comparisons": [
+      {
+        "locator": "Xiong, the second-term range, Theorems 5.4 and 6.7",
+        "url": "https://arxiv.org/abs/1205.6025",
+        "date": "2012-05",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1205.6025",
+        "comparison": "Xiong's weak second-term identity restricts the dimensions of a split unitary dual pair. The rank inequalities decide which regularized identity gives a norm formula.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Sun–Zhu, first-occurrence conservation, Theorem 1.10",
+        "url": "https://arxiv.org/abs/1204.2969",
+        "date": "2012-04",
+        "date_basis": "month encoded in arXiv identifier; initial upload month",
+        "date_evidence_url": "https://arxiv.org/abs/1204.2969",
+        "comparison": "the conservation relations of Sun and Zhu link the first permissible ranks in two Witt towers through a fixed sum of occurrence indices.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Rank and parity restrictions determining which theta identities or lifts exist are already part of work on unitary dual pairs and Witt towers. The frame's exact rank schedule is specific here."
+  },
+  {
+    "id": "G51",
+    "name": "Use base change to transfer automorphic information between fields",
+    "status": "derived",
+    "chapter": "08-assembly",
+    "frozen": "2+",
+    "prerequisite": "531298",
+    "consumer": "531299",
+    "producer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean#L26",
+    "consumer_source": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean#L28",
+    "anchors": [
+      "Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean#L26",
+      "Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean#L4"
+    ],
+    "argument": "Transfer on the very same group, including split and spherical places, archimedean and central data, and the unnormalized Speh submodule exponent (a−1)e_j.",
+    "comparisons": [
+      {
+        "locator": "Arthur–Clozel, cyclic base change, Chapter 3, Theorems 4.2 and 5.1",
+        "url": "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+        "date": "1989-06-21",
+        "date_basis": "publisher release",
+        "date_evidence_url": "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+        "comparison": "Arthur and Clozel use the trace formula to establish cyclic base change on general linear groups, transporting automorphic representations across a cyclic extension.",
+        "basis": "frozen",
+        "slot": 1
+      },
+      {
+        "locator": "Labesse, Théorème 5.1",
+        "url": "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf",
+        "date": "2011",
+        "date_basis": "original chapter publication year from the volume contents",
+        "date_evidence_url": "https://academic.hep.com.cn/fed/CN/chapter/9781571462275/chapter06",
+        "comparison": "Labesse proves CM base change for cohomological unitary-group representations, connecting their local components to general linear groups after extension.",
+        "basis": "frozen",
+        "slot": 2
+      }
+    ],
+    "limit": "Cyclic and CM base change already transfer automorphic representations between number fields and compare their local factors. Turning this into a uniform arithmetic estimate is extra."
+  }
+]

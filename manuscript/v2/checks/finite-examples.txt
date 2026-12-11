@@ -1,0 +1,124 @@
+### flexible-check
+All nonzero admissible polynomials of degree at most 3 and cost at most 124 are Q and -Q.
+x   Q(x)  simple  weighted  forced
+-4   -36       1         1  False
+-3     0     455       455  True
+-2    16       1         1  False
+-1    18       1         1  False
+ 0    12       1         1  False
+ 1     4       1         1  False
+ 2     0      55       605  True
+ 3     6       1         1  False
+ 4    28       7         7  False
+Orders forcing both independent polynomials to vanish at the given argument: [2, 3]
+Signed kernel cancellation verified for 20 scales.
+Quantifier and exceptional-cost counterexamples verified.
+### arithmetic-replay
+Prior adjoint counts: Counter({(0, True): 2240, (3, True): 700, (3, False): 560, (0, False): 280})
+New zero classes (negative sign, pure nontrivial, mixed nontrivial): Counter({(True, False, True): 140, (True, True, False): 70, (True, True, True): 70})
+Three misses (negative sign, pure trivial, mixed trivial): Counter({(True, True, False): 210, (True, False, False): 140, (True, False, True): 140, (False, True, False): 70})
+Whole coordinates: 3220 / 3780 = 23/27
+Two-packet lower density, using only available sign flips: 7/8
+### arithmetic-window-bridge-check
+Character profiles and cutoffs checked: 3072; nonzero sharp examples: 3072.
+Exact depth probes: 27; frontier gain bit lengths (x, bits): [(2, 201), (3, 318), (5, 466)].
+Exact common-window intervals checked: 357.
+### common-field-replay
+CRT example: q=126227, d=4323600420709079; v_q(d+1)=1
+1080 exact valuations
+2718 Frobenius orders in the real cyclotomic quotient
+8 CRT sign patterns, two distinct local behaviors, 20 Euler products verified
+576 signed projector compositions at nine odd prime-power levels
+4,096 event pairs with unequal fibre sizes; 36 window rescalings
+### common-field-pages-replay
+5856 exact log-scale checks, 18 blocks ending at a tie.
+Only 27 marked layers through 100000; all tested blocks hit.
+Curve order 8; two cover counts [6, 10]; 4 usable divisor classes.
+### arithmetic-cost-check
+Dyadic prime/layer splitting checks: 884
+Binary involutions checked in ranks 1 through 4: [1, 4, 22, 316]
+Cyclic restriction-kernel checks: 217
+Cubic conductor-nine Frobenius checks: 167
+CM trace, exact valuation and marked payment: 972 parameter tuples.
+Level 602, p=13: Q=169, ratios 7 and 11, traces 0 mod 19.
+Level 602, p=17: Q=289, ratios 7 and 11, traces 0 mod 19.
+Period and boundary counts: 2050
+Invariant-factor checks: 420
+Exact exceptional-weight sums: 60
+At level 11 the two residue units and reduced logs are [6, 10] [4, 0]
+### trace-integer-check
+
+=== Congruences replay ===
+D=-11: h=1; B7=(3, 12, 11), B13=(14, 7, 6)
+D=-179: h=5; B7=(17, 3, 0), B13=(15, 12, 4)
+D=-183: h=8; B7=(2, 14, 5), B13=(10, 4, 0)
+All six residues, both integral-basis coordinates, and three class numbers verified.
+
+=== Reflection replay ===
+D=69: 8 reduced forms, 2 proper cycles, ordinary class number 1
+D=1509: 32 reduced forms, 6 proper cycles, ordinary class number 3
+D=552: 16 reduced forms, 4 proper cycles, ordinary class number 2
+D=12072: 88 reduced forms, 4 proper cycles, ordinary class number 2
+(T1): 480 matching Smith decompositions at distinct residues; the deliberate collision gives different groups
+
+=== Deformation replay ===
+31 splits in Q(sqrt(-11)); the level-seven trace forces even residue degree.
+D3 verified on all 6,840 elements and 19 semisimple classes of SL_2(F_19).
+D=179, B_{7,eta}/7 modulo 19 = 0
+D=179, B_{25,eta}/25 modulo 19 = 0
+D=179, B_{43,eta}/43 modulo 19 = 0
+D=179, B_{133,eta}/133 modulo 19 = 0
+
+=== Auxiliary prime ===
+q=2,642,179 is prime, q=3 mod 8, q=1 mod 3311 and v_19(q-1)=1.
+At modulus 16 all permitted units give square-character order 2.
+At modulus 32 all permitted units give square-character order 4.
+
+=== Inertia patterns ===
+ell=3, b=1..4; (fixed order, all orders): [(2, 2), (5, 8), (14, 26), (41, 80)]
+ell=5, b=1..3; (fixed order, all orders): [(3, 3), (13, 18), (63, 93)]
+ell=7, b=1..2; (fixed order, all orders): [(4, 4), (25, 32)]
+ell=11, b=1..2; (fixed order, all orders): [(6, 6), (61, 72)]
+ell=13, b=1..2; (fixed order, all orders): [(7, 7), (85, 98)]
+ell=17, b=1..2; (fixed order, all orders): [(9, 9), (145, 162)]
+ell=19, b=1..2; (fixed order, all orders): [(10, 10), (181, 200)]
+All replays passed. At m=361 the orbit census covers 64,980 unordered pairs.
+### character-window-check
+150 mixed free/finite presentations passed; 350 strict finite caps.
+Excluding h=41, the plotted 5-adic lengths sum to 28.
+589 dyadic and odd-character specifications agree with (3) and (4).
+M=32, q=67, delta=+1: covered exponents (0, 4)
+M=32, q=419, delta=-1: covered exponents (2, 6)
+M=544, q=947, delta=+1: covered exponents (0, 1, 2, 3, 4, 5, 6, 7)
+### character-window-history-check
+48 odd-prime specializations through q^11 verified.
+Two coordinates at 5 give valuation 3; the odd-prime assumption matters at 2.
+### dyadic-page-replay
+Prime pairs and layer pairs tested: 9 99
+D=69, m=2, zeta_F(1-m)=2, v2=1
+D=69, m=4, zeta_F(1-m)=165, v2=0
+D=69, m=6, zeta_F(1-m)=4158262/21, v2=1
+D=2893, m=2, zeta_F(1-m)=1736/3, v2=3
+D=2893, m=4, zeta_F(1-m)=1192970216/15, v2=3
+D=2893, m=6, zeta_F(1-m)=10479172626361736/63, v2=3
+### theta-transport-check
+Distinct ordered isotropic-line triples: 1800
+Cyclic quadratic Gauss sums at two: 62
+Complex theta trace: 25 points, maximum absolute residual 7.22e-16.
+### weighted-height-check
+Green / direct ramp integral: 24 windows; max error 1.06E-71; signed partial/full gap terms 38 positive, 22 negative.
+Exponent comparisons: 560; split-prime tests at y=64..4096; maximum forward prime distance 62. Plot primes: [101, 109, 131, 139, 149, 151, 179, 181, 191, 199]
+Exact stage moment comparisons: 120 across five places each; 280 observed unit carries.
+Exact signed slope / Hodge-index algebra examples: 360.
+Boolean-support projective cuts: 275 distinct projective points over F2, F3, F5; homogeneous multinomial bounds exact.
+### chow-projection-replay
+Hypersurface pencil orders: 78
+Flag systems checked by Weyl dimensions: 45
+Three-dimensional flag: degree 90 mixed degrees [90, 69, 51, 36] charge 19/60
+Finite-rank tests: 516
+Positive-dimensional flag base: finite product-rank test passed at 899 lengths.
+Projection counterexample: degrees [1, 1, 0], charge 1/3.
+### odd-weight-replay
+CRT module/weight-range checks: 36
+Consecutive-depth checks: 1512
+Passed 14 finite test programs including their component checks.
