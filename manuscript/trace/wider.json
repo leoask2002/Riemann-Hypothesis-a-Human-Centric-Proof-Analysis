@@ -1,0 +1,1437 @@
+[
+  {
+    "id": "A22",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Hallouin and Perret use nonnegative Gram minors to constrain arithmetic point counts.",
+    "limit": "The proposed determinant sign was exploratory. The released argument compares divisibility with size."
+  },
+  {
+    "id": "A23",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Keating and Rudnick express prime-counting variance through averages over characters and Frobenius traces.",
+    "limit": "Their variables belong to function fields. The proposed twist average remained exploratory."
+  },
+  {
+    "id": "A24",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Jones and Roberts tune the scale and sign of an explicit-formula test to derive an arithmetic inequality.",
+    "limit": "Their conditional conductor bound supplies neither the two indicator lengths nor the proposed zero exclusion."
+  },
+  {
+    "id": "A25",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Jones and Roberts extract an arithmetic inequality by exploiting positivity in a tested explicit formula.",
+    "limit": "The conductor argument assumes its stated hypotheses. The centered ramp requires different sign calculations."
+  },
+  {
+    "id": "A26",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Thorner and Zaman use power sums to select a derivative order detecting a nearby zero despite cancellation.",
+    "limit": "The one-sided window needs compatible moment orders. The discovery note leaves the variable undecided."
+  },
+  {
+    "id": "C01",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Ando, Hopkins and Strickland form alternating tensor products of line bundles pulled back along partial sums.",
+    "limit": "The target computes particular transition units on a specified overlap."
+  },
+  {
+    "id": "C02",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Cox, Little and Schenck pull back monomial transition units and restrict them compatibly on overlaps.",
+    "limit": "The target isolates this compatibility before gluing and checks its local domains."
+  },
+  {
+    "id": "C03",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Fomin and Zelevinsky multiply elementary upper root factors within the upper unitriangular subgroup in type A.",
+    "limit": "The inertia application uses the product law over its own coefficient ring."
+  },
+  {
+    "id": "C04",
+    "slot": 1,
+    "grade": "W",
+    "reason": "The Stacks valuative criterion realizes a specified specialization through a valuation ring dominating a local domain.",
+    "limit": "Equality with the required ideal uses maximality in the selected ring."
+  },
+  {
+    "id": "C05",
+    "slot": 1,
+    "grade": "C",
+    "reason": "The cyclic Cartier duality example turns dual function coordinates into a character evaluation pairing.",
+    "limit": "The integral inclusion for general finite abelian groups must avoid dividing by their order."
+  },
+  {
+    "id": "C06",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Tate controls coefficientwise sums uniformly by the nonarchimedean triangle inequality for the Gauss norm.",
+    "limit": "The target requires only finitely many sequences with individually bounded valuations."
+  },
+  {
+    "id": "C07",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Tsfasman, Vlăduţ and Zink evaluate rational functions subject to a divisor bound in algebraic geometry codes.",
+    "limit": "The formal representative also checks agreement with its local section presentation."
+  },
+  {
+    "id": "C08",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Lagarias and Odlyzko separate Frobenius and ramified contributions while retaining explicit errors in weighted prime counts.",
+    "limit": "The three signed corrections to this inert-prime average require their own calculation."
+  },
+  {
+    "id": "C09",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Adams and Afgoustidis identify lowest compact types from refined representation parameters.",
+    "limit": "Identifying a type does not by itself prove uniqueness of its embedded copy."
+  },
+  {
+    "id": "C10",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Andreatta and collaborators choose one CM embedding per conjugate pair to count the embeddings in a CM type.",
+    "limit": "The subsequent measure identities require further input beyond the degree count."
+  },
+  {
+    "id": "C11",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Harvey, Lawson and Pliś glue local smooth approximations by a regularized maximum.",
+    "limit": "The target needs overlap estimates allowing inactive charts to be replaced by a depressed reference."
+  },
+  {
+    "id": "C12",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Lynch and Park recover the home frame when each zero joint displacement contributes an identity factor.",
+    "limit": "The matrix identity transfers without implying that the surrounding coordinate charts coincide."
+  },
+  {
+    "id": "C13",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Bernstein and Zelevinsky use smooth contragredient duality to pass between subrepresentations and quotient representations.",
+    "limit": "The particular subquotient requires a stabilizer inclusion after descent."
+  },
+  {
+    "id": "C14",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Shin uses functorial cohomological actions to transport geometric maps compatibly across Shimura-variety levels.",
+    "limit": "The target verifies the base change and direct sums degree by degree."
+  },
+  {
+    "id": "C15",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Iwahori and Matsumoto use right invariance of double-coset indicators in Hecke multiplication.",
+    "limit": "The single-coset calculation needs only subgroup membership. Topological claims require additional hypotheses."
+  },
+  {
+    "id": "C16",
+    "slot": 1,
+    "grade": "C",
+    "reason": "The Artin–Schreier calculation uses positive-degree additive acyclicity to identify cohomology in characteristic p.",
+    "limit": "That application uses vanishing. The finite Galois module argument supplies it by a normal basis."
+  },
+  {
+    "id": "D01",
+    "slot": 2,
+    "grade": "C",
+    "reason": "LeanDojo traces elaborated uses of premises back to their definitions, supplying the dependency extraction step.",
+    "limit": "Separating type from body references and folding generated helpers require release-specific rules."
+  },
+  {
+    "id": "D02",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Software Heritage identifies archived objects intrinsically and gives source fragments a versioned context.",
+    "limit": "Object identification alone cannot authenticate the assembly of every archive part or demonstrate a successful replay."
+  },
+  {
+    "id": "D03",
+    "slot": 2,
+    "grade": "C",
+    "reason": "LeanDojo connects proof tactics and premises to locations in the traced source.",
+    "limit": "The line census must independently reconcile overlaps, uncovered spans and module imports."
+  },
+  {
+    "id": "D04",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Alama and colleagues compare formal dependency extractions at different resolutions to assess how the representation affects interpretation.",
+    "limit": "The target population and exclusions for generated declarations must be specified anew."
+  },
+  {
+    "id": "D05",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Murphy and colleagues compare independent call graphs for the same programs and investigate disputed edges.",
+    "limit": "A discrepancy between extractors cannot select the best mathematical ranking."
+  },
+  {
+    "id": "D06",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Decan and colleagues count direct reverse dependencies to identify packages with many distinct consumers.",
+    "limit": "The proof graph requires its own eligibility rules for consumers and types of reference."
+  },
+  {
+    "id": "D07",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Katz combines counts of walks of different lengths to rank nodes, retaining multiplicity when walks converge.",
+    "limit": "Geometric attenuation differs from equal weighting over a few chosen lengths."
+  },
+  {
+    "id": "D08",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Lee labels successive distance layers, which separates first arrivals from repeated visits.",
+    "limit": "Counting each consumer once across four shells requires the chosen direction, radius and aggregation."
+  },
+  {
+    "id": "D09",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Percentile citation indicators place skewed impact counts on a common scale relative to specified populations.",
+    "limit": "Tie handling and averaging over three walk lengths define an additional reading priority."
+  },
+  {
+    "id": "D10",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Kaliszyk and Urban apply PageRank variants to formal dependencies to rank reusable lemmas.",
+    "limit": "The resulting ranking does not establish that studying a high-ranked lemma improves comprehension."
+  },
+  {
+    "id": "D11",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Backward program slicing follows dependence edges to recover statements affecting a specified criterion.",
+    "limit": "The five-target membership mask and distance to the nearest output require additional bookkeeping."
+  },
+  {
+    "id": "D12",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Lee reconstructs an actual route by retracing shortest-distance labels.",
+    "limit": "The pillar matrix must also identify source references and distinguish unreachable target pairs."
+  },
+  {
+    "id": "D13",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Compiler dominance identifies vertices that every path to a given program point must traverse.",
+    "limit": "Measuring theorem scope by subtree size requires a reversed graph and a specified common root."
+  },
+  {
+    "id": "D14",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Package-ecosystem analysis traces both direct and transitive reliance on external software across consumers.",
+    "limit": "The library boundary and ownership of each Lean constant must be established separately."
+  },
+  {
+    "id": "D15",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Fractional counting conserves an item's contribution when it belongs to several categories.",
+    "limit": "A reviewed source-path hierarchy must determine which fields share each declaration."
+  },
+  {
+    "id": "D16",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Porter and Rafols use the subject distribution of cited references to characterize disciplinary integration.",
+    "limit": "Directory labels approximate theorem subjects, and a reference-free theorem has no profile percentages."
+  },
+  {
+    "id": "D17",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Rosvall and Bergstrom map directional citation flows within and between scientific fields.",
+    "limit": "Random-walk flow does not implement fractional endpoint counts under a fixed display scale."
+  },
+  {
+    "id": "D18",
+    "slot": 1,
+    "grade": "C",
+    "reason": "NodeTrix links within-group adjacency matrices to edges between groups, allowing local inspection of aggregate structure.",
+    "limit": "The proof atlas must join identifiers, field assignments and fitted contexts to exact source evidence."
+  },
+  {
+    "id": "D19",
+    "slot": 1,
+    "grade": "W",
+    "reason": "A directed hyperedge preserves all conditions for one conclusion as a set-valued tail.",
+    "limit": "References recorded in a formal declaration need not all be logically indispensable."
+  },
+  {
+    "id": "D20",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Chodrow compares group interactions preserved by hypergraphs with information retained after pairwise projection.",
+    "limit": "The illustrative transactions cannot establish that any particular proof requires three inputs jointly."
+  },
+  {
+    "id": "D21",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Small measures the relatedness of two earlier works through later documents that cite both.",
+    "limit": "A comparison with shared prerequisites also requires the reverse projection on the same corpus."
+  },
+  {
+    "id": "D22",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Structural equivalence groups actors whose ties to other actors match exactly.",
+    "limit": "Examining near matches also requires exact set differences and links to the underlying theorem text."
+  },
+  {
+    "id": "D23",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Ioffe targets the ratio of total coordinatewise minima to maxima, the weighted intersection-over-union score.",
+    "limit": "Exact rarity weights and independently exhaustive threshold searches require separate justification."
+  },
+  {
+    "id": "D24",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Xiao and colleagues prune impossible near-duplicate pairs using prefix and positional bounds before exact verification.",
+    "limit": "Completeness must be proved separately for the weighted and unweighted bounds used here."
+  },
+  {
+    "id": "D25",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Frequent-itemset mining counts transactions containing a shared set, allowing overlapping patterns.",
+    "limit": "The proof criterion imposes distinct thresholds on consumer heads and full premise contexts."
+  },
+  {
+    "id": "D26",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Van Eck and Waltman compare alternative normalizations of co-occurrence for measuring association strength.",
+    "limit": "The particular product of cosine similarity and logarithmic support is an additional ranking choice."
+  },
+  {
+    "id": "D27",
+    "slot": 2,
+    "grade": "W",
+    "reason": "CHARM intersects transaction-identifier sets to compute support as candidate itemsets grow and compresses equivalent states.",
+    "limit": "The five-premise ceiling and multiplicity accounting for duplicate contexts are local choices."
+  },
+  {
+    "id": "D28",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Closed-itemset mining retains maximal sets with unchanged supporting transactions.",
+    "limit": "Predicting one missing premise from a face additionally requires the directional confidence ratio."
+  },
+  {
+    "id": "D29",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Apriori experiments vary minimum support to reveal which associations remain reportable.",
+    "limit": "Removing the largest contributing file and varying distinct-context requirements add separate concentration tests."
+  },
+  {
+    "id": "D30",
+    "slot": 2,
+    "grade": "C",
+    "reason": "RolX represents each node through neighborhood features to infer structural roles.",
+    "limit": "Section proportions, square roots and frequent-counterpart indicators define a different feature representation."
+  },
+  {
+    "id": "D31",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Arthur and Vassilvitskii spread initial centers by squared distance and assess the resulting k-means costs.",
+    "limit": "Feature choices and repeated fits determine how stable this particular theorem partition is."
+  },
+  {
+    "id": "D32",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Rousseeuw compares within-cluster cohesion with separation from the nearest alternative cluster to assess fit.",
+    "limit": "Choosing a chord-based elbow and refitting across diagnostic samples require separate decisions."
+  },
+  {
+    "id": "D33",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Lowe uses the nearest-to-second-nearest distance ratio to detect ambiguous matches.",
+    "limit": "Comparing fitted centers transfers the diagnostic without validating a mathematical classification."
+  },
+  {
+    "id": "D34",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Ward selects the merge that increases within-group squared error least.",
+    "limit": "Starting from 96 weighted prototypes introduces an approximation to the hierarchy of individual points."
+  },
+  {
+    "id": "D35",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Louvain alternates local modularity moves with aggregation into larger communities.",
+    "limit": "Symmetrization, resolution changes and subsequent splitting of disconnected components extend the cited algorithm."
+  },
+  {
+    "id": "D36",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Hubert and Arabie adjust agreement between two partitions of the same objects for chance.",
+    "limit": "Handling absent memberships and combining several agreement measures require a separate protocol."
+  },
+  {
+    "id": "D37",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Newman compares observed same-category mixing with the frequency predicted by the endpoint marginals.",
+    "limit": "Sampling theorem pairs through shared prerequisites changes the distribution of pair endpoints."
+  },
+  {
+    "id": "D38",
+    "slot": 1,
+    "grade": "C",
+    "reason": "NASA decomposes a project into nested products for scope and workload accounting.",
+    "limit": "Single editorial ownership must coexist with every formal target membership and cross-package reference."
+  },
+  {
+    "id": "D39",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Sparse matrix decomposition charges communication according to the number of partitions sharing a data item.",
+    "limit": "The proof problem restricts eligible assignments and varies how supporting premises are counted."
+  },
+  {
+    "id": "D40",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Wang and Song use dynamic programming to optimize contiguous groups in a fixed ordering.",
+    "limit": "The witness traversal, objective and permitted cuts restrict what optimality means here."
+  },
+  {
+    "id": "D41",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Fenwick's cumulative-frequency structure supports the updates and prefix sums used for interval costs.",
+    "limit": "Counting repeated IDs only once additionally requires maintaining each identifier's latest position."
+  },
+  {
+    "id": "D42",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Kildall repeatedly propagates and combines information along graph edges until the dataflow state stabilizes.",
+    "limit": "Exact interval bit sets and breadth-first cross-checks must be implemented for this graph."
+  },
+  {
+    "id": "D43",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Bender and Farach-Colton reduce common-ancestor queries to range minima on a tree traversal.",
+    "limit": "Choosing the witness tree and climbing to an eligible theorem can change the reported gateway."
+  },
+  {
+    "id": "D44",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Broder distinguishes symmetric resemblance from directional containment using intersections of document shingle sets.",
+    "limit": "Transitive proof contexts replace shingles and depend on which paths enter the closure."
+  },
+  {
+    "id": "D45",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Maximal-covering reserve selection chooses a limited number of sites to maximize the species represented.",
+    "limit": "The five-landmark comparison also imposes separation, branch-size and reach constraints."
+  },
+  {
+    "id": "D46",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Brain-network studies distinguish hubs with within-module links from hubs that connect different modules.",
+    "limit": "The proof analysis also varies resolution and identifies individual crossing-edge witnesses."
+  },
+  {
+    "id": "D47",
+    "slot": 1,
+    "grade": "C",
+    "reason": "The metabolic participation coefficient measures how broadly a node's links spread across modules.",
+    "limit": "Multiplication by user count adds an explicit reward for frequency beyond dispersion."
+  },
+  {
+    "id": "D48",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Fagin and colleagues compare partially overlapping top-ranked lists at specified cutoffs.",
+    "limit": "The consensus queue also depends on eligibility floors, tie handling and the chosen partitions."
+  },
+  {
+    "id": "D49",
+    "slot": 1,
+    "grade": "W",
+    "reason": "The skyline operator keeps exactly the records undominated across the specified objectives.",
+    "limit": "Using degree and dispersion as priorities does not establish their educational value."
+  },
+  {
+    "id": "D50",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Directed hypergraph reachability requires all inputs within a rule while allowing alternative rules for one conclusion.",
+    "limit": "The declaration graph alone cannot show that competing derivations are valid."
+  },
+  {
+    "id": "D51",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Kahn orders activities so every predecessor appears before the activity requiring it.",
+    "limit": "Selecting a route and charging shared work only once impose additional constraints."
+  },
+  {
+    "id": "D52",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Red-blue pebbling relates computation order to the storage needed for intermediate results.",
+    "limit": "The reading model retains units until last use and omits transfers and recomputation."
+  },
+  {
+    "id": "D53",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Paint-shop scheduling charges changes of color between successive jobs, paralleling a penalty for changing topics.",
+    "limit": "The reading objective also scores questions whose required inputs are jointly available."
+  },
+  {
+    "id": "D54",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Budgeted summary selection maximizes coverage over feasible choices under a hard cost cap.",
+    "limit": "Showing that linear weights miss a particular efficient plan requires the three-plan inequalities."
+  },
+  {
+    "id": "D55",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Speech-recognition beam search retains a limited set of competing partial hypotheses at each stage.",
+    "limit": "A cap can discard the best sequence, and deferred proof obligations require additional state."
+  },
+  {
+    "id": "G28",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Bareiss tracks exact divisions across successive elimination stages to preserve integral intermediate values.",
+    "limit": "The teaching example accumulates scalar denominators through composition and lies outside the recorded proof route."
+  },
+  {
+    "id": "G36",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Stepanov imposes high-order zeros on auxiliary functions to bound the number of points on a curve.",
+    "limit": "The finite-field construction leaves the number-field replacement for multiplicity unspecified."
+  },
+  {
+    "id": "G37",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Bannai and Kobayashi connect Taylor coefficients of normalized CM theta functions with special values and study their p-adic variation.",
+    "limit": "Ordinary-prime interpolation does not imply the proposed inert-prime divisibility progression."
+  },
+  {
+    "id": "G38",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Forney transforms local constraints by Fourier duality and evaluates the same network in two representations.",
+    "limit": "The path quadric still needs a signed main term and quantitative control of the remaining frequencies."
+  },
+  {
+    "id": "G39",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Bannai and Kobayashi realize an elliptic generating function as a theta section on a Poincaré bundle.",
+    "limit": "The proposed contraction of multiple CM path edges requires additional identifications."
+  },
+  {
+    "id": "G40",
+    "slot": 2,
+    "grade": "W",
+    "reason": "David and collaborators use Fourier coefficients of metaplectic theta functions to study quartic Gauss sums over primes.",
+    "limit": "A sixfold cover encoding the proposed Möbius weight requires another construction."
+  },
+  {
+    "id": "G41",
+    "slot": 1,
+    "grade": "C",
+    "reason": "He identifies discrete-series branching by interlacing and multiplicity one in unitary groups.",
+    "limit": "The proposed period determinant additionally permits bounded failures of interlacing."
+  },
+  {
+    "id": "G42",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Gan, Qiu and Takeda use a norm formula to study nonvanishing of global theta lifts.",
+    "limit": "Their single-lift calculation leaves divisibility across a composite tower to establish."
+  },
+  {
+    "id": "G43",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Chowla and Selberg express CM normalization factors through explicit gamma values from Epstein zeta evaluations.",
+    "limit": "Accumulated cancellation along the growing chain needs separate estimates."
+  },
+  {
+    "id": "G44",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Gan, Hanke and Yu compute exact masses for maximal definite lattices.",
+    "limit": "A simultaneous dimension calculation and leading-cost cancellation for the same growing family remain necessary."
+  },
+  {
+    "id": "G45",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Michel and Venkatesh average translates of an automorphic vector to amplify a selected period against analytic costs.",
+    "limit": "The proposal requires divisibility and averaging on one integral structure shared across characters."
+  },
+  {
+    "id": "G46",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Iwaniec and Sarnak use an amplified pre-trace kernel to estimate an individual automorphic eigenfunction.",
+    "limit": "Bounding projected correlations of the specified metaplectic columns requires a separate off-diagonal estimate."
+  },
+  {
+    "id": "G47",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Mazur and Rubin use a Kolyvagin system to bound the size of a global cohomological obstruction.",
+    "limit": "The discovery proposal concerns a different class-group eigenspace and requires a uniform quantitative budget."
+  },
+  {
+    "id": "G48",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Ghate uses integral cohomology and normalized adjoint values to detect congruence primes of Hilbert modular forms.",
+    "limit": "The proposed theta-lift comparison also needs a covolume estimate on the same lattice."
+  },
+  {
+    "id": "H01",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Gowers develops the goal and the available hypotheses in parallel until an intermediate statement connects them.",
+    "limit": "This reading order does not document how the original proof was discovered."
+  },
+  {
+    "id": "H02",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Tao obtains information about roots and critical points from different factorizations of the same polynomial data.",
+    "limit": "The Taylor and integral representations must agree within the relevant analytic domain."
+  },
+  {
+    "id": "H03",
+    "slot": 1,
+    "grade": "W",
+    "reason": "The interviewed mathematicians described reading by modules and examining selected reasons within them.",
+    "limit": "The interviews do not identify which signed estimate a reader should revisit here."
+  },
+  {
+    "id": "H04",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Tao follows a blueprint dependency into its mathematical statement and Lean implementation.",
+    "limit": "The caller's actual assumptions must still be matched to that statement."
+  },
+  {
+    "id": "H05",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Flyspeck checked formal statements and the correspondence of graph archives across two prover developments.",
+    "limit": "The current release requires its own axiom, statement and kernel records."
+  },
+  {
+    "id": "H06",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Proof mining extracts a computable finite-window bound from a qualitative convergence argument.",
+    "limit": "Its metastability bound supplies no numerical allowance for prime-sum exponent losses."
+  },
+  {
+    "id": "H07",
+    "slot": 2,
+    "grade": "W",
+    "reason": "The four-colour proof forces a configuration from an unavoidable set and eliminates each possibility by reducibility.",
+    "limit": "The zero cases must separately cover induced characters and exceptional zeta values."
+  },
+  {
+    "id": "H08",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Morgan and Tian propagated a corrected curvature bound through its finite-extinction application.",
+    "limit": "Weakening the window condition here is a diagnostic exercise, without implying an error in the original proof."
+  },
+  {
+    "id": "H09",
+    "slot": 1,
+    "grade": "W",
+    "reason": "The formal four-colour proof connects Boolean tests on finite maps to the propositions needed downstream.",
+    "limit": "A subgroup computation requires its own correctness implication. Complex reflection is a different operation."
+  },
+  {
+    "id": "H10",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Flyspeck required compatible classifications and graph archives across independently implemented parts of a verification.",
+    "limit": "The two specialists here must additionally identify the same arithmetic host and finite set."
+  },
+  {
+    "id": "H11",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Cube-and-conquer separates proof that the cases cover all assignments from refutation of each case.",
+    "limit": "A complete dependency census still leaves the meaning of each mathematical inference to check."
+  },
+  {
+    "id": "H12",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Morgan and Tian retained the new length dependence through the estimate used for extinction.",
+    "limit": "Uniform decay in the window width requires a different analytic argument."
+  },
+  {
+    "id": "H13",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Tao normalizes a chosen zero and uses a boundary polynomial to expose equality in a proposed bound.",
+    "limit": "The exponent balance still requires reinstating every omitted loss before testing equality."
+  },
+  {
+    "id": "H14",
+    "slot": 1,
+    "grade": "W",
+    "reason": "The formal Euclidean construction proves that the circles intersect before using the drawn intersection.",
+    "limit": "The window application requires two explicit cutoff inequalities."
+  },
+  {
+    "id": "H15",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Tao reconstructs a proof around difficult examples and the joint identities excluding a counterexample.",
+    "limit": "The proposed unaided retelling and subsequent scoring of omitted joins add distinct tasks."
+  },
+  {
+    "id": "L01",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Bransford and Johnson supplied context before an ambiguous passage and measured what listeners subsequently recovered.",
+    "limit": "The effect of previewing a suspect zero on identifying a shared witness remains untested."
+  },
+  {
+    "id": "L02",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Science-text experiments varied coherence and examined how prior knowledge changed the benefit of filling gaps.",
+    "limit": "Individual readiness to reconstruct conductor descent requires a separate assessment."
+  },
+  {
+    "id": "L03",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Disrupting meaningful mathematical structure changed trained participants' recall advantage, supporting a test of meaningful grouping.",
+    "limit": "Grouping by error-term function and changing the fixed quantity remain design choices."
+  },
+  {
+    "id": "L04",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Butler used new inference questions to measure transfer beyond the material previously tested.",
+    "limit": "A fresh cutoff exponent poses a different transfer task."
+  },
+  {
+    "id": "L05",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Deslauriers and colleagues measured perceived learning separately from test performance and observed divergence.",
+    "limit": "The proof protocol adds separate measures of time and cognitive load."
+  },
+  {
+    "id": "L06",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Comparing cases helped learners extract relational structure and apply it to another problem.",
+    "limit": "A prompt naming the relevant character could itself cue the intended analogy."
+  },
+  {
+    "id": "L07",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Trninic and colleagues varied concrete examples and their mapping to an underlying structure when studying transfer.",
+    "limit": "Their results establish no universal preference for numerical or symbolic exponent displays."
+  },
+  {
+    "id": "L08",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Proof readers moved between text and figures, giving a concrete example of coordinating mathematical representations.",
+    "limit": "Synchronizing a formula, diagram and linear explanation adds a third representation and a design decision."
+  },
+  {
+    "id": "L09",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Nathan and colleagues observed gestures tracking changes in moving geometric configurations.",
+    "limit": "The verbal alternative for reflection and its effectiveness require separate testing."
+  },
+  {
+    "id": "L10",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Explaining familiar mechanisms exposed mismatches between expected understanding and the explanation actually produced.",
+    "limit": "A recorded first prediction and subsequent comparison against a proof key add further steps."
+  },
+  {
+    "id": "L11",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Context changes altered judgments of event order across matched separations, connecting boundaries to later reconstruction.",
+    "limit": "No experiment here establishes the choice of host as an effective stopping point."
+  },
+  {
+    "id": "L12",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Ellenbogen and colleagues compared memory for premise pairs and indirect inferences after sleep or wake intervals.",
+    "limit": "The intervention gives no optimal delay for revisiting the window implication."
+  },
+  {
+    "id": "L13",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Proof researchers separately measured recognition of global summaries and performance on local questions.",
+    "limit": "Independent construction of a new proof adds another outcome to the rubric."
+  },
+  {
+    "id": "L14",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Mathematicians described alternating between modular reading and local inspection of an argument.",
+    "limit": "The interviews do not prescribe a fixed two-pass order for all readers."
+  },
+  {
+    "id": "L15",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Hodds and colleagues trained students to explain proof steps and measured proof comprehension.",
+    "limit": "The Euler-factor prompt and its boundary example need their own evaluation."
+  },
+  {
+    "id": "L16",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Blind mathematicians evaluated advanced mathematical statements presented through speech, separating mathematical judgment from visual access.",
+    "limit": "Switching to symbolic responses and comparing these channels in the RH exercise remain untested."
+  },
+  {
+    "id": "L17",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Rozenblit and Keil compared subjective understanding with participants' ability to explain mechanisms.",
+    "limit": "Recovering all four error terms requires an independently specified mathematical answer."
+  },
+  {
+    "id": "L18",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Experiments with overlapping associations distinguished integration from separation as prior learning varied.",
+    "limit": "Matching one host while keeping two scales distinct adds mathematical identity checks."
+  },
+  {
+    "id": "L19",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Corresponding stages of familiar narrative scripts elicited common patterns across different presentations.",
+    "limit": "A familiar explicit-formula argument must still be adapted to the one-sided hypothesis."
+  },
+  {
+    "id": "L20",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Blunt and Karpicke compared closed-book reconstruction through concept maps or paragraphs with additional study.",
+    "limit": "The five joins in this proof require a locally defined scoring key."
+  },
+  {
+    "id": "L21",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Rohrer and Taylor distributed mathematics practice across sessions and assessed delayed problem solving.",
+    "limit": "The spacing chosen for this exponent exercise has no direct trial evidence."
+  },
+  {
+    "id": "L22",
+    "slot": 2,
+    "grade": "W",
+    "reason": "A classroom trial mixed different mathematical problem types and assessed performance after a delay.",
+    "limit": "The effect size may change with the problems, spacing and assessment."
+  },
+  {
+    "id": "L23",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Atkinson and colleagues progressively omitted worked steps and tested transfer with principle-focused prompts.",
+    "limit": "The task here specifically removes the inequality providing strict exponent room."
+  },
+  {
+    "id": "L24",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Kapur tested the effect of letting students generate mathematical solutions before receiving instruction.",
+    "limit": "Other settings yielded different results. No advantage has been established for choosing window quantifiers."
+  },
+  {
+    "id": "L25",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Smith and colleagues used an individual answer to a related question after peer discussion to assess transfer.",
+    "limit": "A fresh modulus case may differ in difficulty from the original concept question."
+  },
+  {
+    "id": "L26",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Barron's video analysis distinguished groups that engaged with a correct proposal from those that ignored it.",
+    "limit": "Individual reconstruction of the common witness remains an additional check."
+  },
+  {
+    "id": "L27",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Moreno and Mayer varied the proximity of explanatory text to the features of a diagram.",
+    "limit": "The benefit of annotating a kernel peak may depend on surrounding information and modality."
+  },
+  {
+    "id": "L28",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Harp and Mayer varied interesting but tangential details and measured recall and problem solving.",
+    "limit": "The mathematical function of a historical aside determines whether it distracts."
+  },
+  {
+    "id": "L29",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Navigable spoken MathML allowed students to parse expressions and solve mathematical tasks without scanning a diagram.",
+    "limit": "The particular linear presentation of reflection still needs an accessibility trial."
+  },
+  {
+    "id": "L30",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Explorable Proofs links written arguments to executable Lean states so readers can inspect intermediate dependencies.",
+    "limit": "The interface study examined other proofs and cannot establish comprehension effects for the RH corpus."
+  },
+  {
+    "id": "L31",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Ayers compared generated mathematical prose and Lean scripts for topology and group-theory lemmas.",
+    "limit": "Accuracy and usefulness must be checked separately for each expanded source call."
+  },
+  {
+    "id": "L32",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Dehaene and colleagues distinguished exact arithmetic from approximation in training and imaging tasks.",
+    "limit": "Visual estimation followed by symbolic proof of a strict gap remains a separate sequence."
+  },
+  {
+    "id": "L33",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Scrambling a narrative at several time scales varied the prior context available during processing.",
+    "limit": "The experiment did not vary simultaneous access to two proof estimates and an overview."
+  },
+  {
+    "id": "L34",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Thiede and colleagues tracked monitoring accuracy and restudy choices following delayed keyword generation.",
+    "limit": "Each omitted proof warrant needs a specific reconstruction criterion."
+  },
+  {
+    "id": "L35",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Judges compared mathematical proof summaries and explained which properties informed their preferences.",
+    "limit": "The proposed rubric additionally scores explicit logical connections in oral and written retellings."
+  },
+  {
+    "id": "L36",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Kirschner and colleagues compared group and individual learning across task complexities using effort and individual transfer measures.",
+    "limit": "Specialist teams must still agree on one host when their separate checks are combined."
+  },
+  {
+    "id": "L37",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Riga and Kouroupetroglou compared recall of mathematical expressions across tactile, auditory and combined presentations.",
+    "limit": "A transcript alone cannot establish equivalent access to this proof."
+  },
+  {
+    "id": "L38",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Matlen and colleagues replicated interleaved mathematics practice under changed classroom conditions and measured its effect against blocked practice.",
+    "limit": "That replication supplies no effect estimate for the proposed mixed RH examination."
+  },
+  {
+    "id": "L39",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Schwonke and colleagues measured time and later performance separately in geometry tutoring with faded examples.",
+    "limit": "A fifty-hour plan gives neither observed learning time nor measured proof mastery."
+  },
+  {
+    "id": "M01",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Meyer realizes all nontrivial zeta zeros with multiplicity in an operator spectrum.",
+    "limit": "The realization gives no limiting divisor identity for shrinking strips."
+  },
+  {
+    "id": "M02",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Connes compares local trace contributions with a global trace criterion in positive characteristic.",
+    "limit": "A number-field identity uniform in shrinking strip widths requires further proof."
+  },
+  {
+    "id": "M03",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Connes and Consani regularize the archimedean singularity by a principal value and compare the resulting distribution with a trace.",
+    "limit": "The proposed cutoff family needs its own normalization and uniform boundedness argument."
+  },
+  {
+    "id": "M04",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Connes and Consani choose compact support to exclude finite primes and retain only the infinite place.",
+    "limit": "Isolating the contribution at two and exposing the conflicting local formula requires a different support choice."
+  },
+  {
+    "id": "M05",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Moitra shows how small separation makes distinct Fourier measurements difficult to distinguish through a uniformly stable inverse.",
+    "limit": "The proposed zero-spectrum bound must establish separation in its particular norm."
+  },
+  {
+    "id": "M06",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Bornemann obtains trace class by factoring the Airy kernel into two Hilbert–Schmidt operators.",
+    "limit": "One Hilbert–Schmidt estimate alone is insufficient. The arithmetic trace identity remains separate."
+  },
+  {
+    "id": "M07",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Kudla normalizes local self-dual measures against fixed characters and assembles the global Fourier inversion constants.",
+    "limit": "The draft’s printed scalar and proposed repair require a separate calculation."
+  },
+  {
+    "id": "M08",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Cañizo Rincón relates quadratic Dedekind zeta factorization to a Dirichlet value through the splitting law.",
+    "limit": "Testing constants at discriminant five also requires logarithmic derivatives and multiplicity accounting."
+  },
+  {
+    "id": "M09",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Montgomery converts a weighted statistic of zero pairs into a lower bound for the proportion of simple zeros.",
+    "limit": "His positivity argument assumes RH. Unconditional proportions require control of off-line zeros."
+  },
+  {
+    "id": "M10",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Bombieri relates negative directions of finite Weil forms to off-line zeros under deformation hypotheses.",
+    "limit": "The positive-index estimate additionally combines rank information with a second moment."
+  },
+  {
+    "id": "M11",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Cohn and Elkies use Fourier positivity to control a global sum over pairs even when individual terms need separate treatment.",
+    "limit": "Real sphere-packing configurations differ from conjugation-invariant multisets of complex zeros."
+  },
+  {
+    "id": "M12",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Steuding uses a local mollified mean square to bound the proportion of simple critical-line zeros in short intervals.",
+    "limit": "The length conditions, pair-correlation argument and numerical constants differ."
+  },
+  {
+    "id": "M13",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Inoue analyzes reciprocal L-functions and finite Euler corrections to derive formulas for twisted Möbius sums.",
+    "limit": "Here cancellation must instead yield zero exclusion for the specified Hecke family."
+  },
+  {
+    "id": "M14",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Dunn and Radziwiłł transform cubic Gauss sums through a level-aspect Voronoi formula.",
+    "limit": "Their conditional calculation leaves the two matched evaluations and extraction of the particular reciprocal unproved."
+  },
+  {
+    "id": "M15",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Heath-Brown combines reciprocity, duality and iteration to bound a mean square over quadratic characters.",
+    "limit": "Cubic coefficients, cube-divisor errors and the required saving depend on the target family."
+  },
+  {
+    "id": "M16",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Maynard and Pratt use truncated inverse Dirichlet polynomials to detect exceptional zero configurations.",
+    "limit": "Asymmetric scales and prime compensation require a joint moment estimate beyond the detector."
+  },
+  {
+    "id": "M17",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Bertsimas and Popescu majorize target functions by polynomials to optimize bounds from moment constraints.",
+    "limit": "The rank distribution, linear majorant and sharp capped slope loss need a separate argument."
+  },
+  {
+    "id": "M18",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Diaconis and Shahshahani bound deviation from a target distribution using character and Fourier data.",
+    "limit": "The arithmetic comparison must first align evaluation points and account for omitted characters."
+  },
+  {
+    "id": "M19",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Kadiri combines frequency shifts with a nonnegative trigonometric polynomial to preserve a one-sided inequality.",
+    "limit": "Relocating each real Mellin pole while preserving the ceiling requires a separate subtraction."
+  },
+  {
+    "id": "M20",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Flajolet, Gourdon and Dumas separate smoothing and dilation into Mellin factors to track singularities.",
+    "limit": "The shorter-window argument needs its particular multiplier to preserve poles and real-residue signs."
+  },
+  {
+    "id": "R01",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Localization preserves the finite sum. The localized coordinate projections preserve directness.",
+    "limit": "The proof clears a finite product of denominators outside the specified prime."
+  },
+  {
+    "id": "R02",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Goren supplies the two-ideal expansion at a cusp used to track Fourier coefficients.",
+    "limit": "All-cusp integrality, period normalization and the twelfth-power valuation ceiling must hold together."
+  },
+  {
+    "id": "R03",
+    "slot": 1,
+    "grade": "W",
+    "reason": "EGA gives the local criterion and gluing mechanism for turning invertibility at germs into a unit on a chart.",
+    "limit": "The determinant in each chosen frame must be invertible at all relevant germs."
+  },
+  {
+    "id": "R04",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Macías-Virgós and collaborators give the Cayley transformation relating matrix coordinates and group elements.",
+    "limit": "Centralizer recovery needs an admissible shift, an invertible skew scalar and division by two."
+  },
+  {
+    "id": "R05",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Jacobson’s density argument gives the full endomorphism algebra in finite dimension when the commutant consists of scalars.",
+    "limit": "The residual application requires absolute irreducibility and descent of the dimension after scalar extension."
+  },
+  {
+    "id": "R06",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Gan, Qiu and Takeda supply theta rank comparisons used in the period calculation.",
+    "limit": "The real comparison and finite tests must stay compatible for the identical twist."
+  },
+  {
+    "id": "R07",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Smith reduces a square integral matrix by unimodular operations. Valuations of the factors give local lengths.",
+    "limit": "The marked locus and both graded multiplicity bounds require further hypotheses."
+  },
+  {
+    "id": "R08",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Kisin presents a deformation ring as a power series quotient over local data and counts generators.",
+    "limit": "The lemma gives no relation count. The integral grading and marked frame require extra work."
+  },
+  {
+    "id": "S01",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Andes compares learner steps with a physics solution graph to guide feedback and evaluates the system in courses.",
+    "limit": "Evidence from mechanics instruction cannot establish an optimal policy for research-level proof reading."
+  },
+  {
+    "id": "S02",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Comparing negotiation cases side by side helps learners align roles and transfer a common principle.",
+    "limit": "Backward orientation and forward verification of a proof remain additional stages."
+  },
+  {
+    "id": "S03",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Kleinberg assigns different scores to pages that supply useful links and those receiving them.",
+    "limit": "Translating rank changes into study assignments requires a choice of mathematical objective."
+  },
+  {
+    "id": "S04",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Rohrer and colleagues vary mathematics practice schedules and assess later learning with a shared test.",
+    "limit": "Changing the material as well as its order requires a separate comparison of exposure."
+  },
+  {
+    "id": "S05",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Tao detects a missing assumption by inspecting the formal statement attached to a blueprint node.",
+    "limit": "Propagating the repair and testing unaided retelling are additional steps."
+  },
+  {
+    "id": "S06",
+    "slot": 2,
+    "grade": "C",
+    "reason": "The Kepler deduction identifies the separate mathematical assumptions combined in the final theorem.",
+    "limit": "Co-occurrence counts and a fresh reader's ability to explain each contribution require independent checks."
+  },
+  {
+    "id": "S07",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Piper and colleagues randomize several components together to estimate effects and interactions.",
+    "limit": "The proposed instructional factors and their three-way contrast require a new experiment."
+  },
+  {
+    "id": "S08",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Rittle-Johnson and colleagues examine how prior algebraic strategies modify the benefit of comparing methods.",
+    "limit": "The result does not identify a suitable reading order for any particular specialist."
+  },
+  {
+    "id": "S09",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Many Labs 2 uses protocols reviewed before data collection to support replication across sites.",
+    "limit": "Holding near-duplicate theorem families out of evaluation requires additional grouping rules."
+  },
+  {
+    "id": "S10",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Macchi and colleagues right-censor unsolved cases at the deadline when modeling time to solution.",
+    "limit": "A capped completion fraction alone cannot determine the distribution of eventual mastery times."
+  },
+  {
+    "id": "V01",
+    "slot": 2,
+    "grade": "C",
+    "reason": "The Kepler diagrams tie a proposed obstruction to the specific deformation being tested.",
+    "limit": "The proof must still identify a single Taylor order for both estimates."
+  },
+  {
+    "id": "V02",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Lamport nests givens and witnesses within the subproofs that determine their scope.",
+    "limit": "The arithmetic argument must determine which constants precede the choice of host."
+  },
+  {
+    "id": "V03",
+    "slot": 2,
+    "grade": "C",
+    "reason": "A project event waits for its last prerequisite, illustrating why the larger threshold governs two eventual conditions.",
+    "limit": "The maximum works for entire tails. It cannot reconcile two incompatible fields."
+  },
+  {
+    "id": "V04",
+    "slot": 1,
+    "grade": "C",
+    "reason": "The gauge-block example separates uncertainty contributions before applying a specified rule to combine them.",
+    "limit": "A deterministic proof must justify the normalization, density loss and absorption of constants independently."
+  },
+  {
+    "id": "V05",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Naturality diagrams compare two composites arriving in the same object and ask whether they agree.",
+    "limit": "Equality after projection to the quotient still requires a scalar comparison."
+  },
+  {
+    "id": "V06",
+    "slot": 1,
+    "grade": "W",
+    "reason": "PRISMA diagrams track the records retained and removed at each successive screening decision.",
+    "limit": "The drawing supplies no character cancellation rule or bound for surviving terms."
+  },
+  {
+    "id": "V07",
+    "slot": 2,
+    "grade": "W",
+    "reason": "The Kepler diagrams track a deformation while identifying the regions and quantities preserved by it.",
+    "limit": "The changes to conductor, ordinate and character follow from the actual transformation laws."
+  },
+  {
+    "id": "V08",
+    "slot": 1,
+    "grade": "W",
+    "reason": "The PFR graph displays multiple downstream statements using the same intermediate combinatorial result.",
+    "limit": "The five endpoint statements and their shared input require the pinned release graph."
+  },
+  {
+    "id": "V09",
+    "slot": 1,
+    "grade": "C",
+    "reason": "The Liquid Tensor graph locates specialist lattice and homological results along routes to a common conclusion.",
+    "limit": "First use depends on which route a reader traverses."
+  },
+  {
+    "id": "V10",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Graphical perception experiments compare magnitudes by their positions on one shared scale.",
+    "limit": "Strict exponent inequalities require algebra even when the markers appear well separated."
+  },
+  {
+    "id": "V11",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Spectral window profiles show where a tapered weight concentrates and how much leakage remains.",
+    "limit": "The comparison supplies neither the moving gamma kernel nor a uniform tail estimate."
+  },
+  {
+    "id": "V12",
+    "slot": 2,
+    "grade": "C",
+    "reason": "The astronomical catalogue aligns filter ranges on a common wavelength scale to show observational coverage.",
+    "limit": "Here both endpoints must remain contained after the exact change of variable."
+  },
+  {
+    "id": "V13",
+    "slot": 1,
+    "grade": "W",
+    "reason": "Roofline plots place competing constraints on common axes and identify the transition between limiting regimes at their intersection.",
+    "limit": "The minimax exponent and the remaining losses need a separate calculation."
+  },
+  {
+    "id": "V14",
+    "slot": 2,
+    "grade": "C",
+    "reason": "Phase plots locate function zeros in the full complex plane, preserving both coordinates.",
+    "limit": "The functional equation supplies the half-turn and the change to the inverse character."
+  },
+  {
+    "id": "V15",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Citation rank plots accommodate large differences in magnitude on a compressed scale.",
+    "limit": "Exact labels distinguish small counts, especially the unit count whose logarithm vanishes."
+  },
+  {
+    "id": "V16",
+    "slot": 1,
+    "grade": "W",
+    "reason": "GeoGebra updates linked algebraic and geometric representations when a user changes an input.",
+    "limit": "The exponent tests and subgroup calculations require their own mathematical checks."
+  },
+  {
+    "id": "V17",
+    "slot": 1,
+    "grade": "W",
+    "reason": "PFR graph entries connect a chosen dependency to its statement and formal source.",
+    "limit": "Shortest typed paths and missing routes depend on the selected graph and edge types."
+  },
+  {
+    "id": "V18",
+    "slot": 2,
+    "grade": "C",
+    "reason": "The Polaris network separates precedence constraints on possible schedules from criteria for selecting a schedule.",
+    "limit": "The proof exercise introduces separate scores for pending inputs, topic switches and checkpoint position."
+  },
+  {
+    "id": "V19",
+    "slot": 1,
+    "grade": "C",
+    "reason": "NodeTrix encodes within-group relationships in matrix cells and connects groups by links.",
+    "limit": "A directed proof cell additionally requires the producer, consumer and source witness."
+  },
+  {
+    "id": "V20",
+    "slot": 2,
+    "grade": "C",
+    "reason": "UpSet relates group sizes to individual members, allowing readers to inspect a quantitative breakdown.",
+    "limit": "The field study must specify fractional assignments and account for unclassified mass."
+  },
+  {
+    "id": "V21",
+    "slot": 1,
+    "grade": "C",
+    "reason": "UpSet exposes the members behind a selected intersection, allowing an overlap count to be checked.",
+    "limit": "The proof explorer also navigates nested packages under alternative ownership rules."
+  },
+  {
+    "id": "V22",
+    "slot": 1,
+    "grade": "C",
+    "reason": "Silhouette plots expose within-cluster cohesion and competing assignments across candidate partitions.",
+    "limit": "A representative theorem and its exact declaration require a separate selection and source link."
+  },
+  {
+    "id": "V23",
+    "slot": 2,
+    "grade": "W",
+    "reason": "Cytoscape encodes interaction types by mapping edge attributes to visible styling.",
+    "limit": "The proof map must define how conceptual links differ from extracted references."
+  }
+]

@@ -57,7 +57,7 @@ gloss = {
     "G13": "Local divisibility must be charged to one integer. Its relation to the cohomology length still needs proof.",
     "G14": "We sum the special-value identities over a range. The noncritical cohomology estimate remains open.",
     "G15": "Rescaling works only if all rank and conductor restrictions survive the same change of scale.",
-    "G16": "Both examples avoid three-term progressions. The bounded-ratio test adds further coefficients.",
+    "G16": "Both cover midpoints. Added W: Alon and Shapira exclude every bounded weighted mean at the required density. The host is separate.",
     "G17": "One field must work for both estimates at the same point. The field may change from point to point.",
     "G18": "Completing at a specified place supplies the local field on which to perform harmonic analysis.",
     "G19": "A single comparison of periods does not guarantee compatibility along a chain of lifts.",
@@ -106,6 +106,7 @@ def link(u, label):
     return r"\href{" + u.replace("%",r"\%").replace("#",r"\#").replace("&",r"\&").replace("~",r"\string~") + "}{" + label + "}"
 
 def brief(locator, date):
+    if locator.startswith("Michel–Venkatesh, amplification"): return "Michel–Venkatesh, §§5.2.3–5.2.4, pp. 98–99"
     s = re.sub(r" \(" + re.escape(date[:4]) + r"(?: preprint)?\)", "", locator)
     # Remove a few repeated title fragments, preserving every numbered locator.
     for a, b in [("Theorems ", "Thms. "), ("Theorem ", "Thm. "), ("Propositions ", "Props. "),

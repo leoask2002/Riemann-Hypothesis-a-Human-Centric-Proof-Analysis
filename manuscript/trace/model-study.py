@@ -14,12 +14,12 @@ assert all(r['signature'] in ('A','B','both','neither') for r in rows)
 assert all(r['signature']=='neither' for r in rows if r['result']!='pass')
 assert {r['expert_minutes'] for r in rows if r['arm'] in 'SWC'}=={j['active_minutes']}
 assert all(r['expert_minutes']==0 for r in rows if r['arm'] not in 'SWC')
-keys=['signature','neutral_match','expert_mix_minus_search','search_minus_control','witness_minus_control','checks_minus_control']
+keys=['signature','neutral_match','expert_mix_minus_search','search_minus_control','witness_minus_control','checks_minus_control','success_lift']
 def metrics(g):
     def mean(a,fn):return statistics.mean([F(fn(r)) for r in g if r['arm']==a])
     s=lambda a:mean(a,lambda x:(x['signature'] in ('A','both'))-(x['signature'] in ('B','both')))
     p=lambda a:mean(a,lambda x:x['result']=='pass')
-    return [(s('A')-s('B'))/2,mean('N',lambda x:x['signature']!='neither'),(p('W')+p('C'))/2-p('S'),p('S')-p('O'),p('W')-p('O'),p('C')-p('O')]
+    return [(s('A')-s('B'))/2,mean('N',lambda x:x['signature']!='neither'),(p('W')+p('C'))/2-p('S'),p('S')-p('O'),p('W')-p('O'),p('C')-p('O'),(p('A')+p('B'))/2-p('N')]
 by_problem=[metrics([r for r in rows if r['problem']==pr]) for pr in j['problems']]
 print(j['label'],len(rows),'assigned attempts')
 for key,values in zip(keys,zip(*by_problem)):
@@ -27,7 +27,7 @@ for key,values in zip(keys,zip(*by_problem)):
     print(key,mean,'problem-level SE',statistics.stdev(values)/math.sqrt(len(values)) if len(values)>1 else 'undefined')
 if len(sys.argv)==1:
     assert j['synthetic'] and len(rows)==28
-    assert [statistics.mean(t) for t in zip(*by_problem)]==[F(1,2),F(1,4),F(3,8),F(0),F(1,2),F(1,4)]
+    assert [statistics.mean(t) for t in zip(*by_problem)]==[F(1,2),F(1,4),F(3,8),F(0),F(1,2),F(1,4),F(1,2)]
 
 assert __debug__ and len(set(j['problems']))==len(j['problems']) and len(set(j['models']))==len(j['models'])
 assert j['models'] and j['problems'] and j['replicates']>0
@@ -46,3 +46,8 @@ value=statistics.mean(groups[1])-statistics.mean(groups[0]) if all(groups.values
 se=math.sqrt(sum(statistics.variance(g)/len(g) for g in groups.values())) if all(len(g)>=2 for g in groups.values()) else None
 print('interaction',value if value is not None else 'undefined','SE',se if se is not None else 'undefined')
 if len(sys.argv)==1:assert value==F(1,4) and se is None
+
+if len(sys.argv)==1:
+    # Perfect signature switching with equal success under all conditions.
+    demo=[{**x,'result':'pass','signature':x['arm'] if x['arm'] in 'AB' else 'neither'} for x in rows]
+    assert metrics(demo)[0]==1 and metrics(demo)[-1]==0
