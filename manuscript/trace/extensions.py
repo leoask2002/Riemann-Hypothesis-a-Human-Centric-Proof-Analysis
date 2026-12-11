@@ -168,3 +168,20 @@ for i,(a,b) in enumerate([(0,8),(8,16),(16,25),(25,34)]):
 out+=[r'\clearpage\endgroup']
 (D/'joins.tex').write_text('\n'.join(out)+'\n',encoding='utf8')
 print('All 34 joins and reader cross-references resolved.')
+
+# Finite independent check of the minimum span test (Corollary B.9).
+from itertools import combinations
+from math import gcd
+def compare_orbits(n,length):
+    values=range((n+4*length-1)//(4*length))
+    actual=set()
+    for start in range(n):
+        for step in range(n):
+            hits={(start+i*step)%n for i in range(length)}
+            actual.update(combinations(sorted(x for x in hits if x in values),3))
+    predicted={(u,v,z) for u,v,z in combinations(values,3) if (z-u)//gcd(v-u,z-v)<length}
+    assert actual==predicted,(n,length,actual^predicted)
+    return actual
+found=compare_orbits(256,4)
+assert len(found)==126 and (0,1,3) in found and (0,1,9) not in found
+print('Orbit test passed. All 65,536 progressions give exactly the predicted 126 of 560 triples.')
