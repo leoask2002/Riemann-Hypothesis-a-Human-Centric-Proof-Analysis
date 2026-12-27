@@ -11,7 +11,7 @@
   "J10": "The four kernels determine the field. The generator and conductor data identify $\\psi$ itself among the powers with that kernel.",
   "J11": "The auxiliary pair passes all the joint tests. The assumed window bound applies to that pair before the change of scale $z=x/\\kappa$.",
   "J12": "Establish thresholds, constants and an interval exponent uniform in the auxiliary pair chosen later and in the full set of coefficient primes.",
-  "J13": "Each strict $\\ell$-adic ball contains at most one bounded twist. A uniform cap on the exceptions leaves arbitrarily late intervals of the prescribed width clear of forbidden scales.",
+  "J13": "For $1\\le h\\le M$ a strict $\\ell$-adic ball of radius $\\ell^{-\\lfloor\\log_\\ell M\\rfloor}$ contains at most one twist. A common cap of $R$ exceptions leaves one of $R+1$ intervals clear (p.~\\pageref{geo:bands}).",
   "J14": "Bound the weighted depths for the complementary odd sign over all primes and weights on the same late intervals as the dyadic and critical-sign estimates.",
   "J15": "If $\\kappa\\ge1$ and $W\\ge\\kappa^{400}$, put $Z=\\kappa W$. Then $Z\\le x\\le Z^{3/2}$ implies $W\\le z=x/\\kappa\\le W^2$ and $x^{400}\\le z^{401}$.",
   "J16": "Construct one family with both thresholds fixed in advance, so that the arithmetic window estimate holds at each index selected by the geometric construction.",

@@ -1,9 +1,10 @@
 # The human mathematics behind AI-assisted discovery
 
-The study identifies a historical comparison for **each of 65 selected proof operations** in the Alpöge–Claude proof under a broad rule. The selection is retrospective. These scripts preserve the grades and the places where the comparison stops.
+Could every technique in the Alpöge–Claude proof have a precedent in earlier human mathematics? This is a conjecture for the entire proof. We find a match for **all 65 recorded operations even when the cited works are restricted to 2019 or earlier**. The rule includes a quantitative trade-off. The inventory is retrospective. The scripts expose the judgments and the outstanding mathematical work.
 
 | Passages admitted | Comparable whole use | Constituent only | Trade-off only |
 | --- | ---: | ---: | ---: |
+| Fixed passages dated through 2019 | 30 | 33 | 2 |
 | Original 57 operations and eight additions | 32 | 31 | 2 |
 | Add [Alon and Shapira, Lemmas 4.1–4.2](https://www.cs.princeton.edu/courses/archive/spring04/cos598B/bib/AlonS-EasilyTestSat.pdf) for G16 | 33 | 30 | 2 |
 | Also add [Fraser, Lemma 6.2, (17), pp. 18–19](https://par.nsf.gov/servlets/purl/10382110#page=19) for G35 | 33 | 31 | 1 |
@@ -11,6 +12,25 @@ The study identifies a historical comparison for **each of 65 selected proof ope
 G16 uses a set avoiding weighted means for bounded positive coefficients, with a quantitative density estimate. The application to an orbit still requires a reduction to those integer equations. G35 absorbs fixed factors with predetermined small exponent losses. The bound on extra surviving characters has to be supplied separately. For G31, [Voutier, Lemmas 7–8 and (1)](https://arxiv.org/pdf/1211.3110#page=12) shows a gain from repeated divisibility and a competing column cost. This does not supply the changing theta-space estimate. A correspondence does not establish a historical influence.
 
 The two inventories have 355 rows, 58 shared IDs and 297 distinct IDs. These comprise 65 selected proof operations, 197 other project entries, 34 compatibility checks and one forwarding label. The additional project entries have 98 whole-use and 99 constituent candidates based on archived descriptions. Live resources can change. Exact pre-release dates for all versions have not been independently established.
+
+## Test the dates
+
+Run `python -B extensions.py` from this folder, then open `historical.html`. The table selects one earlier passage per operation, giving precedence to grade, then earlier year, then smaller source position. `chronology.json` includes the 122 placements, year cutoffs, single-address deletions, selected comparisons and 26 date checks. It also distinguishes three version issues involving Inoue, Bernstein–Lapid and Cantor–Straus.
+
+| Date restriction | Operations with at least one match |
+| --- | ---: |
+| 2010 or earlier | 48 |
+| 2015 or earlier | 62 |
+| 2018 or earlier, work dates in the register | 64 |
+| 2019 or earlier | 65 |
+| Through 2019, remove 27 bibliography-only placements | 58 |
+| Through 2019, instead remove 34 placements with no written date rationale | 52 |
+| Through 2019, remove both groups | 39 |
+| Restore one dated comparison per lost operation | 65 |
+
+The last test gives 29 whole uses, 34 constituents and two trade-offs. The 26 replacements use explicit date evidence. A link can point to a later revision. G25 separately tests [Schembri’s 2018 text](https://arxiv.org/pdf/1804.07225v1#page=8) in place of its 2019 publication date. G31 requires reading the [1983 correction](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/42/3) alongside the 1982 citation.
+
+These tests concern the record of human-authored works. They do not measure invention, model access, or the coverage of as yet unrecorded inferences. The wider project includes mixed provenance in H02, H13 and H15. Each cites [a 2026 exposition that credits AI assistance](https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/).
 
 ## Reproduce the larger analysis
 

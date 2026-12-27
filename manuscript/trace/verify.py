@@ -20,4 +20,9 @@ with tempfile.TemporaryDirectory() as td:
     assert (folder/'atlas.tex').read_text(encoding='utf8').count(r'\hypertarget{atlas-')==58
     assert (folder/'witnesses.html').read_text(encoding='utf8').count('<article id=')==205
     assert (folder/'joins.tex').read_text(encoding='utf8').count(r'\hypertarget{join-')==34
+    assert (folder/'historical.html').read_text(encoding='utf8').count('<article id=')==65
+    import json
+    a=json.loads((folder/'chronology.json').read_text(encoding='utf8'))
+    assert len(a['pool'])==122 and len(a['selected_2019'])==65 and a['cutoffs']['2019']['missing']==[]
+    assert (folder/'dated-grid.tex').read_text(encoding='utf8').count('hyperlink')==65
     print('Passage comparisons, support counts, matching witnesses, synthetic scorer and atlas passed.')

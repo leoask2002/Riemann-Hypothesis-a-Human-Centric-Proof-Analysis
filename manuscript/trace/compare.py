@@ -16,15 +16,25 @@ out=['''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewpor
 <p><b>W</b> is the assembled operation in a comparable role. <b>C</b> identifies a substantive constituent. <b>T</b> identifies a quantitative trade-off. <b>U</b> means the cited passage has not established the comparison. None of the grades certifies the transfer of all hypotheses to a new setting.</p>
 <nav>''']
 out+=[' '.join('<a href="#%s">%s</a>'%(r['id'],r['id']) for r in M),'</nav>']
+# These display corrections leave the original slots and the source-reuse counts intact.
+argument_override = {
+    'G31': 'Choose the length of a chain of differentiated theta lifts. The local multiplicity gain and global height cost must hold on that same chain as the spaces change. This comparison remains open. The final exponent calculation belongs to G35.'
+}
+passage_override = {
+    ('G35', 2): ('Michel–Venkatesh, §§5.2.3–5.2.4, (5.12), pp. 98–99',
+                  'https://arxiv.org/pdf/0903.3591#page=98')
+}
+
 counts=Counter()
 for r in M:
     k=r['id']
     name=r['name'] if k!='G07' else 'Input forwarded twice. Original large-image label withdrawn'
-    out.append(f'<section id="{k}"><h2>{k} &ensp;{h(name)}</h2><small><a href="{h(r["producer_source"])}">Input {r["prerequisite"]}</a> &rarr; <a href="{h(r["consumer_source"])}">Use {r["consumer"]}</a> &nbsp; · &nbsp; <a href="#start">Index</a></small><p>{h(r["argument"])}</p>')
+    out.append(f'<section id="{k}"><h2>{k} &ensp;{h(name)}</h2><small><a href="{h(r["producer_source"])}">Input {r["prerequisite"]}</a> &rarr; <a href="{h(r["consumer_source"])}">Use {r["consumer"]}</a> &nbsp; · &nbsp; <a href="#start">Index</a></small><p>{h(argument_override.get(k,r["argument"]))}</p>')
     for item in r['comparisons']:
         s=item['slot'];x=grades[k,s]
+        locator,url=passage_override.get((k,s),(item['locator'],item['url']))
         counts[x['grade']]+=1
-        out.append(f'<article><b>Passage {s} &ensp;</b><a href="{h(item["url"])}">{h(item["locator"])}</a> &nbsp; <a href="{h(item["date_evidence_url"])}">{h(item["date"])}</a><p>{h(item["comparison"])}</p><details><summary>Inspect the reassessment</summary><p class="state">{h(x["grade"])} &nbsp; {h(x["preserved"])}</p><p><b>Transfer limit</b> &ensp;{h(x["missing"])}</p></details></article>')
+        out.append(f'<article><b>Passage {s} &ensp;</b><a href="{h(url)}">{h(locator)}</a> &nbsp; <a href="{h(item["date_evidence_url"])}">{h(item["date"])}</a><p>{h(item["comparison"])}</p><details><summary>Inspect the reassessment</summary><p class="state">{h(x["grade"])} &nbsp; {h(x["preserved"])}</p><p><b>Transfer limit</b> &ensp;{h(x["missing"])}</p></details></article>')
     if k=='G50':out.append('<p><b>Replacement, excluded from the original count.</b> <a href="https://arxiv.org/pdf/1207.4709#page=11">Gan, Qiu and Takeda §2.6, Theorem 1.2</a> impose integer complementary ranks and dimension bounds with preserved parity. This supplies a constituent of the frame argument.</p>')
     if k=='G18':out.append('<p><b>Replacement, excluded from the original count.</b> <a href="https://arxiv.org/pdf/1409.6824#page=23">Gan and Ichino §6.4</a> identify the required local extension at a specified finite place when globalizing. The direction of construction is reversed. This supports the local identification as a constituent.</p>')
     if k=='A21':out.append('<p>In <a href="https://arxiv.org/pdf/1704.06103#page=3">Theorem 1(2) and Remark 2</a> the distinct-zero condition matters. The alternative at 1 is removed in the equal-residue case.</p>')

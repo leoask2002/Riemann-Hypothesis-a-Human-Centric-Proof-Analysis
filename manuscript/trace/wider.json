@@ -640,7 +640,7 @@
     "id": "H02",
     "slot": 2,
     "grade": "W",
-    "reason": "Tao obtains information about roots and critical points from different factorizations of the same polynomial data.",
+    "reason": "In his AI-assisted exposition, Tao relates roots to critical points through two factorizations of the derivative.",
     "limit": "The Taylor and integral representations must agree within the relevant analytic domain."
   },
   {
@@ -717,7 +717,7 @@
     "id": "H13",
     "slot": 1,
     "grade": "W",
-    "reason": "Tao normalizes a chosen zero and uses a boundary polynomial to expose equality in a proposed bound.",
+    "reason": "In his AI-assisted exposition, Tao normalizes one zero and uses a boundary polynomial to test a strict inequality.",
     "limit": "The exponent balance still requires reinstating every omitted loss before testing equality."
   },
   {
@@ -731,7 +731,7 @@
     "id": "H15",
     "slot": 1,
     "grade": "C",
-    "reason": "Tao reconstructs a proof around difficult examples and the joint identities excluding a counterexample.",
+    "reason": "Tao’s AI-assisted exposition reconstructs an AI-generated proof around difficult examples and identities excluding a counterexample.",
     "limit": "The proposed unaided retelling and subsequent scoring of omitted joins add distinct tasks."
   },
   {
@@ -1179,15 +1179,15 @@
     "id": "R05",
     "slot": 1,
     "grade": "W",
-    "reason": "Jacobson’s density argument gives the full endomorphism algebra in finite dimension when the commutant consists of scalars.",
-    "limit": "The residual application requires absolute irreducibility and descent of the dimension after scalar extension."
+    "reason": "Jacobson’s density theorem prescribes arbitrary images of a basis over the commutant. For scalar commutant this gives every matrix over the original field.",
+    "limit": "Absolute irreducibility ensures that the commutant consists of scalars."
   },
   {
     "id": "R06",
     "slot": 1,
     "grade": "C",
-    "reason": "Gan, Qiu and Takeda supply theta rank comparisons used in the period calculation.",
-    "limit": "The real comparison and finite tests must stay compatible for the identical twist."
+    "reason": "Proposition 7.2 lowers the rank by one in the constant term of an anisotropic theta integral. Proposition 11.2 expresses a fixed-rank inner product by a zeta integral.",
+    "limit": "Neither transports the period ratio with compatible real and finite tests for the same twist."
   },
   {
     "id": "R07",
