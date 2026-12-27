@@ -63,6 +63,8 @@ def main():
                 if hashlib.file_digest(stream, "sha256").hexdigest() != receipt["sha256"]:
                     raise ValueError("Cluster input mismatch: " + name)
     run("scripts/check_endpoints.py", "--log", "verification/upstream-audit.log")
+    run("manuscript/v2/verify.py", "--repo", ".")
+    run("manuscript/trace/verify.py")
     print("Offline checks passed, including 112 atlas anchors and 213 internal links.")
 
 

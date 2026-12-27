@@ -1,0 +1,814 @@
+[
+  {
+    "id": "A01",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Signed excursions in every late power interval obstruct a uniform upper bound.",
+    "missing": "Convert a pointwise bound for one fixed family into arbitrarily late weighted integral bounds."
+  },
+  {
+    "id": "A01",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Under class field hypotheses, the irreducible counting error changes sign in each late power interval.",
+    "missing": "The weighted integral estimate still requires uniform control of the centered character sum."
+  },
+  {
+    "id": "A02",
+    "slot": 1,
+    "grade": "T",
+    "preserved": "A smaller exponent loss keeps the oscillation above a competing power threshold.",
+    "missing": "Choose the family after fixing the zero and respect the construction’s admissible loss."
+  },
+  {
+    "id": "A02",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "A forbidden multiset point fixes a growth rate exceeding a suitably chosen exponential allowance.",
+    "missing": "The geometric construction imposes a second upper bound on the loss."
+  },
+  {
+    "id": "A03",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Cesàro smoothing of additive prime-power counts yields an expansion over zeta zeros.",
+    "missing": "Transform the single character ramp and justify interchanging summation and integration."
+  },
+  {
+    "id": "A03",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "A truncated Mellin test produces weighted von Mangoldt sums in the explicit formula.",
+    "missing": "Compute the rational multiplier for the linear ramp in the forward transform."
+  },
+  {
+    "id": "A04",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Removing residue terms leaves an error whose Mellin transform continues across the removed singularities.",
+    "missing": "Compute the different principal parts at one for principal and nonprincipal characters."
+  },
+  {
+    "id": "A04",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Under the stated conjecture, logarithmic centering regularizes the real singularity before applying Landau’s theorem.",
+    "missing": "Compute the ramp’s polar terms at one. The earlier singularity is logarithmic and at zero."
+  },
+  {
+    "id": "A05",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Logarithmic differentiation counts zero multiplicities in a formula relating Hecke zeros to prime ideals.",
+    "missing": "Evaluate the ramp multiplier at each zero and check local finiteness after centering."
+  },
+  {
+    "id": "A05",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Integrating the logarithmic derivative counts enclosed zeros with multiplicity.",
+    "missing": "Retain each local residue after multiplying by the transformed ramp."
+  },
+  {
+    "id": "A06",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "A product of holomorphic character factors retains shared zeros with their orders added.",
+    "missing": "Pass to positive real weights and prove the sign of the real residue."
+  },
+  {
+    "id": "A06",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "The Dedekind zeta product combines constituent Hecke zeros in a single zero sum.",
+    "missing": "Pair inverse characters and verify noncancellation for arbitrary positive weights."
+  },
+  {
+    "id": "A07",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Trace lifts and extension counts bound the original character’s reciprocal roots through positive multiplicities.",
+    "missing": "Identify one weighted primitive family with the same observable at every scale."
+  },
+  {
+    "id": "A07",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Norm lifts turn even extension counts into power sums controlling each squared root.",
+    "missing": "Prove primitive induction retains the target and preserves the centered sum pointwise."
+  },
+  {
+    "id": "A08",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Logarithmic coordinates express Mellin transforms of harmonic sums as Laplace transforms.",
+    "missing": "Justify repeated differentiation for the centered arithmetic sum at both evaluation points."
+  },
+  {
+    "id": "A08",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Repeated differentiation inserts logarithmic norm powers into prime ideal sums.",
+    "missing": "Transfer the entire power interval to logarithmic coordinates and differentiate the smoothed transform."
+  },
+  {
+    "id": "A09",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Post–Widder kernels concentrate gamma weights at a prescribed evaluation point for approximation.",
+    "missing": "Choose an integer order for the moving midpoint and bound the weight throughout the interval."
+  },
+  {
+    "id": "A09",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "High Laplace derivatives localize an inversion kernel at the rescaled target point.",
+    "missing": "Fix the real part and tune the order as the logarithmic interval moves."
+  },
+  {
+    "id": "A10",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "A localized prime-error integral admits separate bounds on both tails using crude exterior estimates.",
+    "missing": "Replace the logarithmic Gaussian by a gamma weight and absorb exponential growth uniformly."
+  },
+  {
+    "id": "A10",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Post–Widder inversion separates two exterior estimates from local control at a Lebesgue point.",
+    "missing": "Obtain uniform exponential bounds as the center moves and the arithmetic error grows."
+  },
+  {
+    "id": "A11",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "The positive part bounds the complex Mellin modulus plus the signed real transform.",
+    "missing": "Apply the inequality at one moment order with uniform bounds across all heights."
+  },
+  {
+    "id": "A11",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "A negligible positive part lets the real transform constrain a nonreal Mellin singularity.",
+    "missing": "Derive a finite bound uniform in height using the good interval and both tails."
+  },
+  {
+    "id": "A12",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Inside a Voronoi cell the unique nearest pole dominates high derivatives.",
+    "missing": "Find an allowed vertical displacement avoiding ties and improving the real center’s distance."
+  },
+  {
+    "id": "A12",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Replacing the original zero by an exposed zero restricts the number of nearby competitors.",
+    "missing": "Move the evaluation point to isolate one nearest pole without a power sum."
+  },
+  {
+    "id": "A13",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Subtracting the nearest pole of the surjection generating function leaves exponentially smaller coefficients.",
+    "missing": "Choose the larger contour inside the continuation domain of the displaced transform."
+  },
+  {
+    "id": "A13",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Removing the permutation generating function’s pole leaves an entire remainder with exponentially smaller coefficients.",
+    "missing": "The arithmetic remainder permits only a finite radius before the next obstruction."
+  },
+  {
+    "id": "A14",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "The family product admits at most one exceptional zero, necessarily real by conjugation.",
+    "missing": "Establish a positive moment lower bound even when that real obstruction occurs."
+  },
+  {
+    "id": "A14",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Real boundary limits constrain how a nonreal singularity forces signed excursions.",
+    "missing": "Derive the real residue’s sign and a common lower bound for both pole configurations."
+  },
+  {
+    "id": "A15",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "An all-orders lower bound conflicts with exponentially negative Li coefficients along a subsequence.",
+    "missing": "Here the window selects the upper-bound orders and the pole estimate holds at every order."
+  },
+  {
+    "id": "A15",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Two evaluations of the same weighted prime-error integral force incompatible bounds at a shared parameter.",
+    "missing": "Synchronize the window’s integer order with the pole estimate after fixing the exponential gap."
+  },
+  {
+    "id": "A16",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "The prime number theorem argument uses boundary nonvanishing of zeta beyond absolute Euler product convergence.",
+    "missing": "Prove the boundary assertion for all characters, including real nonprincipal characters at one."
+  },
+  {
+    "id": "A16",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Nonvanishing of nonprincipal character series at one isolates the principal contribution in arithmetic progressions.",
+    "missing": "Establish nonvanishing at every other point on the boundary line."
+  },
+  {
+    "id": "A17",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Finite Euler factors preserve open-strip zero counts on passing to the primitive inducer.",
+    "missing": "Extend the comparison to all regular points of positive real part."
+  },
+  {
+    "id": "A17",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Factoring out the primitive inducer preserves interior zero orders in a twisted Möbius formula.",
+    "missing": "Check the principal pole exception when transferring nonvanishing at one."
+  },
+  {
+    "id": "A18",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "The completed primitive functional equation pairs reflected zeros with the dual character in contour counting.",
+    "missing": "Remove the completion factors at both reflected arguments in the open strip."
+  },
+  {
+    "id": "A18",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Duality of completed functions gives a real normalization on the critical line.",
+    "missing": "Transfer a zero off the line to the inverse character at the reflected argument."
+  },
+  {
+    "id": "A19",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Parity determines the gamma factor used to normalize critical-line zero computations.",
+    "missing": "Prove both gamma factors are finite and nonzero throughout the open strip."
+  },
+  {
+    "id": "A19",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Archimedean factors determine the trivial zero orders separated from nontrivial Hecke zeros.",
+    "missing": "Verify invertibility at both reflected strip points and account for the root number."
+  },
+  {
+    "id": "A20",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Completing zeta yields a symmetric entire function whose zeros lie in the critical strip.",
+    "missing": "Translate back to ordinary zeta and check zero, one and the negative even integers."
+  },
+  {
+    "id": "A20",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "The signature formula gives trivial zero orders at nonpositive integers for primitive Hecke functions.",
+    "missing": "Specialize to the rational field and reflect every remaining candidate left of the critical line."
+  },
+  {
+    "id": "A21",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Functional symmetry equates the all-character strip assertion with excluding zeros in its right half.",
+    "missing": "Derive the ordinary zeta exceptions and all five formulations from primitive nonvanishing."
+  },
+  {
+    "id": "A21",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "The Goldbach estimate for equal residue classes bounds strip zeros’ real parts under the distinct-zero assumption.",
+    "missing": "Unequal classes may allow zeros approaching real part one. Reflection remains a separate step."
+  },
+  {
+    "id": "G01",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Ohshita keeps a fixed character component while varying auxiliary factors in circular unit relations.",
+    "missing": "The four restrictions are a later specialization. Verify the dyadic and quadratic kernels here."
+  },
+  {
+    "id": "G01",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Kurihara uses a fixed character’s scalar action in a larger field for Stickelberger relations.",
+    "missing": "The four tests are a later specialization. Identify the actual pullback and its kernel."
+  },
+  {
+    "id": "G02",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Taylor and Wiles impose congruence and residual Frobenius conditions on the same auxiliary primes.",
+    "missing": "Obtain both weighted twist estimates on one congruence-restricted pair at each eligible scale."
+  },
+  {
+    "id": "G02",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Maynard restricts a weighted sieve to one residue class before selecting simultaneous prime shifts.",
+    "missing": "The nested prime choices also need zero exclusions and two uniform Perron estimates."
+  },
+  {
+    "id": "G03",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Thorner estimates short-interval Chebotarev counts averaged over progression moduli.",
+    "missing": "Track the varying ray class field and exceptional zero before extracting degree-one norms."
+  },
+  {
+    "id": "G03",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Balog and Ono count primes of a prescribed Frobenius class in short intervals.",
+    "missing": "Make constants uniform as the field changes, then recover the required generator congruences."
+  },
+  {
+    "id": "G04",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Labesse descends a cohomological cuspidal representation to the discrete spectrum of a unitary group.",
+    "missing": "Weak descent alone leaves simultaneous local prescriptions and the even-rank spherical image to verify."
+  },
+  {
+    "id": "G04",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Mok relates local packets to the global discrete spectrum through a common parameter.",
+    "missing": "Realize the prescribed members together on the definite inner form, including exceptional places."
+  },
+  {
+    "id": "G05",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Shin attaches one global representation with local compatibility, Hodge–Tate weights and conditional crystallinity.",
+    "missing": "Check even-rank regularity and transport local normalizations to every permitted dictionary."
+  },
+  {
+    "id": "G05",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Barnet-Lamb and collaborators compare local parameters at places dividing ℓ under stated weight hypotheses.",
+    "missing": "Combine the permitted semisimplification with crystallinity and compatibility away from ℓ on one representation."
+  },
+  {
+    "id": "G06",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Hida uses integral Hecke algebras to relate ordinary forms at different weights by congruences.",
+    "missing": "Obtain simultaneous Satake approximations and the definite rank change from the same seed."
+  },
+  {
+    "id": "G06",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Deligne and Serre raise weight, lift residual eigenvalues and reduce a stable lattice.",
+    "missing": "Control all required Hecke tests through rank change. Individual eigenvectors need not lift."
+  },
+  {
+    "id": "G07",
+    "slot": 1,
+    "grade": "U",
+    "preserved": "Serre proves adelic openness for torsion representations of elliptic curves without complex multiplication.",
+    "missing": "The wrapper repackages supplied compatibility and reuses it. It proves no image theorem."
+  },
+  {
+    "id": "G07",
+    "slot": 2,
+    "grade": "U",
+    "preserved": "Hui and Larsen derive maximality of compatible systems from monodromy hypotheses.",
+    "missing": "The wrapper passes the same representation row twice. It uses no maximality inference."
+  },
+  {
+    "id": "G08",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Geisser and Schmidt pair finite localization kernels with dual kernels by Poitou–Tate duality.",
+    "missing": "Bound the dual lengths uniformly for the required negative twists as fields vary."
+  },
+  {
+    "id": "G08",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Mazur and Rubin combine Selmer duality and Kolyvagin systems to control dual Selmer groups.",
+    "missing": "Supply comparable control for the strict kernel across moving fields and coefficient primes."
+  },
+  {
+    "id": "G09",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Ferrero and Washington prove cyclotomic μ vanishes for abelian number fields.",
+    "missing": "Use finite generation and eventual norm surjectivity to bound ranks in every layer."
+  },
+  {
+    "id": "G09",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Kida relates stabilized dyadic class ranks to the norm limit in imaginary quadratic towers.",
+    "missing": "Here the rank bound descends from the limit by proving eventual norm surjectivity."
+  },
+  {
+    "id": "G10",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Yu gives an integral exact sequence for a biquadratic twist and a group order formula with local and global cohomology terms.",
+    "missing": "The projector interpretation is retrospective. Bound both odd signs and the dyadic contribution uniformly."
+  },
+  {
+    "id": "G10",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Qiu recombines the curve and twist contributions with dyadic norm corrections on one quadratic field.",
+    "missing": "Provide uniform bounds for the moving obstruction, especially the opposite odd sign."
+  },
+  {
+    "id": "G11",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Rational reconstruction forces uniqueness when the modulus exceeds the size of a divisible cross-difference.",
+    "missing": "Derive the extra prime power from strict proximity, then count the exceptional centers."
+  },
+  {
+    "id": "G11",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Heath-Brown forces an integer determinant to vanish by comparing divisibility with archimedean size.",
+    "missing": "Apply vanishing to two candidate integers to obtain uniqueness within each strict ball."
+  },
+  {
+    "id": "G12",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Zhang counts polynomial roots to find one pair of annuli free of roots.",
+    "missing": "Translate the twist count into disjoint forbidden ranges and transport both endpoints."
+  },
+  {
+    "id": "G12",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Barker and Prange use an energy bound to select one annulus below a regularity threshold.",
+    "missing": "Low energy still requires regularity estimates. Here exceptional twists must avoid the entire middle range."
+  },
+  {
+    "id": "G13",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Salberger aggregates prime divisibility of one determinant against its archimedean size to force vanishing.",
+    "missing": "Produce a nonzero orbit integer whose valuations dominate the required cohomology lengths."
+  },
+  {
+    "id": "G13",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Gallagher charges prime powers dividing nonzero pairwise differences against logarithmic size bounds.",
+    "missing": "The product is a reformulation. Construct an orbit integer controlling every local length."
+  },
+  {
+    "id": "G14",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Kellner separates exceptional denominator primes from ordinary numerator contributions at each zeta value.",
+    "missing": "Sum over weights and prove uniform cohomological bounds for both prime classes."
+  },
+  {
+    "id": "G14",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Voight separates higher roots of unity and special-value numerators in relative class number formulas.",
+    "missing": "The asymptotic fixes the weight. Supply uniform orbit and interior estimates over varying weights."
+  },
+  {
+    "id": "G15",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Bourgain and Demeter rescale a frequency cap and its spatial estimates together.",
+    "missing": "Transport the entire interval, rank identity and conductor cutoff for the same field."
+  },
+  {
+    "id": "G15",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Bombieri and Pila rescale arcs under derivative and grid constraints to reuse a determinant estimate.",
+    "missing": "Keep both endpoints admissible while aligning the rank and absorbing the cutoff change."
+  },
+  {
+    "id": "G16",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Behrend encodes lattice points on one sphere to exclude three-term arithmetic progressions.",
+    "missing": "Prevent carries simultaneously for every allowed coefficient pair and retain the required density."
+  },
+  {
+    "id": "G16",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Elkin selects a thin annulus and removes surviving three-term progressions to improve density.",
+    "missing": "Exclude every bounded ratio simultaneously. The annulus argument controls ordinary progressions."
+  },
+  {
+    "id": "G17",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Elkies and collaborators retain many points and large Jacobian torsion on one cover per genus.",
+    "missing": "The torsion inequality runs oppositely. The selected field must have small cohomological cost."
+  },
+  {
+    "id": "G17",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Cascudo, Cramer and Xing combine place supply and torsion control on one field per large degree.",
+    "missing": "Prove uniform cohomological bounds for the actual geometric choices throughout the real window."
+  },
+  {
+    "id": "G18",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Tate uses the completion at a finite place as a locally compact field for harmonic analysis.",
+    "missing": "Check valuation compatibility on the chosen completion and import the normalized local correspondence."
+  },
+  {
+    "id": "G18",
+    "slot": 2,
+    "grade": "U",
+    "preserved": "Gan and Ichino start with a nonarchimedean local field and deduce a branching result.",
+    "missing": "The cited sections assume local field structure. They omit the passage from a specified place."
+  },
+  {
+    "id": "G19",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Harris and Kudla integrate a theta lift and identify the resulting global periods by seesaw.",
+    "missing": "Prove convergence, nonvanishing and a common scalar for the actual matched tests."
+  },
+  {
+    "id": "G19",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Gan and Ichino use a local seesaw to transfer Bessel branching to Fourier–Jacobi branching.",
+    "missing": "Pass from local intertwining spaces to nonzero global periods in a single discrete realization."
+  },
+  {
+    "id": "G20",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Du and Yang match local Schwartz functions through equal images in one induced representation.",
+    "missing": "Construct the ramified maps and match the ordered archimedean weights after twisting."
+  },
+  {
+    "id": "G20",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Zhang transfers test functions by equating corresponding orbital integrals up to transfer factors.",
+    "missing": "Identify a common induced quotient and produce matching vectors in it."
+  },
+  {
+    "id": "G21",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Casselman and Shalika preserve twisted coinvariants by averaging onto the open cell, where integration converges.",
+    "missing": "Prove rapid theta decay for a full-rank representative of the same coinvariant class."
+  },
+  {
+    "id": "G21",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Brubaker and coauthors extend an open-cell integral to a functional on twisted coinvariants.",
+    "missing": "Construct representatives with the required support and prove decay for the resulting theta series."
+  },
+  {
+    "id": "G22",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Gurevich and Hadani compare invertible Heisenberg intertwiners by a single nonzero scalar.",
+    "missing": "Prove that the matching relation induces an invertible map by comparing both kernels."
+  },
+  {
+    "id": "G22",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Sun and Zhu identify equal kernels and deduce proportionality on the common irreducible quotient.",
+    "missing": "Verify the global tensor kernels and recover the original matched representatives."
+  },
+  {
+    "id": "G23",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Du and Yang identify a theta average with an Eisenstein value, including the dimension-dependent multiplier.",
+    "missing": "Transport the distinguished functional, splittings and probability measure to the unitary model."
+  },
+  {
+    "id": "G23",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Gan, Qiu and Takeda compare regularized theta and Eisenstein coefficients with a correction term.",
+    "missing": "Their second-term identity holds modulo an image. Establish an exact normalized value here."
+  },
+  {
+    "id": "G24",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Bernstein and Lapid continue Eisenstein series meromorphically from their convergence region in controlled function spaces.",
+    "missing": "Show each required growth test is continuous after translating the height bounds."
+  },
+  {
+    "id": "G24",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Harris and Kudla invoke continuation in §1 to evaluate a normalized Eisenstein series at zero.",
+    "missing": "The cited §5 applies the value. Justify continuation under the specified growth tests."
+  },
+  {
+    "id": "G25",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Armana and Wei show that finitely many coefficients detect vanishing of harmonic cochains.",
+    "missing": "Put evaluation and compatible extensions on one grid before testing separation."
+  },
+  {
+    "id": "G25",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Schembri compares two representations on a common finite Frobenius set and checks the remaining twist.",
+    "missing": "Show both extension and evaluation conditions persist above a common grid threshold."
+  },
+  {
+    "id": "G26",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Bost, Gillet and Soulé express arithmetic intersection heights through Chow forms and archimedean integrals.",
+    "missing": "Check the degree-one projection, harmonic corrections and constant metric shift for this model."
+  },
+  {
+    "id": "G26",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "D’Andrea, Krick and Sombra express resultant degree over a function field through mixed heights.",
+    "missing": "Supply the archimedean sphere integrals and metric correction for the arithmetic self-intersection."
+  },
+  {
+    "id": "G27",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Chinburg, Guignard and Soulé study small integral cusp forms as metrized sections via successive minima.",
+    "missing": "Verify integral extension and norm control for the specified theta model at every embedding."
+  },
+  {
+    "id": "G27",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Yuan and Zhang bound the number of small sections of a big Hermitian line bundle.",
+    "missing": "Inject the given lattice into integral sections while preserving the required norm bound."
+  },
+  {
+    "id": "G29",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Heath-Brown exploits congruences between evaluation rows to force prime powers into a determinant.",
+    "missing": "Establish the Frobenius relation between the two reduced rows modulo the chosen divisor."
+  },
+  {
+    "id": "G29",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Salberger groups evaluations by reduction and obtains local determinant divisibility before combining primes.",
+    "missing": "Prove proportionality modulo the specific square root of the prime for this minor."
+  },
+  {
+    "id": "G30",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Bost bounds the source slope of an injection using its height and the target’s maximal slope.",
+    "missing": "Extend the lattice norm bound to the real span and verify the specific operator cost."
+  },
+  {
+    "id": "G30",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Chen uses local evaluation ideals and archimedean norms in a minimal-slope inequality for a surjection.",
+    "missing": "Pass from an injective lattice map to its image and the ambient maximal slope."
+  },
+  {
+    "id": "G31",
+    "slot": 1,
+    "grade": "T",
+    "preserved": "Cantor and Straus trade multiplicity gains in prime divisibility against larger determinant columns.",
+    "missing": "Prove simultaneous divisibility and height bounds along one chain of differentiated theta lifts."
+  },
+  {
+    "id": "G31",
+    "slot": 2,
+    "grade": "T",
+    "preserved": "Voutier balances prime powers from repeated conjugates against determinant bounds involving factorials.",
+    "missing": "The same determinant tradition supplies no uniform control of changing theta lattices or periods."
+  },
+  {
+    "id": "G32",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Du and Yang identify theta coefficients with normalized degrees of Hecke correspondences.",
+    "missing": "Align both finite sums at the same translation before subtracting the main term."
+  },
+  {
+    "id": "G32",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Rouse and Thompson identify the Eisenstein coefficient by local densities and subtract it to isolate error.",
+    "missing": "Transport all logarithmic weights and the cutoff for each translation before subtraction."
+  },
+  {
+    "id": "G33",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Lagarias and Odlyzko average over inertia and apply character orthogonality to isolate Frobenius classes.",
+    "missing": "Verify the host’s primitive local values and the factor two from the chosen normalization."
+  },
+  {
+    "id": "G33",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Rubinstein and Sarnak expand residue-class prime-count differences into Dirichlet character sums.",
+    "missing": "Compute the inertia-coset contribution for ramified prime powers with the required normalization."
+  },
+  {
+    "id": "G34",
+    "slot": 1,
+    "grade": "W",
+    "preserved": "Thorner and Zaman project onto quotient characters and estimate surviving terms in a smoothed prime count.",
+    "missing": "Identify the surplus primitive characters on this host and bound their number by 4o."
+  },
+  {
+    "id": "G34",
+    "slot": 2,
+    "grade": "W",
+    "preserved": "Weil eliminates nontrivial product characters by diagonal scaling and bounds surviving terms using Gauss sums.",
+    "missing": "Separate the distinguished level inside the annihilator and bound the remaining primitive sums."
+  },
+  {
+    "id": "G35",
+    "slot": 1,
+    "grade": "T",
+    "preserved": "Bourgain and Demeter balance accumulated iteration costs against an arbitrarily small loss in the decoupling exponent.",
+    "missing": "Normalize the four errors together and absorb density, constants and surplus characters within 9ε."
+  },
+  {
+    "id": "G35",
+    "slot": 2,
+    "grade": "T",
+    "preserved": "Michel and Venkatesh balance amplifier decay against growth of its mass as the conductor increases.",
+    "missing": "Deduce the specified exponent from the four normalized errors and the inverse density."
+  },
+  {
+    "id": "G49",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Bloch and Kato fix compatible realizations and lattices for the period and local Tamagawa factors.",
+    "missing": "Derive compatibility of descended kernels and integral maps under all permitted retwists."
+  },
+  {
+    "id": "G49",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Flach compares a real regulator and integral local complexes through one leading special value.",
+    "missing": "Identify the same oscillator, rational pullback and embedded period on the admitted host."
+  },
+  {
+    "id": "G50",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Xiong restricts dual-pair dimensions to the range where the second-term inner-product formula applies.",
+    "missing": "Choose simultaneous integer ranks satisfying parity, scale bounds and the original frame identity."
+  },
+  {
+    "id": "G50",
+    "slot": 2,
+    "grade": "U",
+    "preserved": "Sun and Zhu relate the first occurrence indices in two Witt towers by a fixed sum.",
+    "missing": "The frame inequalities use neither first occurrence nor a relation between two towers."
+  },
+  {
+    "id": "G51",
+    "slot": 1,
+    "grade": "C",
+    "preserved": "Arthur and Clozel transfer general linear representations across cyclic extensions with local compatibility.",
+    "missing": "Establish transfer for the given unitary group and check the Speh normalization."
+  },
+  {
+    "id": "G51",
+    "slot": 2,
+    "grade": "C",
+    "preserved": "Labesse’s trace identity yields weak unitary base change under the hypotheses of Corollary 5.3.",
+    "missing": "Theorem 5.1 alone leaves the local identifications and unnormalized Speh exponent to verify."
+  }
+]

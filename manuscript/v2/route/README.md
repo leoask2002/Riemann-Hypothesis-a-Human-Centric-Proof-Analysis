@@ -1,0 +1,50 @@
+# Route register · What each inference uses
+
+The review separates **66 operations** from **34 connections**. The 66 consist of the original 58 method cards, five subsequent source-level observations R01–R05 and three later additions R06–R08. The 34 consist of 27 original junctions and seven added compatibility checks. A connection records where two results must refer to compatible objects. It can be a real dependency in either direction, two passages in one declaration or two branches meeting elsewhere.
+
+| Population | Derived at stated inputs | Open | Scope correction |
+|---|---|---|---|
+| 66 operations | 60 | G08, G13, G14, G17, G31 | G07 |
+| 34 connections | 28 | J09, J12, J14, J16, J18, J20 | None |
+
+The word “derived” records a local mathematical judgment. A consumer can accept an input without providing it. The open connections overlap the open operations. These counts cannot be added to estimate the fraction of a theorem proved. G07 forwards a representation row. The actual residual spanning argument is R05. G28 was a teaching example listed in an older cross-reference to J20 and is outside the on-route denominator.
+
+## How to read the chapters
+
+Read 01–02 for the analytic conclusion, 03–04 for the arithmetic family, 05–06 for the geometric and slope estimates, 07 for the eight additions, 08–10 for the original connections and 11 for the seven reconstructed pairs. Each row carries the stable research identifier, the mathematical role, the audit status, the declaration IDs and the pinned Lean passages. For each original method match the A or G identifier to the companion method register. For each junction follow its related operation IDs. They are pointers to the relevant mathematical arguments, not individual historical claims about the entire junction.
+
+### What must stay fixed
+
+At each x in the selected interval, the geometric argument may select i(x). The required arithmetic estimate must apply to that same witness. A uniform estimate for every eligible index is sufficient. Constants or thresholds depending on a witness chosen later would change the quantifiers. The host need not stay identical for every x unless the particular assertion imposes that stronger condition. The fixed family identity is what lets varying witnesses bound one and the same observable. [Specialization at the geometric witness, lines 20–25](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean#L20-L25) · [Fixed-character application, lines 26 onward](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean#L26)
+
+### How the five conclusions differ
+
+The [five public declarations, lines 4–12](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L4-L12) include two statements about zeta, a guarded right-half-plane nonvanishing statement for Dirichlet L-functions, and open-strip zero statements for arbitrary and primitive characters. The primitive statement uses reflection with the inverse character. The general case also uses conductor descent and nonvanishing Euler factors. A statement definition in [Statements.lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Statements.lean) is distinct from the declaration that proves it. A path to one public declaration need not continue to another.
+
+### Earlier passages for the eight additions
+
+These are ingredients or comparators for the precise deductions in chapter 07. The two-comparison count for the original 58 does not automatically extend to these eight. No claim of historical influence follows from a match.
+
+| Row | Operation and earlier passage | Limit of the comparison |
+|---|---|---|
+| R01 | Localization commutes with a finite sum of coordinate lines. [Atiyah–Macdonald, Corollary 3.4(i), pp. 38–39](https://wstein.org/edu/Fall2003/252/references/Atiyah-MacDonald/Atiyah-McDonald-Commutative_Algebra.pdf) and [EGA I, ch. 0, §§5.4.1, 5.4.5](https://www.numdam.org/item/PMIHES_1960__4__5_0.pdf). | The coordinate denominators are cleared by their product in the given lattice. The sheaf comparison changes the ambient object. |
+| R02 | Compare the two-ideal expansion and integrality at cusps. [Goren, p. 9 before (4)](https://www.math.mcgill.ca/goren/PAPERSpublic/Hasse.pdf#page=9) and [Deligne–Ribet, §6, (6.3) and (6.5 bis)–(6.9)](https://math.berkeley.edu/~ribet/Articles/deligne-ribet.pdf). | The chosen period normalization, bad primes and twelfth-power ceiling must still be traced in the local argument. |
+| R03 | Restrict a determinant to a frame and glue its local inverses by uniqueness. [EGA I, ch. 0, §§4.1, 5.4.7](https://www.numdam.org/item/PMIHES_1960__4__5_0.pdf). | Requires invertibility at every germ in the relevant chart. |
+| R04 | Compare the Cayley transformation in [Macías-Virgós et al., introduction, formula (1)](https://arxiv.org/pdf/1612.07142) and [Leslie, §7.4](https://arxiv.org/pdf/2006.04993). | To recover a scalar centralizer one also needs a permissible shift outside the finite spectrum, an invertible skew scalar and division by two. |
+| R05 | Residual matrix-span calculation by density. [Jacobson, §3, Lemma 2 and Theorem 6](https://doi.org/10.1090/S0002-9947-1945-0011680-8) and [Lam, §§1–3, pp. 651–653](https://www.jstor.org/stable/2589248). | Extension to an algebraic closure and descent of the span dimension require absolute irreducibility. This is distinct from G07. |
+| R06 | Rank change and Mellin factors. [Gan–Qiu–Takeda, Propositions 7.2 and 11.2](https://arxiv.org/pdf/1207.4709#page=33), [Chen, §2.4, (2.4.4)–(2.4.7)](https://arxiv.org/pdf/2405.01429#page=25) and [Tate, §§2.4, 4.4–4.5](https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf). | The uniform comparison uses the fixed real pair and the matching finite test at the same twist. |
+| R07 | Mixed-orbit lengths combine [Smith’s elementary divisors](https://www.jstor.org/stable/108738), [Auslander–Buchsbaum, §§2–3](https://people.brandeis.edu/~buchsbau/miscpapers/005.pdf) and [Viet–Thanh, Remark 2.4, Lemma 3.2 and Theorem 3.7](https://www.jstage.jst.go.jp/article/kyushujm/69/2/69_393/_pdf). | The factor of two follows in the specified graded setup. Producing the required arithmetic algebra, with its marked mixed-locus hypotheses, belongs to G13. |
+| R08 | Framed deformation generators and relations. [Mazur, §§1.2, 1.6](https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/a/189/files/2023/01/Deforming-Galois-Representations.pdf#page=7), [Kisin, §§3.2.1–3.2.2](https://annals.math.princeton.edu/wp-content/uploads/annals-v170-n3-p03-p.pdf#page=71) and [Galatius–Venkatesh, Definition 5.4, Example 5.6, §§7.3–7.4](https://arxiv.org/pdf/1608.07236#page=61). | The integral grading and marked frame must survive the passage to the actual application. |
+
+## Independent checks and their limits
+
+The release is pinned to commit `40e56bab026552e089d7afcfeff08d2defb9c005`. In all, 224 displayed row references use 122 Lean files. The set of referenced declarations together with the five public exports has 160 distinct IDs. The prior register supplies the first 63 operation pairs, all of which are direct compiled references. G09 and G23 occur in both type and body. The other 61 occur in the body. The three multi-anchor operations and 34 junctions are reviewed as groups of passages. No direct-edge assertion is made for those groups.
+
+The reverse breadth-first searches examine 160 starting declarations against each of five exports. Of these 800 tests, 747 have a path, including each export to itself. The other 53 have no path in this graph. The positive trees contain 1,479 edges when counted separately across all five targets. Several outputs share substantial parts of the same argument. No independence claim follows from the counts.
+
+- **Offline.** Run `python -B verify.py` here with Python 3.10 or later. This checks identifiers, scope, event counts, source metadata, bounds, path continuity and exact chapter regeneration. Run `python -B verify.py --row J20` for a row and all its stored paths, or `python -B verify.py --write` to recreate the chapters. All paths are resolved relative to this directory.
+- **Original source.** Run `python -B verify.py --src PATH_TO_PINNED_SRC` on the exact checkout's src directory. The SHA-256 checks require unmodified file bytes, including line endings. A file fingerprint verifies its identity, not the validity of a claimed mathematical inference.
+- **Compiled graph.** Run `python -B verify.py --db PATH_TO_RANKINGS_SQLITE --full` with the original 1,063,440 declaration, 10,944,946 edge database. Without `--full` this checks the anchor metadata, the direct pairs and each recorded positive edge. Full mode rebuilds the shortest-path trees and the negative findings. With no database the offline verifier can inspect the witness structure but cannot independently establish a missing path.
+- **Editorial regeneration.** Run `python -B build.py PATH_TO_ORIGINAL_WORKSPACE` when the original six research inputs listed with SHA-256 in rows.json, the v5 formal project block archive and the original graph database are available. The script reads those inputs, checks the archived source files, recomputes the graph witnesses and emits the portable records. The portable check needs only this directory. The external archive is unnecessary for reproducing the published chapters from the records.
+- **Reading the data.** In rows.json each side consists of declaration ID and optional pinpoint pairs. A null pinpoint uses the declaration start. In paths.json each export maps a source ID to its next declaration and type/body mask, with 1 for type, 2 for body and 3 for both. A pair of passage links is not a certificate of simultaneous use. Graph reachability neither replays the Lean kernel nor derives the missing estimates from older literature.
+

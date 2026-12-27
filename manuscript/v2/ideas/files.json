@@ -1,0 +1,502 @@
+{
+  "revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "census_sha256": "aab513080c72260bf05a5bf89192d3c10bf62b9c45bfb08ab09d754f1cb82639",
+  "files": {
+    "lean/src/CompanionTheory/AutomorphicTheory/HeckeStandardModules/ExistsCen.lean": {
+      "lines": 192,
+      "sha256": "2ebabf0a744d173ea3298e7bded0664f4c31e0697e5019da1037efb85560683a"
+    },
+    "lean/src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/GrothendieckRingPolynomial/ClassProductIrreducibleCast.lean": {
+      "lines": 292,
+      "sha256": "a929697e2719f241a98683043accc3d3f3692b8853454175f7548468afaf3f58"
+    },
+    "lean/src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/DiscreteSeriesSU/GapInv.lean": {
+      "lines": 16,
+      "sha256": "d560ee6d5bee2fd01507894c4bbe1bf298a980bb930f391c74bb26d5fcf49899"
+    },
+    "lean/src/Development/AbelianVarietyTheory/BlockTheory/AbelianSchemeLaw/GroupHomPullback.lean": {
+      "lines": 388,
+      "sha256": "b1cee76c26648dba5aecdec2676fea980854b3dd492a17a3a30221c92d160ed7"
+    },
+    "lean/src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean": {
+      "lines": 606,
+      "sha256": "62209e957e734a32e4a85feb546cb2e8e7e087475d54fe5575b8fa7b4bd80197"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/IsEqnIffGeneratesAtInv.lean": {
+      "lines": 1042,
+      "sha256": "ab509bc5680d7c5f83de11a9428f9fd7f821d1b9eca4f514f8720ac707400108"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean": {
+      "lines": 491,
+      "sha256": "84d6a67f87f505d4898e86709099a0a133a23c6b922c284084adb6ac63d9fc39"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Definitions/Divisors/IsCorrOpOfAvg.lean": {
+      "lines": 131,
+      "sha256": "ab1fa61bf877bdb17451ce56e15f02e1f914dad74f58f1bb392049f18e3566c2"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean": {
+      "lines": 286,
+      "sha256": "8500d7e09ab94788ca02b8afc4140b5d19af74e4db9d1bb65e6f44266c79f742"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsUpUniMulAlt.lean": {
+      "lines": 28,
+      "sha256": "1eb23403a473ec3dae7ad4104ec68b8698fe2f777bba64a5e945dc36ca38dd06"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/Main.lean": {
+      "lines": 24,
+      "sha256": "c1cc3aa3aac82659b37b78d34539888cb37626c8af30cb5abd7ffb8dcb6d780b"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/PoitouTateDualityOfNormalised.lean": {
+      "lines": 228,
+      "sha256": "9499fa43238b9c910e57e94876e38849d72bdf1574dd181258f19651066ac531"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean": {
+      "lines": 147,
+      "sha256": "45cfa7213d4edf610dac1288d4bb272c1c1078e5c64893e2f293dfc0df2d2f7b"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/ConjUInvMemGfC.lean": {
+      "lines": 281,
+      "sha256": "5b32fd127514a6d4310e4627f8df7c4587a4c1caa4f81a2b440b907c9fdba13e"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/EqSmulOfStableGraph.lean": {
+      "lines": 64,
+      "sha256": "507543b4fda7bd0d74338829b550f731be7255950686945905d22b2f49bdb12a"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Statements/CuspFrameWeights/DiscreteSpectrumKFiniteDecomposition.lean": {
+      "lines": 201,
+      "sha256": "1d92be6bd7485239b9550cfd92f200f8c026d202f5e91aecc972dad697a596a2"
+    },
+    "lean/src/Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean": {
+      "lines": 47,
+      "sha256": "79dd1e90fb4b6d0171d4931991b315b97c7f776cbbd4de63436a6be6c8eb2a7c"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AdditiveValuationNorms/ABoundOfIsTower.lean": {
+      "lines": 11,
+      "sha256": "4249346d3d787ad97c32ccbc0e95b11d72ec30923358bf98246f95f71dbc465d"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean": {
+      "lines": 137,
+      "sha256": "ded642308ff9cd83eed14643f20899986c271c73f2ee900bccf6f7a32f3b350d"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean": {
+      "lines": 119,
+      "sha256": "425bd4e7cef263fd37a5b6c46639c3d31df40a9cb91e4894a71c30e313bba3fa"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean": {
+      "lines": 263,
+      "sha256": "088c68d9ee2382e5152fde8b4d201b3e6bf197985a18477a8b4da84377c2fb6f"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean": {
+      "lines": 35,
+      "sha256": "3c71cf0dabc617e3d1ab9fc04939c311e4242912407cdfbc71c8e0764563d558"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean": {
+      "lines": 48,
+      "sha256": "248298d006f0013fa87fbee49075d6b750bba77eb403d7b34aeca70feb141e07"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean": {
+      "lines": 231,
+      "sha256": "4cb9dc9c0dca0804fcb4cb68deeb0cacb0b47c32f8fec59084d240646754bc28"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean": {
+      "lines": 42,
+      "sha256": "7bb13ceb4141dea9a35e93dbba8b71b06e44b172584e06c886b0c5a518146cfe"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean": {
+      "lines": 78,
+      "sha256": "73c1660109e43f18debb3b2fd6ccdd4f7022c79c7c8eb7467ca7385cb5e72eb1"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/SecondBound.lean": {
+      "lines": 54,
+      "sha256": "d0e3d59ca3196bc37ccf563afbe6829d6497e607c533b7984f27d5b8c91a29d6"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean": {
+      "lines": 58,
+      "sha256": "9b80fe0dd466a58b0fae61b8d875bce2c40be17d56341c072a95462c41778d88"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/LengthEqAddEigen.lean": {
+      "lines": 193,
+      "sha256": "b10fd612b8aec69ff4f2839049eb06613d0078d2aeddac738f0f8461eb3151f2"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean": {
+      "lines": 173,
+      "sha256": "c3f14dafdc1a3657be28733e7924a8d72f6e72cb7a0e1dcd766860597b56b76a"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean": {
+      "lines": 63,
+      "sha256": "107b75233150ebd8a27bd37ae350a295996a79c863f3d469a925c0f1f78fd0a7"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean": {
+      "lines": 5,
+      "sha256": "d2df45a5cf337190ae6f885e8e43056ae4e804ae8da250a2ab0abd64b1ca7080"
+    },
+    "lean/src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/FerreroWashington.lean": {
+      "lines": 13,
+      "sha256": "1f56d2c4c78367fc7165908ba2a5ae342a24a47e527bae0bc5609ad8e5a9f8c8"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean": {
+      "lines": 104,
+      "sha256": "74498552f19df4bd5b3c296ed247d25d40cabd1057647dd4db1ee7ba1c57ea03"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean": {
+      "lines": 59,
+      "sha256": "784b9d6aed0292547065a98f2577d41f82269332559815f38fc85da4f69369b3"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean": {
+      "lines": 23,
+      "sha256": "cd70757dd71088386ae322de0a4ce80adaeec30c2fcfe5f2ae03ae2b69e515b9"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean": {
+      "lines": 35,
+      "sha256": "8de85415d0d139f23b2b50ba56c18ab3b3e29740f41e2d86eaf99b95765f512e"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean": {
+      "lines": 14,
+      "sha256": "a5f71e107087e37b2c598709795b0f56c0a6741cf1e8ab99ee1f97e2fce0fe34"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/TwistForm.lean": {
+      "lines": 30,
+      "sha256": "f6fcb4d6d30327b91dc81247a280070efc3196de2053cad36cbf14ec1daae2c3"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean": {
+      "lines": 81,
+      "sha256": "41c1edf737bb6e1a4791d4440488a885889209db750698359ab4d1e237dc2f6e"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean": {
+      "lines": 38,
+      "sha256": "349d9eafe63952c2fa4ccb2055bef7de0144d442c552196183fe48f01958f033"
+    },
+    "lean/src/Development/AutomorphicArithmetic/CoprimeRanks/AdmChi.lean": {
+      "lines": 24,
+      "sha256": "07a9e8180f7aa508f38b841bac2742bfa707053e10a4bb291f68b495f24a0716"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean": {
+      "lines": 264,
+      "sha256": "502b43ca1aa951cad0f60719ea17e17912db992ee8371f6d88cdd2d496159911"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean": {
+      "lines": 446,
+      "sha256": "80ceae1e3c5728267fe7e7848342ca2d754c5363e9b6d8ae2d628c70f26772e0"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean": {
+      "lines": 76,
+      "sha256": "9be04f7335746cae6bbdf52a813ae6713a90bf2a555eefc56f538bfd96af954f"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/CharFamilyLFunctionNeZeroOfOneLeRe.lean": {
+      "lines": 24,
+      "sha256": "bd25dd6f7b19d2683b3cb937b3cca4edfe798a492e3dcedeade371f0e3ff48b3"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/IteratedDerivLaplace.lean": {
+      "lines": 109,
+      "sha256": "3beee9b6dbdb25ae9e3c6fecb83e21cfee34c01e2065b5c5c383ce725f85189b"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean": {
+      "lines": 32,
+      "sha256": "e8bd6a4a51c2299ccdd213fd7b99a67c7a2968b14cd8752cf15ab3aa14874543"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean": {
+      "lines": 91,
+      "sha256": "f358ff8aecbe34019afe20224ae9a5890c99d55f6b6f7d838c1277e3b1d255ad"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauFinite.lean": {
+      "lines": 30,
+      "sha256": "1c24afcda94b779f176b3e46a2cad08e32414bd41aeee9d890e187391479129a"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean": {
+      "lines": 44,
+      "sha256": "2f3e6d7a5d2e7b1cf2b0b92c82f50b2ebb661ab8fb519092795fcade18f88df5"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauNearest.lean": {
+      "lines": 113,
+      "sha256": "ae084dbb3f161d2dd369ff224f2117b818243b501ca596d3da2c92d83b65a67c"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean": {
+      "lines": 83,
+      "sha256": "c70dba4115698a4ee22654f0aaf213b886afe28a2d1d44a8e4370aec72fc3944"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LogDerivLocal.lean": {
+      "lines": 43,
+      "sha256": "5b7228c12addef3e12bc5665819fccaf5bdc9845bf29578614e7cfa409a515b0"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean": {
+      "lines": 60,
+      "sha256": "2e4ac8197f1fda900ba710cef10627ebd0576d2bc4207d919f0a8a769ba13c98"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean": {
+      "lines": 18,
+      "sha256": "3252473ba2654b05e9d2ea0781ea91b4c7eadcca0def18b0f21d20212c2f0316"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean": {
+      "lines": 135,
+      "sha256": "5700277144d95eea3d90d3d4e2efa3743c3d892753ed41ed27f6f38a2e92708c"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean": {
+      "lines": 170,
+      "sha256": "57f49606e6ffd8cab45672d8d4b9c7ded6c0b6b0d140821cc51b5baeb4f67ab5"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean": {
+      "lines": 115,
+      "sha256": "e3d5d760bcefe1242d4f5b0ced44fc055f1fa8dfe048a2222cf2c39ae812e59c"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean": {
+      "lines": 26,
+      "sha256": "4ce94b876b46e0a3b038c4bfe9ade933c7225170bf07421109ee862fd5941e3d"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiModOne.lean": {
+      "lines": 203,
+      "sha256": "57054bee6a57d89958d6a4d862f74083e68afea8ce0af701b49881e2043767c5"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean": {
+      "lines": 146,
+      "sha256": "22192caa33f0e9b840298329573ca3ea15e3e5d9e60624efcda3562f8ddff26a"
+    },
+    "lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean": {
+      "lines": 404,
+      "sha256": "78fb8ae795a01ad687440b035c377a9fde71088c726d1ac862ba0fd8bb1fc3c0"
+    },
+    "lean/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean": {
+      "lines": 33,
+      "sha256": "eecf2f98834f098f5c20b839a36ee2078014b7a25a2c90f88481831bd73f8eb2"
+    },
+    "lean/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean": {
+      "lines": 141,
+      "sha256": "a5cf2b557f264868eb1179b6cc2ad0bf826cae78bdf7429e615d269c569e8a29"
+    },
+    "lean/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean": {
+      "lines": 33,
+      "sha256": "b78ea71866812c4d1f3df65f1f3f3e702fa65ec2bb1ea61ca1a250b6fdd536bd"
+    },
+    "lean/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean": {
+      "lines": 8,
+      "sha256": "0cfbca6cb7d1da543ee9d24c30faeeb3f68838f91c4f6c2c0e682e025c8b9a44"
+    },
+    "lean/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThkBaseEisCont.lean": {
+      "lines": 58,
+      "sha256": "7ada9293b75b6e67007ccfe8c00925b6dadca4578d9ce4130fe399c56e3a88a8"
+    },
+    "lean/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean": {
+      "lines": 88,
+      "sha256": "e3020031e884beef2eff18275019b7213a16f3c721242e9a79891b5396955719"
+    },
+    "lean/src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/RecTExists.lean": {
+      "lines": 66,
+      "sha256": "2411dd4cb455607d3f39761258ccde5c9e945443c421e69a626e4148a79824ab"
+    },
+    "lean/src/Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean": {
+      "lines": 171,
+      "sha256": "8af18345e99c599e185472a0221b84acf33455b19ea1d77fe5bed311236f9890"
+    },
+    "lean/src/Development/AutomorphicArithmetic/OrbitLabellings/FInertSubEatILeOrbitAverageSubErrors.lean": {
+      "lines": 71,
+      "sha256": "696c9ae7422707d3ded86b0994ff5e9154adfbb3a5965a81e4743b952e958d92"
+    },
+    "lean/src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean": {
+      "lines": 74,
+      "sha256": "73abeaad38ed40bde0c2f974f53cae9d851e72d23ae389dea129b2bbddc58bc8"
+    },
+    "lean/src/Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean": {
+      "lines": 19,
+      "sha256": "9d38c47879d3c02199f747433f009ba4cf6eb44d7480f031e5763a2ee271950e"
+    },
+    "lean/src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean": {
+      "lines": 52,
+      "sha256": "99ab2af08664a9d1cf3afbe5113894d2b56bb64eb052a378f62d027d0f74354e"
+    },
+    "lean/src/Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean": {
+      "lines": 60,
+      "sha256": "88689d3064a0a824da4109d4c183a4cffed8953acffe6eeacb75b088b4f78f55"
+    },
+    "lean/src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean": {
+      "lines": 36,
+      "sha256": "02d09bb042cbcb56956053a9a4ca75302f5a2cc93583f299005078f4656826aa"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ShortNorms/Primes.lean": {
+      "lines": 7,
+      "sha256": "72822189c30c2430ce881e1d303294bdc397829b286a4e281b0ac451164b02e1"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean": {
+      "lines": 255,
+      "sha256": "fb75c6141fe635f8afd236416d423a493548ce9e834da1b839686331d5d40489"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean": {
+      "lines": 135,
+      "sha256": "b70c2177d57dfcd03f82784741813b7c6e6b525c69ffec5cae5527f03013a364"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean": {
+      "lines": 13,
+      "sha256": "a3a74ae81a392a3a1157a3acee46f547f20e70a7a51bbe502be107f0c336b506"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean": {
+      "lines": 15,
+      "sha256": "b83b5954a3f280e16c6fc539f3ea671256c182c6792684e9fd94311c63b5652f"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean": {
+      "lines": 77,
+      "sha256": "1642bcd6e2e6694f5cda23b60ed932a58924d9648484cb4f9c5f63cab16adec6"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean": {
+      "lines": 13,
+      "sha256": "83ebe746ecfa5c7411e8728e33c247cfdb783fa7bf02a011867fc1665e2ecc47"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/WeilHeightInequality.lean": {
+      "lines": 32,
+      "sha256": "4c0dc994b825da28861792a762d557548cfe56aff8588a1a193a74d85a41fcb5"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean": {
+      "lines": 204,
+      "sha256": "4483ebcc8829884c0cbf29b70ba8226feb35e4436b743cf748d7d07a2f479e68"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean": {
+      "lines": 50,
+      "sha256": "46ab513870a3412794c7277c0ef3017c40ea2116ead1b437a01cd8ade88bfb6a"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean": {
+      "lines": 814,
+      "sha256": "246b74eeb03dae250c45b46c155b3590cb53c2bac86f5e35f4b74338db487068"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean": {
+      "lines": 72,
+      "sha256": "8115bc1c4fc9df8eac928acb5f04bc966f0448f4619585d633cd5d1f1614786a"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean": {
+      "lines": 76,
+      "sha256": "e761e876e3236895eec1b67b5a2118846ddfcc6883eed367ac6cc78523da15f2"
+    },
+    "lean/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean": {
+      "lines": 25,
+      "sha256": "545f4dbcc8b67e0d001951fcad7abaa8250d335a64a6950adf5ce69fee5f30a0"
+    },
+    "lean/src/Development/AutomorphicSpectrum/Definitions/CommutativeAlgebra/DualTopTwoNeTop.lean": {
+      "lines": 149,
+      "sha256": "1c29ff0129dbdb8b81359a790beb20f715049e83978b71b2bbf62afa28f123a3"
+    },
+    "lean/src/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean": {
+      "lines": 10,
+      "sha256": "fcfc50f0151ae18442a877ab9193933f99b922a5d812aa7569ccc4665156f1dd"
+    },
+    "lean/src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean": {
+      "lines": 21,
+      "sha256": "f5ed6740be7890f37d9601452e52ecf1e820edb4be40ef8c5342afc30ed67edd"
+    },
+    "lean/src/Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean": {
+      "lines": 115,
+      "sha256": "d73a7120fc8aa16f6a4f9f0d9f986455044454b274c9a391844811e145aea188"
+    },
+    "lean/src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean": {
+      "lines": 61,
+      "sha256": "9442475672e92bbdf1a1aa1e4e8d0489c8d30a24ea1477bb846867a61caf8538"
+    },
+    "lean/src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean": {
+      "lines": 25,
+      "sha256": "b510de45ddc13f556f389989d2400bc6fcf33b1ef1267e9fcd2fd38df0dd3570"
+    },
+    "lean/src/Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean": {
+      "lines": 29,
+      "sha256": "9db3d1af3aac449a4142cbd146a4bcb7b12fbb1fe3b1c73115a4fa274a87b6bf"
+    },
+    "lean/src/Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean": {
+      "lines": 336,
+      "sha256": "11c1323153c7b6ef41e28f8b384bff07d3de68f080f10fc44371c6d293da7010"
+    },
+    "lean/src/Formalism/GammaFactorNonvanishing/CritLine.lean": {
+      "lines": 32,
+      "sha256": "5b1552ac13442150f6900f37b9b44eff1491fad1bebe2ec07a959eecb9bcfe02"
+    },
+    "lean/src/Formalism/GammaFactorNonvanishing/RhOfRight.lean": {
+      "lines": 62,
+      "sha256": "7e2c0b519ee420192cad8fb281c2d2bfebae2ba553342fd579c81c2aa0bd3dc5"
+    },
+    "lean/src/Formalism/HermitianCurvature/HeisenbergConjugationMeasurePreserving.lean": {
+      "lines": 2178,
+      "sha256": "82d51f9bae340201ccf6fb12a88948cfa2427ea27d91338449ea459d58b877b8"
+    },
+    "lean/src/Formalism/HermitianCurvature/PrimeToDifferent.lean": {
+      "lines": 274,
+      "sha256": "e59821d2efeba73b60b1c58ffc4db272c6f0b690ceabbba81d3b2aa1aa3507e9"
+    },
+    "lean/src/Formalism/LatticeSlopes/LatticeSlopesProofs/OrthSum.lean": {
+      "lines": 218,
+      "sha256": "05be8d70faf779c99be10ae64bb01634f2db5f094b9b06a358bdc571c36a78fc"
+    },
+    "lean/src/Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeInequality.lean": {
+      "lines": 193,
+      "sha256": "e004beada3d947be96ee4598e1c60bdc20bdb3d318b9b06b365622c2cb414422"
+    },
+    "lean/src/Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeLeMuMaxOf.lean": {
+      "lines": 17,
+      "sha256": "6c33e1f4e2f6279912475e28a0108b894e2531ae469d57dd737a484c6bc374a4"
+    },
+    "lean/src/Formalism/LocalRingCardinality/Params.lean": {
+      "lines": 125,
+      "sha256": "1de4e5a1230e9d93b5ace3e4f7e112f65e3d5264d75db227476986d179881e17"
+    },
+    "lean/src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean": {
+      "lines": 393,
+      "sha256": "b31bcce565741e65c97db0341916d5fafcf416c19a1b02515143c9537ed11691"
+    },
+    "lean/src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean": {
+      "lines": 127,
+      "sha256": "065799d1ade7de2b196ce5fc384596059f85f5ea952b5582f5040b2807c65b6d"
+    },
+    "lean/src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean": {
+      "lines": 228,
+      "sha256": "ce2c768520127f97fb6432e2cb6088f493ecd1b34c468644d4dcf681e6d6f409"
+    },
+    "lean/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean": {
+      "lines": 168,
+      "sha256": "d6b12bcbdc15c1b717c33a712474f9fca18c577a65c41fff2b2937534e5447ba"
+    },
+    "lean/src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean": {
+      "lines": 140,
+      "sha256": "afbbf8ec0a8aca08b7935c6118c76eef06b2eee896805e7de277b9d4e09fc52b"
+    },
+    "lean/src/Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean": {
+      "lines": 993,
+      "sha256": "90e749885560a742ca12305e0f028da32a95ef10bb42580986306387be48894d"
+    },
+    "lean/src/Formalism/SizeWindowBrackets/ChainSlopeWindows/PChain.lean": {
+      "lines": 1659,
+      "sha256": "be3c0f0ead3ebf13bc147c927c79aa5470d45a67739249d3b04a40d17281bf0d"
+    },
+    "lean/src/Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean": {
+      "lines": 769,
+      "sha256": "8871c7b007650900936033e9d830127bdd116de6fe04ce5f567a996714eea5a3"
+    },
+    "lean/src/Formalism/SizeWindowBrackets/SChain.lean": {
+      "lines": 252,
+      "sha256": "fbd9601bd93a72f7004d6de3f67737755a588631035c760f3e7f063c4c4a197f"
+    },
+    "lean/src/Formalism/ThetaLiftIndependence/Statement.lean": {
+      "lines": 301,
+      "sha256": "152e9f5bc1edaaa4f87f9d744808443e06e84c6f943938d03193729d2629255e"
+    },
+    "lean/src/GroundTheory/AutomorphicForms/AdelicDixmierMalliavinProduct.lean": {
+      "lines": 409,
+      "sha256": "f91035bc48960a5b86b6d593b321ee659ce2ba5616df834cfcfe83c9007e5adc"
+    },
+    "lean/src/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean": {
+      "lines": 72,
+      "sha256": "fe0315daadc59bc5e90cbc1dbbb6872d72724c53462ab865d4ff0d0051d1a05e"
+    },
+    "lean/src/GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/C2ConvergenceHypothesesNonempty.lean": {
+      "lines": 65,
+      "sha256": "615657346e33947c437b87e43059b031d0535d5c9a83afdd11a41133a2e9ae37"
+    },
+    "lean/src/GroundTheory/ProfiniteCohomology/AdditiveHilbert.lean": {
+      "lines": 101,
+      "sha256": "0423045b8ba6b603105d927022785b4204c0a9280f725ab890fb770cf1903375"
+    },
+    "lean/src/Main.lean": {
+      "lines": 12,
+      "sha256": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939"
+    },
+    "lean/src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ArakelovVolumes/UpperBounds/DivStatementPfLC.lean": {
+      "lines": 91,
+      "sha256": "88575ec7656e40439c78c9fa128c3946ee2ffa2463572cc451f69182a7f20a01"
+    },
+    "lean/src/Supplements/Kernels/MainTheorems.lean": {
+      "lines": 16,
+      "sha256": "1e734200b9b6a6d2a968743bd0c433d614bd6606cf538ac6d4f0ff70044dde53"
+    }
+  }
+}
