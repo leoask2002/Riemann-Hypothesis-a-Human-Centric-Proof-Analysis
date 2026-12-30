@@ -19,3 +19,13 @@ python3 rebuild_edition16.py Edition-16-complete.zip edition16-build edition16-e
 This verifies the checksums at both archive levels, runs the GitHub and source-bundle test suites, regenerates the four historical outputs, rebuilds the PDF and compares the normalized extracted text of all 82 pages. The report is `edition16-build/cloud-build-receipt.json`. It records file and build verification. The original theorem proof and the editorial classifications have their own verification scope.
 
 Keep recovery databases, private material, and large workspace artifacts in the project's private archive. Supply a checksum manifest with the part files and restore them to a separate directory.
+
+## Compile the build-only source from GitHub
+
+This branch also carries the frozen compact LaTeX archive. It contains `main.tex` and ten vector figures. The 82 expected page-text hashes were generated with pypdf 6.21.4 from the frozen PDF.
+
+```bash
+python3 manuscript/cloud/build_compact.py ../edition16-evidence ../edition16-cloud-build
+```
+
+The receipt is `../edition16-cloud-build/build-receipt.json`. The full archive, review materials and working tree remain in private storage.
