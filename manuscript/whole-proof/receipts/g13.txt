@@ -1,0 +1,4 @@
+cyclic elements 4656
+finite selection problems 256
+two-prime valuation pairs 59049
+90 even indices through 180, final denominator 7225713885390

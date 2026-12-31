@@ -1,0 +1,4 @@
+s=1  monomials=6  constraints=6  cost=16/5
+s=2  monomials=20  constraints=18  cost=14/5
+s=3  monomials=35  constraints=36  cost=46/15
+18/18 vanishing constraints satisfied on the supplied polynomial

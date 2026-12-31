@@ -1,0 +1,137 @@
+{
+  "legs": {
+    "distinct_edges_checked": 202,
+    "occurrences": {
+      "type_or_value": 336,
+      "value": 337
+    },
+    "owner_disagreements": [
+      [
+        "G19",
+        2,
+        3,
+        3
+      ],
+      [
+        "G20",
+        2,
+        3,
+        3
+      ]
+    ]
+  },
+  "exceptions": [
+    [
+      "folded_only",
+      "outside_owned_no_shared",
+      1272
+    ],
+    [
+      "folded_only",
+      "shared_only",
+      839
+    ],
+    [
+      "mask_difference",
+      "different_roots",
+      1
+    ],
+    [
+      "no_same_file_name",
+      "exact_kernel_only",
+      6
+    ],
+    [
+      "no_same_file_name",
+      "name_elsewhere",
+      49
+    ],
+    [
+      "no_same_file_name",
+      "no_exact_kernel",
+      14
+    ],
+    [
+      "shore_only",
+      "name_elsewhere",
+      49
+    ],
+    [
+      "shore_only",
+      "owner_only",
+      40
+    ]
+  ],
+  "flags": [
+    {
+      "scope": "owned",
+      "n": 804912,
+      "definition_rows": 6694,
+      "statement_rows": 167248,
+      "restatements": 183,
+      "named_statements": 169,
+      "binder_rows": 64689,
+      "deadlet_rows": 65002,
+      "dropped_binder": 494,
+      "dropped_deadlet": 2147
+    },
+    {
+      "scope": "anchors",
+      "n": 157,
+      "definition_rows": 0,
+      "statement_rows": 14,
+      "restatements": 0,
+      "named_statements": 6,
+      "binder_rows": 17,
+      "deadlet_rows": 17,
+      "dropped_binder": 0,
+      "dropped_deadlet": 0
+    },
+    {
+      "scope": "priority",
+      "n": 19,
+      "definition_rows": 0,
+      "statement_rows": 1,
+      "restatements": 0,
+      "named_statements": 2,
+      "binder_rows": 3,
+      "deadlet_rows": 3,
+      "dropped_binder": 0,
+      "dropped_deadlet": 0
+    },
+    {
+      "scope": "displayed",
+      "n": 227,
+      "definition_rows": 0,
+      "statement_rows": 26,
+      "restatements": 0,
+      "named_statements": 7,
+      "binder_rows": 22,
+      "deadlet_rows": 22,
+      "dropped_binder": 0,
+      "dropped_deadlet": 0
+    }
+  ],
+  "arithmetic_uses": [
+    [
+      1272096,
+      504823,
+      "value"
+    ],
+    [
+      1272109,
+      1272096,
+      "value"
+    ],
+    [
+      1360100,
+      1360096,
+      "value"
+    ],
+    [
+      1360158,
+      1360100,
+      "value"
+    ]
+  ]
+}

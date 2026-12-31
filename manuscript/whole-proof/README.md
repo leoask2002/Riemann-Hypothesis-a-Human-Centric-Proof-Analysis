@@ -2,6 +2,10 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## Priority audit
+
+[Read the latest results and exact gaps](priority.md) or open the [11 priority rows](receipts/priorities.csv). The [G31 calculation](g31-smith.md) gives the full local Smith orders at one position and [two positions sharing a start](g31-pairs.md). The [G13 reduction](g13.md) gives a test for the least sufficient integer. The [connection checks](priority-replay.md) follow all 100 annotated entries and retain all 2,270 projection differences. [Ten additional comparisons and provenance checks](priority-sources.csv) leave the fixed scores intact.
+
 ## A short route through the evidence
 
 1. [Five conclusions from a shared hypothesis](endpoints.md) and the [25-row register](endpoints.csv). Both zeta exports use the same proof. A different zeta proof is constructed inside a record whose consumer keeps only the strip result. A shared arithmetic helper explains why a graph can suggest that three L-function statements use the zeta proposition.
