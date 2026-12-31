@@ -1,0 +1,119 @@
+{
+  "type_or_value": {
+    "forwarding": {
+      "direct": 1
+    },
+    "junction": {
+      "converge": 20,
+      "direct": 8,
+      "forward": 9,
+      "reverse": 2,
+      "reverse_direct": 1,
+      "same": 4,
+      "separate": 1
+    },
+    "operation": {
+      "converge": 8,
+      "direct": 70,
+      "forward": 8
+    }
+  },
+  "direct_labels": 63,
+  "different_direct_masks": [
+    "G20",
+    "G50"
+  ],
+  "value": {
+    "forwarding": {
+      "direct": 1
+    },
+    "junction": {
+      "converge": 21,
+      "direct": 7,
+      "forward": 9,
+      "reverse": 2,
+      "reverse_direct": 1,
+      "same": 4,
+      "separate": 1
+    },
+    "operation": {
+      "converge": 8,
+      "direct": 70,
+      "forward": 8
+    }
+  },
+  "nodes_shown": 227,
+  "internal_pairs": 14180138,
+  "cuts": [
+    {
+      "test": "uncut",
+      "labels": 0,
+      "pairs": 0,
+      "present": 0,
+      "project_constants": 1265264,
+      "common": 1265235,
+      "lost": 0,
+      "root_1": 1265241,
+      "root_2": 1265243,
+      "root_4": 1265238,
+      "root_8": 1265249,
+      "root_16": 1265241
+    },
+    {
+      "test": "earlier_58",
+      "labels": 58,
+      "pairs": 56,
+      "present": 54,
+      "project_constants": 702326,
+      "common": 0,
+      "lost": 562938,
+      "root_1": 702305,
+      "root_2": 702307,
+      "root_4": 3,
+      "root_8": 702315,
+      "root_16": 702309
+    },
+    {
+      "test": "operations",
+      "labels": 62,
+      "pairs": 60,
+      "present": 58,
+      "project_constants": 802597,
+      "common": 0,
+      "lost": 462667,
+      "root_1": 802576,
+      "root_2": 802578,
+      "root_4": 3,
+      "root_8": 802586,
+      "root_16": 802580
+    },
+    {
+      "test": "all_63",
+      "labels": 63,
+      "pairs": 61,
+      "present": 59,
+      "project_constants": 702320,
+      "common": 0,
+      "lost": 562944,
+      "root_1": 702299,
+      "root_2": 702301,
+      "root_4": 3,
+      "root_8": 702309,
+      "root_16": 702303
+    },
+    {
+      "test": "priority_five",
+      "labels": 5,
+      "pairs": 5,
+      "present": 5,
+      "project_constants": 1263409,
+      "common": 1263380,
+      "lost": 1855,
+      "root_1": 1263386,
+      "root_2": 1263388,
+      "root_4": 1263383,
+      "root_8": 1263394,
+      "root_16": 1263386
+    }
+  ]
+}
