@@ -1,0 +1,129 @@
+{
+  "screened": 4073,
+  "accepted": 3390,
+  "input_occurrences": 12767,
+  "shape": {
+    "flat": 3137,
+    "nested": 253
+  },
+  "rejections": {
+    "ambiguous or absent": 2,
+    "command boundary": 17,
+    "count": 5,
+    "non-theorem input": 416,
+    "syntax": 243
+  },
+  "roles": [
+    [
+      "argument",
+      "already",
+      1
+    ],
+    [
+      "argument",
+      "successor",
+      5711
+    ],
+    [
+      "argument",
+      "unconfirmed",
+      3664
+    ],
+    [
+      "body relay",
+      "already",
+      1117
+    ],
+    [
+      "body relay",
+      "successor",
+      37784
+    ],
+    [
+      "body relay",
+      "unconfirmed",
+      4196
+    ],
+    [
+      "head",
+      "successor",
+      3079
+    ],
+    [
+      "head",
+      "unconfirmed",
+      311
+    ],
+    [
+      "named proposition",
+      "already",
+      1124
+    ],
+    [
+      "named proposition",
+      "successor",
+      10123
+    ],
+    [
+      "named proposition",
+      "unconfirmed",
+      11588
+    ]
+  ],
+  "pair_additions": 56697,
+  "previous_pair_gap": 8195353,
+  "remaining_pair_gap": 8138656,
+  "named_types": [
+    [
+      "def",
+      "mathlib",
+      2,
+      0
+    ],
+    [
+      "def",
+      "project",
+      22799,
+      22799
+    ],
+    [
+      "inductive",
+      "project",
+      36,
+      36
+    ]
+  ],
+  "syntax_within_reading": 3,
+  "declaration_scopes": {
+    "application syntax": 3375,
+    "pending": 758154,
+    "source reading": 109
+  },
+  "applications_by_depth": [
+    [
+      1,
+      3137,
+      28
+    ],
+    [
+      2,
+      203,
+      22
+    ],
+    [
+      3,
+      38,
+      18
+    ],
+    [
+      4,
+      10,
+      30
+    ],
+    [
+      5,
+      2,
+      15
+    ]
+  ]
+}

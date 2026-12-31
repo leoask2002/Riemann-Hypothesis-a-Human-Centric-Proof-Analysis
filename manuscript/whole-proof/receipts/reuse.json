@@ -1,0 +1,1840 @@
+{
+  "fixed": {
+    "eligible": 55,
+    "maximum": 39,
+    "chosen": [
+      "A01",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A09",
+      "A10",
+      "A12",
+      "A13",
+      "A16",
+      "A17",
+      "A21",
+      "G01",
+      "G02",
+      "G04",
+      "G05",
+      "G06",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G25",
+      "G26",
+      "G27",
+      "G30",
+      "G31",
+      "G33",
+      "G49"
+    ],
+    "conflicts": [
+      {
+        "members": [
+          "A01",
+          "A02",
+          "A03",
+          "A12",
+          "A15"
+        ],
+        "selected": [
+          "A01",
+          "A03",
+          "A12"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A04",
+          "A06",
+          "A11",
+          "A14",
+          "G03"
+        ],
+        "selected": [
+          "A04",
+          "A06"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A05",
+          "A08",
+          "A19",
+          "A20",
+          "G34"
+        ],
+        "selected": [
+          "A05"
+        ],
+        "counts": [
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A17",
+          "A18"
+        ],
+        "selected": [
+          "A17"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G04",
+          "G51"
+        ],
+        "selected": [
+          "G04"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G11",
+          "G13",
+          "G29"
+        ],
+        "selected": [
+          "G11",
+          "G13"
+        ],
+        "counts": [
+          1,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G15",
+          "G35"
+        ],
+        "selected": [
+          "G15"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G19",
+          "G24"
+        ],
+        "selected": [
+          "G19"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G20",
+          "G23",
+          "G32"
+        ],
+        "selected": [
+          "G20"
+        ],
+        "counts": [
+          1,
+          3,
+          0,
+          0
+        ]
+      }
+    ],
+    "keys": {
+      "A01": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf"
+      ],
+      "A02": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A03": [
+        "https://arxiv.org/abs/1806.04930",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A04": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf"
+      ],
+      "A05": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A06": [
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf"
+      ],
+      "A07": [
+        "https://people.math.ethz.ch/~kowalske/ik-ant-exp-sums.pdf",
+        "https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf"
+      ],
+      "A08": [
+        "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "A09": [
+        "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+        "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf"
+      ],
+      "A10": [
+        "https://arxiv.org/abs/2202.01837",
+        "https://www.impan.pl/shop/publication/transaction/download/product/90907"
+      ],
+      "A11": [
+        "https://archive.numdam.org/articles/10.5802/jtnb.940/",
+        "https://arxiv.org/abs/1512.03144"
+      ],
+      "A12": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://doi.org/10.1016/j.jmaa.2017.02.071"
+      ],
+      "A13": [
+        "https://algo.inria.fr/flajolet/Publications/book.pdf",
+        "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf"
+      ],
+      "A14": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1"
+      ],
+      "A15": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A16": [
+        "https://arxiv.org/abs/0808.1408",
+        "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf"
+      ],
+      "A17": [
+        "https://numdam.org/item/10.5802/jtnb.1162.pdf",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A18": [
+        "https://arxiv.org/abs/math/0507502",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A19": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf"
+      ],
+      "A20": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A21": [
+        "https://arxiv.org/pdf/1704.06103",
+        "https://d-nb.info/1049238613/34"
+      ],
+      "G01": [
+        "https://arxiv.org/pdf/1103.3384",
+        "https://ems.press/content/book-chapter-files/27328"
+      ],
+      "G02": [
+        "https://arxiv.org/abs/1311.4600",
+        "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf"
+      ],
+      "G03": [
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf",
+        "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C"
+      ],
+      "G04": [
+        "https://arxiv.org/abs/1206.0882",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ],
+      "G05": [
+        "https://arxiv.org/abs/1105.2242",
+        "https://math.berkeley.edu/~swshin/StableGal.pdf"
+      ],
+      "G06": [
+        "https://numdam.org/item/10.24033/asens.1277.pdf",
+        "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/"
+      ],
+      "G08": [
+        "https://arxiv.org/abs/1709.06913",
+        "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+      ],
+      "G09": [
+        "https://annals.math.princeton.edu/1979/190-2/p05",
+        "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en"
+      ],
+      "G10": [
+        "https://arxiv.org/pdf/1003.4393",
+        "https://koreascience.or.kr/article/JAKO201510534325800.pdf"
+      ],
+      "G11": [
+        "https://arxiv.org/abs/1207.1651",
+        "https://arxiv.org/abs/math/0405392"
+      ],
+      "G12": [
+        "https://arxiv.org/pdf/1309.2373",
+        "https://prange.perso.math.cnrs.fr/papers/quantconc.pdf"
+      ],
+      "G13": [
+        "https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf",
+        "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+      ],
+      "G14": [
+        "https://doi.org/10.1090/S0025-5718-06-01887-4",
+        "https://jvoight.github.io/articles/higherrel-062618.pdf"
+      ],
+      "G15": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+      ],
+      "G16": [
+        "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+        "https://www.cs.bgu.ac.il/~elkinm/progfree_math.pdf"
+      ],
+      "G17": [
+        "https://arxiv.org/pdf/1207.2936",
+        "https://arxiv.org/pdf/math/0208060"
+      ],
+      "G19": [
+        "https://arxiv.org/pdf/1409.6824",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G20": [
+        "https://annals.math.princeton.edu/2014/180-3/p04",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G21": [
+        "https://arxiv.org/pdf/1704.00701",
+        "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf"
+      ],
+      "G22": [
+        "https://arxiv.org/pdf/0903.1409",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gurevichhadani2.pdf"
+      ],
+      "G23": [
+        "https://arxiv.org/pdf/1207.4709",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G24": [
+        "https://arxiv.org/abs/1911.02342",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G25": [
+        "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf",
+        "https://link.springer.com/article/10.1007/s40993-018-0150-x"
+      ],
+      "G26": [
+        "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+        "https://www.numdam.org/item/ASENS_2013_4_46_4_549_0/"
+      ],
+      "G27": [
+        "https://arxiv.org/abs/1401.5772",
+        "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf"
+      ],
+      "G29": [
+        "https://arxiv.org/abs/math/0405392",
+        "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+      ],
+      "G30": [
+        "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf",
+        "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf"
+      ],
+      "G31": [
+        "https://arxiv.org/pdf/1211.3110",
+        "https://doi.org/10.4064/aa-42-1-97-100"
+      ],
+      "G32": [
+        "https://arxiv.org/pdf/2206.00412",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G33": [
+        "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+        "https://www.math.uwaterloo.ca/~mrubinst/publications/Chebyshev.pdf"
+      ],
+      "G34": [
+        "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "G35": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://arxiv.org/abs/0903.3591"
+      ],
+      "G49": [
+        "https://authors.library.caltech.edu/records/jhnm6-zqs39",
+        "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf"
+      ],
+      "G51": [
+        "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ]
+    }
+  },
+  "early": {
+    "eligible": 52,
+    "maximum": 38,
+    "chosen": [
+      "A01",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A09",
+      "A12",
+      "A13",
+      "A16",
+      "A17",
+      "A21",
+      "G01",
+      "G02",
+      "G04",
+      "G05",
+      "G06",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G26",
+      "G30",
+      "G31",
+      "G33",
+      "G49",
+      "R02",
+      "R03",
+      "R05",
+      "R07",
+      "R08"
+    ],
+    "conflicts": [
+      {
+        "members": [
+          "A01",
+          "A02",
+          "A03",
+          "A12",
+          "A15"
+        ],
+        "selected": [
+          "A01",
+          "A03",
+          "A12"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A04",
+          "A06",
+          "A11",
+          "A14",
+          "G03"
+        ],
+        "selected": [
+          "A04",
+          "A06"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A05",
+          "A08",
+          "A19",
+          "A20",
+          "G34"
+        ],
+        "selected": [
+          "A05"
+        ],
+        "counts": [
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A17",
+          "A18"
+        ],
+        "selected": [
+          "A17"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G04",
+          "G51"
+        ],
+        "selected": [
+          "G04"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G15",
+          "G35"
+        ],
+        "selected": [
+          "G15"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G19",
+          "G24"
+        ],
+        "selected": [
+          "G19"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G20",
+          "G23"
+        ],
+        "selected": [
+          "G20"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      }
+    ],
+    "keys": {
+      "A01": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf"
+      ],
+      "A02": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A03": [
+        "https://arxiv.org/abs/1806.04930",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A04": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf"
+      ],
+      "A05": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A06": [
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf"
+      ],
+      "A08": [
+        "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "A09": [
+        "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+        "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf"
+      ],
+      "A11": [
+        "https://archive.numdam.org/articles/10.5802/jtnb.940/",
+        "https://arxiv.org/abs/1512.03144"
+      ],
+      "A12": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://doi.org/10.1016/j.jmaa.2017.02.071"
+      ],
+      "A13": [
+        "https://algo.inria.fr/flajolet/Publications/book.pdf",
+        "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf"
+      ],
+      "A14": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1"
+      ],
+      "A15": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A16": [
+        "https://arxiv.org/abs/0808.1408",
+        "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf"
+      ],
+      "A17": [
+        "https://numdam.org/item/10.5802/jtnb.1162.pdf",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A18": [
+        "https://arxiv.org/abs/math/0507502",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A19": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf"
+      ],
+      "A20": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A21": [
+        "https://arxiv.org/pdf/1704.06103",
+        "https://d-nb.info/1049238613/34"
+      ],
+      "G01": [
+        "https://arxiv.org/pdf/1103.3384",
+        "https://ems.press/content/book-chapter-files/27328"
+      ],
+      "G02": [
+        "https://arxiv.org/abs/1311.4600",
+        "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf"
+      ],
+      "G03": [
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf",
+        "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C"
+      ],
+      "G04": [
+        "https://arxiv.org/abs/1206.0882",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ],
+      "G05": [
+        "https://arxiv.org/abs/1105.2242",
+        "https://math.berkeley.edu/~swshin/StableGal.pdf"
+      ],
+      "G06": [
+        "https://numdam.org/item/10.24033/asens.1277.pdf",
+        "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/"
+      ],
+      "G08": [
+        "https://arxiv.org/abs/1709.06913",
+        "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+      ],
+      "G09": [
+        "https://annals.math.princeton.edu/1979/190-2/p05",
+        "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en"
+      ],
+      "G10": [
+        "https://arxiv.org/pdf/1003.4393",
+        "https://koreascience.or.kr/article/JAKO201510534325800.pdf"
+      ],
+      "G11": [
+        "https://arxiv.org/abs/1207.1651",
+        "https://arxiv.org/abs/math/0405392"
+      ],
+      "G14": [
+        "https://doi.org/10.1090/S0025-5718-06-01887-4",
+        "https://jvoight.github.io/articles/higherrel-062618.pdf"
+      ],
+      "G15": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+      ],
+      "G16": [
+        "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+        "https://www.cs.bgu.ac.il/~elkinm/progfree_math.pdf"
+      ],
+      "G17": [
+        "https://arxiv.org/pdf/1207.2936",
+        "https://arxiv.org/pdf/math/0208060"
+      ],
+      "G19": [
+        "https://arxiv.org/pdf/1409.6824",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G20": [
+        "https://annals.math.princeton.edu/2014/180-3/p04",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G21": [
+        "https://arxiv.org/pdf/1704.00701",
+        "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf"
+      ],
+      "G22": [
+        "https://arxiv.org/pdf/0903.1409",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gurevichhadani2.pdf"
+      ],
+      "G23": [
+        "https://arxiv.org/pdf/1207.4709",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G24": [
+        "https://arxiv.org/abs/1911.02342",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G26": [
+        "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+        "https://www.numdam.org/item/ASENS_2013_4_46_4_549_0/"
+      ],
+      "G30": [
+        "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf",
+        "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf"
+      ],
+      "G31": [
+        "https://arxiv.org/pdf/1211.3110",
+        "https://doi.org/10.4064/aa-42-1-97-100"
+      ],
+      "G33": [
+        "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+        "https://www.math.uwaterloo.ca/~mrubinst/publications/Chebyshev.pdf"
+      ],
+      "G34": [
+        "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "G35": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://arxiv.org/abs/0903.3591"
+      ],
+      "G49": [
+        "https://authors.library.caltech.edu/records/jhnm6-zqs39",
+        "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf"
+      ],
+      "G51": [
+        "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ],
+      "R02": [
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/algebra.tex",
+        "https://www.math.mcgill.ca/goren/PAPERSpublic/Hasse.pdf"
+      ],
+      "R03": [
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/constructions.tex",
+        "https://www.numdam.org/item/PMIHES_1960__4__5_0.pdf"
+      ],
+      "R05": [
+        "https://doi.org/10.1090/S0002-9947-1945-0011680-8",
+        "https://github.com/math-comp/odd-order/blob/4975ca9d873c48526efa56de34279d0f302389c4/theories/BGsection2.v"
+      ],
+      "R07": [
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/chow.tex",
+        "https://www.jstor.org/stable/108738"
+      ],
+      "R08": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v170-n3-p03-p.pdf",
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/examples-defos.tex"
+      ]
+    }
+  },
+  "all": {
+    "eligible": 65,
+    "maximum": 49,
+    "chosen": [
+      "A01",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A09",
+      "A10",
+      "A12",
+      "A13",
+      "A16",
+      "A17",
+      "A21",
+      "G01",
+      "G02",
+      "G04",
+      "G05",
+      "G06",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G25",
+      "G26",
+      "G27",
+      "G30",
+      "G31",
+      "G33",
+      "G49",
+      "G50",
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08"
+    ],
+    "conflicts": [
+      {
+        "members": [
+          "A01",
+          "A02",
+          "A03",
+          "A12",
+          "A15"
+        ],
+        "selected": [
+          "A01",
+          "A03",
+          "A12"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A04",
+          "A06",
+          "A11",
+          "A14",
+          "G03"
+        ],
+        "selected": [
+          "A04",
+          "A06"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A05",
+          "A08",
+          "A19",
+          "A20",
+          "G34"
+        ],
+        "selected": [
+          "A05"
+        ],
+        "counts": [
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A17",
+          "A18"
+        ],
+        "selected": [
+          "A17"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G04",
+          "G51"
+        ],
+        "selected": [
+          "G04"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G11",
+          "G13",
+          "G29"
+        ],
+        "selected": [
+          "G11",
+          "G13"
+        ],
+        "counts": [
+          1,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G15",
+          "G35"
+        ],
+        "selected": [
+          "G15"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G19",
+          "G24"
+        ],
+        "selected": [
+          "G19"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G20",
+          "G23",
+          "G32",
+          "R06"
+        ],
+        "selected": [
+          "G20",
+          "R06"
+        ],
+        "counts": [
+          1,
+          4,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "keys": {
+      "A01": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf"
+      ],
+      "A02": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A03": [
+        "https://arxiv.org/abs/1806.04930",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A04": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf"
+      ],
+      "A05": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A06": [
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf"
+      ],
+      "A07": [
+        "https://people.math.ethz.ch/~kowalske/ik-ant-exp-sums.pdf",
+        "https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf"
+      ],
+      "A08": [
+        "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "A09": [
+        "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+        "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf"
+      ],
+      "A10": [
+        "https://arxiv.org/abs/2202.01837",
+        "https://www.impan.pl/shop/publication/transaction/download/product/90907"
+      ],
+      "A11": [
+        "https://archive.numdam.org/articles/10.5802/jtnb.940/",
+        "https://arxiv.org/abs/1512.03144"
+      ],
+      "A12": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://doi.org/10.1016/j.jmaa.2017.02.071"
+      ],
+      "A13": [
+        "https://algo.inria.fr/flajolet/Publications/book.pdf",
+        "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf"
+      ],
+      "A14": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1"
+      ],
+      "A15": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A16": [
+        "https://arxiv.org/abs/0808.1408",
+        "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf"
+      ],
+      "A17": [
+        "https://numdam.org/item/10.5802/jtnb.1162.pdf",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A18": [
+        "https://arxiv.org/abs/math/0507502",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A19": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf"
+      ],
+      "A20": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A21": [
+        "https://arxiv.org/pdf/1704.06103",
+        "https://d-nb.info/1049238613/34"
+      ],
+      "G01": [
+        "https://arxiv.org/pdf/1103.3384",
+        "https://ems.press/content/book-chapter-files/27328"
+      ],
+      "G02": [
+        "https://arxiv.org/abs/1311.4600",
+        "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf"
+      ],
+      "G03": [
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf",
+        "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C"
+      ],
+      "G04": [
+        "https://arxiv.org/abs/1206.0882",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ],
+      "G05": [
+        "https://arxiv.org/abs/1105.2242",
+        "https://math.berkeley.edu/~swshin/StableGal.pdf"
+      ],
+      "G06": [
+        "https://numdam.org/item/10.24033/asens.1277.pdf",
+        "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/"
+      ],
+      "G08": [
+        "https://arxiv.org/abs/1709.06913",
+        "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+      ],
+      "G09": [
+        "https://annals.math.princeton.edu/1979/190-2/p05",
+        "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en"
+      ],
+      "G10": [
+        "https://arxiv.org/pdf/1003.4393",
+        "https://koreascience.or.kr/article/JAKO201510534325800.pdf"
+      ],
+      "G11": [
+        "https://arxiv.org/abs/1207.1651",
+        "https://arxiv.org/abs/math/0405392"
+      ],
+      "G12": [
+        "https://arxiv.org/pdf/1309.2373",
+        "https://prange.perso.math.cnrs.fr/papers/quantconc.pdf"
+      ],
+      "G13": [
+        "https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf",
+        "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+      ],
+      "G14": [
+        "https://doi.org/10.1090/S0025-5718-06-01887-4",
+        "https://jvoight.github.io/articles/higherrel-062618.pdf"
+      ],
+      "G15": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+      ],
+      "G16": [
+        "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+        "https://www.cs.bgu.ac.il/~elkinm/progfree_math.pdf"
+      ],
+      "G17": [
+        "https://arxiv.org/pdf/1207.2936",
+        "https://arxiv.org/pdf/math/0208060"
+      ],
+      "G18": [
+        "https://github.com/kedlaya/cft/blob/eac0c4f90684bd194427fc48bd33164188c8ba06/ptx/sec_kronweb.ptx",
+        "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf"
+      ],
+      "G19": [
+        "https://arxiv.org/pdf/1409.6824",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G20": [
+        "https://annals.math.princeton.edu/2014/180-3/p04",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G21": [
+        "https://arxiv.org/pdf/1704.00701",
+        "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf"
+      ],
+      "G22": [
+        "https://arxiv.org/pdf/0903.1409",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gurevichhadani2.pdf"
+      ],
+      "G23": [
+        "https://arxiv.org/pdf/1207.4709",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G24": [
+        "https://arxiv.org/abs/1911.02342",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G25": [
+        "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf",
+        "https://link.springer.com/article/10.1007/s40993-018-0150-x"
+      ],
+      "G26": [
+        "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+        "https://www.numdam.org/item/ASENS_2013_4_46_4_549_0/"
+      ],
+      "G27": [
+        "https://arxiv.org/abs/1401.5772",
+        "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf"
+      ],
+      "G29": [
+        "https://arxiv.org/abs/math/0405392",
+        "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+      ],
+      "G30": [
+        "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf",
+        "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf"
+      ],
+      "G31": [
+        "https://arxiv.org/pdf/1211.3110",
+        "https://doi.org/10.4064/aa-42-1-97-100"
+      ],
+      "G32": [
+        "https://arxiv.org/pdf/2206.00412",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G33": [
+        "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+        "https://www.math.uwaterloo.ca/~mrubinst/publications/Chebyshev.pdf"
+      ],
+      "G34": [
+        "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "G35": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://arxiv.org/abs/0903.3591"
+      ],
+      "G49": [
+        "https://authors.library.caltech.edu/records/jhnm6-zqs39",
+        "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf"
+      ],
+      "G50": [
+        "https://arxiv.org/abs/1205.6025",
+        "https://github.com/oscar-system/Oscar.jl/blob/a148cee0f8990e9dae30bd36a610f314dc505d0a/experimental/QuadFormAndIsom/src/enumeration.jl"
+      ],
+      "G51": [
+        "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ],
+      "R01": [
+        "https://github.com/leanprover-community/mathlib3/blob/85e3c05a94b27c84dc6f234cf88326d5e0096ec3/src/ring_theory/ideal/norm.lean",
+        "https://wstein.org/edu/Fall2003/252/references/Atiyah-MacDonald/Atiyah-McDonald-Commutative_Algebra.pdf"
+      ],
+      "R02": [
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/algebra.tex",
+        "https://www.math.mcgill.ca/goren/PAPERSpublic/Hasse.pdf"
+      ],
+      "R03": [
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/constructions.tex",
+        "https://www.numdam.org/item/PMIHES_1960__4__5_0.pdf"
+      ],
+      "R04": [
+        "https://arxiv.org/pdf/1612.07142",
+        "https://github.com/leanprover-community/mathlib4/blob/81a5aaaa78feb2bebe504ec4ba2fa42064f2484f/Mathlib/Analysis/CStarAlgebra/Unitary/Span.lean"
+      ],
+      "R05": [
+        "https://doi.org/10.1090/S0002-9947-1945-0011680-8",
+        "https://github.com/math-comp/odd-order/blob/4975ca9d873c48526efa56de34279d0f302389c4/theories/BGsection2.v"
+      ],
+      "R06": [
+        "https://arxiv.org/pdf/1207.4709",
+        "https://github.com/leanprover-community/mathlib4/blob/73946d00b846cb2658bdf7ada46ce00aa1d76928/Mathlib/NumberTheory/LSeries/HurwitzZetaOdd.lean"
+      ],
+      "R07": [
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/chow.tex",
+        "https://www.jstor.org/stable/108738"
+      ],
+      "R08": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v170-n3-p03-p.pdf",
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/examples-defos.tex"
+      ]
+    }
+  },
+  "github_project": {
+    "eligible": 65,
+    "maximum": 45,
+    "chosen": [
+      "A01",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A09",
+      "A10",
+      "A12",
+      "A13",
+      "A16",
+      "A17",
+      "A21",
+      "G01",
+      "G02",
+      "G04",
+      "G05",
+      "G06",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G25",
+      "G26",
+      "G27",
+      "G30",
+      "G31",
+      "G33",
+      "G49",
+      "G50",
+      "R01",
+      "R02",
+      "R04",
+      "R05"
+    ],
+    "conflicts": [
+      {
+        "members": [
+          "A01",
+          "A02",
+          "A03",
+          "A12",
+          "A15"
+        ],
+        "selected": [
+          "A01",
+          "A03",
+          "A12"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A04",
+          "A06",
+          "A11",
+          "A14",
+          "G03"
+        ],
+        "selected": [
+          "A04",
+          "A06"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A05",
+          "A08",
+          "A19",
+          "A20",
+          "G34"
+        ],
+        "selected": [
+          "A05"
+        ],
+        "counts": [
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "A17",
+          "A18"
+        ],
+        "selected": [
+          "A17"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G04",
+          "G51"
+        ],
+        "selected": [
+          "G04"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G11",
+          "G13",
+          "G29"
+        ],
+        "selected": [
+          "G11",
+          "G13"
+        ],
+        "counts": [
+          1,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G15",
+          "G35"
+        ],
+        "selected": [
+          "G15"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G19",
+          "G24"
+        ],
+        "selected": [
+          "G19"
+        ],
+        "counts": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "members": [
+          "G20",
+          "G23",
+          "G32",
+          "R04",
+          "R06"
+        ],
+        "selected": [
+          "G20",
+          "R04"
+        ],
+        "counts": [
+          1,
+          5,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "members": [
+          "R02",
+          "R03",
+          "R07",
+          "R08"
+        ],
+        "selected": [
+          "R02"
+        ],
+        "counts": [
+          1,
+          4,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "keys": {
+      "A01": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1987.Kaczorowski_2.pdf"
+      ],
+      "A02": [
+        "https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A03": [
+        "https://arxiv.org/abs/1806.04930",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A04": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf"
+      ],
+      "A05": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A06": [
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1",
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf"
+      ],
+      "A07": [
+        "https://people.math.ethz.ch/~kowalske/ik-ant-exp-sums.pdf",
+        "https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf"
+      ],
+      "A08": [
+        "https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "A09": [
+        "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+        "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf"
+      ],
+      "A10": [
+        "https://arxiv.org/abs/2202.01837",
+        "https://www.impan.pl/shop/publication/transaction/download/product/90907"
+      ],
+      "A11": [
+        "https://archive.numdam.org/articles/10.5802/jtnb.940/",
+        "https://arxiv.org/abs/1512.03144"
+      ],
+      "A12": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://doi.org/10.1016/j.jmaa.2017.02.071"
+      ],
+      "A13": [
+        "https://algo.inria.fr/flajolet/Publications/book.pdf",
+        "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf"
+      ],
+      "A14": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://doi.org/10.1016/0022-314X%2884%2990089-1"
+      ],
+      "A15": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A16": [
+        "https://arxiv.org/abs/0808.1408",
+        "https://www.math.stonybrook.edu/~moira/mat331-spr10/papers/1980%20NewmanSimple%20Analytic%20Proof%20of%20the.pdf"
+      ],
+      "A17": [
+        "https://numdam.org/item/10.5802/jtnb.1162.pdf",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A18": [
+        "https://arxiv.org/abs/math/0507502",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "A19": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://research-information.bris.ac.uk/files/67056136/platt_grh3.0.pdf"
+      ],
+      "A20": [
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf",
+        "https://web.williams.edu/Mathematics/sjmiller/public_html/1/addcomments/RiemannPaper_1859_EZeta.pdf"
+      ],
+      "A21": [
+        "https://arxiv.org/pdf/1704.06103",
+        "https://d-nb.info/1049238613/34"
+      ],
+      "G01": [
+        "https://arxiv.org/pdf/1103.3384",
+        "https://ems.press/content/book-chapter-files/27328"
+      ],
+      "G02": [
+        "https://arxiv.org/abs/1311.4600",
+        "https://virtualmath1.stanford.edu/~rltaylor/hecke.pdf"
+      ],
+      "G03": [
+        "https://uva.theopenscholar.com/files/ken-ono/files/062.pdf",
+        "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/variant-of-the-bombierivinogradov-theorem-in-short-intervals-and-some-questions-of-serre/C3FA83E31282228AF1A68E82832D4A4C"
+      ],
+      "G04": [
+        "https://arxiv.org/abs/1206.0882",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ],
+      "G05": [
+        "https://arxiv.org/abs/1105.2242",
+        "https://math.berkeley.edu/~swshin/StableGal.pdf"
+      ],
+      "G06": [
+        "https://numdam.org/item/10.24033/asens.1277.pdf",
+        "https://www.numdam.org/item/ASENS_1986_4_19_2_231_0/"
+      ],
+      "G08": [
+        "https://arxiv.org/abs/1709.06913",
+        "https://www.numdam.org/item/10.5802/jtnb.933.pdf"
+      ],
+      "G09": [
+        "https://annals.math.princeton.edu/1979/190-2/p05",
+        "https://www.jstage.jst.go.jp/article/tmj1949/31/1/31_1_91/_pdf/-char/en"
+      ],
+      "G10": [
+        "https://arxiv.org/pdf/1003.4393",
+        "https://koreascience.or.kr/article/JAKO201510534325800.pdf"
+      ],
+      "G11": [
+        "https://arxiv.org/abs/1207.1651",
+        "https://arxiv.org/abs/math/0405392"
+      ],
+      "G12": [
+        "https://arxiv.org/pdf/1309.2373",
+        "https://prange.perso.math.cnrs.fr/papers/quantconc.pdf"
+      ],
+      "G13": [
+        "https://matwbn.icm.edu.pl/ksiazki/aa/aa18/aa1819.pdf",
+        "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+      ],
+      "G14": [
+        "https://doi.org/10.1090/S0025-5718-06-01887-4",
+        "https://jvoight.github.io/articles/higherrel-062618.pdf"
+      ],
+      "G15": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://people.maths.ox.ac.uk/pila/Ovals.pdf"
+      ],
+      "G16": [
+        "https://pubmed.ncbi.nlm.nih.gov/16578230/",
+        "https://www.cs.bgu.ac.il/~elkinm/progfree_math.pdf"
+      ],
+      "G17": [
+        "https://arxiv.org/pdf/1207.2936",
+        "https://arxiv.org/pdf/math/0208060"
+      ],
+      "G18": [
+        "https://github.com/kedlaya/cft",
+        "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf"
+      ],
+      "G19": [
+        "https://arxiv.org/pdf/1409.6824",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G20": [
+        "https://annals.math.princeton.edu/2014/180-3/p04",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G21": [
+        "https://arxiv.org/pdf/1704.00701",
+        "https://www.numdam.org/article/CM_1980__41_2_207_0.pdf"
+      ],
+      "G22": [
+        "https://arxiv.org/pdf/0903.1409",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/gurevichhadani2.pdf"
+      ],
+      "G23": [
+        "https://arxiv.org/pdf/1207.4709",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G24": [
+        "https://arxiv.org/abs/1911.02342",
+        "https://www.math.toronto.edu/skudla/harris.kudla.III.final.pdf"
+      ],
+      "G25": [
+        "https://armana.perso.math.cnrs.fr/armana-wei-sturmtypeboundsoverfunctionfields.pdf",
+        "https://link.springer.com/article/10.1007/s40993-018-0150-x"
+      ],
+      "G26": [
+        "https://www.ams.org/journals/jams/1994-07-04/S0894-0347-1994-1260106-X/S0894-0347-1994-1260106-X.pdf",
+        "https://www.numdam.org/item/ASENS_2013_4_46_4_549_0/"
+      ],
+      "G27": [
+        "https://arxiv.org/abs/1401.5772",
+        "https://www.ihes.fr/~soule/documents/98-SuccessiveMinRevision4-27-21.pdf"
+      ],
+      "G29": [
+        "https://arxiv.org/abs/math/0405392",
+        "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+      ],
+      "G30": [
+        "https://webusers.imj-prg.fr/~huayi.chen/Recherche/effunifI.pdf",
+        "https://www.imo.universite-paris-saclay.fr/~jean-benoit.bost/Accueil_files/ICM06BostDef.pdf"
+      ],
+      "G31": [
+        "https://arxiv.org/pdf/1211.3110",
+        "https://doi.org/10.4064/aa-42-1-97-100"
+      ],
+      "G32": [
+        "https://arxiv.org/pdf/2206.00412",
+        "https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf"
+      ],
+      "G33": [
+        "https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf",
+        "https://www.math.uwaterloo.ca/~mrubinst/publications/Chebyshev.pdf"
+      ],
+      "G34": [
+        "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "G35": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v182-n1-p09-p.pdf",
+        "https://arxiv.org/abs/0903.3591"
+      ],
+      "G49": [
+        "https://authors.library.caltech.edu/records/jhnm6-zqs39",
+        "https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf"
+      ],
+      "G50": [
+        "https://arxiv.org/abs/1205.6025",
+        "https://github.com/oscar-system/Oscar.jl"
+      ],
+      "G51": [
+        "https://press.princeton.edu/books/paperback/9780691085180/simple-algebras-base-change-and-the-advanced-theory-of-the-trace",
+        "https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf"
+      ],
+      "R01": [
+        "https://github.com/leanprover-community/mathlib3",
+        "https://wstein.org/edu/Fall2003/252/references/Atiyah-MacDonald/Atiyah-McDonald-Commutative_Algebra.pdf"
+      ],
+      "R02": [
+        "https://github.com/stacks/stacks-project",
+        "https://www.math.mcgill.ca/goren/PAPERSpublic/Hasse.pdf"
+      ],
+      "R03": [
+        "https://github.com/stacks/stacks-project",
+        "https://www.numdam.org/item/PMIHES_1960__4__5_0.pdf"
+      ],
+      "R04": [
+        "https://arxiv.org/pdf/1612.07142",
+        "https://github.com/leanprover-community/mathlib4"
+      ],
+      "R05": [
+        "https://doi.org/10.1090/S0002-9947-1945-0011680-8",
+        "https://github.com/math-comp/odd-order"
+      ],
+      "R06": [
+        "https://arxiv.org/pdf/1207.4709",
+        "https://github.com/leanprover-community/mathlib4"
+      ],
+      "R07": [
+        "https://github.com/stacks/stacks-project",
+        "https://www.jstor.org/stable/108738"
+      ],
+      "R08": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v170-n3-p03-p.pdf",
+        "https://github.com/stacks/stacks-project"
+      ]
+    }
+  },
+  "whole": {
+    "eligible": 11,
+    "maximum": 11,
+    "chosen": [
+      "A04",
+      "A09",
+      "A10",
+      "A13",
+      "A15",
+      "A17",
+      "G18",
+      "G29",
+      "G34",
+      "R01",
+      "R03"
+    ],
+    "conflicts": [],
+    "keys": {
+      "A04": [
+        "https://arxiv.org/abs/1512.03144",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf"
+      ],
+      "A09": [
+        "https://www.fmi.uni-sofia.bg/sites/default/files/users/u847/gogpw.pdf",
+        "https://www.wias-berlin.de/people/schoenma/BelomestnyMaiSchoenmakers_16_05acc.pdf"
+      ],
+      "A10": [
+        "https://arxiv.org/abs/2202.01837",
+        "https://www.impan.pl/shop/publication/transaction/download/product/90907"
+      ],
+      "A13": [
+        "https://algo.inria.fr/flajolet/Publications/book.pdf",
+        "https://www.ccs.neu.edu/home/vip/teach/DiscreteMathACC/html/Honors/Herbert_Wilf_generating_functionology.pdf"
+      ],
+      "A15": [
+        "https://arxiv.org/abs/1912.00853",
+        "https://websites.umich.edu/~lagarias/doc/bombieri.pdf"
+      ],
+      "A17": [
+        "https://numdam.org/item/10.5802/jtnb.1162.pdf",
+        "https://www.ams.org/mcom/1984-42-165/S0025-5718-1984-0726004-6/S0025-5718-1984-0726004-6.pdf"
+      ],
+      "G18": [
+        "https://github.com/kedlaya/cft/blob/eac0c4f90684bd194427fc48bd33164188c8ba06/ptx/sec_kronweb.ptx",
+        "https://sites.math.rutgers.edu/~alexk/2023S572/Tate1950.pdf"
+      ],
+      "G29": [
+        "https://arxiv.org/abs/math/0405392",
+        "https://research.chalmers.se/publication/535246/file/535246_Fulltext.pdf"
+      ],
+      "G34": [
+        "https://doi.org/10.1090/S0002-9904-1949-09219-4",
+        "https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf"
+      ],
+      "R01": [
+        "https://github.com/leanprover-community/mathlib3/blob/85e3c05a94b27c84dc6f234cf88326d5e0096ec3/src/ring_theory/ideal/norm.lean",
+        "https://wstein.org/edu/Fall2003/252/references/Atiyah-MacDonald/Atiyah-McDonald-Commutative_Algebra.pdf"
+      ],
+      "R03": [
+        "https://github.com/stacks/stacks-project/blob/4da14512b94ef6b3f67f227101cc1c798a4b61f0/constructions.tex",
+        "https://www.numdam.org/item/PMIHES_1960__4__5_0.pdf"
+      ]
+    }
+  }
+}
