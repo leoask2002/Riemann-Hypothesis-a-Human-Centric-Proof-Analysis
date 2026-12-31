@@ -1,0 +1,32 @@
+{
+  "screened": 6099,
+  "identities": 56,
+  "permutations": {
+    "1324": 1,
+    "231": 2,
+    "312": 5,
+    "3142": 1,
+    "321": 11,
+    "3412": 26,
+    "3421": 4,
+    "34512": 1,
+    "4231": 1,
+    "4312": 2,
+    "4321": 2
+  },
+  "swap_total": 208,
+  "all_five": 56,
+  "consumers": 68,
+  "distinct_consumers": 66,
+  "matched_name": 68,
+  "nearest": 56,
+  "prior": {
+    "all direct theorem sites": 28,
+    "pending": 28
+  },
+  "marker_test": {
+    "ambiguous suffix": 26,
+    "new": 22,
+    "no marker": 8
+  }
+}

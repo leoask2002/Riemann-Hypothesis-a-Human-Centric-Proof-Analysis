@@ -2,9 +2,17 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
-## New source and application checks
+## Which applications reach a consumer?
 
-[The five-step reading](composition-audit.md) covers all 153 nearby declarations, traces the literature argument through 195 theorems and records 253 nested application candidates. The current queues have **757,979 declarations** and **8,138,656 pairs** without a disposition at the tested scopes.
+[The source review and reproduction guide](sites.md) covers all 651,774 reached named project theorems. It adds 11,016 scoped declaration reviews and 238,102 archived pair roles. The [remaining queues](receipts/final.json) are **746,963 declarations** and **7,900,554 pairs**. These counts measure structural work. The number of unmatched substantive steps across the entire proof is unknown.
+
+* [G31 forwards](g31-global.md), [the reverse argument](g31-back.md) and [the cutoff criterion](g31-cutoff.md) narrow the required comparison to lattice inclusions, an index and signed estimates on the actual family. The [historical controls](global-history.md) do not yet give those estimates.
+* [The finite-sum study](finite.md) identifies earlier entire permutations for 52 of 56 identities. Four have only constituent matches under that test. [The adelic product](adele-site.md) shows how the proof uses Hausdorffness to establish closedness.
+* [Three wider applications](wider-applications.md) include a proposed whole comparison for C16 in 2020. [All 197 wider methods](receipts/wider-targets.csv) and the [operation and compatibility routes](receipts/route-sites.csv) retain their own denominators.
+
+## Previous source and application checks
+
+[The five-step reading](composition-audit.md) covers all 153 nearby declarations, traces the literature argument through 195 theorems and records 253 nested application candidates. At that stage the queues had **757,979 declarations** and **8,138,656 pairs** without a disposition at the tested scopes.
 
 [Ten proposed second applications](second.md) bring the separate all-dates test to 65 broad pairs and 11 pairs of comparable whole uses. Requiring distinct source addresses across operations permits at most 49 broad pairs. Independent derivation remains unverified. The fixed pools below are unchanged.
 

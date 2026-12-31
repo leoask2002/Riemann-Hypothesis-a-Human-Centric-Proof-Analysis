@@ -1,0 +1,26 @@
+{
+  "wider": {
+    "in all five": 12,
+    "no pinned Lean target": 180,
+    "outside five": 5
+  },
+  "wider_sites": 41,
+  "by_group": {
+    "forwarding": {
+      "no marker": 1
+    },
+    "junction": {
+      "local suffix": 5,
+      "no edge": 5,
+      "no marker": 77,
+      "other term": 4,
+      "unique suffix": 89
+    },
+    "operation": {
+      "local suffix": 7,
+      "no marker": 63,
+      "other term": 27,
+      "unique suffix": 64
+    }
+  }
+}

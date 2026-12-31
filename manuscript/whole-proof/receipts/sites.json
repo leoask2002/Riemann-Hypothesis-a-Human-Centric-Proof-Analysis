@@ -1,0 +1,304 @@
+{
+  "screen": [
+    {
+      "test": "assignment",
+      "n": 5591,
+      "some_site": 0,
+      "some_strict": 0,
+      "complete": 0,
+      "strict_complete": 0
+    },
+    {
+      "test": "command",
+      "n": 256,
+      "some_site": 0,
+      "some_strict": 0,
+      "complete": 0,
+      "strict_complete": 0
+    },
+    {
+      "test": "no named inputs",
+      "n": 11595,
+      "some_site": 0,
+      "some_strict": 0,
+      "complete": 0,
+      "strict_complete": 0
+    },
+    {
+      "test": "other command",
+      "n": 3743,
+      "some_site": 0,
+      "some_strict": 0,
+      "complete": 0,
+      "strict_complete": 0
+    },
+    {
+      "test": "scanned",
+      "n": 629315,
+      "some_site": 532203,
+      "some_strict": 483851,
+      "complete": 55668,
+      "strict_complete": 53943
+    },
+    {
+      "test": "unsupported text",
+      "n": 1274,
+      "some_site": 0,
+      "some_strict": 0,
+      "complete": 0,
+      "strict_complete": 0
+    }
+  ],
+  "references": [
+    {
+      "origin": "aesop",
+      "n": 3,
+      "consumers": 3,
+      "suppliers": 1
+    },
+    {
+      "origin": "batteries",
+      "n": 21742,
+      "consumers": 15145,
+      "suppliers": 40
+    },
+    {
+      "origin": "core",
+      "n": 3096343,
+      "consumers": 528102,
+      "suppliers": 1912
+    },
+    {
+      "origin": "mathlib",
+      "n": 11589538,
+      "consumers": 547834,
+      "suppliers": 48187
+    },
+    {
+      "origin": "project",
+      "n": 1426636,
+      "consumers": 422425,
+      "suppliers": 640909
+    }
+  ],
+  "observed": [
+    {
+      "origin": "batteries",
+      "pairs": 1584,
+      "written": 1849,
+      "anchored_pairs": 1417,
+      "consumers": 1577
+    },
+    {
+      "origin": "core",
+      "pairs": 144956,
+      "written": 182836,
+      "anchored_pairs": 134232,
+      "consumers": 109036
+    },
+    {
+      "origin": "mathlib",
+      "pairs": 1126980,
+      "written": 1308597,
+      "anchored_pairs": 789832,
+      "consumers": 364369
+    },
+    {
+      "origin": "project",
+      "pairs": 713857,
+      "written": 891551,
+      "anchored_pairs": 549137,
+      "consumers": 332731
+    }
+  ],
+  "site_totals": {
+    "written": 2384833,
+    "anchored": 1780874,
+    "consumers": 532203,
+    "suppliers": 440099,
+    "pairs": 1987377
+  },
+  "marker": [
+    {
+      "marker": ":=",
+      "n": 675210,
+      "anchored": 534672
+    },
+    {
+      "marker": "apply",
+      "n": 94730,
+      "anchored": 86420
+    },
+    {
+      "marker": "convert",
+      "n": 1774,
+      "anchored": 1103
+    },
+    {
+      "marker": "erw",
+      "n": 2067,
+      "anchored": 1629
+    },
+    {
+      "marker": "exact",
+      "n": 409098,
+      "anchored": 318806
+    },
+    {
+      "marker": "from",
+      "n": 5273,
+      "anchored": 2949
+    },
+    {
+      "marker": "refine",
+      "n": 178166,
+      "anchored": 144501
+    },
+    {
+      "marker": "rw",
+      "n": 782518,
+      "anchored": 526631
+    },
+    {
+      "marker": "rwa",
+      "n": 22379,
+      "anchored": 12540
+    },
+    {
+      "marker": "simp",
+      "n": 26610,
+      "anchored": 17713
+    },
+    {
+      "marker": "simp only",
+      "n": 88693,
+      "anchored": 52155
+    },
+    {
+      "marker": "simpa",
+      "n": 6622,
+      "anchored": 3735
+    },
+    {
+      "marker": "simpa only",
+      "n": 4234,
+      "anchored": 2156
+    },
+    {
+      "marker": "term",
+      "n": 48607,
+      "anchored": 40857
+    },
+    {
+      "marker": "using",
+      "n": 38852,
+      "anchored": 35007
+    }
+  ],
+  "consumers": [
+    {
+      "min_inputs": 0,
+      "n": 12146,
+      "two_sites": 0,
+      "two_unique": 0,
+      "two_project": 0
+    },
+    {
+      "min_inputs": 1,
+      "n": 63600,
+      "two_sites": 0,
+      "two_unique": 0,
+      "two_project": 0
+    },
+    {
+      "min_inputs": 2,
+      "n": 576028,
+      "two_sites": 330753,
+      "two_unique": 274446,
+      "two_project": 105717
+    }
+  ],
+  "by_export": [
+    {
+      "b": 0,
+      "theorems": 651760,
+      "inputs": 16133776,
+      "found": 1987346,
+      "anchored": 1474593,
+      "multi_ref": 274439
+    },
+    {
+      "b": 1,
+      "theorems": 651760,
+      "inputs": 16133776,
+      "found": 1987346,
+      "anchored": 1474593,
+      "multi_ref": 274439
+    },
+    {
+      "b": 2,
+      "theorems": 651757,
+      "inputs": 16133629,
+      "found": 1987335,
+      "anchored": 1474585,
+      "multi_ref": 274438
+    },
+    {
+      "b": 3,
+      "theorems": 651764,
+      "inputs": 16133976,
+      "found": 1987355,
+      "anchored": 1474600,
+      "multi_ref": 274443
+    },
+    {
+      "b": 4,
+      "theorems": 651760,
+      "inputs": 16133764,
+      "found": 1987342,
+      "anchored": 1474591,
+      "multi_ref": 274440
+    }
+  ],
+  "membership": [
+    {
+      "membership": "PR8",
+      "pairs": 40646,
+      "with_successor": 40646
+    },
+    {
+      "membership": "ambiguous suffix",
+      "pairs": 82332,
+      "with_successor": 82332
+    },
+    {
+      "membership": "earlier",
+      "pairs": 1151,
+      "with_successor": 978
+    },
+    {
+      "membership": "new",
+      "pairs": 238068,
+      "with_successor": 238068
+    },
+    {
+      "membership": "unconfirmed",
+      "pairs": 351660,
+      "with_successor": 0
+    }
+  ],
+  "queue": {
+    "all direct theorem sites": 10988,
+    "application syntax": 3375,
+    "literature argument": 175,
+    "pending": 746991,
+    "source reading": 109
+  },
+  "new_multi": 535,
+  "old_control": {
+    "n": 3390,
+    "found": 3389,
+    "anchored": 3248
+  },
+  "pair_gap": 7900588
+}
