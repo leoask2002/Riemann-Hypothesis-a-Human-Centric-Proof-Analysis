@@ -1,0 +1,122 @@
+{
+  "earlier_unassigned": 803528,
+  "dispositions": {
+    "common scope": 13,
+    "endpoint": 12,
+    "single constant body": 41865,
+    "unassigned": 761638
+  },
+  "direct_endpoint_pairs": 29,
+  "endpoint_references": {
+    "type": 11,
+    "value": 23
+  },
+  "common_scope": 17,
+  "relay_lengths": {
+    "1": 41583,
+    "2": 1499,
+    "3": 47,
+    "4": 2
+  },
+  "distinct_terminals": 41457,
+  "legacy_exceptions": [
+    [
+      534871,
+      "UpperTheory.Gal.LocalSmoothExtension.Tw.fnRing",
+      "agree",
+      15,
+      3
+    ],
+    [
+      634570,
+      "LateralTheory.E.CompositionGoal.goal_of",
+      "agree",
+      13,
+      2
+    ],
+    [
+      638856,
+      "LateralTheory.EtaleTrace.Cov.GenEtaleAtBotPf.GenEtaleAtBot_of",
+      "agree",
+      21,
+      3
+    ],
+    [
+      793567,
+      "Formalism.IndefR.Tow.SobPf.sobChart_holds",
+      "agree",
+      5,
+      2
+    ],
+    [
+      793582,
+      "Formalism.IndefR.Tow.SobPf.avgKFin_holds",
+      "agree",
+      51,
+      10
+    ],
+    [
+      876802,
+      "Formalism.DivisionValues.chainSpec",
+      "folded_only",
+      null,
+      null
+    ],
+    [
+      937765,
+      "Formalism.G0.walkSharp_true",
+      "agree",
+      45,
+      7
+    ],
+    [
+      967637,
+      "GroundTheory.Heights₂.Heights.AnalyticLimit.BoundingKaehler.full",
+      "agree",
+      27,
+      4
+    ],
+    [
+      967642,
+      "GroundTheory.Heights₂.Heights.AnalyticLimit.GreenMassZero.full",
+      "agree",
+      31,
+      5
+    ],
+    [
+      967780,
+      "GroundTheory.Heights₂.Heights.AnalyticLimit.GreenMassStep.full",
+      "agree",
+      31,
+      5
+    ],
+    [
+      967781,
+      "GroundTheory.Heights₂.Heights.AnalyticLimit.GreenMassReplace.full",
+      "agree",
+      31,
+      5
+    ],
+    [
+      967782,
+      "GroundTheory.Heights₂.Heights.AnalyticLimit.GreenMassError.full",
+      "agree",
+      31,
+      5
+    ],
+    [
+      1028458,
+      "ReciprocityTheory.AnForm.M.poincareLelong",
+      "agree",
+      31,
+      5
+    ],
+    [
+      1028526,
+      "ReciprocityTheory.AnForm.M.pshShift",
+      "agree",
+      31,
+      5
+    ]
+  ]
+}
