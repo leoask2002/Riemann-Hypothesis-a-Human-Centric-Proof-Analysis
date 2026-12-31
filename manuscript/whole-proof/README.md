@@ -2,9 +2,15 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
-## Which applications reach a consumer?
+## Which sign reaches the original window?
 
-[The source review and reproduction guide](sites.md) covers all 651,774 reached named project theorems. It adds 11,016 scoped declaration reviews and 238,102 archived pair roles. The [remaining queues](receipts/final.json) are **746,963 declarations** and **7,900,554 pairs**. These counts measure structural work. The number of unmatched substantive steps across the entire proof is unknown.
+[The signed comparison and replay](signed.md) connects [the G08 finite-level test](g08-signed.md), [the G14 character sums](g14-signed.md) and [a later bound for the minus contribution](odd-transfer.md). The later proof can replace one input at the final combination. The common plus and dyadic estimates remain open. [Five more historical constituents](signed-uses.csv) leave the fixed grades unchanged.
+
+The broader source test adds 8,435 scoped declarations and 208,192 archived pair roles. **738,528 declarations and 7,692,362 pairs remain** at the structural scopes. [The two later source inventories](receipts/variants.json) also retain 424 citation rows and their separate author-reported verification states. These rows are leads for historical review.
+
+## Earlier marker scan
+
+[The source review and reproduction guide](sites.md) covers all 651,774 reached named project theorems. It adds 11,016 scoped declaration reviews and 238,102 archived pair roles. At that stage the [remaining queues](receipts/final.json) were **746,963 declarations** and **7,900,554 pairs**. These counts measure structural work. The number of unmatched substantive steps across the entire proof is unknown.
 
 * [G31 forwards](g31-global.md), [the reverse argument](g31-back.md) and [the cutoff criterion](g31-cutoff.md) narrow the required comparison to lattice inclusions, an index and signed estimates on the actual family. The [historical controls](global-history.md) do not yet give those estimates.
 * [The finite-sum study](finite.md) identifies earlier entire permutations for 52 of 56 identities. Four have only constituent matches under that test. [The adelic product](adele-site.md) shows how the proof uses Hausdorffness to establish closedness.
