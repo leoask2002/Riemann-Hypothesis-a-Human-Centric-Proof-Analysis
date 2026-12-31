@@ -1,0 +1,54 @@
+{
+  "previous": 738519,
+  "scopes": {
+    "all direct theorem sites": 10988,
+    "all theorem names": 8435,
+    "application syntax": 3375,
+    "finite permutation": 28,
+    "junction role": 9,
+    "literature argument": 175,
+    "only entrance": 379162,
+    "other sole consumer": 1037,
+    "pending": 358314,
+    "source reading": 109,
+    "terminal role": 6
+  },
+  "pending": 358314,
+  "structural_new": 380205,
+  "pairs": 616319,
+  "pairs_new": 111029,
+  "pairs_pending": 7581326,
+  "other_sole_consumers": 1038,
+  "new_declarations_other": 1037,
+  "prior_successors": 806998,
+  "successors_without_direct": 30112,
+  "uncredited_named": 161238,
+  "both_flags_removed": true,
+  "missing": 2180,
+  "missing_pending": 2177,
+  "exits": 901,
+  "boundary_refs": 1658,
+  "exit_classes": [
+    [
+      "folded_only",
+      "shared_only",
+      823,
+      2054,
+      9
+    ],
+    [
+      "folded_only",
+      "unresolved",
+      30,
+      30,
+      0
+    ],
+    [
+      "no_same_file_name",
+      "unresolved",
+      48,
+      96,
+      8
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+caller,used,flags,outside,name,file,start_line,end_line,mask
+142831,142798,2,true,Formalism.MainNotions.ChainTied,src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean,97,114,31
+143017,142798,2,true,UpperTheory.Comparison₂.CoreAtH,src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreAtH.lean,29,41,31
+144601,142798,3,true,Deduction.ch_top,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean,37,72,31
+144628,142798,2,true,UpperTheory.Comparison₂.core_gm,src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean,12,74,31
+144635,142798,2,true,UpperTheory.Comparison₂.tiedCore_of_chainTied,src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelGmLeOnFamilyScales.lean,13,26,31
+173836,142798,2,true,Formalism.MainNotions.Lnk.linkCore,src/Formalism/SharpRestriction/GlobalSchurBounds/LossesSmallShares.lean,36,296,31

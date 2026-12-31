@@ -2,9 +2,13 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## From one period map to sampled windows
+
+[The latest guide and replay](lattice.md) follows the [six G31 references](receipts/g31-entries.csv) to one use of all eleven hypotheses. It gives a [test on actual minors](lattice-live.md), [a frame estimate without a logarithmic loss](lattice-later.md), [separate arithmetic powers](before-scalar.md) and [an integrated sampling criterion](window-cost.md). [Four arithmetic](lattice-uses.csv) and [four analytic](mesh-uses.csv) comparisons preserve constituents. The [34 checks](receipts/junction-summary.csv) keep their own denominator. The [structural queues](receipts/lattice-review.json) now have **358,314 declarations and 7,581,326 pairs pending**. No historical grade follows from a structural assignment.
+
 ## One field for a full interval
 
-[The host and trace review](host.md) gives a conditional [one-field test](host-transfer.md), [the exact dyadic kernel](dyadic-cost.md) and [a two-mark comparison before summing characters](trace-cost.md). It screens [68 historical leads](receipts/junction-review.csv) against the 34 compatibility checks, adds [nine source applications](host-uses.csv) and reconciles [both sets of anchors](receipts/crosswalk.csv). The [structural queues](receipts/host-review.json) now have **738,519 declarations and 7,692,355 pairs pending**. None of the five unresolved operations receives a whole-use upgrade.
+[The host and trace review](host.md) gives a conditional [one-field test](host-transfer.md), [the exact dyadic kernel](dyadic-cost.md) and [a two-mark comparison before summing characters](trace-cost.md). It screens [68 historical leads](receipts/junction-review.csv) against the 34 compatibility checks, adds [nine source applications](host-uses.csv) and reconciles [both sets of anchors](receipts/crosswalk.csv). The [structural queues](receipts/host-review.json) then had **738,519 declarations and 7,692,355 pairs pending**. None of the five unresolved operations receives a whole-use upgrade.
 
 ## Which sign reaches the original window?
 

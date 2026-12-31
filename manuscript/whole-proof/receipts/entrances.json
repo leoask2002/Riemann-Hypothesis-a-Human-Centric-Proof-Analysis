@@ -1,0 +1,178 @@
+{
+  "component_count": 1468415,
+  "named_pairs": 776886,
+  "same_block": 0,
+  "exclusive": 425087,
+  "partial": 2,
+  "alternate": 351797,
+  "1": {
+    "seen": 776868,
+    "lost": 425075
+  },
+  "2": {
+    "seen": 776868,
+    "lost": 425075
+  },
+  "4": {
+    "seen": 776867,
+    "lost": 425074
+  },
+  "8": {
+    "seen": 776876,
+    "lost": 425079
+  },
+  "16": {
+    "seen": 776869,
+    "lost": 425076
+  },
+  "all_cuts": [
+    {
+      "exclusive": false,
+      "p_origin": "mathlib",
+      "c_origin": "mathlib",
+      "n": 4,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": false,
+      "p_origin": "project",
+      "c_origin": "project",
+      "n": 11,
+      "old_names": 6.0,
+      "recorded_successor": 2
+    },
+    {
+      "exclusive": true,
+      "p_origin": "aesop",
+      "c_origin": "aesop",
+      "n": 1,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "batteries",
+      "c_origin": "batteries",
+      "n": 90,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "batteries",
+      "c_origin": "mathlib",
+      "n": 27,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "batteries",
+      "c_origin": "project",
+      "n": 2,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "core",
+      "c_origin": "batteries",
+      "n": 11,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "core",
+      "c_origin": "core",
+      "n": 3310,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "core",
+      "c_origin": "mathlib",
+      "n": 339,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "core",
+      "c_origin": "project",
+      "n": 114,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "mathlib",
+      "c_origin": "mathlib",
+      "n": 88560,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "mathlib",
+      "c_origin": "project",
+      "n": 3951,
+      "old_names": 0.0,
+      "recorded_successor": 0
+    },
+    {
+      "exclusive": true,
+      "p_origin": "project",
+      "c_origin": "project",
+      "n": 739357,
+      "old_names": 426125.0,
+      "recorded_successor": 425087
+    }
+  ],
+  "strata": [
+    {
+      "direct": 1,
+      "exclusive": false,
+      "n": 11277,
+      "new_pairs": 4204.0,
+      "entering_declarations": 10505.0
+    },
+    {
+      "direct": 1,
+      "exclusive": true,
+      "n": 4106,
+      "new_pairs": 714.0,
+      "entering_declarations": 4102.0
+    },
+    {
+      "direct": 2,
+      "exclusive": false,
+      "n": 331171,
+      "new_pairs": 148231.0,
+      "entering_declarations": 310426.0
+    },
+    {
+      "direct": 2,
+      "exclusive": true,
+      "n": 420178,
+      "new_pairs": 109798.0,
+      "entering_declarations": 374271.0
+    },
+    {
+      "direct": 3,
+      "exclusive": false,
+      "n": 9351,
+      "new_pairs": 8803.0,
+      "entering_declarations": 9200.0
+    },
+    {
+      "direct": 3,
+      "exclusive": true,
+      "n": 803,
+      "new_pairs": 517.0,
+      "entering_declarations": 794.0
+    }
+  ]
+}
