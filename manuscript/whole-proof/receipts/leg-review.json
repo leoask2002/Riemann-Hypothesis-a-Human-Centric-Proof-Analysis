@@ -1,0 +1,64 @@
+{
+  "operation": {
+    "ids": 65,
+    "records": 161,
+    "unique": 126,
+    "review": 35
+  },
+  "junction": {
+    "ids": 34,
+    "records": 180,
+    "placeholder": 5,
+    "unique": 156,
+    "review": 19
+  },
+  "forwarding": {
+    "ids": 1,
+    "records": 1,
+    "unique": 1
+  },
+  "priorities": {
+    "G08": {
+      "unique": 1
+    },
+    "G13": {
+      "unique": 1
+    },
+    "G14": {
+      "unique": 1
+    },
+    "G17": {
+      "unique": 1
+    },
+    "G31": {
+      "unique": 1
+    },
+    "J09": {
+      "unique": 6
+    },
+    "J12": {
+      "review": 1
+    },
+    "J14": {
+      "unique": 6
+    },
+    "J16": {
+      "unique": 3
+    },
+    "J18": {
+      "unique": 3
+    },
+    "J20": {
+      "unique": 17,
+      "review": 1
+    }
+  },
+  "reviews": {
+    "body token": 21,
+    "definition body": 1,
+    "field notation": 9,
+    "generated owner": 3,
+    "no terminal token": 9,
+    "statement token": 11
+  }
+}

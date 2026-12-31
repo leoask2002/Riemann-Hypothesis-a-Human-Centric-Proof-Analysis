@@ -1,0 +1,45 @@
+{
+  "grh": {
+    "files": 803,
+    "reached": 803,
+    "lib": 495,
+    "imports": 1733,
+    "citation_rows": 228,
+    "states": {
+      "work found, no place given": 119,
+      "compared, place confirmed": 66,
+      "not compared, no place given": 8,
+      "place confirmed at second hand": 35
+    },
+    "listed_files": 125,
+    "references_to_files": 253,
+    "unchecked_files": 122,
+    "both": 0,
+    "neither": 556,
+    "unreached": []
+  },
+  "grh-compact": {
+    "files": 794,
+    "reached": 794,
+    "lib": 573,
+    "imports": 1398,
+    "citation_rows": 196,
+    "states": {
+      "work found, no place given": 102,
+      "compared, place confirmed": 57,
+      "place confirmed at second hand": 30,
+      "not compared, no place given": 7
+    },
+    "listed_files": 104,
+    "references_to_files": 259,
+    "unchecked_files": 76,
+    "both": 3,
+    "neither": 617,
+    "unreached": []
+  },
+  "literal_citation_text": {
+    "union": 228,
+    "both": 190,
+    "different_state": 0
+  }
+}

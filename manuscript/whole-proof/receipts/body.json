@@ -1,0 +1,345 @@
+{
+  "screens": [
+    {
+      "scope": "assignment",
+      "commands": 5711,
+      "candidates": 131329,
+      "matches": 0,
+      "strict_positions": 0
+    },
+    {
+      "scope": "command",
+      "commands": 10,
+      "candidates": 10,
+      "matches": 0,
+      "strict_positions": 0
+    },
+    {
+      "scope": "screened",
+      "commands": 651569,
+      "candidates": 16095254,
+      "matches": 4374342,
+      "strict_positions": 2902531
+    },
+    {
+      "scope": "unsupported",
+      "commands": 4448,
+      "candidates": 38127,
+      "matches": 0,
+      "strict_positions": 0
+    }
+  ],
+  "pairs": [
+    {
+      "grade": "ambiguous",
+      "pairs": 185038
+    },
+    {
+      "grade": "earlier",
+      "pairs": 296423
+    },
+    {
+      "grade": "new",
+      "pairs": 208192
+    },
+    {
+      "grade": "no direct",
+      "pairs": 30109
+    },
+    {
+      "grade": "type only",
+      "pairs": 4919
+    },
+    {
+      "grade": "unlocated",
+      "pairs": 82317
+    }
+  ],
+  "new_by_role": [
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "abbrev",
+      "direct": 2,
+      "pairs": 90
+    },
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 341
+    },
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "def",
+      "direct": 3,
+      "pairs": 3
+    },
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "instance",
+      "direct": 2,
+      "pairs": 9
+    },
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "instance",
+      "direct": 3,
+      "pairs": 1
+    },
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "lemma",
+      "direct": 2,
+      "pairs": 11
+    },
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 1040
+    },
+    {
+      "supplier_kind": "abbrev",
+      "consumer_kind": "theorem",
+      "direct": 3,
+      "pairs": 24
+    },
+    {
+      "supplier_kind": "class",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 4
+    },
+    {
+      "supplier_kind": "class",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 6
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "abbrev",
+      "direct": 2,
+      "pairs": 247
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 10420
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "def",
+      "direct": 3,
+      "pairs": 6
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "instance",
+      "direct": 2,
+      "pairs": 93
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "instance",
+      "direct": 3,
+      "pairs": 1
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "lemma",
+      "direct": 2,
+      "pairs": 204
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "lemma",
+      "direct": 3,
+      "pairs": 6
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 20235
+    },
+    {
+      "supplier_kind": "def",
+      "consumer_kind": "theorem",
+      "direct": 3,
+      "pairs": 486
+    },
+    {
+      "supplier_kind": "inductive",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 8
+    },
+    {
+      "supplier_kind": "inductive",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 4
+    },
+    {
+      "supplier_kind": "instance",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 7
+    },
+    {
+      "supplier_kind": "instance",
+      "consumer_kind": "instance",
+      "direct": 2,
+      "pairs": 30
+    },
+    {
+      "supplier_kind": "instance",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 25
+    },
+    {
+      "supplier_kind": "lemma",
+      "consumer_kind": "abbrev",
+      "direct": 2,
+      "pairs": 1
+    },
+    {
+      "supplier_kind": "lemma",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 98
+    },
+    {
+      "supplier_kind": "lemma",
+      "consumer_kind": "instance",
+      "direct": 2,
+      "pairs": 32
+    },
+    {
+      "supplier_kind": "lemma",
+      "consumer_kind": "lemma",
+      "direct": 2,
+      "pairs": 3789
+    },
+    {
+      "supplier_kind": "lemma",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 4653
+    },
+    {
+      "supplier_kind": "structure",
+      "consumer_kind": "abbrev",
+      "direct": 2,
+      "pairs": 17
+    },
+    {
+      "supplier_kind": "structure",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 309
+    },
+    {
+      "supplier_kind": "structure",
+      "consumer_kind": "def",
+      "direct": 3,
+      "pairs": 2
+    },
+    {
+      "supplier_kind": "structure",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 316
+    },
+    {
+      "supplier_kind": "structure",
+      "consumer_kind": "theorem",
+      "direct": 3,
+      "pairs": 3
+    },
+    {
+      "supplier_kind": "theorem",
+      "consumer_kind": "abbrev",
+      "direct": 2,
+      "pairs": 39
+    },
+    {
+      "supplier_kind": "theorem",
+      "consumer_kind": "def",
+      "direct": 2,
+      "pairs": 2025
+    },
+    {
+      "supplier_kind": "theorem",
+      "consumer_kind": "def",
+      "direct": 3,
+      "pairs": 1
+    },
+    {
+      "supplier_kind": "theorem",
+      "consumer_kind": "instance",
+      "direct": 2,
+      "pairs": 562
+    },
+    {
+      "supplier_kind": "theorem",
+      "consumer_kind": "lemma",
+      "direct": 2,
+      "pairs": 201
+    },
+    {
+      "supplier_kind": "theorem",
+      "consumer_kind": "theorem",
+      "direct": 2,
+      "pairs": 162837
+    },
+    {
+      "supplier_kind": "theorem",
+      "consumer_kind": "theorem",
+      "direct": 3,
+      "pairs": 6
+    }
+  ],
+  "theorem_pairs": [
+    {
+      "literal": false,
+      "marker": false,
+      "n": 1433870,
+      "repeated": 327327
+    },
+    {
+      "literal": true,
+      "marker": false,
+      "n": 1391567,
+      "repeated": 224809
+    },
+    {
+      "literal": true,
+      "marker": true,
+      "n": 1474618,
+      "repeated": 340517
+    }
+  ],
+  "census": {
+    "theorems": 651774,
+    "strict_union": 2866185,
+    "with_repetition": 247968,
+    "complete": 65123,
+    "multi": 9727
+  },
+  "previous_queue": 746963,
+  "new_scope": {
+    "n": 8435,
+    "multi": 6448,
+    "repeated": 742,
+    "by_literal": 8435
+  },
+  "pending": 738528,
+  "pair_total": 8197645,
+  "pair_scoped": 505283,
+  "pair_new": 208192,
+  "pair_pending": 7692362
+}
