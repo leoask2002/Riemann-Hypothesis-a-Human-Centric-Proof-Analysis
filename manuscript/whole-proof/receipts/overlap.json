@@ -1,0 +1,83 @@
+{
+  "F": {
+    "hits_among_six": [
+      147961,
+      336088,
+      251280,
+      1022,
+      0,
+      0,
+      0
+    ],
+    "joint_only": 0
+  },
+  "B": {
+    "hits_among_six": [
+      0,
+      453097,
+      270945,
+      12309,
+      0,
+      0,
+      0
+    ],
+    "joint_only": 0
+  },
+  "eleven": 736351,
+  "all": 736351,
+  "J09": {
+    "F_only": 0,
+    "B_only": 147961,
+    "both": 588390
+  },
+  "J12": {
+    "F_only": 0,
+    "B_only": 0,
+    "both": 1022
+  },
+  "J14": {
+    "F_only": 0,
+    "B_only": 727,
+    "both": 26
+  },
+  "J16": {
+    "F_only": 0,
+    "B_only": 244,
+    "both": 1572
+  },
+  "J18": {
+    "F_only": 0,
+    "B_only": 29987,
+    "both": 250698
+  },
+  "J19": {
+    "F_only": 0,
+    "B_only": 0,
+    "both": 230
+  },
+  "J20": {
+    "F_only": 0,
+    "B_only": 11281,
+    "both": 6
+  },
+  "J-A\u03b6": {
+    "F_only": 0,
+    "B_only": 20,
+    "both": 12
+  },
+  "J-log": {
+    "F_only": 0,
+    "B_only": 1,
+    "both": 58
+  },
+  "J-native": {
+    "F_only": 2,
+    "B_only": 1,
+    "both": 219
+  },
+  "J-frame": {
+    "F_only": 0,
+    "B_only": 556,
+    "both": 1022
+  }
+}

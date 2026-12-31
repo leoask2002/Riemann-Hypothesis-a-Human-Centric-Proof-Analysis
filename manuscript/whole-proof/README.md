@@ -2,11 +2,15 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## One field for a full interval
+
+[The host and trace review](host.md) gives a conditional [one-field test](host-transfer.md), [the exact dyadic kernel](dyadic-cost.md) and [a two-mark comparison before summing characters](trace-cost.md). It screens [68 historical leads](receipts/junction-review.csv) against the 34 compatibility checks, adds [nine source applications](host-uses.csv) and reconciles [both sets of anchors](receipts/crosswalk.csv). The [structural queues](receipts/host-review.json) now have **738,519 declarations and 7,692,355 pairs pending**. None of the five unresolved operations receives a whole-use upgrade.
+
 ## Which sign reaches the original window?
 
 [The signed comparison and replay](signed.md) connects [the G08 finite-level test](g08-signed.md), [the G14 character sums](g14-signed.md) and [a later bound for the minus contribution](odd-transfer.md). The later proof can replace one input at the final combination. The common plus and dyadic estimates remain open. [Five more historical constituents](signed-uses.csv) leave the fixed grades unchanged.
 
-The broader source test adds 8,435 scoped declarations and 208,192 archived pair roles. **738,528 declarations and 7,692,362 pairs remain** at the structural scopes. [The two later source inventories](receipts/variants.json) also retain 424 citation rows and their separate author-reported verification states. These rows are leads for historical review.
+The broader source test adds 8,435 scoped declarations and 208,192 archived pair roles. At that stage **738,528 declarations and 7,692,362 pairs remained** at the structural scopes. [The two later source inventories](receipts/variants.json) also retain 424 citation rows and their separate author-reported verification states. These rows are leads for historical review.
 
 ## Earlier marker scan
 
