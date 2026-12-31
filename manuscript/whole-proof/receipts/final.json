@@ -1,0 +1,24 @@
+{
+  "original_unassigned": 803528,
+  "earlier_scoped": 41890,
+  "declarations": {
+    "all direct theorem sites": 10988,
+    "application syntax": 3375,
+    "finite permutation": 28,
+    "literature argument": 175,
+    "pending": 746963,
+    "source reading": 109
+  },
+  "new_declarations": 11016,
+  "all_scoped_previously_unassigned": 56565,
+  "pair_denominator": 8197645,
+  "pairs": {
+    "application or relay": 56697,
+    "archive": 2292,
+    "finite permutation": 34,
+    "unique suffix": 238068
+  },
+  "scoped_pairs": 297091,
+  "new_pairs": 238102,
+  "pair_gap": 7900554
+}

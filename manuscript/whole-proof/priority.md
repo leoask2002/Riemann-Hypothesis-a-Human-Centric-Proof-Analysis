@@ -8,7 +8,7 @@ Edition 16 and the [fixed comparison pools](history.md) are unchanged. The [11-r
 
 | Operation | Earlier placements through 2019 / all fixed dates | Result of this review | Missing from a reconstruction on the original inputs |
 |---|---|---|---|
-| G31 | TT / TT | [Smith form and products at one position](g31-smith.md), [exact correction at two positions](g31-pairs.md) | Identify the integral changes permitted by the actual digit restrictions. Pass to the period, its derivative and signed heights on one moving chain. |
+| G31 | TT / TT | [Smith form and products at one position](g31-smith.md), [exact correction at two positions](g31-pairs.md) | [The selected application](g31-global.md) needs the uniform signed comparisons and normalized maps on the same moving family. [One index and verified inclusions](g31-back.md) suffice for the lattice term. The digit restriction still matters for using extra local gains. |
 | G08 | CC / CC | [Nonsingular length comparison](g08-g14-history.md) and an exact import path | Prove the signed length bound with the moving dyadic pair fixed before the coefficient primes. |
 | G13 | C / CC | [Primitive-root reduction, least uniform trace integer and sharper two-prime bound](g13.md) | Prove simultaneous nonvanishing and the uniform valuation budget. Supply the marked algebra, automorphy and single-character comparison. |
 | G14 | CC / CC | [An earlier denominator computation](g08-g14-history.md) and exact checks of 90 positive even indices | Control the complementary characters, signs and weights on the same growing pages. |

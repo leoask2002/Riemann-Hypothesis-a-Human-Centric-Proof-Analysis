@@ -1,0 +1,32 @@
+{
+  "binders": {
+    "links": {
+      "retained": 9200,
+      "slot": 177
+    },
+    "changes": {
+      "nested to nested": 250,
+      "flat to flat": 3092,
+      "flat to head": 45,
+      "nested to flat": 3
+    },
+    "affected": 149,
+    "affected_nested": 8,
+    "distinct_supplying_names": 141
+  },
+  "deadlet": {
+    "links": {
+      "retained": 9199,
+      "slot": 178
+    },
+    "changes": {
+      "nested to nested": 250,
+      "flat to flat": 3091,
+      "flat to head": 46,
+      "nested to flat": 3
+    },
+    "affected": 150,
+    "affected_nested": 8,
+    "distinct_supplying_names": 141
+  }
+}

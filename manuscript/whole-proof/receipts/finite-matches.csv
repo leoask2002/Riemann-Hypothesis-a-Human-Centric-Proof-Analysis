@@ -1,0 +1,169 @@
+producer,permutation,consumer,key,order_grade,chain,missing
+1051408,3412,1051409,H,W,0 to 4 on 1-4,context
+1051569,3412,1051573,H,W,0 to 4 on 1-4,context
+1060192,3412,1060207,H,W,0 to 4 on 1-4,context
+914693,231,914718,H,W,2 to 0 on 1-3,context
+252214,4321,703601,H,C,adjacent exchange only,context and full order
+448181,321,448182,H,W,2 to 5 on 2-4,context
+274679,3412,274680,H,W,0 to 4 on 1-4,context
+847722,3412,847726,H,W,0 to 4 on 1-4,context
+847746,3412,847747,H,W,0 to 4 on 1-4,context
+686826,3412,686827,H,W,0 to 4 on 1-4,context
+256122,321,256123,H,W,2 to 5 on 2-4,context
+199982,3421,199983,H,W,0 to 5 on 1-4,context
+447919,3412,448381,H,W,0 to 4 on 1-4,context
+110040,321,110042,H,W,2 to 5 on 2-4,context
+110041,3421,110043,H,W,0 to 5 on 1-4,context
+430282,3412,430283,H,W,0 to 4 on 1-4,context
+567747,3412,567752,H,W,0 to 4 on 1-4,context
+248510,3412,171105,H,W,0 to 4 on 1-4,context
+1050596,3412,1050597,H,W,0 to 4 on 1-4,context
+1043828,3412,1043829,H,W,0 to 4 on 1-4,context
+1037022,3412,1037023,H,W,0 to 4 on 1-4,context
+807390,231,807391,H,W,2 to 0 on 1-3,context
+1043557,3412,1043558,H,W,0 to 4 on 1-4,context
+1043577,312,1043578,H,W,0 to 2 on 1-3,context
+1038567,4312,1038568,H,W,5 to 0 on 1-4,context
+895690,3412,895691,H,W,0 to 4 on 1-4,context
+1045257,321,1045258,H,W,2 to 5 on 2-4,context
+803618,321,803619,H,W,2 to 5 on 2-4,context
+796746,321,796748,H,W,2 to 5 on 2-4,context
+1056594,3412,1056596,H,W,0 to 4 on 1-4,context
+852421,3412,852422,H,W,0 to 4 on 1-4,context
+852237,312,852246,H,W,0 to 2 on 1-3,context
+852250,3142,852256,H,W,0 to 3 on 1-4,context
+852251,1324,852256,H,W,0 to 1 on 1-4,context
+1061032,34512,1061040,H,C,adjacent exchange only,context and full order
+370041,3421,370042,H,W,0 to 5 on 1-4,context
+265140,3412,265142,H,W,0 to 4 on 1-4,context
+743402,3412,743403,H,W,0 to 4 on 1-4,context
+725758,312,743034,H,W,0 to 2 on 1-3,context
+754271,312,754272,H,W,0 to 2 on 1-3,context
+739261,3412,739265,H,W,0 to 4 on 1-4,context
+739365,3412,739366,H,W,0 to 4 on 1-4,context
+794948,3412,794949,H,W,0 to 4 on 1-4,context
+684781,3412,684784,H,W,0 to 4 on 1-4,context
+704012,321,704013,H,W,2 to 5 on 2-4,context
+256575,321,256576,H,W,2 to 5 on 2-4,context
+253756,321,253757,H,W,2 to 5 on 2-4,context
+705329,3412,705330,H,W,0 to 4 on 1-4,context
+211236,4321,211237,H,C,adjacent exchange only,context and full order
+1035031,3421,1035033,H,W,0 to 5 on 1-4,context
+486945,312,486973,H,W,0 to 2 on 1-3,context
+486944,3412,486946,H,W,0 to 4 on 1-4,context
+568617,321,568620,H,W,2 to 5 on 2-4,context
+568618,4231,568620,H,C,adjacent exchange only,context and full order
+521679,321,521682,H,W,2 to 5 on 2-4,context
+546121,4312,546122,H,W,5 to 0 on 1-4,context
+1051408,3412,1051409,O,C,adjacent exchange only,context and full order
+1051569,3412,1051573,O,C,adjacent exchange only,context and full order
+1060192,3412,1060207,O,C,adjacent exchange only,context and full order
+914693,231,914718,O,W,0 to 2 on 1-3,context
+252214,4321,703601,O,C,adjacent exchange only,context and full order
+448181,321,448182,O,C,adjacent exchange only,context and full order
+274679,3412,274680,O,C,adjacent exchange only,context and full order
+847722,3412,847726,O,C,adjacent exchange only,context and full order
+847746,3412,847747,O,C,adjacent exchange only,context and full order
+686826,3412,686827,O,C,adjacent exchange only,context and full order
+256122,321,256123,O,C,adjacent exchange only,context and full order
+199982,3421,199983,O,C,adjacent exchange only,context and full order
+447919,3412,448381,O,C,adjacent exchange only,context and full order
+110040,321,110042,O,C,adjacent exchange only,context and full order
+110041,3421,110043,O,C,adjacent exchange only,context and full order
+430282,3412,430283,O,C,adjacent exchange only,context and full order
+567747,3412,567752,O,C,adjacent exchange only,context and full order
+248510,3412,171105,O,C,adjacent exchange only,context and full order
+1050596,3412,1050597,O,C,adjacent exchange only,context and full order
+1043828,3412,1043829,O,C,adjacent exchange only,context and full order
+1037022,3412,1037023,O,C,adjacent exchange only,context and full order
+807390,231,807391,O,W,0 to 2 on 1-3,context
+1043557,3412,1043558,O,C,adjacent exchange only,context and full order
+1043577,312,1043578,O,W,2 to 0 on 1-3,context
+1038567,4312,1038568,O,C,adjacent exchange only,context and full order
+895690,3412,895691,O,C,adjacent exchange only,context and full order
+1045257,321,1045258,O,C,adjacent exchange only,context and full order
+803618,321,803619,O,C,adjacent exchange only,context and full order
+796746,321,796748,O,C,adjacent exchange only,context and full order
+1056594,3412,1056596,O,C,adjacent exchange only,context and full order
+852421,3412,852422,O,C,adjacent exchange only,context and full order
+852237,312,852246,O,W,2 to 0 on 1-3,context
+852250,3142,852256,O,C,adjacent exchange only,context and full order
+852251,1324,852256,O,C,adjacent exchange only,context and full order
+1061032,34512,1061040,O,C,adjacent exchange only,context and full order
+370041,3421,370042,O,C,adjacent exchange only,context and full order
+265140,3412,265142,O,C,adjacent exchange only,context and full order
+743402,3412,743403,O,C,adjacent exchange only,context and full order
+725758,312,743034,O,W,2 to 0 on 1-3,context
+754271,312,754272,O,W,2 to 0 on 1-3,context
+739261,3412,739265,O,C,adjacent exchange only,context and full order
+739365,3412,739366,O,C,adjacent exchange only,context and full order
+794948,3412,794949,O,C,adjacent exchange only,context and full order
+684781,3412,684784,O,C,adjacent exchange only,context and full order
+704012,321,704013,O,C,adjacent exchange only,context and full order
+256575,321,256576,O,C,adjacent exchange only,context and full order
+253756,321,253757,O,C,adjacent exchange only,context and full order
+705329,3412,705330,O,C,adjacent exchange only,context and full order
+211236,4321,211237,O,C,adjacent exchange only,context and full order
+1035031,3421,1035033,O,C,adjacent exchange only,context and full order
+486945,312,486973,O,W,2 to 0 on 1-3,context
+486944,3412,486946,O,C,adjacent exchange only,context and full order
+568617,321,568620,O,C,adjacent exchange only,context and full order
+568618,4231,568620,O,C,adjacent exchange only,context and full order
+521679,321,521682,O,C,adjacent exchange only,context and full order
+546121,4312,546122,O,C,adjacent exchange only,context and full order
+1051408,3412,1051409,A,C,adjacent exchange only,context and full order
+1051569,3412,1051573,A,C,adjacent exchange only,context and full order
+1060192,3412,1060207,A,C,adjacent exchange only,context and full order
+914693,231,914718,A,W,3 to 1 on 2-4,context
+252214,4321,703601,A,C,adjacent exchange only,context and full order
+448181,321,448182,A,C,adjacent exchange only,context and full order
+274679,3412,274680,A,C,adjacent exchange only,context and full order
+847722,3412,847726,A,C,adjacent exchange only,context and full order
+847746,3412,847747,A,C,adjacent exchange only,context and full order
+686826,3412,686827,A,C,adjacent exchange only,context and full order
+256122,321,256123,A,C,adjacent exchange only,context and full order
+199982,3421,199983,A,C,adjacent exchange only,context and full order
+447919,3412,448381,A,C,adjacent exchange only,context and full order
+110040,321,110042,A,C,adjacent exchange only,context and full order
+110041,3421,110043,A,C,adjacent exchange only,context and full order
+430282,3412,430283,A,C,adjacent exchange only,context and full order
+567747,3412,567752,A,C,adjacent exchange only,context and full order
+248510,3412,171105,A,C,adjacent exchange only,context and full order
+1050596,3412,1050597,A,C,adjacent exchange only,context and full order
+1043828,3412,1043829,A,C,adjacent exchange only,context and full order
+1037022,3412,1037023,A,C,adjacent exchange only,context and full order
+807390,231,807391,A,W,3 to 1 on 2-4,context
+1043557,3412,1043558,A,C,adjacent exchange only,context and full order
+1043577,312,1043578,A,W,1 to 3 on 2-4,context
+1038567,4312,1038568,A,C,adjacent exchange only,context and full order
+895690,3412,895691,A,C,adjacent exchange only,context and full order
+1045257,321,1045258,A,C,adjacent exchange only,context and full order
+803618,321,803619,A,C,adjacent exchange only,context and full order
+796746,321,796748,A,C,adjacent exchange only,context and full order
+1056594,3412,1056596,A,C,adjacent exchange only,context and full order
+852421,3412,852422,A,C,adjacent exchange only,context and full order
+852237,312,852246,A,W,1 to 3 on 2-4,context
+852250,3142,852256,A,W,3 to 0 on 1-4,context
+852251,1324,852256,A,W,2 to 3 on 1-4,context
+1061032,34512,1061040,A,C,adjacent exchange only,context and full order
+370041,3421,370042,A,C,adjacent exchange only,context and full order
+265140,3412,265142,A,C,adjacent exchange only,context and full order
+743402,3412,743403,A,C,adjacent exchange only,context and full order
+725758,312,743034,A,W,1 to 3 on 2-4,context
+754271,312,754272,A,W,1 to 3 on 2-4,context
+739261,3412,739265,A,C,adjacent exchange only,context and full order
+739365,3412,739366,A,C,adjacent exchange only,context and full order
+794948,3412,794949,A,C,adjacent exchange only,context and full order
+684781,3412,684784,A,C,adjacent exchange only,context and full order
+704012,321,704013,A,C,adjacent exchange only,context and full order
+256575,321,256576,A,C,adjacent exchange only,context and full order
+253756,321,253757,A,C,adjacent exchange only,context and full order
+705329,3412,705330,A,C,adjacent exchange only,context and full order
+211236,4321,211237,A,C,adjacent exchange only,context and full order
+1035031,3421,1035033,A,C,adjacent exchange only,context and full order
+486945,312,486973,A,W,1 to 3 on 2-4,context
+486944,3412,486946,A,C,adjacent exchange only,context and full order
+568617,321,568620,A,C,adjacent exchange only,context and full order
+568618,4231,568620,A,C,adjacent exchange only,context and full order
+521679,321,521682,A,C,adjacent exchange only,context and full order
+546121,4312,546122,A,C,adjacent exchange only,context and full order
