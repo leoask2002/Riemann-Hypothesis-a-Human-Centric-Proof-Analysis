@@ -1,0 +1,16 @@
+p,c,p_mask,lost_mask,p_origin,c_origin,pname,cname,flags
+53290,53604,31,15,project,project,UpperTheory.EveryCharacter._proof_1,UpperTheory.EveryCharacter,2
+53625,55430,11,3,mathlib,mathlib,riemannZeta.eq_1,riemannZeta_one_sub,2
+53625,1484720,11,8,mathlib,mathlib,riemannZeta.eq_1,riemannZeta_def_of_ne_zero,2
+55428,101380,31,28,mathlib,mathlib,HurwitzZeta.cosZeta_zero,zeta_eq_tsum_one_div_nat_cpow,2
+226924,227087,31,23,mathlib,mathlib,completedRiemannZeta_one_sub,DirichletCharacter.IsPrimitive.completedLFunction_one_sub,2
+1484702,1484703,31,3,project,project,allChi,rhOfAll,2
+1484702,1484709,31,4,project,project,allChi,LFunction_ne_zero_of_half_lt_re,2
+1484702,1484722,31,8,project,project,allChi,claimAll,2
+1484702,1484727,31,16,project,project,allChi,critAll,2
+1484703,1484704,3,1,project,project,rhOfAll,riemannHypothesis,2
+1484703,1484707,3,2,project,project,rhOfAll,riemannZeta_eq_zero_re,2
+1484705,1484706,30,2,project,project,RiemannZetaZerosOnLine._proof_1,RiemannZetaZerosOnLine,2
+1484705,1484708,30,4,project,project,RiemannZetaZerosOnLine._proof_1,DirichletLNonvanishingRightOfHalf,2
+1484705,1484710,30,8,project,project,RiemannZetaZerosOnLine._proof_1,DirichletLZerosOnLine,2
+1484705,1484724,30,16,project,project,RiemannZetaZerosOnLine._proof_1,PrimitiveDirichletLZerosOnLine,2

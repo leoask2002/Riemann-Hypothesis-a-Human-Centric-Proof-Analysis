@@ -1,0 +1,6 @@
+p,c,flags,lost_mask,producer,consumer,pname,pf,pl,pe,cname,cf,cl,ce
+144555,144601,2,31,519428,519429,Deduction.ch_top_main_eq,Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean,11,35,Deduction.ch_top,Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean,37,72
+144593,144601,2,31,935528,519429,Formalism.LFunctionChainParameters.WeightedSlopeBounds.each_unit_bound_statement,Formalism/SizeWindowBrackets/ChainSlopeWindows/LevelOfCongruence.lean,175,197,Deduction.ch_top,Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean,37,72
+144600,144601,2,31,935750,519429,Formalism.LFunctionChainParameters.LChain.errX5at_le,Formalism/SizeWindowBrackets/ChainSlopeWindows/PChain.lean,613,672,Deduction.ch_top,Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean,37,72
+144601,144628,2,31,519429,552448,Deduction.ch_top,Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean,37,72,UpperTheory.Comparison₂.core_gm,Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean,12,74
+144628,144629,2,31,552448,552487,UpperTheory.Comparison₂.core_gm,Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean,12,74,UpperTheory.Comparison₂.windowInequality_of_artinInputs,Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean,17,25
