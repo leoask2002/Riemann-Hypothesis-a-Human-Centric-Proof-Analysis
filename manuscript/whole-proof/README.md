@@ -1,0 +1,56 @@
+# Which parts of the five proofs have earlier human applications?
+
+**The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
+
+## A short route through the evidence
+
+1. [Five conclusions from a shared hypothesis](endpoints.md) and the [25-row register](endpoints.csv). Both zeta exports use the same proof. A different zeta proof is constructed inside a record whose consumer keeps only the strip result. A shared arithmetic helper explains why a graph can suggest that three L-function statements use the zeta proposition.
+2. [The first common inputs and two arithmetic bounds](arithmetic.md). Reusing the same quantified Galois row differs from choosing one representation for all specializations. One function accepts twelve proofs and returns only the first. A field named for a simple pole has type `True`. We also isolate exactly when one integer can dominate all local length budgets and how much a restriction on exceptional primes can buy.
+3. [Historical applications](prior-use.md), [dated source register](applications.csv) and [endpoint comparisons](endpoint-history.md). Eight earlier Mathlib revisions were checked directly. In particular a July 2026 application regularizes zeta, differentiates at one and estimates the logarithmic derivative. Its authors report AI review of human-written code. The full Mellin and zero-transfer step is a separate obligation.
+4. [G31 and J20](g31.md). A local coefficient order is exactly 1 or $q+1$ according to the frame. The identity frame prevents a uniform improvement for products of the tested keys. At the original scalar inputs, keeping three nonnegative margins sharpens the pointwise upper bound. The missing construction is still a uniform comparison on the same moving lattices.
+5. [Historical denominators and failed comparisons](history.md), [compatibility searches](junctions.py), [replay instructions](reproduce.md) and [numerical receipts](receipts/). The two endpoint readings and two common readings were prepared separately by model readers. They had the relevant release files and neutral assignments. They do not constitute an independent human review or independent discovery of the complete operation list.
+
+## How much remains?
+
+| Unit | Result | Gap |
+|---|---|---|
+| Fixed 65 through 2019 | 30 whole, 33 constituent only, 2 trade-off only. All 65 have one broad placement. | 35 lack a whole use. 18 lack a second broad placement. |
+| Same 65 across fixed dates | 32 whole, 31 constituent only, 2 trade-off only | 33 lack a whole use. 10 lack a second broad placement. |
+| Reconstruction on the stated inputs | 60 of 65 derived | G08, G13, G14, G17 and G31 open |
+| Other project methods | 197 candidates, provisionally 98 whole and 99 constituent | Dates, precise applications, human provenance and second lineages need source review. |
+| Compatibility | 28 of 34 derived locally. Two search leads are now assigned per check. | J09, J12, J14, J16, J18 and J20 remain open. All 34 lack a completed uniform historical audit of the combined inference. |
+| Independence | 47 of 65 have two broad placements by 2019 and 55 across fixed dates. | No audited numerator for independent derivation. |
+| Whole proof | All five structural closures replayed. Two source readings of 25 endpoint declarations and a bounded reading of 17 common declarations. | No defensible total of substantive units or historical coverage percentage. |
+
+W, C and T designate a whole comparable application, a constituent and a coupled gain and cost. Two failed comparisons remain in the 122 fixed placements. The new historical applications and the 68 candidate comparisons are separate from the fixed and augmented scores. The 297-ID crosswalk retains the wider work, compatibility questions and the withdrawn interpretation of G07. The latter forwards a premise. The substantive residual span is R05.
+
+## From the old declaration table to the new one
+
+The [original cone](../../backwards-audit/results.md) has 807,003 rows, including 806,978 common to the five exports. Shore's kernel export reaches 1,484,729 of 1,484,733 constants including imports, with 1,484,694 common. Folding only owned project constants gives 804,912 declarations. We retained both units. The second traversal uses the published kernel reference table and block membership. The labels were checked after traversal. No Lean kernel was run on the full project.
+
+| Comparison by name within file | Count |
+|---|---:|
+| Same owned and folded masks | 804,822 |
+| Both reached, different masks | 1 |
+| Matched declaration outside the owned cone | 2,111 |
+| Earlier row without a same-file match | 69 |
+| Reached owned row without an earlier same-file match | 89 |
+
+The first four rows sum to 807,003. The first two and the last sum to 804,912. Moved definitions and aliases may explain some differences. The table preserves each exception, including zero-line records. No mismatched location has been silently reassigned. All 224 route references have verified file hashes and fall inside their corresponding commands.
+
+**What the larger forwarding test establishes.** A named theorem with a one-node body, one value reference and a theorem as that reference can only pass the cited proof constant, possibly with universe parameters. There is no application, lambda, projection or local construction in that body. The test says nothing about the work in the theorem types, definitional equality, mathematical significance of a reformulation, or discovery. Of 43,131 such bodies, 43,097 have two matched owners, 25 point to auxiliaries, five to imports and four lack a matched pair. Following all 43,131 chains reaches 41,457 distinct terminal suppliers. The longest chain has four hops.
+
+Of the older 1,124 source aliases, 1,110 match the same pair here. Thirteen elaborate to larger terms. One falls outside the owned cone. All fourteen remain in the exception register. A bare name in source alone cannot certify the compiled body.
+
+| Accounting restricted to the previous 803,528 unassigned rows | Count |
+|---|---:|
+| New single-constant body dispositions with both owners matched | 41,865 |
+| Additional endpoint readings | 12 |
+| Additional bounded common readings | 13 |
+| **Remaining without a disposition at these scopes** | **761,638** |
+
+This partitions only the original unassigned rows. The earlier 3,475 links include mere anchors. After the forwarding test alone the remainder is 761,663. The 25 additional dispositions are the previously unassigned subset of 42 scoped readings. Their assignments are explicitly bounded. The old pair universe of 8,197,645 had 8,195,353 without a pair-level disposition. The second projection shows 41,979 matched forwarding pairs with no explicit pair record in the old table. We have not subtracted these from the old pair count without a direct test of membership in that particular graph.
+
+## What would change the result
+
+The next reviews should follow the terminal suppliers, resolve the declaration differences, retain every substantive use of shared data and check the imports where a transformation crosses into Mathlib. In the priority rows, require finite depth bounds (G08), a single bounded trace integer carrying the required local information (G13), summation across signs and weights (G14), a compatible host on the native interval (G17), and a uniform signed comparison on the moving theta chain (G31). Keep the [prior negative tests](../assessment/review.md) and [variant chronology](../assessment/variants.md). An earlier application can establish availability. Crediting a particular discovery requires process evidence in addition.

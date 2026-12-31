@@ -1,0 +1,38 @@
+{
+  "declaration_comparison": {
+    "agree": 804822,
+    "folded_only": 2111,
+    "mask_difference": 1,
+    "no_same_file_name": 69,
+    "shore_only": 89
+  },
+  "single_constant_bodies": {
+    "auxiliary": 25,
+    "import": 5,
+    "two_owners": 43097,
+    "unpaired": 4
+  },
+  "prior_status_two_owners": {
+    "anchor_occurrence_only": 114,
+    "bounded_source_review": 4,
+    "checked_bare_theorem_forwarding": 1110,
+    "checked_public_forwarding": 4,
+    "unassigned_semantic_review": 41865
+  },
+  "prior_pair_status_two_owners": {
+    "Definitionally identical checked forwarding": 1,
+    "Definitionally identical checked forwarding of GEClosed": 1,
+    "Definitionally identical checked forwarding of the restricted system": 1,
+    "checked bare theorem forwarding": 1110,
+    "checked literal forwarding/projection": 4,
+    "example_reference_only": 1,
+    "no explicit pair": 41979
+  },
+  "anchor_span": {
+    "inside": 224
+  },
+  "legacy_same_pair": 1110,
+  "new_body_dispositions": 41865,
+  "untagged_after_body_only": 761663,
+  "type_or_role_review_still_required": true
+}

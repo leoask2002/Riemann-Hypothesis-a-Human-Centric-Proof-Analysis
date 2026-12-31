@@ -1,0 +1,15 @@
+consumer,producer,proposition,file,line
+534871,536510,536359,Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/LefschetzSigmaSums/PtsOfSplits.lean,45
+634570,634072,638059,Development/EtaleCohomology/EtaleSheaves/CompositionGoal.lean,5
+638856,638855,638863,Development/EtaleCohomology/EtaleTrace/GenEtaleAtBotPf.lean,68
+793567,793566,793604,Formalism/LocalToGlobal/IndefiniteReal/SobolevIteration/ArvOSobPfChart.lean,136
+793582,793581,793612,Formalism/LocalToGlobal/IndefiniteReal/SobolevIteration/ArvOSobPfKFin.lean,81
+876802,876980,876824,Formalism/QuotientMetricDivisors/FinalW.lean,23
+937765,937764,937361,Formalism/SubspaceCounting/SubspaceCountingProofs/WalkSharp.lean,722
+967637,967810,968052,GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean,44
+967642,967906,967711,GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/Assembly.lean,54
+967780,967874,967710,GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/OfListTailLog.lean,18
+967781,967846,967709,GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/OfListTailLog.lean,20
+967782,967838,967708,GroundTheory/HeightsAndTheta/Heights/AnalyticLimit/OfListTailLog.lean,22
+1028458,1028300,1028365,ReciprocityTheory/AnalyticForms/PotentialTheory/PLLocalStatement.lean,27
+1028526,1028539,1028335,ReciprocityTheory/AnalyticForms/PotentialTheory/PshShift.lean,17

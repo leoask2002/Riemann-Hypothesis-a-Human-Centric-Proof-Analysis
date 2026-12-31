@@ -1,0 +1,37 @@
+{
+  "constants": 1484733,
+  "references": 160315873,
+  "block_steps": 51626,
+  "pairs_including_blocks": 116977952,
+  "roots": {
+    "riemannHypothesis": {
+      "id": 1484704,
+      "constants": 1484705,
+      "max_distance": 52
+    },
+    "riemannZeta_eq_zero_re": {
+      "id": 1484707,
+      "constants": 1484707,
+      "max_distance": 52
+    },
+    "LFunction_ne_zero_of_half_lt_re": {
+      "id": 1484709,
+      "constants": 1484697,
+      "max_distance": 51
+    },
+    "LFunction_eq_zero_re": {
+      "id": 1484723,
+      "constants": 1484710,
+      "max_distance": 52
+    },
+    "LFunction_eq_zero_re_of_isPrimitive": {
+      "id": 1484728,
+      "constants": 1484700,
+      "max_distance": 52
+    }
+  },
+  "reached": 1484729,
+  "common": 1484694,
+  "mask_mismatches": 0,
+  "minimum_depth_mismatches": 0
+}
