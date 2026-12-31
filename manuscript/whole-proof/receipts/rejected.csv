@@ -1,0 +1,684 @@
+consumer,main_id,reason
+823,662436,count
+951,1046242,non-theorem input
+1200,671265,command boundary
+2366,1021392,non-theorem input
+2803,675588,non-theorem input
+4859,1022259,syntax
+9633,310950,non-theorem input
+25970,1126986,non-theorem input
+27321,1224624,non-theorem input
+39028,516012,non-theorem input
+69752,663859,non-theorem input
+79479,918510,non-theorem input
+89058,424255,non-theorem input
+90395,456831,non-theorem input
+123137,501059,non-theorem input
+128139,498955,non-theorem input
+128169,1460792,non-theorem input
+161762,614022,non-theorem input
+188043,1226629,non-theorem input
+201022,1046651,non-theorem input
+203354,785958,non-theorem input
+212192,779701,non-theorem input
+225511,767582,non-theorem input
+227650,773293,non-theorem input
+236614,324251,command boundary
+243674,1470652,command boundary
+259932,999806,non-theorem input
+260243,1247178,command boundary
+266087,675680,non-theorem input
+272557,744412,non-theorem input
+274018,745678,non-theorem input
+274780,724630,non-theorem input
+276547,933140,non-theorem input
+280820,724655,non-theorem input
+281610,745677,non-theorem input
+283147,761991,non-theorem input
+285316,466192,non-theorem input
+286028,509751,non-theorem input
+286288,466191,non-theorem input
+286728,417239,non-theorem input
+288935,575641,non-theorem input
+292892,417299,non-theorem input
+300483,454624,non-theorem input
+305180,861746,non-theorem input
+308306,967631,non-theorem input
+309117,861330,non-theorem input
+309122,624873,non-theorem input
+309133,861329,non-theorem input
+309223,862152,non-theorem input
+309583,967857,non-theorem input
+319658,809256,non-theorem input
+334106,896438,non-theorem input
+338715,584708,non-theorem input
+358262,829831,command boundary
+359173,800024,non-theorem input
+361292,1122574,command boundary
+364095,265237,command boundary
+383111,555253,non-theorem input
+383782,1100394,non-theorem input
+383783,1242413,non-theorem input
+386445,703109,non-theorem input
+389466,462485,non-theorem input
+389559,505165,non-theorem input
+408043,951218,non-theorem input
+410078,911630,non-theorem input
+421913,460595,non-theorem input
+432432,283440,non-theorem input
+441266,626700,non-theorem input
+441292,626736,non-theorem input
+443037,626705,non-theorem input
+449347,270082,non-theorem input
+453850,1244567,non-theorem input
+454853,516066,non-theorem input
+458497,505512,non-theorem input
+460118,432178,non-theorem input
+460434,473149,non-theorem input
+463363,567386,non-theorem input
+463895,780386,non-theorem input
+463908,1025091,non-theorem input
+463909,253529,non-theorem input
+464213,656126,non-theorem input
+466065,822155,non-theorem input
+480111,1289929,non-theorem input
+487270,1272331,non-theorem input
+494047,1377508,command boundary
+500425,1344452,non-theorem input
+500426,1361331,non-theorem input
+501402,1352018,non-theorem input
+501787,1388509,non-theorem input
+501788,1388514,non-theorem input
+501789,1388510,non-theorem input
+501790,1388513,non-theorem input
+501791,1388511,non-theorem input
+501793,1386474,non-theorem input
+501794,1386455,non-theorem input
+501795,1386450,non-theorem input
+501796,1386452,non-theorem input
+501798,1386442,non-theorem input
+501799,1386418,non-theorem input
+501800,1386417,non-theorem input
+501801,1386471,non-theorem input
+501802,1386436,non-theorem input
+501803,1386430,non-theorem input
+501804,1386434,non-theorem input
+501806,1386445,non-theorem input
+501808,1386433,non-theorem input
+501809,1386437,non-theorem input
+501810,1386419,non-theorem input
+501811,1386421,non-theorem input
+501812,1386420,non-theorem input
+501815,1386427,non-theorem input
+501816,1386429,non-theorem input
+501817,1386428,non-theorem input
+501818,1386425,non-theorem input
+501819,1386426,non-theorem input
+501821,1386449,non-theorem input
+501822,1386448,non-theorem input
+501823,1386440,non-theorem input
+501824,1386444,non-theorem input
+501825,1386438,non-theorem input
+501826,1386475,non-theorem input
+501828,1386441,non-theorem input
+501831,1386443,non-theorem input
+501832,1386424,non-theorem input
+501833,1386460,non-theorem input
+501834,1386451,non-theorem input
+501837,1386479,non-theorem input
+501838,1386465,non-theorem input
+501839,1386464,non-theorem input
+501840,1386463,non-theorem input
+501841,1386461,non-theorem input
+501842,1386462,non-theorem input
+501844,1386466,non-theorem input
+501845,1386470,non-theorem input
+501846,1386468,non-theorem input
+501847,1386469,non-theorem input
+502697,1326762,syntax
+502961,1326761,non-theorem input
+502974,1326781,non-theorem input
+515179,1428486,non-theorem input
+529833,1420157,non-theorem input
+530033,1406637,non-theorem input
+531885,1445935,non-theorem input
+532843,1389225,non-theorem input
+532863,1466061,non-theorem input
+532864,1466072,non-theorem input
+532865,1466079,non-theorem input
+532867,1466086,non-theorem input
+532869,1466138,non-theorem input
+532870,1466322,non-theorem input
+532871,1466287,non-theorem input
+532872,1466095,non-theorem input
+532873,1466118,non-theorem input
+532875,1466203,non-theorem input
+532878,1466212,non-theorem input
+532879,1466325,non-theorem input
+532880,1466249,non-theorem input
+532881,1466224,non-theorem input
+532883,1466697,non-theorem input
+532885,1466918,non-theorem input
+532886,1466924,non-theorem input
+532893,1466329,non-theorem input
+532898,1466927,non-theorem input
+532900,1453884,non-theorem input
+533487,1480549,non-theorem input
+534012,1428271,non-theorem input
+534013,1421592,non-theorem input
+534022,1451348,non-theorem input
+534111,1403322,non-theorem input
+534126,1451361,count
+534128,1451364,count
+536807,1446206,syntax
+538832,1467172,non-theorem input
+538833,1467210,non-theorem input
+540871,1389335,non-theorem input
+553409,1128990,non-theorem input
+553410,1137973,non-theorem input
+554152,1111972,non-theorem input
+554192,1126733,non-theorem input
+554249,1088769,non-theorem input
+554295,1112279,non-theorem input
+554296,1112121,non-theorem input
+554297,1138698,non-theorem input
+554667,420150,non-theorem input
+554675,446318,non-theorem input
+554715,417345,non-theorem input
+556302,1046394,non-theorem input
+556303,1045178,non-theorem input
+556304,1045944,non-theorem input
+556305,1045179,non-theorem input
+556306,1045755,non-theorem input
+556307,1045629,non-theorem input
+556310,1045950,non-theorem input
+556311,1263508,non-theorem input
+556312,1261460,non-theorem input
+556313,1015817,non-theorem input
+556314,1016150,non-theorem input
+556315,1008287,non-theorem input
+556317,1257150,non-theorem input
+556318,1254108,non-theorem input
+556319,1257148,non-theorem input
+556321,1018853,non-theorem input
+556322,1001991,non-theorem input
+556324,1018833,non-theorem input
+556325,1016245,non-theorem input
+556326,1004643,non-theorem input
+556328,1042509,non-theorem input
+556329,1046387,non-theorem input
+556330,1016298,non-theorem input
+556331,1032155,non-theorem input
+556332,1033040,non-theorem input
+556333,973421,non-theorem input
+556337,970507,non-theorem input
+556339,1033048,non-theorem input
+556340,1016299,non-theorem input
+556341,1016244,non-theorem input
+556342,1016247,non-theorem input
+556343,1016246,non-theorem input
+556346,1016300,non-theorem input
+556347,1016301,non-theorem input
+556348,1016302,non-theorem input
+556350,1032996,non-theorem input
+556351,1032997,non-theorem input
+556353,1025089,non-theorem input
+556354,970331,non-theorem input
+556355,1266601,non-theorem input
+556356,969947,non-theorem input
+556357,1018912,non-theorem input
+556358,1045996,non-theorem input
+556359,1046655,non-theorem input
+556360,1047068,non-theorem input
+556361,1049976,non-theorem input
+556362,1016306,non-theorem input
+556363,1026521,non-theorem input
+556364,1046244,non-theorem input
+556365,1033050,non-theorem input
+556366,1266602,non-theorem input
+556367,1018851,non-theorem input
+556368,1045954,non-theorem input
+556369,1025097,non-theorem input
+556370,1024423,non-theorem input
+556371,1032606,non-theorem input
+556372,1025095,non-theorem input
+556373,1049973,non-theorem input
+556374,1046424,non-theorem input
+556375,1049963,non-theorem input
+556376,1026534,non-theorem input
+556377,1016344,non-theorem input
+556379,1027731,non-theorem input
+556380,1027733,non-theorem input
+556382,1045952,non-theorem input
+556383,1268097,non-theorem input
+556384,1017479,non-theorem input
+556385,1046652,non-theorem input
+556386,1047070,non-theorem input
+556388,1021317,non-theorem input
+556389,1018834,non-theorem input
+556390,1263501,non-theorem input
+556391,970326,non-theorem input
+556392,1021313,non-theorem input
+556393,1045981,non-theorem input
+556394,1265928,non-theorem input
+556397,1263507,non-theorem input
+556398,1026461,non-theorem input
+556399,1021312,non-theorem input
+556400,1024451,non-theorem input
+556401,1263503,non-theorem input
+556402,970330,non-theorem input
+556406,1046657,non-theorem input
+556407,1045948,non-theorem input
+556408,1049880,non-theorem input
+556409,1046382,non-theorem input
+556410,1046509,non-theorem input
+556411,1050614,non-theorem input
+556412,1049878,non-theorem input
+556413,1263505,non-theorem input
+556414,1018852,non-theorem input
+556415,1046400,non-theorem input
+556416,1266026,non-theorem input
+556417,1049470,non-theorem input
+556418,1266598,non-theorem input
+556419,1263502,non-theorem input
+556420,1045995,non-theorem input
+556421,1018904,non-theorem input
+556424,1049869,non-theorem input
+556425,1032650,non-theorem input
+556426,1266604,non-theorem input
+556427,1257151,non-theorem input
+556428,1252413,non-theorem input
+556429,1038946,non-theorem input
+556430,1265931,non-theorem input
+556431,1046385,non-theorem input
+556432,1046389,non-theorem input
+556433,1016308,non-theorem input
+556434,1046377,non-theorem input
+556437,1021315,non-theorem input
+556438,1047067,non-theorem input
+556440,1032610,non-theorem input
+556441,1263504,non-theorem input
+556442,1249036,non-theorem input
+556443,1261461,non-theorem input
+556444,1266603,non-theorem input
+556445,1032608,non-theorem input
+556446,1050615,non-theorem input
+556447,1240864,non-theorem input
+556448,1032607,non-theorem input
+556450,1049961,non-theorem input
+556451,1025918,non-theorem input
+556452,1049970,non-theorem input
+556453,1254111,non-theorem input
+556454,1248162,non-theorem input
+556457,1016459,non-theorem input
+556460,1032603,non-theorem input
+556461,1052924,non-theorem input
+556462,1025090,non-theorem input
+556463,1016307,non-theorem input
+556464,1046248,non-theorem input
+556465,1217520,non-theorem input
+556467,1213200,non-theorem input
+556468,1217570,non-theorem input
+556469,1204222,non-theorem input
+556470,1200266,non-theorem input
+556471,1200136,non-theorem input
+556472,1021318,non-theorem input
+556473,1067369,non-theorem input
+556474,1075225,non-theorem input
+556476,1041876,non-theorem input
+556477,1039144,non-theorem input
+556478,1039017,non-theorem input
+556479,1038967,non-theorem input
+556480,1039008,non-theorem input
+556482,1041927,non-theorem input
+556483,1025925,non-theorem input
+556484,1042023,non-theorem input
+556485,1042021,non-theorem input
+556486,1042022,non-theorem input
+558044,818776,non-theorem input
+558138,1131573,non-theorem input
+558828,826760,non-theorem input
+559478,817795,syntax
+559551,1131546,non-theorem input
+560428,1384992,non-theorem input
+568238,1260528,non-theorem input
+569549,975128,non-theorem input
+576463,985276,non-theorem input
+590189,984481,non-theorem input
+592580,603982,non-theorem input
+596033,791072,non-theorem input
+602596,992938,non-theorem input
+605163,367162,non-theorem input
+617404,1146261,command boundary
+620791,1026460,non-theorem input
+621393,1049971,non-theorem input
+631575,1417988,syntax
+631576,1417989,syntax
+631577,1417990,syntax
+631585,1419042,syntax
+631588,1419059,syntax
+631589,1419060,syntax
+631662,1419064,syntax
+631664,1419066,syntax
+631668,1419070,syntax
+631674,1419543,syntax
+631676,1419512,syntax
+631677,1419513,syntax
+631679,1419544,syntax
+631681,1419547,syntax
+631711,1418146,syntax
+631712,1418147,syntax
+631713,1418148,syntax
+631716,1418924,syntax
+631718,1418965,syntax
+631722,1418975,syntax
+631727,1418210,syntax
+631731,1418442,syntax
+631732,1418443,syntax
+631735,1418325,syntax
+631737,1418399,syntax
+631738,1418400,syntax
+631739,1418444,syntax
+631740,1418450,syntax
+631742,1418458,syntax
+631743,1418467,syntax
+631747,1418566,syntax
+631748,1418567,syntax
+631751,1418641,syntax
+631753,1418728,syntax
+631754,1418729,syntax
+631756,1418976,syntax
+631757,1418977,syntax
+631758,1418978,syntax
+631759,1418979,syntax
+631760,1418980,syntax
+633594,1394990,syntax
+633598,1395431,syntax
+633610,1395458,syntax
+633611,1395459,syntax
+633623,1395290,syntax
+633624,1395291,syntax
+633625,1395296,syntax
+633626,1395297,syntax
+633627,1395298,syntax
+633630,1395339,syntax
+633632,1395341,syntax
+633634,1395364,syntax
+633648,1394973,syntax
+633651,1395038,syntax
+633652,1395039,syntax
+633654,1395041,syntax
+633656,1395056,syntax
+633660,1395105,syntax
+633661,1395106,syntax
+633663,1395145,syntax
+633665,1395157,syntax
+633907,1431076,syntax
+633908,1431077,syntax
+633912,1431081,syntax
+633914,1431083,syntax
+633917,1431086,syntax
+633919,1431088,syntax
+633920,1431089,syntax
+633922,1431091,syntax
+633923,1431092,syntax
+633927,1431096,syntax
+633928,1431097,syntax
+633932,1431101,syntax
+633935,1431104,syntax
+633936,1431105,syntax
+633937,1431106,syntax
+633938,1431107,syntax
+635204,1408790,non-theorem input
+638519,1430759,non-theorem input
+638799,1402115,syntax
+638802,1402144,syntax
+638805,1402204,syntax
+638806,1402205,syntax
+638808,1402224,syntax
+638809,1402225,syntax
+638811,1402244,syntax
+638816,1402282,syntax
+638820,1402312,syntax
+638825,1402340,syntax
+638826,1402341,syntax
+639648,1421473,syntax
+639650,1421484,syntax
+639653,1412384,syntax
+639654,1412385,syntax
+639655,1412386,syntax
+639656,1412387,syntax
+639659,1421159,syntax
+639660,1421163,syntax
+639664,1421208,syntax
+639666,1421212,syntax
+639669,1421218,syntax
+639671,1421220,syntax
+639672,1421247,syntax
+639674,1421255,syntax
+639675,1421300,syntax
+639679,1421400,syntax
+639680,1421401,syntax
+639684,1421405,syntax
+639687,1421421,syntax
+639688,1421422,syntax
+639689,1421423,syntax
+639690,1421424,syntax
+639699,1415226,syntax
+639701,1415257,syntax
+639702,1415299,syntax
+639703,1415317,syntax
+639704,1415318,syntax
+639710,1414162,syntax
+639715,1421541,syntax
+639718,1413699,syntax
+639719,1413700,syntax
+639720,1413701,syntax
+639721,1413702,syntax
+639723,1413651,syntax
+639725,1413657,syntax
+639728,1413691,syntax
+639729,1413692,syntax
+639730,1413693,syntax
+639731,1421015,syntax
+639945,1420824,syntax
+639947,1420826,syntax
+639949,1420924,syntax
+639952,1420926,syntax
+639959,1420872,syntax
+639960,1420873,syntax
+639961,1420874,syntax
+639965,1420927,syntax
+639968,1420854,syntax
+639969,1420878,syntax
+639970,1420879,syntax
+639971,1420958,syntax
+639972,1420974,syntax
+639975,1420993,syntax
+639976,1420994,syntax
+639977,1421007,syntax
+640307,1429071,syntax
+640308,1429072,syntax
+640309,1430114,syntax
+640405,1421384,syntax
+640416,1429948,syntax
+640417,1429949,syntax
+640419,1429951,syntax
+640498,1429409,syntax
+640500,1429446,syntax
+640502,1429450,syntax
+640563,1408578,syntax
+640730,1430979,syntax
+640731,1430980,syntax
+640842,1417285,syntax
+640924,1417235,syntax
+640987,1429395,syntax
+641010,1417447,syntax
+643272,1111904,non-theorem input
+643992,1110448,non-theorem input
+644943,1111005,non-theorem input
+646558,1108070,syntax
+646575,1109024,syntax
+646583,1108117,syntax
+646740,1108111,non-theorem input
+648856,1111676,non-theorem input
+649316,1111463,non-theorem input
+649317,1111464,non-theorem input
+649879,1111969,non-theorem input
+650693,1260908,non-theorem input
+650694,1260949,count
+652364,1266025,non-theorem input
+656817,809253,non-theorem input
+660309,1163953,command boundary
+660620,1159624,command boundary
+660621,1159625,command boundary
+660622,1159626,command boundary
+661483,1150512,non-theorem input
+662090,1146104,non-theorem input
+662268,1163876,command boundary
+662269,1164048,command boundary
+665129,1449486,non-theorem input
+666352,1450441,non-theorem input
+666717,1421591,non-theorem input
+667996,1442018,non-theorem input
+670736,1187545,command boundary
+671857,604327,syntax
+671858,604328,syntax
+671859,604402,syntax
+671862,604387,syntax
+671863,604388,syntax
+671864,604403,syntax
+671865,604416,syntax
+671866,604459,syntax
+671867,604494,syntax
+671868,604495,syntax
+671872,604527,syntax
+671880,604639,syntax
+672186,604642,non-theorem input
+674099,1111970,syntax
+674101,1111906,syntax
+674129,1200135,syntax
+674744,1016885,non-theorem input
+688020,789840,non-theorem input
+689145,605014,non-theorem input
+701380,1055617,command boundary
+701596,1053659,non-theorem input
+705321,1053848,non-theorem input
+710627,946057,non-theorem input
+710946,946035,syntax
+710947,946058,syntax
+710948,946059,syntax
+712533,675879,non-theorem input
+714483,946303,syntax
+720378,212171,syntax
+727587,301345,non-theorem input
+727588,300332,non-theorem input
+729111,688637,non-theorem input
+732708,709685,non-theorem input
+736510,686800,non-theorem input
+736511,754554,non-theorem input
+741754,682495,non-theorem input
+741755,683087,non-theorem input
+745025,680251,non-theorem input
+745026,680252,non-theorem input
+747637,680931,non-theorem input
+747639,690348,non-theorem input
+747640,755818,non-theorem input
+749582,922392,non-theorem input
+749725,301383,non-theorem input
+761108,584662,non-theorem input
+761440,583592,non-theorem input
+777799,832188,non-theorem input
+782897,187837,non-theorem input
+782899,204737,non-theorem input
+799508,942705,non-theorem input
+807335,658097,non-theorem input
+826476,922779,count
+830037,223607,non-theorem input
+830038,662435,non-theorem input
+830039,760423,non-theorem input
+830042,675590,non-theorem input
+840440,191850,non-theorem input
+842134,682327,non-theorem input
+842265,641916,non-theorem input
+844269,742652,non-theorem input
+850610,419279,non-theorem input
+866886,735447,non-theorem input
+889830,761002,non-theorem input
+914380,212969,non-theorem input
+923695,908384,non-theorem input
+940537,197167,syntax
+940538,198217,syntax
+966028,453215,syntax
+969996,1082737,non-theorem input
+970006,1082765,non-theorem input
+971718,1198386,non-theorem input
+972090,1084814,non-theorem input
+974048,1181021,syntax
+974049,1181023,syntax
+974051,1192898,syntax
+974052,1192922,syntax
+977393,1150511,non-theorem input
+977848,1152619,ambiguous or absent
+984597,1209244,non-theorem input
+986214,1155358,ambiguous or absent
+997357,1203304,syntax
+997384,1174295,syntax
+997385,1174277,syntax
+997386,1174284,syntax
+997387,1174287,syntax
+997389,1192990,syntax
+997390,1192741,syntax
+997393,1193109,syntax
+997394,1193006,syntax
+997401,1174297,syntax
+997402,1174294,syntax
+997403,1174293,syntax
+997404,1174292,syntax
+997407,1174290,syntax
+997408,1174291,syntax
+997416,1174282,syntax
+997417,1174280,syntax
+997418,1174274,syntax
+997419,1174281,syntax
+997420,1174273,syntax
+997421,1174285,syntax
+997422,1193059,syntax
+997425,1192739,syntax
+997427,1193070,syntax
+997429,1192704,syntax
+997430,1192923,syntax
+997431,1192976,syntax
+997432,1193492,syntax
+997434,1192707,syntax
+997443,1174279,syntax
+997444,1174289,syntax
+997445,1193007,syntax
+997449,1174288,syntax
+997450,1174278,syntax
+997451,1193185,syntax
+997452,1192991,syntax
+997461,1202995,syntax
+997463,1203302,syntax
+997486,1174276,syntax
+997487,1174275,syntax
+997488,1174286,syntax
+997489,1174283,syntax
+997492,1193005,syntax
+997493,1193498,syntax
+997495,1192989,syntax
+997496,1192740,syntax
+997497,1193108,syntax
+997502,1174296,syntax
+997541,1203303,syntax
+1002264,1143946,non-theorem input
+1034442,551801,non-theorem input
+1034443,551802,non-theorem input
+1034444,551808,non-theorem input
+1048409,549187,non-theorem input
+1058177,660429,non-theorem input
+1062422,504734,non-theorem input
+1063203,561449,non-theorem input
+1063204,561475,non-theorem input
+1063205,561609,non-theorem input
+1063206,561610,non-theorem input

@@ -2,9 +2,15 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## New source and application checks
+
+[The five-step reading](composition-audit.md) covers all 153 nearby declarations, traces the literature argument through 195 theorems and records 253 nested application candidates. The current queues have **757,979 declarations** and **8,138,656 pairs** without a disposition at the tested scopes.
+
+[Ten proposed second applications](second.md) bring the separate all-dates test to 65 broad pairs and 11 pairs of comparable whole uses. Requiring distinct source addresses across operations permits at most 49 broad pairs. Independent derivation remains unverified. The fixed pools below are unchanged.
+
 ## Priority audit
 
-[Read the latest results and exact gaps](priority.md) or open the [11 priority rows](receipts/priorities.csv). The [G31 calculation](g31-smith.md) gives the full local Smith orders at one position and [two positions sharing a start](g31-pairs.md). The [G13 reduction](g13.md) gives a test for the least sufficient integer. The [connection checks](priority-replay.md) follow all 100 annotated entries and retain all 2,270 projection differences. [Ten additional comparisons and provenance checks](priority-sources.csv) leave the fixed scores intact.
+[Read the priority results and exact gaps](priority.md) or open the [11 priority rows](receipts/priorities.csv). The [G31 calculation](g31-smith.md) gives the full local Smith orders at one position and [two positions sharing a start](g31-pairs.md). The [G13 reduction](g13.md) gives a test for the least sufficient integer. The [connection checks](priority-replay.md) follow all 100 annotated entries and retain all 2,270 projection differences. [Ten additional comparisons and provenance checks](priority-sources.csv) leave the fixed scores intact.
 
 ## A short route through the evidence
 
@@ -51,9 +57,9 @@ Of the older 1,124 source aliases, 1,110 match the same pair here. Thirteen elab
 | New single-constant body dispositions with both owners matched | 41,865 |
 | Additional endpoint readings | 12 |
 | Additional bounded common readings | 13 |
-| **Remaining without a disposition at these scopes** | **761,638** |
+| **Remaining before the five-step reading** | **761,638** |
 
-This partitions only the original unassigned rows. The earlier 3,475 links include mere anchors. After the forwarding test alone the remainder is 761,663. The 25 additional dispositions are the previously unassigned subset of 42 scoped readings. Their assignments are explicitly bounded. The old pair universe of 8,197,645 had 8,195,353 without a pair-level disposition. The second projection shows 41,979 matched forwarding pairs with no explicit pair record in the old table. We have not subtracted these from the old pair count without a direct test of membership in that particular graph.
+This partitions only the original unassigned rows. The earlier 3,475 links include mere anchors. After the forwarding test alone the remainder is 761,663. The 25 additional dispositions are the previously unassigned subset of 42 scoped readings. Their assignments are explicitly bounded. The old pair universe of 8,197,645 had 8,195,353 without a pair-level disposition. The second projection shows 41,979 matched forwarding pairs with no explicit pair record in the old table. The [subsequent membership check](composition-audit.md) uses archived successors and includes only corroborated pairs.
 
 ## What would change the result
 

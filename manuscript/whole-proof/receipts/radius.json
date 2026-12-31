@@ -1,0 +1,58 @@
+{
+  "reading_basis": {
+    "additional reading": 11,
+    "earlier common": 8,
+    "earlier endpoint": 25,
+    "parallel readings": 109
+  },
+  "reader_roles": [
+    {
+      "assembly": 13,
+      "contract": 32,
+      "forward": 10,
+      "proof": 14,
+      "term": 40
+    },
+    {
+      "assembly": 13,
+      "contract": 33,
+      "forward": 10,
+      "proof": 14,
+      "term": 39
+    }
+  ],
+  "differing": [
+    546585
+  ],
+  "graph": {
+    "generated": 3,
+    "named": 141,
+    "shared_only": 4
+  },
+  "within_radius_raw_rows": 2146,
+  "states": {
+    "absent": 152,
+    "passes without projection": 30,
+    "possible field use": 11,
+    "stopped by specialization": 2
+  },
+  "calls": 312,
+  "slots": [
+    60,
+    53,
+    28
+  ],
+  "pair_intersections": [
+    20,
+    2,
+    2
+  ],
+  "triple": 1,
+  "distinct_rhs": 118,
+  "queue": {
+    "application syntax": 3375,
+    "literature argument": 175,
+    "pending": 757979,
+    "source reading": 109
+  }
+}
