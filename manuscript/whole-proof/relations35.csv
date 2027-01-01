@@ -1,0 +1,36 @@
+id,relation,observed,next_test
+A02,different settings,Bombieri and Lagarias compare Li moments. Bloom's lectures use a prime error and Landau.,Trace the choice of a rate after a putative zero in the lecture bibliography.
+A04,source on hold,The locator in Mahatab and Mukhopadhyay is disputed. Kuo and Murty give a separate centering application.,Check the exact version and the subtraction before comparing derivations.
+A05,shared method,The prime ideal estimate and the lecture argument both read a residue of a logarithmic derivative.,Trace the local expansion and identify which pole cases the lectures import.
+A09,shared method,"Both invoke the Post–Widder construction, one for approximation and one for generalized inversion.",Compare citations for the moving peak as distinct from the inversion formula.
+A10,different settings,Révész uses a Beurling prime error. Galé and coauthors estimate exterior terms in inversion.,Check whether the two tail decompositions follow a common estimate.
+A13,shared method,Both books use meromorphic coefficient asymptotics. One application is to surjections.,Trace the worked examples and any shared textbook source.
+A15,different settings,Li moments and the two evaluations of the oscillation sum use common orders in different settings.,Check whether the second proof explicitly adapts the first comparison.
+A17,shared method,McCurley and Inoue use primitive induction and control the removed factors.,Check citations for the passage between the two zero sets.
+A18,named intermediary,Padilla Barrientos follows Davenport. The other application is McCurley's.,Separate Davenport's derivation from any direct dependence between the two texts.
+D10,shared method,Both explicitly apply PageRank. Formal proof dependencies and citations supply different graphs.,Check whether either transfers the particular ranking experiment from the other.
+D28,shared method,arules and SPMF both operate with closed patterns and rules.,Identify the induction algorithm and attribution for the closed-set step in each codebase.
+D41,same problem,Both solve HDU 3333. One buckets right endpoints and one sorts queries.,"Recover submission dates, editorial and any shared template for the last-position update."
+D50,different settings,Directed hypergraph reachability and NLTK parse recovery use alternative sets of jointly required inputs.,Date the hypergraph passage and check parsing references for the same formalism.
+D51,same problem,Both solve ABC226 C from the last skill. One is an archived contest submission.,Compare contest records and editorial with the two implementations before any independence credit.
+D54,same contributor,Both JuMP examples credit xgandibleux. The assignment example also names Ehrgott.,Trace the two original examples before the common tutorial adaptation.
+G17,named contact,"The 2026 authors thank Chaoping Xing, a coauthor of the earlier multiplication paper.",Check what was discussed and whether the layer choice or proof of simultaneous bounds was transmitted.
+G18,named intermediary,The Kronecker–Weber notes cite Washington chapter 14. The other application is the local theory in Tate's thesis.,Trace the use of completion in Washington and any cited source.
+G29,shared method,Both determinant arguments force divisibility by grouping reductions.,Trace Salberger's antecedents for the local lemma separately from combining primes.
+G34,different settings,Thorner and Zaman average characters over a subgroup. Weil uses diagonal scaling.,Trace the common orthogonality input and the treatment of surviving terms.
+J26,different settings,Eberl formalizes the xi function. Murata treats exceptional values in a contour formula.,Compare imported nonvanishing results and the exact exceptional values used.
+R01,shared method,The algebra text treats finite sums. The Lean norm proof uses localization of a span.,Follow the library proof and references to any textbook source for this step.
+R03,shared method,EGA and the Stacks Project use local frames and invertibility.,Inspect Stacks references and earlier revisions for EGA dependence.
+V03,same exercise,Exo7 and Cambridge notes establish uniqueness of a limit by synchronizing bounds.,Check course antecedents and textbook references for this exact exercise.
+V08,shared infrastructure,The PFR graph is live. The sphere-eversion example is pinned blueprint source.,Freeze a dated PFR graph and trace both projects' blueprint templates.
+V15,different settings,Two repositories display data across orders of magnitude in distinct plots.,Check visualization library examples and each plot's initial revision.
+V19,shared method,Both projects use origin-destination matrices. One aggregates daily trips and the other plots all-day trips.,Compare the source pipelines and any adopted plotting examples.
+143683,different settings,Maynard controls a sieve error. Pham and coauthors use covered energy.,Compare cited error decompositions for the combined product substitution.
+143684,three applications,Two optimization derivations and Xue's height calculation each cancel a scale using a cap. All three unordered pairs are retained.,Check both descent proofs for shared algorithm references and trace Xue's source separately.
+240286,different settings,The formal Behrend argument and the Heisenberg paper coordinate two integer parameters differently.,Check citations for the joint rounding and denominator step.
+242298,shared method,Mathlib proves the two congruences. Sage executes a noncoprime iterative CRT example.,Trace the merge recurrence and any shared computational textbook.
+242340,shared infrastructure,The two exponent applications occur in separate files of one Mathlib revision.,"Trace contributors, review histories and whether either argument is adapted from the other."
+355979,explicit project reference,The Mathlib use carries Stacks tag 01KE. The Stacks use recorded here concerns specialization of fundamental groups.,Compare the route from 01KE to the valuation-ring argument. The tag alone does not identify the two applications.
+1359909,shared method,The AFP and Mathlib arguments count primes on an interval in different estimates.,Trace the estimates and the endpoint convention to cited analytic sources.
+1361219,different settings,Sage tests the quadratic case. Mathlib uses a conjugation argument in an abelian Galois setting.,Check the CM criteria imported in each and preserve the narrower quadratic test.
+1361221,shared method,Roblot computes a cyclotomic norm. Lee implicitly uses norm coprimality in reciprocity.,Trace both source texts and assess whether an implicit use meets the proposed replication rule.
