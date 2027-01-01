@@ -1,0 +1,8 @@
+bit,root,all_full,all_value,cited_full,cited_value
+1,riemannHypothesis,1484705,1452179,295,286
+2,riemannZeta_eq_zero_re,1484707,1452179,294,285
+4,LFunction_ne_zero_of_half_lt_re,1484697,1452167,294,285
+8,LFunction_eq_zero_re,1484710,1452180,293,284
+16,LFunction_eq_zero_re_of_isPrimitive,1484700,1452172,293,284
+0,at_least_one,1484729,1452198,296,287
+31,all_five,1484694,1452166,293,284
