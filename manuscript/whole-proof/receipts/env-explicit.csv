@@ -1,0 +1,5 @@
+producer,consumer,operation_ids,kind_mask,p,c,flags,input_name,consumer_name,aux_rule
+700169,544069,G24,2,1052949,1484106,2,GlobalTheory.ThK.Dbl.IsGrowForm,GlobalTheory.ThK.Dbl.eisContinues_of_k,self
+700172,702927,G23,3,1052957,1067113,3,GlobalTheory.ThK.Dbl.SiegelWeilStd,PositivityTheory.ThKR.theoremK_head2,self
+760896,554318,G50,2,89148,1087689,2,Formalism.BasicNotions.Ranks.toFrame,SelfIntersectionVolumeEstimates.SmallSectionsInject,nested
+761091,554318,G49,2,90165,1087689,2,Formalism.BasicNotions.D7,SelfIntersectionVolumeEstimates.SmallSectionsInject,self

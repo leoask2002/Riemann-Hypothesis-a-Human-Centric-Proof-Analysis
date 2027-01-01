@@ -1,0 +1,41 @@
+{
+  "separate": {
+    "reach": 1196862,
+    "named": 804912,
+    "extra": 391984,
+    "missing": 2125,
+    "equal_mask": 804877,
+    "equal_distance": 774891,
+    "equal_body": 803525,
+    "equal_cut": 805485,
+    "same_successor": 781716,
+    "equal_kernel": 1196378,
+    "extra_kernel": 484
+  },
+  "known": {
+    "reach": 809553,
+    "named": 806853,
+    "extra": 2734,
+    "missing": 184,
+    "equal_mask": 806819,
+    "equal_distance": 806446,
+    "equal_body": 806800,
+    "equal_cut": 806929,
+    "same_successor": 806587,
+    "equal_kernel": 805078,
+    "extra_kernel": 4474
+  },
+  "prefix": {
+    "reach": 807203,
+    "named": 807007,
+    "extra": 230,
+    "missing": 30,
+    "equal_mask": 806973,
+    "equal_distance": 806968,
+    "equal_body": 806949,
+    "equal_cut": 806976,
+    "same_successor": 806963,
+    "equal_kernel": 805078,
+    "extra_kernel": 2124
+  }
+}
