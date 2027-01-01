@@ -2,6 +2,8 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+[Review 30](guide30.md) traces the five open operations and six overlapping checks, separates the A18 and A19 applications, and gives earlier choices for the pair estimates in G31 and the primes in G13. See the [current register](receipts/status30.csv) and [replay](replay30.md).
+
 ## Which inputs survive a change of argument?
 
 [Review 17](verified-inputs.md) recovers 70 more directed pairs, leaving **7,389,905** without individual records here. The [five-path test](route-method.md) preserves generated and redundant branches for comparison. The [original-window argument](cases-seventeen.md), [served period estimate](period-seventeen.md) and [Selmer count](classes-seventeen.md) are conditional. Nine earlier applications supply constituents. The [34 compatibility checks](receipts/route-junctions.csv) still have 32 whole-use gaps at the stated tests.
