@@ -1,0 +1,203 @@
+record,key,section,dec_file,marker,note_start,note_end,dec_line,kind,written_name,same_stem_files,same_tail,in_cone,same_written,same_text_after_name,unique_tail,target,assessment,reason
+2,baker-ribet2003,outside,src/New/Congruences/Selmer/SelmerData.lean,577,573,577,578,lemma,cocycle_eq_zero_of_sahGroup,0,0,0,0,0,,1347361,contrast,Scalar effect on conjugated classes does not prove vanishing of a cocycle with the prescribed restrictions.
+3,banaszczyk1993,table,src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean,75,24,78,,module,,0,0,0,0,0,,,module,
+4,barnet-lamb-gee-geraghty-taylor2014,outside,src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean,493,477,493,494,lemma,New.GaloisRep.Attached.isLabelledAt,0,0,0,0,0,,590233,contrast,Transporting jumps under conjugation supplies neither the eigenform label nor finite type.
+5,beauville2013,table,src/Lib/Weil/Construction/ThetaDictionary.lean,525,519,525,526,lemma,finrank_thetaSpace_realLattice,0,0,0,0,0,,,unresolved,
+6,beauville2013,table,src/Lib/Weil/Construction/ThetaDictionary.lean,550,543,550,551,theorem,Space.isThetaFunction_iff_exists_smul_entireTheta,0,0,0,0,0,,,unresolved,
+7,beauville2013,table,src/Lib/Weil/Construction/ThetaDictionary.lean,549,543,550,551,theorem,Space.isThetaFunction_iff_exists_smul_entireTheta,0,0,0,0,0,,,unresolved,
+8,bellaiche2009,unsampled,src/Lib/PadicHodge/BlochKato.lean,990,984,990,991,lemma,crysCocycles.finrank_eq,0,61,47,0,0,,,name_only,
+9,bellaiche2009,outside,src/New/Congruences/LocalLoss/CrystallineCocycles.lean,118,104,118,119,lemma,finrank_crysCocycles_eq_add_neg_jumps,1,0,0,0,0,,105452,analogy,Compare dimension of finite cohomology with rank of crystalline cocycles. Need the coboundary term and identification of the Hodge filtration with the negative jumps.
+10,bellaiche2009,unsampled,src/Lib/PadicHodge/BlochKato.lean,1045,1040,1045,1046,lemma,IsPotentiallyCrystalline.exists_coboundary_eq_smul,0,0,0,0,0,,,unresolved,
+11,bhatt-morrow-scholze2018,table,src/Lib/PadicHodge/Kisin/FrameTheorem.lean,837,835,838,839,lemma,saturateBy_tau_span_kisinModule,0,0,0,0,0,,,unresolved,
+12,bhatt-morrow-scholze2018,table,src/Lib/PadicComparison/CrystallineFrobenius.lean,770,758,770,771,lemma,ellAdicCohom.isCrystalline_and_linearFrob_rel,0,0,0,0,0,,,unresolved,
+13,bhatt-morrow-scholze2018,unsampled,src/Lib/PadicComparison/Descent/TestCovers.lean,161,155,161,163,lemma,ker_theta,0,8,7,0,0,,,name_only,
+14,bhatt2017,unsampled,src/Lib/PadicComparison/HodgeTate/PeriodMap.lean,61,15,62,,module,,0,0,0,0,0,,,module,
+15,bhatt2022,unsampled,src/Lib/PadicComparison/Crystalline/ComparisonMap.lean,85,20,86,,module,,0,0,0,0,0,,,module,
+16,blake2014,table,src/Lib/CM/FormalGroup/InseparableDegree.lean,362,355,362,363,lemma,insepDegree_piPrime_le,0,0,0,0,0,,,unresolved,
+17,bluher1998,table,src/Lib/CM/FormalGroup/InseparableDegree.lean,176,173,176,177,lemma,insepDegree_mul,0,0,0,0,0,,,unresolved,
+18,bombieri-gubler2006,table,src/New/Reduction/Lattices/TwistedLattice.lean,483,470,483,484,theorem,covolume_add_index_nonneg,0,0,0,0,0,,,unresolved,
+19,bombieri-vaaler1983,outside,src/Lib/Adelic/Reduction/MinkowskiTheorems.lean,502,494,502,503,theorem,minkowski_second_theorem,0,0,0,0,0,,135762,analogy,"Successive minima upper bound over the reals. Need adelic frame, root discriminant and independent vectors over E."
+20,bombieri-vaaler1983,table,src/New/Spanning/RemainingTerms/SiegelLemma.lean,57,20,58,,module,,0,0,0,0,0,,,module,
+21,bombieri-vaaler1983,table,src/New/Spanning/RemainingTerms/SiegelLemma.lean,576,570,576,577,lemma,siegel_lemma,0,0,0,0,0,,,unresolved,
+22,borel1963,table,src/Lib/Adelic/Reduction/FiniteVolume.lean,852,846,852,853,instance,Space.isFiniteMeasure_quotMeasure,0,1,1,0,0,GlobalTheory.CovolGL.isFiniteMeasure_quotMeasure,595637,analogy,Finite quotient measure. Compare lattice GL with the later unitary space and check measure normalization.
+23,borel1963,outside,src/Lib/Adelic/Reduction/DefiniteClassSums.lean,168,161,168,169,lemma,isCocompact_of_definite,0,0,0,0,0,,997209,contrast,Compact restricted product of chosen local sets still lacks quotient reduction and finiteness of double cosets.
+24,borel1963,outside,src/Lib/Adelic/Reduction/DefiniteClassSums.lean,196,191,197,198,instance,hasFiniteType_of_isLevel,0,0,0,0,0,,1471433,analogy,Definite double-coset finiteness under a commensurability condition. Identify the subgroups and auxiliary factor.
+25,brinon-conrad2009,unsampled,src/Lib/PadicHodge/TateSen.lean,61,56,61,62,lemma,tate_eq_zero_of_cyclotomicGp_twist,0,0,0,0,0,,,unresolved,
+26,brinon-conrad2009,unsampled,src/Lib/PadicHodge/TateSen.lean,211,207,212,213,lemma,exists_mem_localFieldOf_of_forall_smul_eq,0,0,0,0,0,,,unresolved,
+27,brinon-conrad2009,unsampled,src/Lib/PadicHodge/TateSen.lean,359,355,359,360,lemma,BdR.exists_eq_of_forall_smul_eq,0,1,1,0,0,GroundTheory.LocalField.exists_eq_of_forall_smul_eq,357337,analogy,Fixed periods descend to the local base field. The unique matching name tail 452323 instead concerns units of a local field.
+28,brinon-conrad2009,unsampled,src/Lib/PadicHodge/TateSen.lean,226,222,226,227,lemma,prime_tPeriod,0,0,0,0,0,,,unresolved,
+29,brinon-conrad2009,unsampled,src/Lib/PadicHodge/Crystalline/Regularity.lean,204,195,205,206,lemma,IsAdmissible.exists_basis,0,155,125,0,0,,,name_only,
+30,brinon-conrad2009,unsampled,src/Lib/PadicHodge/Crystalline/Regularity.lean,245,234,245,246,lemma,IsAdmissible.of_jointly_injective,0,0,0,0,0,,,unresolved,
+31,brinon-conrad2009,unsampled,src/Lib/PadicHodge/Crystalline/Regularity.lean,522,514,522,523,lemma,IsAdmissible.of_bilinear,0,0,0,0,0,,,unresolved,
+32,brinon-conrad2009,unsampled,src/Lib/PadicHodge/Crystalline/Regularity.lean,617,604,617,618,lemma,IsAdmissible.of_pairing,0,0,0,0,0,,,unresolved,
+33,brinon-conrad2009,unsampled,src/Lib/PadicHodge/BlochKato.lean,261,248,261,262,lemma,IsPotentiallyCrystalline.exists_hodge_basis,0,0,0,0,0,,,unresolved,
+34,bump-pekker2002,unsampled,src/Lib/Shimura/ComplexTheta/DimensionFormula.lean,357,350,357,358,lemma,IsAppellHumbert.finrank_thetaSpace_sq,0,0,0,0,0,,,unresolved,
+35,bump-pekker2002,unsampled,src/Lib/Shimura/ComplexTheta/DimensionFormula.lean,216,208,216,217,lemma,IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean,0,0,0,0,0,,,unresolved,
+36,casselman-gln,unsampled,src/Lib/LocalGL/Iwahori/ParahoricStructure.lean,383,376,385,386,lemma,exists_iwasawa_bruhat,0,0,0,0,0,,,unresolved,
+37,casselman-gln,unsampled,src/Lib/LocalGL/Iwahori/ParahoricStructure.lean,385,376,385,386,lemma,exists_iwasawa_bruhat,0,0,0,0,0,,,unresolved,
+38,chamizo2021,table,src/Lib/CM/ChowlaSelberg.lean,370,361,370,371,lemma,CMLattice.sum_kronecker_terms,0,0,0,0,0,,,unresolved,
+39,chen2024,outside,src/Lib/LocalGL/Green/HallAlgebra.lean,551,543,551,552,lemma,blockAverage_mul,0,0,0,0,0,,1340786,contrast,Vanishing of a cuspidal block integral fails the finite Hall multiplication test. Need the stable-subspace summation identity.
+40,chen2024,unsampled,src/Lib/LocalGL/Green/TauFunctions.lean,69,19,73,,module,,0,0,0,0,0,,,module,
+41,clozel-harris-taylor2008,table,src/Lib/GaloisRep/TaylorWiles.lean,864,858,864,865,lemma,exists_higman_operator,0,0,0,0,0,,,unresolved,
+42,clozel-harris-taylor2008,table,src/Lib/GaloisRep/TaylorWiles.lean,627,623,627,628,lemma,mem_formsOfLevel_empty_iff_residueRep_fixed,0,0,0,0,0,,,unresolved,
+43,coates-sinnott1974,table,src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean,872,865,873,874,lemma,nsmul_component_eq_zero,0,0,0,0,0,,1359533,interface,"Later finite component annihilator is one input toward the odd minus estimate. Still need detection, scalar descent and weighted aggregation."
+44,colmez1998,unsampled,src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean,479,475,479,480,lemma,Bmax.fundamental_sequence_surjective,0,0,0,0,0,,,unresolved,
+45,conrad-gauss-jacobi,unsampled,src/Lib/Weil/TameGaussSum.lean,172,163,173,174,lemma,exists_local_gauss_sum,0,0,0,0,0,,,unresolved,
+46,conrad-gauss-jacobi,unsampled,src/Lib/Weil/TameGaussSum.lean,173,163,173,174,lemma,exists_local_gauss_sum,0,0,0,0,0,,,unresolved,
+47,conrad-glnqpbar,outside,src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean,473,468,473,474,lemma,eventually_exists_isLatticeIn,0,0,0,0,0,,981768,contrast,Comparison of two given stable lattices for one matrix differs from producing a common invariant lattice for a compact representation.
+48,conrad2011,unsampled,src/Lib/PadicHodge/Characters.lean,902,897,902,903,lemma,IsPotentiallyCrystalline.of_unramified_char,3,0,0,0,0,,,unresolved,
+49,conrad2011,unsampled,src/Lib/PadicHodge/Characters.lean,913,908,913,914,lemma,jump_eq_jump_one_of_unramified_char,3,0,0,0,0,,,unresolved,
+50,darmon-diamond-taylor1995,unsampled,src/Lib/ClassField/GreenbergWiles/Relations.lean,578,577,585,586,theorem,exists_card_cocycles_le,0,0,0,0,0,,878460,contrast,A local finite-cocycle bound does not produce the global auxiliary set or the dual Selmer comparison.
+51,darmon-diamond-taylor1995,outside,src/New/Congruences/Selmer/Count.lean,389,378,389,390,lemma,exists_length_cocycles_le,0,0,0,0,0,,878460,contrast,A local finite-cocycle bound does not produce the global auxiliary set or the dual Selmer comparison.
+52,davidson1987,table,src/Lib/Weil/Fock/OscillatorPair.lean,74,23,75,,module,,0,0,0,0,0,,,module,
+53,davidson1987,table,src/Lib/Weil/Fock/OscillatorPair.lean,272,263,272,273,lemma,fockMatrixCoeff_eq_fockInner,0,0,0,0,0,,,unresolved,
+54,davidson1987,table,src/Lib/Weil/DualPair/WeilAction.lean,414,406,414,415,lemma,realWeil_polyVector_of_mem_blockDiagAlg,0,0,0,0,0,,,unresolved,
+55,deconcini-eisenbud-procesi1980,unsampled,src/Lib/GLn/SchurModule/MinorBasis.lean,939,928,939,940,lemma,exists_isStdMinorFamily,0,0,0,0,0,,,unresolved,
+56,dlmf,unsampled,src/Lib/CM/Sigma/Basic.lean,546,542,546,547,lemma,sigma_add_mul_sigma_sub,0,0,0,0,0,,,unresolved,
+57,dlmf,table,src/Lib/CM/Integrality/Doubling.lean,149,145,149,150,lemma,sigma_two_mul_eq,0,0,0,0,0,,,unresolved,
+58,dlmf,unsampled,src/Lib/CM/Sigma/Basic.lean,609,605,609,610,lemma,New.sigma_two_mul,0,0,0,0,0,,,unresolved,
+59,dummigan2013,outside,src/Lib/Shimura/TraceFormula/DefiniteTrace.lean,205,198,205,206,lemma,New.trace_eq_weighted_sum,0,0,0,0,0,,1471621,analogy,Weighted trace in the definite setting. Identify double cosets and stabilizer weights before comparing test functions.
+60,edixhoven-vandergeer-moonen,table,src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean,324,320,324,325,lemma,isIsogeny_of_locallyQuasiFinite,0,0,0,0,0,,,unresolved,
+61,edixhoven-vandergeer-moonen,table,src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean,115,109,115,116,lemma,exists_isAdditive_comp_eq_of_isIsogeny,0,0,0,0,0,,,unresolved,
+62,etingof-et-al2011,table,src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean,1072,1063,1072,1073,lemma,trace_weylRep,0,0,0,0,0,,,unresolved,
+63,first2015,outside,src/Lib/Adelic/Witt/WittTheorem.lean,198,191,199,200,lemma,witt,0,4,2,0,0,,380043,analogy,Same Gram matrix to unitary orbit. Original assumes nonsingular Gram over a CM extension. Later uses left inverses over its coefficient ring.
+64,first2015,outside,src/Lib/Adelic/Witt/WittTheorem.lean,342,333,343,344,lemma,witt_Ô,0,0,0,0,0,,378716,contrast,Artinian reduced extension with invertible Gram determinant leaves the simultaneous integral adelic level unresolved.
+65,fontaine-ouyang,outside,src/Lib/PadicHodge/PeriodRings/AxTheorem.lean,234,229,234,235,lemma,ax_mem_closure_fixedField,0,0,0,0,0,,1374838,analogy,Descent of almost fixed elements at odd primes with loss of one step. The closure claim also requires approximation and a passage to limits.
+66,fontaine-ouyang,unsampled,src/Lib/PadicHodge/TateSen.lean,212,207,212,213,lemma,exists_mem_localFieldOf_of_forall_smul_eq,0,0,0,0,0,,,unresolved,
+67,fontaine1994-potentiellement,unsampled,src/Lib/PadicHodge/Characters.lean,293,287,294,295,lemma,isGoodAt_iff,3,0,0,0,0,,,unresolved,
+68,fontaine1994-potentiellement,unsampled,src/Lib/PadicHodge/Crystalline/Regularity.lean,445,436,445,446,lemma,IsCrystalline.linearFrob_eq_one,0,0,0,0,0,,,unresolved,
+69,fontaine1994-semistables,unsampled,src/Lib/PadicHodge/Crystalline/Regularity.lean,205,195,205,206,lemma,IsAdmissible.exists_basis,0,155,125,0,0,,,name_only,
+70,frobenius1884,unsampled,src/Lib/Shimura/ComplexTheta/DimensionFormula.lean,356,350,357,358,lemma,IsAppellHumbert.finrank_thetaSpace_sq,0,0,0,0,0,,,unresolved,
+71,gan-gross-prasad2012,outside,src/Lib/DiscreteSeries/Bessel/Basic.lean,811,801,811,812,structure,IsBesselFunction,0,0,0,0,0,,235290,contrast,Unipotent equivariance for GL. The real unitary action and bounded measurable conditions are additional.
+72,gan-gross-prasad2012,table,src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean,55,6,56,,module,,0,0,0,0,0,,,module,
+73,gluck-isaacs1983,outside,src/Lib/LocalGL/Shintani/CosetDescent.lean,445,437,445,446,lemma,exists_norm_char_semidirect,0,0,0,0,0,,1390500,analogy,Character extension for a finite group and cyclic automorphisms. Explicit product over conjugates and norm values on cosets still required.
+74,gluck-isaacs1983,outside,src/Lib/LocalGL/Shintani/CosetDescent.lean,443,437,445,446,lemma,exists_norm_char_semidirect,0,0,0,0,0,,1390500,analogy,Character extension for a finite group and cyclic automorphisms. Explicit product over conjugates and norm values on cosets still required.
+75,godement1964,outside,src/Lib/Adelic/Reduction/DefiniteClassSums.lean,137,129,137,138,lemma,mahler_criterion,0,0,0,0,0,,295675,lead,Unitary Mahler statement HtMin. Need the height comparison and compact reduction for the stated group.
+76,green1955,outside,src/Lib/LocalGL/Green/LabelCharacters.lean,227,220,227,228,lemma,IsLabel.isIrreducibleChar_labelChar,0,0,0,0,0,,849053,lead,Green regular characters only parametrize a cuspidal family here. Need the general label and orthogonality calculation.
+77,green1955,unsampled,src/Lib/LocalGL/Green/TauFunctions.lean,71,19,73,,module,,0,0,0,0,0,,,module,
+78,green1955,outside,src/Lib/LocalGL/Green/LabelCharacters.lean,210,196,210,211,lemma,rankInner_labelChar,0,0,0,0,0,,849053,lead,Green regular characters only parametrize a cuspidal family here. Need the general label and orthogonality calculation.
+79,green1955,unsampled,src/Lib/LocalGL/Green/TauFunctions.lean,72,19,73,,module,,0,0,0,0,0,,,module,
+80,green1955,unsampled,src/Lib/LocalGL/Green/TauFunctions.lean,70,19,73,,module,,0,0,0,0,0,,,module,
+81,greenberg-voight2014,table,src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean,214,210,214,215,def,Space.forms,0,21,12,0,0,,,name_only,
+82,greenberg-voight2014,outside,src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean,251,245,251,252,def,freeLevelEquiv,0,0,0,0,0,,411103,contrast,Representative independence for weighted sums does not give evaluation injectivity or surjectivity with trivial stabilizers.
+83,greenberg-voight2014,outside,src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean,296,292,296,297,instance,finite_levelSpace_smoothFormRep,0,0,0,0,0,,411103,contrast,Representative independence for weighted sums does not give evaluation injectivity or surjectivity with trivial stabilizers.
+84,grinberg2025,table,src/Lib/GLn/Dual.lean,145,135,145,146,lemma,GL.exists_sign_minor_columnComplement,0,0,0,0,0,,,unresolved,
+85,gross2020,table,src/Lib/CM/ChowlaSelberg.lean,526,519,526,527,lemma,CMLattice.chowla_selberg,0,1,0,0,0,GlobalTheory.chowla_selberg,412336,contrast,The name hit lies outside the traversal. The reached statement concerns a class mean. A mean alone cannot give a normalized period for every conjugate.
+86,gross2020,table,src/Lib/CM/ChowlaSelberg.lean,105,101,105,106,lemma,dedekindZeta_eq_zeta_mul_legendreTwist,0,0,0,0,0,,,unresolved,
+87,hadamard1893,outside,src/New/OneLift/ComparisonOperator/LineCoordinates.lean,159,156,159,160,lemma,re_det_gram_le_prod_col_norm_sq,0,0,0,0,0,,1209747,analogy,"Real independent Gram bound. Later complex columns also require treatment of dependence, unitary blocks or projections."
+88,hadamard1893,outside,src/New/OneLift/ComparisonOperator/LineCoordinates.lean,222,218,222,223,lemma,norm_det_mul_det_sq_le_prod_col_norm_sq,0,0,0,0,0,,1209747,analogy,"Real independent Gram bound. Later complex columns also require treatment of dependence, unitary blocks or projections."
+89,hadamard1893,outside,src/New/OneLift/ComparisonOperator/LineCoordinates.lean,253,249,253,254,lemma,re_det_gram_projected_rows_le_one,0,0,0,0,0,,1209747,analogy,"Real independent Gram bound. Later complex columns also require treatment of dependence, unitary blocks or projections."
+90,hatcher2002,table,src/Lib/Cohomology/LerayHirsch.lean,346,340,346,347,lemma,isLerayHirschBasis_of_reprBy,0,0,0,0,0,,,unresolved,
+92,kallenberg2007,table,src/Lib/Adelic/QuotientMeasure/Basic.lean,60,20,61,,module,,0,0,0,0,0,,,module,
+93,kallenberg2007,table,src/Lib/Adelic/QuotientMeasure/Basic.lean,397,391,397,399,instance,hasCutoff_of_proper,0,0,0,0,0,,,unresolved,
+94,kashiwara-vergne1978,table,src/Lib/Weil/DualPair/HolomorphicData.lean,61,11,62,,module,,0,0,0,0,0,,,module,
+95,kirschmer2016,unsampled,src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,75,20,76,,module,,0,0,0,0,0,,,module,
+96,knapp2002,table,src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean,298,291,298,299,lemma,cartan_decomposition,0,3,1,0,0,,,name_only,
+97,kneser1969,unsampled,src/Lib/Adelic/Landherr.lean,69,21,70,,module,,0,0,0,0,0,,,module,
+98,kneser1969,unsampled,src/Lib/Adelic/Landherr.lean,419,412,419,420,lemma,Space.landherr,0,0,0,0,0,,,unresolved,
+100,krasula2024,table,src/Lib/LocalGL/Green/CuspidalFunctions.lean,67,63,67,68,lemma,moebius_mul_constOne,0,0,0,0,0,,,unresolved,
+101,krasula2024,table,src/Lib/LocalGL/Green/CuspidalFunctions.lean,263,259,263,264,lemma,moebius_simClassOf_lsmul,0,0,0,0,0,,,unresolved,
+102,kronecker1857,unsampled,src/Lib/Cyclotomic/Stickelberger.lean,98,94,98,99,lemma,isOfFinOrder_of_norm_eq_one,0,0,0,0,0,,,unresolved,
+103,lagarias-lenstra-schnorr1990,table,src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean,182,173,182,183,lemma,weak_transference_covering_radius,0,0,0,0,0,,,unresolved,
+104,legendre1808,outside,src/New/Congruences/Lifting/FewLowJumps.lean,646,642,646,647,lemma,sum_cost_zero_le,0,0,0,0,0,,874621,lead,Prime power killing a Breuil–Kisin cokernel. Relate tame data and numerical bounds before transferring the unramified estimate.
+105,legendre1808,outside,src/New/Congruences/Lifting/KisinCokernelBound.lean,750,743,750,751,lemma,killsCokernel_of_isUnramified,0,0,0,0,0,,874621,lead,Prime power killing a Breuil–Kisin cokernel. Relate tame data and numerical bounds before transferring the unramified estimate.
+106,legendre1808,table,src/New/Derivatives/Divisibility/Count.lean,79,75,79,80,lemma,norm_prod_factorial_le,0,0,0,0,0,,,unresolved,
+107,legendre1808,table,src/New/Derivatives/Divisibility/Count.lean,102,94,102,103,lemma,norm_jet_le_of_isHomogeneous,0,0,0,0,0,,,unresolved,
+108,li1992,table,src/Lib/SiegelWeil/RallisInner/Doubling.lean,605,596,605,606,theorem,inner_product_formula,0,0,0,0,0,,1046376,contrast,At corresponding ranks the earlier upper bound B ≤ 2A excludes the later strict range 2A < B.
+109,li1992,table,src/New/Determinant/Norms/AdjointThetaLift.lean,809,799,809,810,theorem,exists_hasSum_rallisTerm_inner_singleLift,0,0,0,0,0,,392732,contrast,Norm of a selected nonzero test lift does not give one normalization for the full pairing across all tame characters.
+110,li1992,outside,src/New/OneLift/HeckeValues/CharacterLiftNorm.lean,489,475,489,490,theorem,inner_thetaLift_constForm_self,0,0,0,0,0,,392732,analogy,"Norm square and arithmetic factors. Need matching vectors, level, L-values and normalization."
+111,li1992,outside,src/New/OneLift/HeckeValues/CharacterLiftNorm.lean,565,549,565,566,lemma,LValueData.inner_trivialLift_self_eq_L,0,0,0,0,0,,392732,analogy,"Norm square and arithmetic factors. Need matching vectors, level, L-values and normalization."
+112,liu2011,table,src/Lib/SiegelWeil/RallisInner/Doubling.lean,61,18,62,,module,,0,0,0,0,0,,,module,
+113,macdonald1980,unsampled,src/Lib/DiscreteSeries/Haar/TotalMass.lean,224,220,224,225,instance,isProbabilityMeasure_haarU,0,0,0,0,0,,,unresolved,
+114,miller-stephens-davidowitz2019,table,src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean,77,24,78,,module,,0,0,0,0,0,,,module,
+115,milne-ant2020,outside,src/Lib/ClassField/HeckeCharacter/Basic.lean,436,433,436,437,lemma,isOfFinOrder_of_isIntegral_unitary,0,0,0,0,0,,1396077,analogy,Finite order via compactness and rational conjugation. Need comparison with the integral scalar condition.
+116,milne-ant2020,outside,src/Lib/ClassField/Places/ValuationSubrings.lean,619,614,619,620,lemma,New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg,0,0,0,0,0,,364671,contrast,Local degree inequality does not give the equality after counting all places above the base place.
+117,milne-ant2020,unsampled,src/New/Congruences/Lifting/CupOrthogonalityBounds.lean,93,89,93,94,lemma,length_quotient_mul_length_residueField,0,0,0,0,0,,,unresolved,
+118,milne-cft2020,unsampled,src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean,363,357,363,364,lemma,New.second_inequality,0,0,0,0,0,,,unresolved,
+119,milne-cft2020,unsampled,src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean,573,566,574,575,lemma,albert_brauer_hasse_noether,0,0,0,0,0,,,unresolved,
+120,milne-cft2020,unsampled,src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean,574,566,574,575,lemma,albert_brauer_hasse_noether,0,0,0,0,0,,,unresolved,
+121,milne-cft2020,outside,src/Lib/ClassField/Global/ArtinReciprocity.lean,599,595,599,600,lemma,abelianLift_artinMap_principalIdele_eq_one,0,0,0,0,0,,87031,analogy,Kernel on full ideles contains diagonal units. Removing infinite factors needs the character or positivity condition.
+122,milne-cft2020,outside,src/Lib/ClassField/Global/ArtinReciprocity.lean,613,606,613,614,lemma,artinMap_principalIdele_eq_one_of_isTotallyPositive,0,0,0,0,0,,87031,analogy,Kernel on full ideles contains diagonal units. Removing infinite factors needs the character or positivity condition.
+123,milne-cft2020,outside,src/Lib/ClassField/Global/NormTheorems.lean,188,183,188,189,lemma,abelianLift_artinMap_eq_one_iff,0,0,0,0,0,,87031,lead,Compare the full idele quotient and kernel with finite-idelic norm or character factorization. Explicit norm description still required.
+124,milne-cft2020,outside,src/Lib/ClassField/Global/ExistenceTheorem.lean,955,949,955,956,lemma,exists_comp_artinMap,0,0,0,0,0,,87031,lead,Compare the full idele quotient and kernel with finite-idelic norm or character factorization. Explicit norm description still required.
+125,milne-cft2020,unsampled,src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean,521,515,521,522,lemma,exists_map_norm_eq_of_abelianLift_artinAt_eq_one,0,0,0,0,0,,,unresolved,
+126,milne-cft2020,outside,src/Lib/ClassField/Global/NormTheorems.lean,144,136,144,145,lemma,hasse_norm,0,1,1,0,0,GlobalTheory.HasseFld.hasse_norm,996757,analogy,"Local to global norm. Original has a self-reciprocal field and finite and infinite tensor-place witnesses. Later has cyclicity, local closures and total positivity."
+127,milne-cft2020,unsampled,src/Lib/ClassField/Global/Chebotarev.lean,111,104,112,113,lemma,chebotarev,1,0,0,0,0,,,unresolved,
+128,milne-cft2020,unsampled,src/Lib/ClassField/Grunwald.lean,241,232,241,242,lemma,grunwald,0,0,0,0,0,,,unresolved,
+129,milne-cft2020,table,src/Lib/ClassField/HeckeL/ContinuationAtOne.lean,918,909,918,919,lemma,exists_hasPrimeDensity_neg_natCast,0,0,0,0,0,,,unresolved,
+130,milne-cft2020,outside,src/Lib/ClassField/Local/InvariantMap.lean,348,341,348,349,lemma,classOfInvariant_bijective,0,0,0,0,0,,802647,lead,"Local invariant family requires bijectivity and normalization. Check identification, restriction and degree multiplier separately."
+131,milne-cft2020,outside,src/Lib/ClassField/Local/InvariantMap.lean,314,307,314,315,lemma,_root_.New.Cohomology.resH2_classOfInvariant,0,0,0,0,0,,802647,lead,"Local invariant family requires bijectivity and normalization. Check identification, restriction and degree multiplier separately."
+132,milne-cft2020,unsampled,src/Lib/ClassField/Local/ArtinMap.lean,184,180,184,185,lemma,New.IsLocalArtin.exists_frob_of_isUniformizer,1,0,0,0,0,,,unresolved,
+133,milne-cft2020,unsampled,src/Lib/ClassField/Local/ArtinMap.lean,326,317,326,327,lemma,isLocalArtin_localArtin,1,0,0,0,0,,,unresolved,
+134,milne-cft2020,outside,src/Lib/ClassField/Places/ProfiniteGalois.lean,238,235,238,239,lemma,fixedFieldOf_fixingSubgroup,0,0,0,0,0,,1012037,lead,An open subgroup and fixed-field equivalence. This alone gives neither full equality for arbitrary intermediate fields nor descent to general closed subgroups.
+135,milne-cft2020,outside,src/Lib/ClassField/Places/ProfiniteGalois.lean,258,255,258,259,lemma,fixingSubgroup_fixedFieldOf,0,0,0,0,0,,1012037,lead,An open subgroup and fixed-field equivalence. This alone gives neither full equality for arbitrary intermediate fields nor descent to general closed subgroups.
+136,milne-cft2020,outside,src/Lib/ClassField/HeckeCharacter/Basic.lean,277,272,277,278,theorem,exists_eq_mul_star,0,0,0,0,0,,133962,analogy,Norm-one descent by a multiplicative coboundary. Compare quadratic adelic tensor with field involution or finite-idelic action.
+137,milne-cft2020,outside,src/Lib/ClassField/HeckeL/EulerProduct.lean,298,295,298,299,lemma,hasSum_eulerProd,0,0,0,0,0,,409484,analogy,Euler product to sum. Original sums integral idele classes with character and level conditions. Need ideal correspondence and multiplicities.
+138,milne-cft2020,outside,src/Lib/ClassField/LocalDuality/KummerFiniteness.lean,302,296,302,303,lemma,New.cokerKerIndex_local_units,0,0,0,0,0,,453032,formula,Power index divided by root count agrees with n times the size of the local quotient via the uniformizer filtration.
+139,milne-cft2020,outside,src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean,522,517,522,523,lemma,hilbert90_finite_idele,0,0,0,0,0,,133962,analogy,Norm-one descent by a multiplicative coboundary. Compare quadratic adelic tensor with field involution or finite-idelic action.
+140,milne2006,outside,src/Lib/ClassField/Global/ArtinMap.lean,155,151,156,157,lemma,artinAt_units_trivial_iff_inertiaGroup_le,1,0,0,0,0,,87031,analogy,Inertia image equals local unit image. Need local/global compatibility and pullback to the particular character.
+141,milne2008av,outside,src/Lib/Shimura/Uniformisation/LieExponential.lean,338,330,338,339,lemma,exists_lie_exponential,0,0,0,0,0,,479652,lead,Theta uniformisation theorem. Need period lattice and scheme-to-analytic identifications.
+142,milne2008av,outside,src/Lib/Shimura/Uniformisation/LieExponential.lean,845,841,847,848,lemma,LineBundle.IsProjEmbedding.nonempty_uniformisation,0,0,0,0,0,,479652,lead,Theta uniformisation theorem. Need period lattice and scheme-to-analytic identifications.
+143,milne2017svi,outside,src/Lib/Shimura/Uniformisation/LieExponential.lean,847,841,847,848,lemma,LineBundle.IsProjEmbedding.nonempty_uniformisation,0,0,0,0,0,,479652,lead,Theta uniformisation theorem. Need period lattice and scheme-to-analytic identifications.
+144,milne2020,table,src/Lib/CM/ChowlaSelberg.lean,241,230,241,242,lemma,complex_multiplication_theta,0,0,0,0,0,,,unresolved,
+145,milne2020,unsampled,src/Lib/Shimura/Uniformisation/AppellHumbert.lean,661,654,661,662,lemma,New.Uniformisation.appell_humbert,0,0,0,0,0,,,unresolved,
+146,mumford1966,table,src/Lib/Shimura/IntegralModel/UniversalFamily.lean,599,591,600,601,lemma,New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq,0,0,0,0,0,,,unresolved,
+147,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/Cohomology.lean,60,56,60,61,def,H,2,55,40,0,0,,1009324,analogy,"Cohomology via the continuous complex. Need comparison of the representation, complexes and coefficient actions."
+148,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/Cohomology.lean,105,102,105,106,def,quotEquivH1,2,0,0,0,0,,88117,interface,Same quotient input. Constructing the isomorphism to abstract continuous cohomology is additional work.
+149,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean,142,138,142,143,def,Z1,0,25,19,0,2,,88113,formula,Continuous functions satisfying the identical crossed homomorphism equation.
+150,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean,159,155,159,160,def,B1,0,31,19,0,0,,88116,formula,Same image of degree-zero differential. The original pulls it back to cocycles in H1 and the later version in B1.
+151,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/Cohomology.lean,216,212,216,217,def,H2EquivH,2,0,0,0,0,,105107,interface,Same explicit quotient input. The comparison theorem with abstract degree-two cohomology needs another map.
+152,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean,199,190,199,201,def,H2,0,19,14,0,1,,105107,formula,Continuous two-cocycles modulo continuous coboundaries after rearranging the equation.
+153,neukirch-schmidt-wingberg2008,table,src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean,275,266,275,276,lemma,cupProduct_flip,0,0,0,0,0,,,unresolved,
+154,neukirch-schmidt-wingberg2008,table,src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean,389,384,389,390,lemma,hilbert90_unitsRep,0,0,0,0,0,,,unresolved,
+155,neukirch-schmidt-wingberg2008,table,src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean,692,686,692,693,lemma,QZChar.cyclicClass_spec,0,0,0,0,0,,,unresolved,
+156,neukirch-schmidt-wingberg2008,table,src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean,751,746,751,752,lemma,cyclicClass_eq_zero_iff_norm,0,0,0,0,0,,,unresolved,
+157,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean,165,160,165,166,lemma,shapiro_H1,0,0,0,0,0,,1010802,analogy,Shapiro for discrete coinduced representations. Need the explicit evaluation map and coboundary model in the stated degree.
+158,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean,188,183,188,189,lemma,shapiroH2_injective,0,0,0,0,0,,1010802,analogy,Shapiro for discrete coinduced representations. Need the explicit evaluation map and coboundary model in the stated degree.
+159,neukirch-schmidt-wingberg2008,outside,src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean,236,231,236,237,lemma,mapH2_sum_eq_index_smul,0,0,0,0,0,,1010802,contrast,An isomorphism alone does not identify the composite with multiplication by the index.
+160,paul1999,table,src/Lib/DiscreteSeries/Theta/BlockRule.lean,50,45,50,51,structure,IsBlockRule,0,0,0,0,0,,,unresolved,
+161,paul1999,unsampled,src/Lib/DiscreteSeries/Theta/CasimirComparison.lean,44,7,45,,module,,0,0,0,0,0,,,module,
+162,poor-yuen2000,unsampled,src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean,431,420,431,432,theorem,New.Rows.IsPeak.le_firstMinimum,0,0,0,0,0,,,unresolved,
+163,poor-yuen2000,unsampled,src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean,242,228,242,243,lemma,norm_le_of_transvection_invariant,0,0,0,0,0,,,unresolved,
+164,raghuram2022,table,src/Lib/ClassField/Global/CMSplittingCharacters.lean,697,689,697,698,lemma,New.nonempty_splittingChar,0,0,0,0,0,,,unresolved,
+165,rallis1984b,unsampled,src/Lib/SiegelWeil/RallisInner/SharpData.lean,486,476,486,487,theorem,exists_petersson_formLift_eq_rallisSeries,0,0,0,0,0,,,unresolved,
+166,robert1973,table,src/Lib/CM/GoodReduction.lean,266,259,267,268,lemma,norm_disc_eq_one,0,0,0,0,0,,,unresolved,
+167,rubin1999,table,src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean,186,181,186,187,def,derivativeSum,0,0,0,0,0,,,unresolved,
+168,scholze2012,unsampled,src/Lib/PadicComparison/Descent/TestCovers.lean,71,20,72,,module,,0,0,0,0,0,,,module,
+169,scholze2013,unsampled,src/Lib/GaloisRep/Hilbert90/TameActions.lean,172,166,172,173,lemma,_root_.TauCeti.TameHilbert90.IsTameAtLevel.exists_prod_range_pow_apply_eq,0,0,0,0,0,,,unresolved,
+170,scholze2013,outside,src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean,472,462,472,473,lemma,New.cocyclesSplit_and_isMatchingPair_of_congruence,0,0,0,0,0,,810225,contrast,Splitting symmetric two-cocycles after etale extension does not construct congruence-level matching pairs.
+171,scholze2017diamonds,unsampled,src/Lib/Cohomology/ProperBaseChange/Theorem.lean,80,14,81,,module,,0,0,0,0,0,,,module,
+173,selberg-chowla1967,table,src/Lib/CM/ChowlaSelberg.lean,367,361,370,371,lemma,CMLattice.sum_kronecker_terms,0,0,0,0,0,,,unresolved,
+174,selberg-chowla1967,table,src/Lib/CM/ChowlaSelberg.lean,525,519,526,527,lemma,CMLattice.chowla_selberg,0,1,0,0,0,GlobalTheory.chowla_selberg,412336,contrast,The name hit lies outside the traversal. The reached statement concerns a class mean. A mean alone cannot give a normalized period for every conjugate.
+175,sga4-xii,unsampled,src/Lib/Cohomology/ProperBaseChange/Theorem.lean,675,668,675,676,lemma,New.Variety.IsProperOver.proper_base_change,0,3,2,0,0,,1428486,lead,Proper base change. Expand E2 and check the valuation test and prime invertibility.
+176,sga4-xii,unsampled,src/Lib/Cohomology/ProperBaseChange/Theorem.lean,877,868,877,879,lemma,IsProperOver.isTestCohomEquiv_field_extension,0,0,0,0,0,,,unresolved,
+177,sga4-xii,unsampled,src/Lib/Cohomology/ProperBaseChange/Theorem.lean,79,14,81,,module,,0,0,0,0,0,,,module,
+178,shintani1976,unsampled,src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean,790,784,790,791,lemma,shintani_lift_labelChar,0,0,0,0,0,,,unresolved,
+179,shintani1976,unsampled,src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean,70,14,71,,module,,0,0,0,0,0,,,module,
+180,siegel1961,table,src/Lib/CM/ChowlaSelberg.lean,369,361,370,371,lemma,CMLattice.sum_kronecker_terms,0,0,0,0,0,,,unresolved,
+181,siegel1961,unsampled,src/Lib/CM/Sigma/Basic.lean,782,779,782,783,lemma,g₂_pow_three_sub_g₃_sq_eq_discriminant,0,0,0,0,0,,,unresolved,
+182,springer1975,table,src/Lib/LocalGL/Green/CuspidalFunctions.lean,147,143,147,149,lemma,greenCuspidal_mul_constOne,0,0,0,0,0,,,unresolved,
+183,stevenhagen-lenstra1996,unsampled,src/Lib/ClassField/Global/Chebotarev.lean,112,104,112,113,lemma,chebotarev,1,0,0,0,0,,,unresolved,
+185,strombergsson2023,outside,src/Lib/Analytic/ZeroSymmetry.lean,22,18,22,23,lemma,New.exists_isPrimitive_changeLevel_eq,0,0,0,0,0,,243531,formula,The conductor change of level identity occurs at lines 23–24 and 30–31. The surrounding analytic argument additionally compares zeros and orders.
+186,strombergsson2023,table,src/Lib/Analytic/DirichletTheta.lean,291,285,293,294,theorem,norm_gaussianThetaSeries_inv,0,0,0,0,0,,,unresolved,
+187,strombergsson2023,table,src/Lib/Analytic/DirichletTheta.lean,293,285,293,294,theorem,norm_gaussianThetaSeries_inv,0,0,0,0,0,,,unresolved,
+188,strombergsson2023,table,src/Lib/Analytic/DirichletTheta.lean,338,332,338,339,theorem,hasMellin_gaussianThetaSeries_char,0,0,0,0,0,,,unresolved,
+189,strombergsson2023,outside,src/Lib/Analytic/EntireLFunction.lean,159,154,159,160,lemma,LSeriesHasSum_mul_vonMangoldt,0,0,0,0,0,,226843,contrast,Original addresses a nonprincipal boundary value at one. Later uses an open half-plane and corrects the principal pole.
+190,strombergsson2023,table,src/Lib/Analytic/Primes.lean,32,26,34,35,theorem,New.exists_prime_modEq_one_log_mem,2,0,0,0,0,,,unresolved,
+191,strombergsson2023,table,src/Lib/Analytic/DirichletTheta.lean,152,148,153,154,lemma,poisson_summation_gaussianMonomial,0,0,0,0,0,,,unresolved,
+192,suslin-voevodsky1996,outside,src/Lib/Cohomology/PointClass/ProjectiveSpace.lean,625,617,625,626,lemma,New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective,0,1,0,0,0,GlobalTheory.Forms.pullback_injective,,collision,Unique tail in an unreached forms declaration. It does not establish the Noether normalization pullback.
+193,sutherland2023,outside,src/Lib/CM/ConjugateCurve.lean,419,414,419,420,lemma,exists_galConjugate,0,0,0,0,0,,399308,formula,Realize conjugated invariants by a period pair after checking the discriminant. Conjugating the extra CM coefficient remains separate.
+194,suzuki2024,unsampled,src/New/Reduction/Zeros/Criterion.lean,73,67,73,74,theorem,New.sum_entireL_orders_eq_twisted_of_primeRemainder_le,0,0,0,0,0,,,unresolved,
+195,tits1979,table,src/Lib/Weil/Periods/GradedLattice.lean,388,381,388,389,lemma,exists_isGraded,0,0,0,0,0,,,unresolved,
+196,walls2015,unsampled,src/Lib/Weil/Periods/DescentVanishing.lean,333,325,333,334,lemma,centreCoeff_eq_integral_ratStabilizer,0,0,0,0,0,,,unresolved,
+197,wang2025,table,src/Lib/Weil/Periods/Unfolding.lean,485,480,485,486,lemma,hasSum_unfoldStep,1,0,0,0,0,,,unresolved,
+198,wang2025,table,src/Lib/Weil/Periods/Unfolding.lean,637,629,637,638,lemma,integral_besselGroup_unfold,1,0,0,0,0,,,unresolved,
+199,weil1964,unsampled,src/Lib/Weil/MixedModel/ThetaInvariance.lean,617,610,617,618,lemma,theta_omega_ratEmbed,0,0,0,0,0,,,unresolved,
+200,weil1964,unsampled,src/Lib/Weil/MixedModel/ThetaInvariance.lean,74,13,75,,module,,0,0,0,0,0,,,module,
+201,weil1965,unsampled,src/Lib/SiegelWeil/Formula/WeilRange.lean,906,892,906,907,theorem,New.SiegelWeil.siegel_weil,0,0,0,0,0,,,unresolved,
+202,weil1965,unsampled,src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,204,194,204,205,lemma,New.SiegelWeil.siegel_weil_one_vector,0,0,0,0,0,,,unresolved,
+203,weil1965,unsampled,src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean,873,859,873,874,lemma,New.classSum_eq_mul_normDensity,0,0,0,0,0,,,unresolved,
+204,zagier1997,table,src/Lib/Analytic/Primes.lean,34,26,34,35,theorem,New.exists_prime_modEq_one_log_mem,2,0,0,0,0,,,unresolved,
+205,zavyalov2023,unsampled,src/Lib/PadicComparison/HodgeTate/PeriodMap.lean,58,15,62,,module,,0,0,0,0,0,,,module,
+206,zavyalov2023,unsampled,src/Lib/PadicComparison/HodgeTate/PeriodMap.lean,60,15,62,,module,,0,0,0,0,0,,,module,
+207,zavyalov2023,unsampled,src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean,63,16,64,,module,,0,0,0,0,0,,,module,
