@@ -1,0 +1,3 @@
+id,name,mask,local_role,url,sha256
+1177827,SquareStatements.GoodTowerAntisymmetry,31,type,https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/CoreStatements/MultihomogeneousSquares/GoodTowerAntisymmetryOf.lean#L13-L18,4801eea0aa44a0c4a8b3607a53314a51f46a04f504390bba07e3f308ac8b8c20
+1178901,SquareStatements.StSq,31,type,https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/WeilBound/CoreStatements/MultihomogeneousSquares/AntisymmetryFibreSquares.lean#L125-L130,0873e5ac45a06307fff1c79bc6746ac9c4219fb272d712bc23bd84ad3940412e

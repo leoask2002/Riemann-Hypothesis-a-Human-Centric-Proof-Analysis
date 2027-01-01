@@ -1,0 +1,278 @@
+id,prior_ref,old_id,span_contains,prior_grade,local_grade
+F01,body32-uses.csv#L2,1361219,1,W,W
+F01,body32-uses.csv#L3,1361219,1,W,W
+F02,g37-uses.csv#L2,1361220,1,W,C
+F02,places33-uses.csv#L5,1361220,1,C,no credit
+F03,g37-uses.csv#L2,1361220,1,W,W
+F03,places33-uses.csv#L5,1361220,1,C,C
+F04,arith35-uses.csv#L2,1361221,1,W,C
+F04,local34-uses.csv#L2,1361221,1,W,C
+F04,local34-uses.csv#L3,1361221,1,C,C
+F09,local34-uses.csv#L4,1361233,1,C,C
+F09,local34-uses.csv#L5,1361233,1,C,no credit
+F09,product47-uses.csv#L2,1361233,1,W,no credit
+F09,product47-uses.csv#L3,1361233,1,C,no credit
+F10,dual48-uses.csv#L2,1361233,0,W,C
+F10,local34-uses.csv#L4,1361233,1,C,no credit
+F10,local34-uses.csv#L5,1361233,1,C,C
+F10,product47-uses.csv#L2,1361233,1,W,C
+F10,product47-uses.csv#L3,1361233,1,C,no credit
+F11,local34-uses.csv#L4,1361233,1,C,C
+F11,local34-uses.csv#L5,1361233,1,C,no credit
+F11,product47-uses.csv#L2,1361233,1,W,no credit
+F11,product47-uses.csv#L3,1361233,1,C,no credit
+F12,character33-uses.csv#L2,1361224,1,W,W
+F12,character33-uses.csv#L3,1361224,1,C,C
+F12,second38-uses.csv#L2,1361224,1,W,W
+F12,second38-uses.csv#L3,1361224,1,C,C
+F13,character33-uses.csv#L4,1361225,1,C,C
+F13,character33-uses.csv#L5,1361225,1,C,C
+F13,lift37-uses.csv#L2,1361225,1,W,C
+F13,lift37-uses.csv#L3,1361225,1,W,W
+F13,lift37-uses.csv#L4,1361225,1,W,W
+F13,lift37-uses.csv#L5,1361225,1,U,no credit
+F14,character33-uses.csv#L4,1361225,1,C,no credit
+F14,character33-uses.csv#L5,1361225,1,C,no credit
+F14,lift37-uses.csv#L2,1361225,1,W,no credit
+F14,lift37-uses.csv#L3,1361225,1,W,no credit
+F14,lift37-uses.csv#L4,1361225,1,W,no credit
+F14,lift37-uses.csv#L5,1361225,1,U,no credit
+F20,applications28-uses.csv#L5,G13,1,C,no credit
+F20,field35-uses.csv#L3,G13,1,C,no credit
+F20,history47-uses.csv#L2,G13,1,C,no credit
+F20,integer46-uses.csv#L2,G13,1,C,no credit
+F20,integer46-uses.csv#L3,G13,1,U,no credit
+F20,prime43-uses.csv#L2,1361234,1,C,no credit
+F20,prime43-uses.csv#L3,1361234,1,C,no credit
+F21,applications28-uses.csv#L5,G13,1,C,no credit
+F21,body32-uses.csv#L2,1361219,0,W,C
+F21,body32-uses.csv#L3,1361219,0,W,C
+F21,field35-uses.csv#L3,G13,1,C,no credit
+F21,history47-uses.csv#L2,G13,1,C,no credit
+F21,integer46-uses.csv#L2,G13,1,C,no credit
+F21,integer46-uses.csv#L3,G13,1,U,no credit
+F21,prime43-uses.csv#L2,1361234,1,C,no credit
+F21,prime43-uses.csv#L3,1361234,1,C,no credit
+F22,applications28-uses.csv#L5,G13,1,C,no credit
+F22,field35-uses.csv#L3,G13,1,C,no credit
+F22,history47-uses.csv#L2,G13,1,C,no credit
+F22,integer46-uses.csv#L2,G13,1,C,no credit
+F22,integer46-uses.csv#L3,G13,1,U,no credit
+F22,prime43-uses.csv#L2,1361234,1,C,no credit
+F22,prime43-uses.csv#L3,1361234,1,C,no credit
+F23,applications28-uses.csv#L5,G13,1,C,no credit
+F23,field35-uses.csv#L3,G13,1,C,no credit
+F23,history47-uses.csv#L2,G13,1,C,no credit
+F23,integer46-uses.csv#L2,G13,1,C,no credit
+F23,integer46-uses.csv#L3,G13,1,U,no credit
+F23,prime43-uses.csv#L2,1361234,1,C,no credit
+F23,prime43-uses.csv#L3,1361234,1,C,no credit
+F24,applications-twenty-five-uses.csv#L8,G13,1,U,no credit
+F24,applications28-uses.csv#L5,G13,1,C,no credit
+F24,field35-uses.csv#L3,G13,1,C,no credit
+F24,g37-uses.csv#L2,1361220,0,W,C
+F24,history47-uses.csv#L2,G13,1,C,no credit
+F24,integer46-uses.csv#L2,G13,1,C,no credit
+F24,integer46-uses.csv#L3,G13,1,U,no credit
+F24,places33-uses.csv#L5,1361220,0,C,C
+F24,prime43-uses.csv#L2,1361234,1,C,no credit
+F24,prime43-uses.csv#L3,1361234,1,C,no credit
+F25,applications-twenty-five-uses.csv#L8,G13,1,U,no credit
+F25,applications28-uses.csv#L5,G13,1,C,no credit
+F25,field35-uses.csv#L3,G13,1,C,no credit
+F25,history47-uses.csv#L2,G13,1,C,no credit
+F25,integer46-uses.csv#L2,G13,1,C,no credit
+F25,integer46-uses.csv#L3,G13,1,U,no credit
+F25,prime43-uses.csv#L2,1361234,1,C,no credit
+F25,prime43-uses.csv#L3,1361234,1,C,no credit
+F26,applications-twenty-five-uses.csv#L8,G13,1,U,no credit
+F26,applications28-uses.csv#L5,G13,1,C,no credit
+F26,character33-uses.csv#L2,1361224,0,W,C
+F26,character33-uses.csv#L4,1361225,0,C,C
+F26,character33-uses.csv#L5,1361225,0,C,C
+F26,field35-uses.csv#L3,G13,1,C,no credit
+F26,history47-uses.csv#L2,G13,1,C,no credit
+F26,integer46-uses.csv#L2,G13,1,C,no credit
+F26,integer46-uses.csv#L3,G13,1,U,no credit
+F26,prime43-uses.csv#L2,1361234,1,C,no credit
+F26,prime43-uses.csv#L3,1361234,1,C,no credit
+F26,second38-uses.csv#L2,1361224,0,W,C
+F27,applications-twenty-five-uses.csv#L8,G13,1,U,no credit
+F27,applications28-uses.csv#L5,G13,1,C,no credit
+F27,field35-uses.csv#L3,G13,1,C,C
+F27,history47-uses.csv#L2,G13,1,C,no credit
+F27,integer46-uses.csv#L2,G13,1,C,no credit
+F27,integer46-uses.csv#L3,G13,1,U,C
+F27,prime43-uses.csv#L2,1361234,1,C,no credit
+F27,prime43-uses.csv#L3,1361234,1,C,no credit
+F28,applications28-uses.csv#L5,G13,1,C,no credit
+F28,field35-uses.csv#L3,G13,1,C,no credit
+F28,history47-uses.csv#L2,G13,1,C,no credit
+F28,integer46-uses.csv#L2,G13,1,C,no credit
+F28,integer46-uses.csv#L3,G13,1,U,no credit
+F28,lift37-uses.csv#L3,1361225,0,W,C
+F28,lift37-uses.csv#L4,1361225,0,W,C
+F28,prime43-uses.csv#L2,1361234,1,C,no credit
+F28,prime43-uses.csv#L3,1361234,1,C,no credit
+F29,applications28-uses.csv#L5,G13,1,C,no credit
+F29,field35-uses.csv#L3,G13,1,C,no credit
+F29,history47-uses.csv#L2,G13,1,C,no credit
+F29,integer46-uses.csv#L2,G13,1,C,no credit
+F29,integer46-uses.csv#L3,G13,1,U,no credit
+F29,prime43-uses.csv#L2,1361234,1,C,no credit
+F29,prime43-uses.csv#L3,1361234,1,C,no credit
+F30,applications28-uses.csv#L5,G13,1,C,no credit
+F30,field35-uses.csv#L3,G13,1,C,no credit
+F30,history47-uses.csv#L2,G13,1,C,no credit
+F30,integer46-uses.csv#L2,G13,1,C,no credit
+F30,integer46-uses.csv#L3,G13,1,U,no credit
+F30,places33-uses.csv#L5,1361220,0,C,C
+F30,prime43-uses.csv#L2,1361234,1,C,no credit
+F30,prime43-uses.csv#L3,1361234,1,C,no credit
+F31,applications28-uses.csv#L5,G13,1,C,no credit
+F31,characters48-uses.csv#L4,F07,0,W,C
+F31,field35-uses.csv#L3,G13,1,C,no credit
+F31,frob49-uses.csv#L16,F18,0,W,C
+F31,frob49-uses.csv#L18,F19,0,W,C
+F31,frob49-uses.csv#L2,F05,0,W,C
+F31,frob49-uses.csv#L4,F06,0,W,C
+F31,frob49-uses.csv#L8,F08,0,C,C
+F31,history47-uses.csv#L2,G13,1,C,no credit
+F31,integer46-uses.csv#L2,G13,1,C,no credit
+F31,integer46-uses.csv#L3,G13,1,U,no credit
+F31,prime43-uses.csv#L2,1361234,1,C,no credit
+F31,prime43-uses.csv#L3,1361234,1,C,no credit
+F32,applications28-uses.csv#L5,G13,1,C,no credit
+F32,field35-uses.csv#L3,G13,1,C,no credit
+F32,historical-twenty-one-uses.csv#L7,G13,1,C,no credit
+F32,history47-uses.csv#L2,G13,1,C,no credit
+F32,integer46-uses.csv#L2,G13,1,C,no credit
+F32,integer46-uses.csv#L3,G13,1,U,no credit
+F32,lift37-uses.csv#L4,1361225,0,W,W
+F32,prime43-uses.csv#L2,1361234,1,C,no credit
+F32,prime43-uses.csv#L3,1361234,1,C,no credit
+F33,applications28-uses.csv#L5,G13,1,C,no credit
+F33,field35-uses.csv#L3,G13,1,C,no credit
+F33,frob49-uses.csv#L10,F15,0,W,C
+F33,frob49-uses.csv#L11,F15,0,W,C
+F33,frob49-uses.csv#L13,F16,0,C,C
+F33,frob49-uses.csv#L14,F16,0,C,C
+F33,historical-twenty-one-uses.csv#L7,G13,1,C,no credit
+F33,history47-uses.csv#L2,G13,1,C,no credit
+F33,integer46-uses.csv#L2,G13,1,C,no credit
+F33,integer46-uses.csv#L3,G13,1,U,no credit
+F33,prime43-uses.csv#L2,1361234,1,C,no credit
+F33,prime43-uses.csv#L3,1361234,1,C,no credit
+F34,applications28-uses.csv#L5,G13,1,C,no credit
+F34,field35-uses.csv#L3,G13,1,C,no credit
+F34,historical-twenty-one-uses.csv#L7,G13,1,C,no credit
+F34,history47-uses.csv#L2,G13,1,C,no credit
+F34,integer46-uses.csv#L2,G13,1,C,no credit
+F34,integer46-uses.csv#L3,G13,1,U,no credit
+F34,prime43-uses.csv#L2,1361234,1,C,no credit
+F34,prime43-uses.csv#L3,1361234,1,C,no credit
+F35,applications28-uses.csv#L5,G13,1,C,C
+F35,field35-uses.csv#L3,G13,1,C,no credit
+F35,historical-twenty-one-uses.csv#L7,G13,1,C,C
+F35,history47-uses.csv#L2,G13,1,C,no credit
+F35,integer46-uses.csv#L2,G13,1,C,C
+F35,integer46-uses.csv#L3,G13,1,U,no credit
+F35,prime43-uses.csv#L2,1361234,1,C,no credit
+F35,prime43-uses.csv#L3,1361234,1,C,no credit
+F36,applications28-uses.csv#L5,G13,1,C,no credit
+F36,field35-uses.csv#L3,G13,1,C,no credit
+F36,historical-twenty-one-uses.csv#L7,G13,1,C,no credit
+F36,history47-uses.csv#L2,G13,1,C,no credit
+F36,integer46-uses.csv#L2,G13,1,C,no credit
+F36,integer46-uses.csv#L3,G13,1,U,no credit
+F36,prime43-uses.csv#L2,1361234,1,C,no credit
+F36,prime43-uses.csv#L3,1361234,1,C,no credit
+F37,applications28-uses.csv#L5,G13,1,C,no credit
+F37,field35-uses.csv#L3,G13,1,C,no credit
+F37,historical-twenty-one-uses.csv#L7,G13,1,C,no credit
+F37,history47-uses.csv#L2,G13,1,C,C
+F37,integer46-uses.csv#L2,G13,1,C,no credit
+F37,integer46-uses.csv#L3,G13,1,U,no credit
+F37,prime43-uses.csv#L2,1361234,1,C,no credit
+F37,prime43-uses.csv#L3,1361234,1,C,no credit
+F38,applications28-uses.csv#L5,G13,1,C,no credit
+F38,dual48-uses.csv#L2,1361233,0,W,W
+F38,field35-uses.csv#L3,G13,1,C,no credit
+F38,historical-twenty-one-uses.csv#L7,G13,1,C,no credit
+F38,history47-uses.csv#L2,G13,1,C,C
+F38,integer46-uses.csv#L2,G13,1,C,C
+F38,integer46-uses.csv#L3,G13,1,U,no credit
+F38,prime43-uses.csv#L2,1361234,1,C,no credit
+F38,prime43-uses.csv#L3,1361234,1,C,no credit
+F38,product47-uses.csv#L2,1361233,0,W,W
+F39,applications28-uses.csv#L5,G13,1,C,no credit
+F39,field35-uses.csv#L3,G13,1,C,no credit
+F39,historical-twenty-one-uses.csv#L7,G13,1,C,no credit
+F39,history47-uses.csv#L2,G13,1,C,C
+F39,integer46-uses.csv#L2,G13,1,C,no credit
+F39,integer46-uses.csv#L3,G13,1,U,no credit
+F39,prime43-uses.csv#L2,1361234,1,C,no credit
+F39,prime43-uses.csv#L3,1361234,1,C,no credit
+K08,frob45-uses.csv#L7,B44-064,1,W,C
+K08,frob45-uses.csv#L8,B44-064,1,W,C
+K09,frob45-uses.csv#L7,B44-064,1,W,W
+K09,frob45-uses.csv#L8,B44-064,1,W,W
+K14,frob45-uses.csv#L2,B44-063,0,W,C
+K14,frob45-uses.csv#L4,B44-063,0,C,C
+K14,frob45-uses.csv#L5,B44-063,0,C,C
+K15,frob45-uses.csv#L7,B44-064,0,W,C
+K15,frob45-uses.csv#L8,B44-064,0,W,C
+K16,contraction49-uses.csv#L2,K01,0,W,C
+K17,contraction49-uses.csv#L11,K05,0,W,W
+K17,contraction49-uses.csv#L12,K05,0,W,W
+K23,applications32-uses.csv#L5,J20,1,C,no credit
+K23,applications32-uses.csv#L6,J20,1,U,no credit
+K23,contraction49-uses.csv#L2,K01,0,W,W
+K23,contraction49-uses.csv#L3,K01,0,C,C
+K23,contraction49-uses.csv#L4,K01,0,C,C
+K23,period46-uses.csv#L4,J20,1,C,no credit
+K23,period46-uses.csv#L5,J20,1,U,no credit
+K23,theta47-uses.csv#L3,J20,1,U,no credit
+K24,applications32-uses.csv#L5,J20,1,C,no credit
+K24,applications32-uses.csv#L6,J20,1,U,no credit
+K24,chain48-uses.csv#L2,203032,0,W,C
+K24,contraction49-uses.csv#L7,K03,0,W,W
+K24,contraction49-uses.csv#L8,K03,0,W,W
+K24,period46-uses.csv#L4,J20,1,C,no credit
+K24,period46-uses.csv#L5,J20,1,U,no credit
+K24,theta47-uses.csv#L3,J20,1,U,no credit
+K25,applications32-uses.csv#L5,J20,1,C,no credit
+K25,applications32-uses.csv#L6,J20,1,U,no credit
+K25,contraction49-uses.csv#L10,K04,0,W,W
+K25,contraction49-uses.csv#L9,K04,0,W,W
+K25,period46-uses.csv#L4,J20,1,C,no credit
+K25,period46-uses.csv#L5,J20,1,U,no credit
+K25,theta47-uses.csv#L3,J20,1,U,no credit
+K26,applications32-uses.csv#L5,J20,1,C,C
+K26,applications32-uses.csv#L6,J20,1,U,no credit
+K26,chain48-uses.csv#L2,203032,0,W,W
+K26,chain48-uses.csv#L4,203032,0,C,C
+K26,period46-uses.csv#L4,J20,1,C,no credit
+K26,period46-uses.csv#L5,J20,1,U,no credit
+K26,theta47-uses.csv#L3,J20,1,U,no credit
+K29,chain48-uses.csv#L2,203032,0,W,C
+K30,frob45-uses.csv#L2,B44-063,0,W,C
+K30,frob45-uses.csv#L4,B44-063,0,C,C
+K30,frob45-uses.csv#L5,B44-063,0,C,C
+K31,frob45-uses.csv#L7,B44-064,0,W,C
+K31,frob45-uses.csv#L8,B44-064,0,W,C
+K32,contraction49-uses.csv#L2,K01,0,W,C
+K36,chain48-uses.csv#L2,203032,0,W,C
+K37,chain48-uses.csv#L2,203032,0,W,C
+S01,applications32-uses.csv#L7,G31,1,T,no credit
+S01,chain35-uses.csv#L2,G31,1,T,no credit
+S01,chain35-uses.csv#L3,G31,1,T,no credit
+S01,chain35-uses.csv#L4,G31,1,T,no credit
+S01,chain35-uses.csv#L5,G31,1,U,no credit
+S01,g31lit34-uses.csv#L4,G31,1,U,no credit
+S01,g31lit34-uses.csv#L5,G31,1,U,no credit
+S01,g31lit34-uses.csv#L6,G31,1,U,no credit
+S01,period46-uses.csv#L2,G31,1,C,no credit
+S01,period46-uses.csv#L3,G31,1,U,no credit
+S01,theta47-uses.csv#L2,G31,1,C,no credit
+S01,theta47-uses.csv#L4,G31,1,U,no credit
