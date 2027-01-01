@@ -1,0 +1,62 @@
+body,scope,steps
+82373,relay,L345-L347 Return exists_frob_over directly for a specified prolongation.
+143682,relay,L19-L19 Restate the positive-base exponent addition identity.
+143683,operation,L33-L39 Substitute x ≤ X m ≤ Y m in the error bound with nonnegative multipliers and regroup.
+143684,composition,L44-L45 Derive m²/k ≤ m/x by clearing positive denominators. L46-L48 Combine the ratio with the error cap and cancel x. L49-L51 Enlarge by Y ≥ 1.
+203032,composition,L138-L141 Kill p by reduction modulo w. L142-L148 Collapse each row sum to index zero. L149-L152 Transfer the power congruence in row zero. L153-L155 Cancel the two products using only columns zero and c.
+240286,composition,"L9-L33 Fix x ≥ 2^100 and write Y = x^(1/100) ≥ 2. L34-L44 Bound n, f and k. L45-L53 Bound the denominator m from below. L54-L73 Control L², r and k−1. L75-L86 Bound the rational term and its sum with f. L88-L99 Pay for rounding the window count. L100-L106 Pay for rounding x^377. L107-L117 Substitute both products in the rank identity. L118-L126 Spend 33 powers of Y on constants."
+240304,relay,L38-L38 Project the lower endpoint from RankVal.
+240308,composition,L9-L21 Put all divisors in one positive cyclotomic level. L22-L27 Infer coprimality from preservation of primitivity. L28-L36 Replace the exponent by the unit representative using periodicity. L37-L46 Use the Artin formula and injectivity to deduce trivial action from pointwise fixation. L47-L51 Prove the converse by substitution.
+242208,operation,L49-L56 Set the tolerance in the little-o estimate to 1/C and restrict to x ≥ 1 so the norms can be removed.
+242276,composition,L118-L121 Choose four ordered primes with the last two in residue class one modulo 15. L122-L137 Use size to exclude overlap and divisibility. L138-L143 Make ideal conditions hold at the unit ideal. L144-L146 Check coprimality on the level set. L147-L154 Use empty auxiliary sets and the least allowed length.
+242284,operation,"L205-L207 Descend the residue from 15N to the least common multiple, checking that one remains its own remainder."
+242286,composition,L10-L12 Preserve the norm witnesses when the modulus is replaced by a divisor. L13-L16 Parametrize the two coordinates and d. L17-L23 Extract a factor of 4M in the integer identity and cancel four over the integers.
+242297,composition,L105-L109 Fix the level and designated primes in the data for admission. L110-L114 Use the norm to prove primitivity of the unit ideal and discharge the splitting condition. L115-L116 Invoke admission with the given field rows and prescribed second set. L117-L119 Recover each selected parameter by projection after heterogeneous equality.
+242298,operation,L209-L212 Reduce a single remainder along both divisibilities of a least common multiple.
+242301,operation,L121-L124 Compute the gcd from remainder one and project coprimality to the first factor.
+242316,composition,L25-L29 Prove the rational ideal maximal and nonzero. L30-L40 Use maximality to identify the contraction of each place containing p. L41-L48 Recover a place from each prime above p by nonvanishing. L49-L49 Preserve cardinality by injectivity.
+242320,composition,L128-L132 Pass to the product and bound the support by splitting a prime divisor. L133-L133 Cancel the entire dyadic factor using coprimality of the odd part.
+242340,operation,L138-L141 Factor the exponent through 1/J and raise the lower window inequality to a nonnegative power.
+242363,composition,L40-L44 Use the residue of d to specialize the uniform estimate through quadratic character induction at level 8qd. L45-L45 Pass from complex norm to absolute real part.
+242364,relay,L65-L66 Transport each hypothesis through the given character equivalence with the conclusion unchanged.
+355979,composition,L268-L274 Give the embedded valuation ring a local structure. L275-L282 Choose a dominating valuation ring and record containment. L287-L300 Exclude new contracted elements by mapping the inverse of a unit. L301-L313 Treat zero separately and construct an inverse under failed strict inequality. L314-L326 Reflect that unit along the local inclusion. L327-L335 Descend the inverse by injectivity to contradict a strict valuation.
+358835,relay,L87-L89 Forward the existing twisted square local matching theorem.
+358836,relay,L47-L49 Forward the existing twisted integral equality.
+411761,relay,L38-L40 Re-export the row test for a joined datum with the same inputs.
+772777,relay,L83-L84 Supply the finiteness and filtration projections to the existing geometric lemma.
+779817,relay,L74-L76 Forward the existing open orbit result for the supplied dependence parameter.
+780438,relay,L23-L25 Return the existing compatible system implication from local inputs.
+781240,relay,L21-L23 Forward the implication using rational weights to give multiplicity cover hypotheses.
+802635,relay,L24-L26 Forward the weight one saturation result for the two supplied hypotheses.
+802645,relay,L46-L48 Return the existing multiplicative closure theorem at the same parameters.
+826189,relay,L50-L52 Re-export the tuple supplied by geometric Galois compatibility.
+826217,relay,L14-L16 Restate the existing membership theorem for the extension with an extra property.
+828458,operation,L33-L35 Use equal continuum cardinality and strict uncountability to identify two algebraically closed fields of characteristic zero as rings.
+867963,relay,L14-L16 Return the existing movability statement for an origin extension.
+867965,relay,L79-L81 Re-export membership and base lattice existence for the origin parameters.
+867984,relay,L40-L42 Re-export the Weil block theorem for the extended parameters.
+1275422,relay,L11-L12 Register the standard torsion-free instance over the rationals.
+1275688,relay,L12-L13 Register the standard torsion-free instance for a field algebra.
+1334169,operation,L166-L170 Deduce positivity of the composite level from the nonzero modulus and two prime factors using positivity of the least common multiple and product.
+1334170,relay,L172-L172 Package positivity as a nonzero instance.
+1336863,relay,L229-L231 Repackage the ring witness from existsO and retain its roots of unity.
+1359148,relay,L17-L17 Package the primality projection as a Fact.
+1359548,composition,L27-L30 Sandwich the dyadic exponent between two and three. L31-L36 Absorb the factor two at x ≥ 2 and bound the floored height on both sides. L37-L39 Convert the lower power estimate into e ≥ 2.
+1359549,composition,L10-L10 Isolate the finite prime dependence in K. L13-L28 Convert the logarithmic bound into a bound on the fourth power of Nt. L29-L44 Control the first term by the same fourth power. L45-L64 Bound the summand at each odd prime by its cube times that power. L65-L75 Use nonnegativity to replace C by its absolute value and combine.
+1359550,composition,L11-L24 Choose a cutoff depending on absolute coefficients. L27-L43 Split x^eps into the common power b and an extra factor s above the cutoff parameter. L44-L58 Absorb the variable power using the log bound. L59-L73 Majorize the remaining exponential terms. L74-L88 Pay the common coefficient from the extra exponent and take the square root.
+1359551,composition,"L10-L25 Choose a common tail for the logarithmic and constant losses. L26-L37 Deduce positivity of the factors. L38-L46 Separate the conductor into dyadic, fixed and two-prime logarithms. L47-L54 Bound height and dyadic exponent separately. L55-L56 Combine with the given two-prime bound."
+1359552,composition,L9-L14 Obtain simultaneous bounds for the squared logarithm and the constant term. L15-L25 Split the product logarithm and reserve eps/20 in the exponent. L26-L28 Fit both unequal window bounds into that reserve.
+1359553,composition,L10-L17 Choose a Taylor order for the rescaled exponent with one power to spare. L18-L33 Choose a common cutoff also forcing the rescaled logarithm above one. L34-L44 Bound the exponential below by one Taylor term. L45-L60 Use the spare power to exceed both requested thresholds. L61-L68 Pass to q. L69-L77 Use the squared logarithm to obtain the same result for d.
+1359557,relay,L91-L94 Unfold the two field conditions and rewrite the character kernel to obtain a definitional equivalence.
+1359560,composition,L10-L16 Descend abelian Galois structure through the embedding. L17-L19 Extract a primitive qth root and a Gauss element. L20-L31 Read the stabilizer condition and coprimality from the cyclotomic action. L32-L41 Convert the symbol to the quadratic character and deduce fixation. L42-L46 Descend a square root of −q. L47-L59 Exclude real embeddings. L60-L60 Apply the abelian CM criterion.
+1359671,composition,L25-L25 Return the unrestricted level bound. L28-L31 Choose the gcd of the two moduli. L32-L38 Factor every eligible character through this gcd via its conductor. L39-L45 Select lifts recovering each original character. L46-L51 Deduce injectivity and bound the image at the smaller level.
+1359890,relay,L12-L17 Take the standard algebraic closure and align the rational algebra instances by uniqueness.
+1359909,operation,L20-L29 Inject the prime subtype into the integer interval from one to n and use its cardinality.
+1359913,operation,L33-L47 Replace t by M against a nonnegative sum and absorb both coefficients by monotonicity of powers at M ≥ 2.
+1361184,relay,L143-L144 Unfold membership in the finite set of characters with given kernel.
+1361219,operation,L13-L14 Read rank two as a quadratic extension and apply the CM criterion with the rationals as totally real base.
+1361220,composition,L17-L23 Use the absolute norm of the principal ideal to exclude the unit ideal. L24-L26 Enlarge to a maximal ideal containing p. L27-L28 Rule out the zero ideal to obtain a finite place.
+1361221,composition,L31-L32 Show that the residue norm divides a power of p. L33-L33 Transfer coprimality to that divisor.
+1361224,operation,L71-L73 Test equality to one after a coefficient embedding and reflect it by injectivity on every unit.
+1361225,operation,L76-L83 Bound a single kernel fiber using the exact orbit count when realized and zero otherwise.
+1361233,composition,L58-L62 Express the nonzero integer norm by the negative valuation. L63-L66 Take an increasing logarithm and expand the two products using nonvanishing. L67-L68 Negate the bound to compare the sum of valuations.

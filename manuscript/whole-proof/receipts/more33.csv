@@ -1,0 +1,212 @@
+body,consumer,placement
+242286,335058,L114-L119 Take the first projection alone to compare the two primes by divisibility.
+242286,967508,L15-L20 Attach the rational congruence alone to the norm data.
+242316,242319,L105-L108 Change the place count to a prime ideal count and apply the stabilizer formula with trivial inertia and Frobenius.
+242316,318787,L28-L34 Rewrite the prime ideal count in the decomposition degree formula and cancel the positive field degree to force residue degree one. L35-L38 Recover the prime norm.
+242316,318796,L85-L90 Convert the splitting count at the chosen prime to an ideal count. L101-L107 Use it for full splitting and the embedding into the completion at a place outside S.
+242316,324400,L40-L45 Convert complete splitting to an ideal count at a prime beyond the excluded norms. L58-L64 Use it for full splitting and the local embedding in the theta construction.
+242316,330454,L70-L80 Enlarge the exclusions by places below the grid data and convert the splitting count to prime ideals. L95-L101 Obtain full splitting and the local embedding.
+242316,335051,L40-L44 Identify the finite prime count with the given place count and obtain unramifiedness at each place.
+242316,355052,L91-L96 Turn a full count of prime ideals into the place condition for good_prime. L134-L136 Reuse the resulting splitting and norm properties for the conductor.
+242316,357762,L68-L71 Identify the size of the orbit of a prime ideal with the number of automorphisms to get injectivity. L102-L110 Use the orbit to cover all places up to conjugation.
+242316,357981,L170-L175 Recast splitting in the quadratic field as a prime ideal count and apply the quadratic symbol criterion.
+242316,454690,L47-L53 Transfer splitting at the auxiliary prime to a prime ideal count and deduce the residue cardinality below. L54-L55 Recover the absolute norm.
+242316,627803,L191-L194 Rewrite the splitting count in prime ideal form to exclude membership of p in the square of the selected ideal.
+242316,664271,"L86-L90 Pass from places to prime ideals in E, descend splitting and convert back to places in F. L91-L94 Obtain the requested cardinality and residue size."
+242316,797755,L130-L133 Equate the prime ideal orbit size with the automorphism count and deduce injectivity. L141-L154 Use injectivity to select distinct places with no conjugate pair.
+242316,827041,"L28-L32 Convert the two level splitting assertions to full prime ideal counts, one at each designated prime."
+242316,831896,L128-L131 Return from the ray class field prime ideal count to the required place count after excluding discriminant divisibility.
+242316,831923,L101-L105 Transport the place count along the field equivalence and rewrite it as a prime ideal count to pass splitting to an intermediate field.
+242316,835160,L44-L49 Convert the supplied number of prime ideals above p into the place condition SplitsC.
+242320,242339,L137-L140 Take both support and the odd part for the real box and use the odd part again for height.
+355979,355980,L338-L338 Use the existence proof with classical choice to certify the fixed prolongation placeOf.
+355979,455043,L32-L36 Contract the chosen place over w to v by the scalar tower. L37-L54 Convert ideal exclusions to units and inertia differences to strict valuation bounds.
+355979,455087,L420-L424 Identify a uniformizer image with the inverse Frobenius at the lift. L425-L427 Restrict to the ray class field to certify the prime action.
+355979,522937,"L38-L42 Use one lift to compare the Artin image and the assumed Frobenius value on a uniformizer, cancelling the character ratio."
+355979,531167,L321-L326 Use the chosen place for the inert Frobenius calculation. L328-L333 Transport it to the conjugate place in the split case and compare both character values.
+355979,531177,L116-L119 Apply the inertia hypothesis over P to the Hecke correspondence to prove triviality on the local unit.
+355979,532927,L219-L221 Obtain the Frobenius image of each uniformizer over the selected place and apply the assumed trivial value. L222-L225 Pass through Artin surjectivity.
+355979,537257,L38-L40 Choose a ramified inertia element above P and contradict triviality on its decomposition group.
+355979,774908,L11-L14 Restrict the place over w to the smaller field with its inertia and Frobenius comparisons. L20-L30 Read both units and uniformizers by the upper Artin map.
+355979,780399,L69-L72 Read units through inertia and restrict to the unramified field. L76-L82 Choose a lift again to identify the image of the prime with restricted Frobenius.
+355979,803088,L38-L42 Lift the selected degree-one prime and restrict its Frobenius to the base place. L58-L58 Reuse the place condition to exclude a strict valuation inequality.
+355979,811923,"L83-L85 Choose prolongations for every member of S and supply their certificates to duality, extracting cohomological vanishing in the positive exponent branch."
+355979,833442,L150-L155 Choose a tame generator above P for the inertia bound. L180-L208 Compare the wild kernel and Frobenius action there. L269-L270 Use that place for the residue representative. L310-L312 Lift a residue congruence.
+355979,833627,L15-L17 Move both tame representatives to one place. L26-L26 Identify their quotient conventions. L54-L55 Apply the inertia criterion to compare character values.
+355979,833629,L43-L51 Exclude divisibility of m at the lift and realize a residue unit by a root of unity and an inertia element. L56-L56 Record the same place in the tame representation.
+355979,833979,L291-L294 Express the local unit as an inertia image and annihilate it in the quotient. L295-L300 Use the resulting kernel control in the finite-index argument.
+355979,835151,L109-L112 Apply the inertia bound and the Hecke correspondence at a place outside the split set to show the local unit value is one.
+355979,835153,L111-L115 Invoke the tameness criterion above the specified prime and verify its inertia power condition in the restricted range.
+355979,835457,"L42-L47 Fix a tame generator at the chosen lift. L72-L100 Use the same place for wild vanishing, root action and Frobenius. L131-L148 Move the representative there and recover its residue power."
+355979,835461,L229-L229 Fix the prolongation above PP. L244-L245 Read the local unit by Artin reciprocity there. L252-L255 Apply the inertia bound and the powered tame representative to compare values.
+355979,838036,L27-L27 Fix the place above the chosen prime. L40-L42 Read local reciprocity and realize the tame representative there. L43-L47 Compare the tame value with the local Hecke value.
+355979,838052,L27-L27 Fix the lift for the trivial tame value. L47-L47 Turn the congruence of u to one into a valuation inequality. L53-L54 Use the identity inertia representative.
+355979,842630,L410-L416 Apply the inert Frobenius formula at the chosen lift if the conjugate prime coincides. L417-L424 Move the lift in the split case and cancel the two character factors.
+355979,842632,L102-L103 Use a lift over the coefficient prime for local triviality via its decomposition group. L109-L112 Choose a lift over each v to identify the unramified complement of Q.
+355979,844912,L77-L83 Realize the generator value at the chosen lift and apply the character comparison there to constrain the sign.
+355979,844942,L19-L21 Produce an inertia element that detects the chosen prime. L22-L35 Use the same lift in the twist laws to contradict nontriviality outside the other support.
+355979,845497,L98-L105 Use the lift at v for the order condition involving 15. L106-L113 Return it with the constructed inertia element and membership proof.
+355979,848315,L88-L92 Pull the chosen place back by the field isomorphism to control inertia. L97-L101 Read both unit and uniformizer images at the original lift.
+355979,848628,L66-L68 Use one lift to identify a common Frobenius for the two Artin maps. L69-L75 Their associated uniformizers differ by a unit.
+355979,891381,"L45-L49 Use one lift for the place and its contraction, comparing upper Frobenius with a power of lower Frobenius modulo inertia. L50-L54 Derive the character power relation for the uniformizer."
+355979,891385,L199-L202 Represent the local unit by an inertia element and apply triviality there in the class membership argument.
+355979,1006583,L72-L76 Obtain an intermediate place from the chosen lift and compare restrictions of both Artin maps on uniformizers outside the different.
+355979,1043984,L65-L72 Use the place to restrict Frobenius to finite abelian subextensions. L75-L77 Use it for triviality of restricted inertia in the unramified branch.
+355979,1271661,L51-L55 Represent the prime class by Frobenius over its lift and use the decomposition condition to show the pullback vanishes.
+355979,1271674,L103-L111 Realize the prime class by Frobenius and pull the place back under the conjugating map. L119-L119 Identify the transformed prime class.
+355979,1275878,L146-L152 Return a place over w and translate membership of the coefficient prime to a valuation bound for the local flag data.
+355979,1281695,L59-L63 Contract the lift to the smaller field to align it by conjugacy. L70-L82 Use a Frobenius at that lift and the place criterion in the sign calculation.
+355979,1281851,"L378-L382 Align the contracted place by conjugacy, read the upper flag there and descend its restrictions on powers."
+355979,1281852,L388-L394 Align the contracted place by conjugacy and descend the upper flag restriction at exponent one.
+355979,1282010,L26-L28 Supply an arbitrary lift for the local algebraicity test of the determinant. The power identity is uniform in the lift.
+355979,1282155,L21-L22 Choose a common Frobenius above v. L35-L38 Evaluate both eigenvalue descriptions there to compare the values and the two multisets.
+355979,1282179,L31-L34 Supply the lifted place and cancel the cyclotomic powers in the algebraicity criterion. L35-L36 Use the resulting character in restriction.
+355979,1282231,L72-L81 Compare Frobenius at the lift and its conjugate under duality. L84-L90 Evaluate cyclotomic and character factors on the same element.
+355979,1282245,"L21-L24 Use any place over w in the algebraicity test, taking weight zero and raising to the kernel index."
+355979,1282480,L70-L79 Read Frobenius eigenvalues at the place and its conjugate under the duality pairing. L82-L88 Compute the cyclotomic and character factors there.
+355979,1282818,L47-L48 View the same place over the base. L55-L59 Apply local reciprocity and compatibility away from the coefficient prime. L80-L95 Compare inertia characters under restriction.
+355979,1283253,L159-L164 Contract the lift to the base. L171-L176 Read the local correspondence and the bridge at this place. L188-L208 Compare the ordinary flag polynomial and extend a character.
+355979,1287452,L16-L21 Convert membership of the coefficient prime into a valuation bound at the lift and identify the inertia subgroup to be shown trivial.
+355979,1287483,L63-L66 Lift the rational place of p and apply the ideal criterion to obtain a valuation in which p has value below one.
+355979,1288062,L39-L42 Use the chosen place in the inertia divisibility criterion and verify that inertia fixes the selected radical.
+355979,1288153,"L184-L186 Return the lift above the rational place of q, with the strict valuation inequality obtained from ideal membership."
+355979,1288231,L105-L109 Compare the chosen lift by conjugacy and adjust the transporting element by c if its sign is negative.
+355979,1288263,L54-L55 Choose a lift for every member of S. L86-L90 Use it for the distinguished local dimension test. L100-L100 Supply the family to the global count. L126-L128 Return its local witnesses.
+355979,1288560,L99-L103 Extend the prescribed family by choosing lifts only outside S. L125-L125 Use the extension for the tame comparison. L149-L151 Apply local control at the additional places.
+355979,1288753,L37-L40 At each place use the lift to cancel opposite cyclotomic powers in the algebraicity test. L41-L42 Apply this character in the polarization.
+355979,1288948,L102-L104 Supply the lifted place in the weight-zero algebraicity proof for the determinant. L112-L114 Use the result in the polarization for descent.
+355979,1288965,"L84-L88 Choose Frobenius at the lifted place, read the characteristic polynomial there and apply the determinant formula."
+355979,1289078,L38-L40 Supply a lifted place for the algebraicity criterion and cancel the cyclotomic factor before taking the finite power.
+355979,1289141,"L78-L84 Use one Frobenius at the chosen place for root stability, the unramified character value and the cyclotomic normalization."
+355979,1289937,L79-L83 Read both local equalities on one Frobenius at w. L84-L89 Combine the trace comparison with these values to derive a contradiction.
+355979,1290724,L86-L87 Select and certify one place for each member of S. L91-L102 Define the host frame decomposition and inertia subgroups by that family and return the certificates.
+355979,1291034,L87-L94 Use the lift over w to force positive p-adic divisibility and rewrite the local inertia test. L95-L98 Prove the required unramifiedness in the discriminant argument.
+355979,1291068,L22-L25 Convert containment of M into a strict valuation inequality above w and apply the decomposition criterion for splitting at the contracted place.
+355979,1293962,L53-L57 Obtain a lift above the designated place and locate it in the supplied family. L58-L65 Transport it back by the group action.
+355979,1301402,L113-L121 Use Frobenius above w to prove the residue norm is nonzero after reduction. L133-L140 Compare it with Frobenius at any other lift using trivial inertia.
+355979,1303258,L22-L26 Use Frobenius to prove the norm is a unit. L32-L32 Reuse the chosen place in the Hecke coefficient identity.
+355979,1303378,L78-L83 Use one Frobenius above w for all twisted parameter comparisons and for the product polynomial identity.
+355979,1303980,L315-L323 Use a lift in the forward implication to compare the upper and transported flags and rule out the offending pair of characters.
+355979,1304018,L22-L25 Evaluate both eigenvalue assertions on one Frobenius and take polynomial roots. L26-L31 Undo the normalization to identify the multisets.
+355979,1304277,L293-L296 Use a lift to show sphericity from inertia and obtain the local Satake parameter. L318-L321 In the split branch choose a place again for the fixed-vector unramifiedness criterion.
+355979,1304296,L92-L96 Evaluate the two Frobenius formulas on one element above w and use injectivity of the normalized Satake map.
+355979,1304388,L45-L49 Compare the unramified character at the chosen Frobenius and its conjugate at the transported place.
+355979,1304421,L249-L250 Apply the twist criterion at this place using triviality of the projected inertia and the original unramifiedness.
+355979,1305909,L127-L131 Compare the two Hecke expressions on the same Frobenius above w to obtain agreement at the specified index.
+355979,1306352,L69-L78 Use one lift and its conjugate to relate Frobenius eigenvalues under duality. L81-L87 Read the cyclotomic and twisting character factors on this lift.
+355979,1306987,L133-L139 At the chosen lift compare the Frobenius polynomial with the Satake product. L145-L147 Read the unramified and cyclotomic factors on that element.
+355979,1307048,L81-L81 Choose A above v. L145-L149 Put its inertia in the kernel away from l and contradict the ramification alternatives.
+355979,1307136,L164-L166 Certify the local power condition for the character ratio. L178-L187 Compare its Frobenius value with both roots at an unramified place. L203-L210 Use inertia at a place over l to contradict the nontrivial cyclotomic power.
+355979,1307223,L109-L110 Apply the moving-element test at the chosen prolongation to rule out splitting at every prolongation of u.
+355979,1311049,L92-L101 Restrict the chosen place to K and prove the inertia character trivial. L102-L108 Evaluate Frobenius there and detect the trivial local character value.
+355979,1315359,L34-L37 Evaluate both eigenvalue descriptions at the same Frobenius and compare root multisets.
+355979,1316766,L256-L259 Get a local exponent at A and use the same inertia formula to cancel the powers in the twist.
+355979,1316861,L232-L235 Lift a local unit to inertia and use the character identity on that element. L236-L241 Descend the character with its resulting local bounds.
+355979,1317009,L147-L149 Choose local reciprocity for the PT test. L154-L162 At the embedding place deduce the valuation of l and extract the weight pair. L199-L204 Away from the modulus use reciprocity and unramifiedness for spherical fixed vectors.
+355979,1317046,L85-L90 Get reciprocity and the Weil–Deligne description at A. L91-L94 Use the resulting element to form a Weil group witness.
+355979,1317248,L66-L69 Above l convert membership into a valuation bound and produce the required character. L73-L75 Assemble the local choices.
+355979,1332675,L190-L194 Apply coverage to A and move a listed place to it. Uniqueness of the underlying place gives the required preimage.
+355979,1332925,L257-L263 Extend the specified places by arbitrary prolongations off the image and verify the extension there. L279-L286 Recover the specified decomposition group on the image and use the unramified test elsewhere.
+355979,1334641,L141-L152 In the away case use B to prove triviality on the inertia kernel. L153-L160 Otherwise detect the bad prime via B and use its prescribed place for diagonalization.
+355979,1338440,L115-L120 Choose a common Frobenius at A and take roots of the two polynomial identities to obtain uniqueness.
+355979,1342700,L142-L144 Find an element moving the generator and exclude a base-field value. L188-L193 Use a moving element again to contradict universal splitting in the adjoined field.
+355979,1343090,L53-L56 Restrict A to the place below w. L57-L62 Force inertia to move the extension by the ramification index and apply the norm ramification criterion.
+355979,1344704,L13-L17 Restrict B to F and choose a conjugation to the given place. L18-L31 Transport the valuation and inertia condition through it.
+355979,1344761,L37-L42 Use a single Frobenius for the dual eigenvalue identity and the cyclotomic norm evaluation. L49-L51 Substitute that norm in the character identity.
+355979,1346064,L410-L418 Lift the prime containing two and deduce its strict valuation inequality. L419-L421 Extract a local map and apply the unit sign test.
+355979,1346264,L29-L32 Lift each place above l and use coverage at the resulting valuation. L33-L44 Transport the place relation to the proposed equivalence.
+355979,1346271,L57-L59 Supply a default prolongation when both special requirements are vacuous. L60-L60 Choose the further place using nontriviality of that valuation.
+355979,1346385,L21-L25 Contract B to F and conjugate to the specified place. L26-L43 Transport the valuation inequality and inertia under restriction.
+355979,1346412,L18-L18 Choose A for the local algebraicity condition. L19-L25 Pair A with a positive exponent built from the order and kernel index.
+355979,1346599,L27-L32 Detect l at A and obtain the twist weights. L33-L37 Use parity and inertia to prove algebraicity for the automorphic twist.
+355979,1346819,L11-L21 Lift w and prove the same B lies over the contracted rational prime. L26-L32 Conjugate to B and transport the local coboundary condition.
+355979,1347672,L68-L75 Rewrite absolute inertia at A and turn the forbidden valuation into ideal membership. L76-L90 Apply coprimality to force a unit in the ideal and deduce triviality of the inertia image.
+355979,1347952,L17-L18 Choose one family for the Greenberg–Wiles formula. L29-L37 Reuse it for the dual Sha bound and the orthogonal complement.
+355979,1348084,L96-L98 Cover A and identify the underlying place to show surjectivity. L99-L102 Use the bijection in the quotient data.
+355979,1348384,L73-L76 Lift the prime ideal viewed as a place and apply coverage above l. Transport back and identify its ideal by uniqueness.
+355979,1348550,L86-L88 Obtain the valuation inequality at A and use coverage and conjugation to find the preimage of w.
+355979,1348853,L28-L30 Rewrite absolute inertia using A and bound each image subgroup. L31-L33 Pull the resulting top equality back across the map.
+355979,1349025,L28-L30 Fill in the other places while preserving the prescribed choice at w. L31-L32 Restrict the resulting family to the finite set.
+355979,1349829,L86-L90 Compare A with its pullback to obtain a distinct second place above the prime. L91-L93 Apply the two-prime count.
+355979,1349846,L41-L45 Turn membership of two into a valuation inequality. L46-L48 Get an element with the nontriviality property and lift it by splitting at two.
+355979,1349893,L30-L31 Lift the two designated places separately. L36-L37 Give the existence theorem both valuations and their decomposition conditions.
+355979,1349960,L41-L42 Deduce conductor exponent zero above l from trivial inertia. L69-L74 Choose Frobenius at such a place and apply that vanishing to the eigenvalue norm.
+355979,1354304,L14-L17 Show the prolongation of the upper place also lies over v. L18-L22 Use decomposition fixing to force both local factors and hence the local degree to be one.
+355979,1354316,L61-L62 Supply A for the local character test. L63-L66 Use the finite power and determinant identity to cancel the cyclotomic factors.
+355979,1354319,L11-L15 Use lying over to contract A to v. L16-L17 Apply inertia fixing at A and convert index one into unramifiedness.
+355979,1354380,L323-L326 Recover a Satake witness from one Frobenius. L327-L330 Compare with arbitrary Frobenius choices by uniqueness for the twisted eigenvalues.
+355979,1354385,L136-L139 Evaluate the two characteristic polynomials on one Frobenius and equate their root multisets.
+355979,1354496,L179-L183 Use A to invoke the spherical criterion and the away condition. L184-L187 Exclude two at that same valuation for the character calculation.
+355979,1358256,L43-L45 Supply the place to the local criterion and use it to transfer exclusion of l and membership of p to the inertia calculation.
+355979,1358474,L48-L56 Choose and verify the default branch off the special places. L57-L60 Keep B at the distinguished place and choose places of L over the resulting family.
+355979,1358655,L41-L45 Define the candidate root multiset using one Frobenius. L46-L49 Factor the polynomial and conjugate the chosen place to an arbitrary one.
+355979,1358670,L16-L21 Use the valuation of l to get the local cyclotomic powers. L22-L26 Transfer the character identity along the coefficient map.
+355979,1358792,L23-L28 Obtain twist weights above l using A. L29-L33 Halve the even difference and apply twist invariance with the resulting algebraicity.
+355979,1360359,L27-L32 Apply the divisibility criterion at A and use vanishing on inertia away from l. L33-L33 Insert the resulting Selmer element into the quotient.
+355979,1362713,L74-L74 Choose arbitrary valuations away from the designated place. L111-L122 Include the family in the quotient data and verify the default branch while preserving the prescribed decomposition group.
+355979,1363048,L39-L51 Away from l use A to diagonalize the inertia action and produce characters. L52-L60 Above l obtain the triangular description and a separating inertia element.
+355979,1363335,L110-L122 Use the valuation away from l to diagonalize inertia and extract characters. L123-L131 At l obtain the triangular form and the cyclotomic decomposition data.
+355979,1363364,L205-L212 Exclude l at A and diagonalize on the inertia intersection using trivial cyclotomic action. L216-L217 Extend the diagonal character description.
+355979,1363611,L40-L42 Supply the place and cancel the cyclotomic powers for algebraicity. L45-L47 Use the character in solvable descent.
+355979,1363614,L67-L69 Verify the local power condition for exponent one minus three. L70-L73 Use algebraicity in the automorphy base change.
+355979,1363697,L102-L103 Use any prolongation for the trivial character with exponent zero and power one. L104-L106 Apply algebraicity in the solvable extension argument.
+355979,1364426,L117-L121 Find the inertia element mapping to one in additive notation and raise it to the desired residue to prove surjectivity.
+355979,1364793,L217-L223 Choose separate witnesses of unramifiedness for the class and its dual. L227-L235 At a place away from l use the same B for both coboundaries in the cup product vanishing test for reciprocity.
+355979,1369875,L23-L25 Choose Frobenius above the rational place and replace the norm by q. L26-L31 Check membership in the nonunits and the residue action at V.
+355979,1373914,L46-L48 Pair the chosen B with its Frobenius and return both witnesses.
+355979,1374264,L138-L141 Choose Frobenius and a tame generator at B. L145-L156 Use trivial cyclotomic inertia to obtain cocycles and descend Frobenius to the quotient.
+355979,1374274,L11-L12 Specialize the place existence theorem to a rational place and return its witness directly.
+355979,1380655,L420-L427 Choose B and put its inertia into the normal closure killed by the quotient. L428-L430 Use the identity value to give the zero coboundary.
+355979,1380716,L186-L191 Restrict inertia at B to the rational base and exclude l. L197-L206 Use the underlying rational place for triviality outside S or conjugate to the chosen place inside S.
+355979,1384112,L98-L100 Choose reciprocity above u in the algebraic closure. L101-L103 Apply the spherical comparison to both the original local component and its twist.
+355979,1384120,L177-L178 Supply a ramification witness using the moving-element test. L188-L190 Use the same test at a chosen prolongation to contradict the universal inertia restriction in the finiteness argument.
+355979,1384344,L120-L122 Use one prolongation at the starting place to show the base change family infinite. L158-L165 Get plainness at a chosen place and reuse it in the Frobenius comparison.
+355979,1391586,L95-L99 Witness the order one case by the identity at A. L107-L109 In the larger order case use the new place and an inertia element of the required character order.
+355979,1391658,L78-L84 Find a place of F under the chosen valuation and identify its rational contraction. L104-L113 Exclude the old set and lift the inertia element with preserved character order.
+355979,1391690,L67-L71 Apply decomposition fixing at A to the root of unity. L74-L76 Repeat the residue test for the selected roots of norms.
+355979,1391723,L53-L56 Conjugate the prolongation of the other place over the common base and reduce to uniqueness. L57-L61 Compare valuations in both cases for the conjugating element.
+355979,1391865,L56-L65 Restrict the prolongation to F and force an inertia element moving E by ramification. L66-L73 Use hypothetical unramifiedness on that element to trivialize the character.
+355979,1392041,L24-L25 At a split place apply decomposition fixing at A to obtain unramifiedness.
+355979,1392065,L83-L87 Restrict A and its conjugate to the intermediate field. L88-L89 Identify both contractions and use the moving element to separate the places.
+355979,1392081,L66-L70 Apply tame Kummer surjectivity above the chosen prime to get an inertia element acting by a minus sign.
+355979,1392202,L57-L59 Detect a moved generator at the first prime and form the CM extension. L104-L113 Use inertia fixing at another prolongation to certify unramifiedness. L119-L128 Contract a place to the real subfield and exclude divisors of c.
+828458,828477,L38-L43 Obtain the adic character at the residue characteristic. L49-L51 Relate the two coefficient systems in a subgroup. L100-L108 Reflect the unit value through the inverse map.
+828458,829091,L51-L58 Fix a 2-adic identification for the cusp family used by the split permutation argument to prove equality of block multisets.
+828458,830060,"L14-L19 Transfer the unit ball and its residue field to the complex field, then pull the ball back by an automorphism to fit the specified Teichmüller lift."
+828458,831858,L40-L42 Postcompose the initial equivalence by a complex automorphism to match the two embeddings of a countable field.
+828458,832261,L27-L37 Obtain representations for the original and conjugated 2-adic identifications. L50-L64 Compare the mapped polynomials by injectivity. L77-L79 Descend their coefficients.
+828458,833881,L701-L705 Choose the identification at the auxiliary prime to obtain an adic character. L724-L737 Send the tame power relation back to complex coefficients.
+828458,1004654,L47-L52 Realize the Weil–Deligne space over the complex numbers. Its dimension one forces nilpotent monodromy to vanish and gives potential crystallinity.
+828458,1015913,L24-L30 Use the complex realization for the local rank-one representation. Kill nilpotent monodromy by dimension and recover potential crystallinity.
+828458,1015914,L74-L79 Use the same identification for globalization of the local weight and for the de Rham result on the resulting Hecke character.
+828458,1016038,L16-L21 Identify the adic character of the first absolute power with the cyclotomic character. L22-L32 Evaluate its weight on inertia units.
+828458,1016041,L30-L34 Identify the cyclotomic character via the adic form of the first absolute power. L35-L42 Evaluate the local character with the residue norm raised to the Weil degree.
+828458,1289937,L62-L67 Realize both inputs using a single 2-adic identification and compare traces by Chebotarev. L73-L73 Reflect equality by injectivity.
+828458,1302277,L312-L319 Transport the Weil character to complex units and factor it through local reciprocity using the open inertia kernel. L320-L323 Reflect triviality on deep units.
+828458,1311049,L58-L58 Fix a 2-adic identification. L70-L79 Realize the continuous finite-order character as a Hecke character. L106-L106 Reflect equality to one under the inverse.
+828458,1323019,L119-L120 Supply the family of existence statements at all primes directly to the unitary rank-two flag implication.
+828458,1342770,L15-L18 Use the initial equivalence only for equality of cardinalities. Choose another equivalence over the prescribed countable field.
+828458,1342775,L60-L65 Move a putative transcendental preimage by one quarter at 2. L66-L75 Apply the norm bound to both identifications to contradict the norm of the shift.
+828458,1343089,L14-L19 Realize the finite-order character at 2 and obtain inertia triviality. L41-L58 Use the same identification for Frobenius powers. L107-L110 Transfer the resulting equality.
+828458,1380445,L41-L47 Use one identification for the S6 and host number inputs. L53-L54 Keep it fixed in the representation predicate and the rigidity check.
+828458,1384105,L17-L22 Choose a 2-adic realization of the quadratic Hecke character. L32-L40 Compare its Frobenius values with those of the sign character by injectivity and deduce the inertia inclusion.
+828458,1391865,L30-L37 Realize the norm character over the 2-adic closure. L50-L52 Use Frobenius powers to test its restriction. L79-L81 Reflect equality to one through the inverse.
+828458,1472570,L137-L140 Convert the chosen splitting over the p-adic field to complex coefficients and compose the resulting matrix map with the left tensor inclusion.
+1334169,1334170,L172-L172 Package the positive level as a NeZero instance.
+1334169,1334731,L66-L68 Provide the nonzero level instance. L96-L99 Supply nonvanishing in the support predicate. L115-L120 Exclude zero conductor and compare prime exponents using divisibility.
+1334169,1334770,"L184-L192 Use positivity to bound the product of level and weight below. L198-L204 Bound 16, the modulus and the dyadic component by the level. L218-L218 Supply positivity to the final estimate."
+1334169,1334919,L389-L391 Bound the conductor of the auxiliary character by its positive level to meet the size condition in the first construction.
+1334169,1336861,L103-L108 Certify positivity of the input product for pZeroLe. L109-L110 Start excluding divisibility by the resulting auxiliary prime.
+1334169,1358277,L48-L52 Use the host level itself as a positive witness coprime to the coefficient prime that kills the character on the indicated subgroup.
+1334169,1359645,L126-L126 Record nonvanishing of the level. L138-L138 Use it to construct a coprime representative. L206-L206 Infer a positive exponent at a prime dividing the level.
+1334169,1359650,L259-L263 Exhibit the level among the positive cyclotomic candidates. L268-L287 Use nonvanishing in the divisibility and least common multiple comparisons. L321-L323 Conclude equality with the conductor.
+1334169,1359659,L57-L60 Show that the level times height is at least two. L91-L92 Apply the numerical estimate combining both contributions.
+1334169,1359839,L103-L106 Obtain nonzero level and totient instances for the coefficient choice. L116-L120 Bound the two moduli and 16 by the level via divisibility.
+1334169,1359861,"L103-L104 Deduce a level of at least two. L139-L148 Use it for the product, discriminant and loss estimates. L169-L171 Use it again in the final comparison."
+1334169,1359889,L47-L49 Convert divisibility by 16 into a level of at least two. L74-L76 Bound the loss and use positivity of the product to increase the exponent.
+1334169,1361200,L38-L39 Collect the level divisibility and positivity inputs. L95-L95 Deduce the lower bound 16. L134-L136 Use it to absorb the coefficient in the final power.
+1334169,1380445,"L56-L60 Bound the product of prime, level and weight below by two before applying the numerical estimate for the count."
+1359557,1359615,L52-L56 Use only the reverse implication to recover a level at the same character field.
+1359671,1359839,L175-L181 Bound the union by the conductor condition from the second projection. L238-L242 Use this and the first projection for the total.
+1361221,1361228,L45-L49 Represent the residue norm as a unit to compute the cyclotomic action.
+1361224,1361227,L100-L109 Transport the kernel to define the equivalence and to find a preimage.
