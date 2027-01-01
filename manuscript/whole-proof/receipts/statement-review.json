@@ -1,0 +1,82 @@
+{
+  "all_statements": 167248,
+  "groups": 69708,
+  "unmatched_owner": 38,
+  "nonzero_level_count": 4642,
+  "eligible": 162606,
+  "eligible_classes": 67726,
+  "kept_min": 1808906,
+  "kept_contained": 1808913,
+  "span_input": 2389568,
+  "earlier_declarations_pending": 358314,
+  "newly_forced": 12757,
+  "newly_excluded": 13676,
+  "still_pending": 331881,
+  "total_declarations": 803528,
+  "previous_pair_gap": 7581326,
+  "new_pairs": 1732,
+  "still_pending_pairs": 7579594,
+  "total_pairs": 8197645,
+  "mask_changes": [
+    {
+      "kind": "constructor",
+      "origin": "mathlib",
+      "n": 2
+    },
+    {
+      "kind": "constructor",
+      "origin": "project",
+      "n": 15
+    },
+    {
+      "kind": "def",
+      "origin": "core",
+      "n": 1
+    },
+    {
+      "kind": "def",
+      "origin": "mathlib",
+      "n": 58
+    },
+    {
+      "kind": "def",
+      "origin": "project",
+      "n": 2268
+    },
+    {
+      "kind": "inductive",
+      "origin": "mathlib",
+      "n": 2
+    },
+    {
+      "kind": "inductive",
+      "origin": "project",
+      "n": 15
+    },
+    {
+      "kind": "recursor",
+      "origin": "mathlib",
+      "n": 2
+    },
+    {
+      "kind": "recursor",
+      "origin": "project",
+      "n": 15
+    },
+    {
+      "kind": "theorem",
+      "origin": "core",
+      "n": 3
+    },
+    {
+      "kind": "theorem",
+      "origin": "mathlib",
+      "n": 427
+    },
+    {
+      "kind": "theorem",
+      "origin": "project",
+      "n": 32102
+    }
+  ]
+}

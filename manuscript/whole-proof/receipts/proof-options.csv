@@ -1,0 +1,8 @@
+admitted,optimal,single_optimum,selected,n,bare_nodes,old_pending,displaced,displaced_contained
+false,false,false,false,491,236,65,69,69
+false,false,true,false,45406,42240,315,3138,3138
+true,false,false,false,8952,2,4106,726,725
+true,false,true,false,22688,1,9190,1707,1707
+true,true,false,false,17343,10,6813,2469,2469
+true,true,false,true,12316,7,5529,80,80
+true,true,true,true,55410,45,12757,710,710

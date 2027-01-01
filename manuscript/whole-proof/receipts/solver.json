@@ -1,0 +1,9 @@
+{
+  "regions": 67578,
+  "multi": 84,
+  "states": 144448,
+  "min_price": 1808906,
+  "local_bound": 1808404,
+  "strict": 41,
+  "forced": 55410
+}

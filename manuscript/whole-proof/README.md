@@ -2,9 +2,13 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## Can the shorter proofs coexist?
+
+[The substitution review and replay](statement.md) tests 236,736 pairs of matching statements across the five paths. [The character example](character-cycle.md) explains one 75-line penalty for circular reasoning. [Fifteen earlier comparisons](statement.md#which-older-uses-qualify) include two local whole uses. [The G31 estimate](period-input.md) reduces the loss in passing from lattices to minors. [The G17 estimate](prime-input.md) weakens the required frequency of good arithmetic windows. Both are conditional. [The structural queues](receipts/statement-review.json) now have **331,881 declarations and 7,579,594 pairs pending**. The five open operations and six overlapping checks remain open.
+
 ## From one period map to sampled windows
 
-[The latest guide and replay](lattice.md) follows the [six G31 references](receipts/g31-entries.csv) to one use of all eleven hypotheses. It gives a [test on actual minors](lattice-live.md), [a frame estimate without a logarithmic loss](lattice-later.md), [separate arithmetic powers](before-scalar.md) and [an integrated sampling criterion](window-cost.md). [Four arithmetic](lattice-uses.csv) and [four analytic](mesh-uses.csv) comparisons preserve constituents. The [34 checks](receipts/junction-summary.csv) keep their own denominator. The [structural queues](receipts/lattice-review.json) now have **358,314 declarations and 7,581,326 pairs pending**. No historical grade follows from a structural assignment.
+[The lattice guide and replay](lattice.md) follows the [six G31 references](receipts/g31-entries.csv) to one use of all eleven hypotheses. It gives a [test on actual minors](lattice-live.md), [a frame estimate without a logarithmic loss](lattice-later.md), [separate arithmetic powers](before-scalar.md) and [an integrated sampling criterion](window-cost.md). [Four arithmetic](lattice-uses.csv) and [four analytic](mesh-uses.csv) comparisons preserve constituents. The [34 checks](receipts/junction-summary.csv) keep their own denominator. The [structural queues](receipts/lattice-review.json) then had **358,314 declarations and 7,581,326 pairs pending**. No historical grade follows from a structural assignment.
 
 ## One field for a full interval
 

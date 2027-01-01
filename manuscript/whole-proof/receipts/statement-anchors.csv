@@ -1,0 +1,534 @@
+pool,id,location,kernel,cluster,nlevels,rep,safe_rep,optimal,choices,original,first_rep,best_plan,contained
+checks,J-Aζ,backward,145266,,,,,,,31,31,31,31
+checks,J-Aζ,both,145265,,,,,,,31,31,31,31
+checks,J-Eis,both,1067368,,,,,,,31,31,31,31
+checks,J-Eis,both,1075224,,,,,,,31,31,31,31
+checks,J-Eis,both,1268099,,,,,,,31,31,31,31
+checks,J-frame,backward,245421,,,,,,,31,31,31,31
+checks,J-frame,both,240310,,,,,,,31,31,31,31
+checks,J-local,both,1268099,,,,,,,31,31,31,31
+checks,J-local,both,1268819,,,,,,,31,31,31,31
+checks,J-local,both,1484700,,,,,,,31,31,31,31
+checks,J-log,backward,145266,,,,,,,31,31,31,31
+checks,J-log,backward,145282,,,,,,,31,31,31,31
+checks,J-log,backward,145333,,,,,,,31,31,31,31
+checks,J-log,both,145290,,,,,,,31,31,31,31
+checks,J-log,forward,145289,,,,,,,31,31,31,31
+checks,J-log,forward,145291,,,,,,,31,31,31,31
+checks,J-log,forward,145329,,,,,,,31,31,31,31
+checks,J-log,forward,145330,,,,,,,31,31,31,31
+checks,J-native,backward,143017,,,,,,,31,31,31,31
+checks,J-native,backward,144628,,,,,,,31,31,31,31
+checks,J-native,both,144629,,,,,,,31,31,31,31
+checks,J-native,forward,173723,,,,,,,31,31,31,31
+checks,J-native,forward,173758,,,,,,,31,31,31,31
+checks,J-native,forward,967954,,,,,,,31,31,31,31
+checks,J-toric,both,1043710,1043709,0,1043709,1043709,false,1,31,31,31,31
+checks,J-toric,both,1043712,,,,,,,31,31,31,31
+checks,J-toric,both,1044064,1044064,0,1044064,1044064,true,1,31,31,31,31
+checks,J01,both,144659,,,,,,,31,31,31,31
+checks,J01,both,145339,,,,,,,31,31,31,31
+checks,J02,both,143000,,,,,,,31,31,31,31
+checks,J02,both,237846,,,,,,,31,31,31,31
+checks,J03,both,145330,,,,,,,31,31,31,31
+checks,J04,both,145264,,,,,,,31,31,31,31
+checks,J04,both,145266,,,,,,,31,31,31,31
+checks,J05,both,145282,,,,,,,31,31,31,31
+checks,J05,both,145290,,,,,,,31,31,31,31
+checks,J06,both,145272,,,,,,,31,31,31,31
+checks,J06,both,145332,,,,,,,31,31,31,31
+checks,J07,both,145300,,,,,,,31,31,31,31
+checks,J07,both,145323,,,,,,,31,31,31,31
+checks,J08,both,145324,,,,,,,31,31,31,31
+checks,J08,both,145330,,,,,,,31,31,31,31
+checks,J09,backward,1268099,,,,,,,31,31,31,31
+checks,J09,backward,1361218,,,,,,,31,31,31,31
+checks,J09,backward,1363699,,,,,,,31,31,31,31
+checks,J09,backward,1484700,,,,,,,31,31,31,31
+checks,J09,both,1388518,,,,,,,31,31,31,31
+checks,J09,both,1394667,,,,,,,31,31,31,31
+checks,J10,both,143006,,,,,,,31,31,31,31
+checks,J10,both,238732,,,,,,,31,31,31,31
+checks,J11,both,238747,,,,,,,31,31,31,31
+checks,J11,both,240280,,,,,,,31,31,31,31
+checks,J12,backward,238747,,,,,,,31,31,31,31
+checks,J12,both,88181,,,,,,,31,31,31,31
+checks,J12,both,240310,,,,,,,31,31,31,31
+checks,J13,both,1359335,,,,,,,31,31,31,31
+checks,J13,both,1359366,,,,,,,31,31,31,31
+checks,J14,backward,1359915,,,,,,,31,31,31,31
+checks,J14,backward,1361203,,,,,,,31,31,31,31
+checks,J14,backward,1361218,,,,,,,31,31,31,31
+checks,J14,backward,1361234,,,,,,,31,31,31,31
+checks,J14,backward,1363699,,,,,,,31,31,31,31
+checks,J14,both,1359579,,,,,,,31,31,31,31
+checks,J14,both,1359914,,,,,,,31,31,31,31
+checks,J15,both,238747,,,,,,,31,31,31,31
+checks,J16,backward,144628,,,,,,,31,31,31,31
+checks,J16,backward,144629,,,,,,,31,31,31,31
+checks,J16,backward,227154,,,,,,,31,31,31,31
+checks,J16,backward,238747,,,,,,,31,31,31,31
+checks,J16,backward,245421,,,,,,,31,31,31,31
+checks,J16,both,240310,,,,,,,31,31,31,31
+checks,J16,both,242365,,,,,,,31,31,31,31
+checks,J17,both,324385,,,,,,,31,31,31,31
+checks,J17,both,330040,330040,0,330040,330040,true,1,31,31,31,31
+checks,J18,backward,1132084,,,,,,,31,31,31,31
+checks,J18,backward,1133907,,,,,,,31,31,31,31
+checks,J18,backward,1133929,1133928,0,1133928,1133928,false,1,31,31,31,31
+checks,J18,backward,1133961,1133960,0,1133960,1133960,false,1,31,31,31,31
+checks,J18,backward,1138088,,,,,,,31,31,31,31
+checks,J18,both,867985,867985,0,867985,867985,true,1,31,31,31,31
+checks,J18,both,968290,,,,,,,31,31,31,31
+checks,J19,backward,144628,,,,,,,31,31,31,31
+checks,J19,both,144629,,,,,,,31,31,31,31
+checks,J19,both,227154,,,,,,,31,31,31,31
+checks,J20,backward,1132084,,,,,,,31,31,31,31
+checks,J20,backward,1133333,1133333,0,1133333,1133333,true,1,31,31,31,31
+checks,J20,backward,1133880,1133880,0,1133880,1133880,true,1,31,31,31,31
+checks,J20,backward,1133905,1133905,0,1133905,1133905,true,1,31,31,31,31
+checks,J20,backward,1133907,,,,,,,31,31,31,31
+checks,J20,backward,1133912,1133911,0,1133911,1133911,false,1,31,31,31,31
+checks,J20,backward,1133929,1133928,0,1133928,1133928,false,1,31,31,31,31
+checks,J20,backward,1133961,1133960,0,1133960,1133960,false,1,31,31,31,31
+checks,J20,backward,1138088,,,,,,,31,31,31,31
+checks,J20,both,143688,,,,,,,31,31,31,31
+checks,J20,both,203032,,,,,,,31,31,31,31
+checks,J21,both,143678,,,,,,,31,31,31,31
+checks,J21,both,144555,,,,,,,31,31,31,31
+checks,J22,both,144607,,,,,,,31,31,31,31
+checks,J22,both,144628,,,,,,,31,31,31,31
+checks,J23,both,144629,,,,,,,31,31,31,31
+checks,J23,both,145333,,,,,,,31,31,31,31
+checks,J24,both,142662,,,,,,,31,31,31,31
+checks,J24,both,1484715,,,,,,,8,8,8,8
+checks,J25,both,1484716,,,,,,,8,8,8,8
+checks,J25,both,1484719,,,,,,,8,8,8,8
+checks,J26,both,55452,,,,,,,3,3,3,3
+checks,J26,both,55490,,,,,,,3,3,3,3
+checks,J27,both,1484704,1484703,0,1484703,1484703,false,1,1,1,1,1
+checks,J27,both,1484710,,,,,,,8,8,8,8
+release,A01,left,145333,,,,,,,31,31,31,31
+release,A01,right,145334,,,,,,,31,31,31,31
+release,A02,left,143000,,,,,,,31,31,31,31
+release,A02,right,143001,,,,,,,31,31,31,31
+release,A03,left,145262,,,,,,,31,31,31,31
+release,A03,right,145264,,,,,,,31,31,31,31
+release,A04,left,145251,,,,,,,31,31,31,31
+release,A04,right,145265,,,,,,,31,31,31,31
+release,A05,left,145188,,,,,,,31,31,31,31
+release,A05,right,145190,,,,,,,31,31,31,31
+release,A06,left,145266,,,,,,,31,31,31,31
+release,A06,right,145330,,,,,,,31,31,31,31
+release,A07,left,142976,,,,,,,31,31,31,31
+release,A07,right,142977,,,,,,,31,31,31,31
+release,A08,left,145329,,,,,,,31,31,31,31
+release,A08,right,145330,,,,,,,31,31,31,31
+release,A09,left,145291,,,,,,,31,31,31,31
+release,A09,right,145326,,,,,,,31,31,31,31
+release,A10,left,145270,,,,,,,31,31,31,31
+release,A10,right,145272,,,,,,,31,31,31,31
+release,A11,left,145290,,,,,,,31,31,31,31
+release,A11,right,145291,,,,,,,31,31,31,31
+release,A12,left,145309,,,,,,,31,31,31,31
+release,A12,right,145326,,,,,,,31,31,31,31
+release,A13,left,145323,,,,,,,31,31,31,31
+release,A13,right,145326,,,,,,,31,31,31,31
+release,A14,left,145300,,,,,,,31,31,31,31
+release,A14,right,145326,,,,,,,31,31,31,31
+release,A15,left,145326,,,,,,,31,31,31,31
+release,A15,right,145330,,,,,,,31,31,31,31
+release,A16,left,145148,,,,,,,31,31,31,31
+release,A16,right,145330,,,,,,,31,31,31,31
+release,A17,left,1484715,,,,,,,8,8,8,8
+release,A17,right,1484716,,,,,,,8,8,8,8
+release,A18,left,1484717,,,,,,,8,0,31,0
+release,A18,right,1484718,227088,0,1484718,241935,true,1,8,8,31,8
+release,A19,left,1484717,,,,,,,8,0,31,0
+release,A19,right,1484718,227088,0,1484718,241935,true,1,8,8,31,8
+release,A20,left,55490,,,,,,,3,3,3,3
+release,A20,right,1484703,1484703,0,1484703,1484703,true,1,3,3,3,3
+release,A21,left,1484702,1484701,0,1484701,1484701,false,1,31,31,31,31
+release,A21,right,1484709,,,,,,,4,4,4,4
+release,G01,left,237886,,,,,,,31,31,31,31
+release,G01,right,240310,,,,,,,31,31,31,31
+release,G02,left,240280,,,,,,,31,31,31,31
+release,G02,right,240310,,,,,,,31,31,31,31
+release,G03,left,243283,,,,,,,31,31,31,31
+release,G03,right,245420,,,,,,,31,31,31,31
+release,G04,left,1344260,,,,,,,31,31,31,31
+release,G04,right,1344449,,,,,,,31,31,31,31
+release,G05,left,86929,,,,,,,31,31,31,31
+release,G05,right,86932,,,,,,,31,31,31,31
+release,G06,left,1394667,,,,,,,31,31,31,31
+release,G06,right,1396967,,,,,,,31,31,31,31
+release,G07,left,1388517,,,,,,,31,31,31,31
+release,G07,right,1388518,,,,,,,31,31,31,31
+release,G08,left,1038944,,,,,,,31,31,31,31
+release,G08,right,1038945,,,,,,,31,31,31,31
+release,G09,left,1287539,,,,,,,31,31,31,31
+release,G09,right,1288099,1288099,0,1288099,1288099,true,1,31,31,31,31
+release,G10,left,1359655,,,,,,,31,31,31,31
+release,G10,right,1359839,,,,,,,31,31,31,31
+release,G11,left,1359335,,,,,,,31,31,31,31
+release,G11,right,1359347,,,,,,,31,31,31,31
+release,G12,left,1359335,,,,,,,31,31,31,31
+release,G12,right,1359347,,,,,,,31,31,31,31
+release,G13,left,1361234,,,,,,,31,31,31,31
+release,G13,right,1363699,,,,,,,31,31,31,31
+release,G14,left,1359914,,,,,,,31,31,31,31
+release,G14,right,1359915,,,,,,,31,31,31,31
+release,G15,left,238747,,,,,,,31,31,31,31
+release,G15,right,240310,,,,,,,31,31,31,31
+release,G16,left,150999,,,,,,,31,31,31,31
+release,G16,right,151003,,,,,,,31,31,31,31
+release,G17,left,240310,,,,,,,31,31,31,31
+release,G17,right,245421,,,,,,,31,31,31,31
+release,G18,left,82851,,,,,,,31,31,31,31
+release,G18,right,1268819,,,,,,,31,31,31,31
+release,G19,left,110171,,,,,,,31,31,31,31
+release,G19,right,110172,,,,,,,31,31,31,31
+release,G20,left,110293,,,,,,,31,31,31,31
+release,G20,right,110296,,,,,,,31,31,31,31
+release,G21,left,324383,,,,,,,31,31,31,31
+release,G21,right,324385,,,,,,,31,31,31,31
+release,G22,left,329968,329968,0,329968,329968,true,1,31,31,31,31
+release,G22,right,329969,329968,0,329968,329968,false,1,31,31,31,31
+release,G23,left,1052957,,,,,,,31,31,31,31
+release,G23,right,1067113,,,,,,,31,31,31,31
+release,G24,left,1052949,,,,,,,31,31,31,31
+release,G24,right,1484106,,,,,,,31,31,31,31
+release,G25,left,968290,,,,,,,31,31,31,31
+release,G25,right,968294,,,,,,,31,31,31,31
+release,G26,left,1138300,,,,,,,31,31,31,31
+release,G26,right,1200125,,,,,,,31,31,31,31
+release,G27,left,1138392,,,,,,,31,31,31,31
+release,G27,right,1138666,,,,,,,31,31,31,31
+release,G29,left,203032,,,,,,,31,31,31,31
+release,G29,right,203033,,,,,,,31,31,31,31
+release,G30,left,139744,,,,,,,31,31,31,31
+release,G30,right,139745,,,,,,,31,31,31,31
+release,G31,left,142798,,,,,,,31,31,31,31
+release,G31,right,142831,,,,,,,31,31,31,31
+release,G32,left,143650,,,,,,,31,31,31,31
+release,G32,right,143669,,,,,,,31,31,31,31
+release,G33,left,143628,,,,,,,31,31,31,31
+release,G33,right,143629,,,,,,,31,31,31,31
+release,G34,left,143679,,,,,,,31,31,31,31
+release,G34,right,143689,,,,,,,31,31,31,31
+release,G35,left,143688,,,,,,,31,31,31,31
+release,G35,right,143689,,,,,,,31,31,31,31
+release,G49,left,90165,,,,,,,31,31,31,31
+release,G49,right,1087689,,,,,,,31,31,31,31
+release,G50,left,89051,,,,,,,31,31,31,31
+release,G50,right,1087689,,,,,,,31,31,31,31
+release,G51,left,1344448,,,,,,,31,31,31,31
+release,G51,right,1344449,,,,,,,31,31,31,31
+release,J-Aζ,left,145265,,,,,,,31,31,31,31
+release,J-Aζ,left,145265,,,,,,,31,31,31,31
+release,J-Aζ,right,145265,,,,,,,31,31,31,31
+release,J-Aζ,right,145265,,,,,,,31,31,31,31
+release,J-Eis,left,1067368,,,,,,,31,31,31,31
+release,J-Eis,left,1075224,,,,,,,31,31,31,31
+release,J-Eis,right,1268099,,,,,,,31,31,31,31
+release,J-frame,left,240310,,,,,,,31,31,31,31
+release,J-frame,left,240310,,,,,,,31,31,31,31
+release,J-frame,right,240310,,,,,,,31,31,31,31
+release,J-frame,right,240310,,,,,,,31,31,31,31
+release,J-local,left,1268819,,,,,,,31,31,31,31
+release,J-local,right,1268099,,,,,,,31,31,31,31
+release,J-local,right,1484700,,,,,,,31,31,31,31
+release,J-log,left,145289,,,,,,,31,31,31,31
+release,J-log,left,145290,,,,,,,31,31,31,31
+release,J-log,left,145329,,,,,,,31,31,31,31
+release,J-log,right,145291,,,,,,,31,31,31,31
+release,J-log,right,145330,,,,,,,31,31,31,31
+release,J-native,left,173723,,,,,,,31,31,31,31
+release,J-native,left,967954,,,,,,,31,31,31,31
+release,J-native,right,144629,,,,,,,31,31,31,31
+release,J-native,right,173758,,,,,,,31,31,31,31
+release,J-toric,left,1043710,1043709,0,1043709,1043709,false,1,31,31,31,31
+release,J-toric,right,1043712,,,,,,,31,31,31,31
+release,J-toric,right,1044064,1044064,0,1044064,1044064,true,1,31,31,31,31
+release,J01,left,145339,,,,,,,31,31,31,31
+release,J01,right,144659,,,,,,,31,31,31,31
+release,J02,left,143000,,,,,,,31,31,31,31
+release,J02,right,237846,,,,,,,31,31,31,31
+release,J03,left,145330,,,,,,,31,31,31,31
+release,J03,right,145330,,,,,,,31,31,31,31
+release,J04,left,145264,,,,,,,31,31,31,31
+release,J04,right,145266,,,,,,,31,31,31,31
+release,J05,left,145290,,,,,,,31,31,31,31
+release,J05,right,145282,,,,,,,31,31,31,31
+release,J06,left,145332,,,,,,,31,31,31,31
+release,J06,right,145272,,,,,,,31,31,31,31
+release,J07,left,145300,,,,,,,31,31,31,31
+release,J07,right,145323,,,,,,,31,31,31,31
+release,J08,left,145324,,,,,,,31,31,31,31
+release,J08,right,145330,,,,,,,31,31,31,31
+release,J09,left,1394667,,,,,,,31,31,31,31
+release,J09,right,1388518,,,,,,,31,31,31,31
+release,J10,left,238732,,,,,,,31,31,31,31
+release,J10,right,143006,,,,,,,31,31,31,31
+release,J11,left,240280,,,,,,,31,31,31,31
+release,J11,right,238747,,,,,,,31,31,31,31
+release,J12,left,88181,,,,,,,31,31,31,31
+release,J12,right,240310,,,,,,,31,31,31,31
+release,J13,left,1359335,,,,,,,31,31,31,31
+release,J13,right,1359366,,,,,,,31,31,31,31
+release,J14,left,1359914,,,,,,,31,31,31,31
+release,J14,right,1359579,,,,,,,31,31,31,31
+release,J15,left,238747,,,,,,,31,31,31,31
+release,J15,right,238747,,,,,,,31,31,31,31
+release,J16,left,242365,,,,,,,31,31,31,31
+release,J16,right,240310,,,,,,,31,31,31,31
+release,J17,left,324385,,,,,,,31,31,31,31
+release,J17,right,330040,330040,0,330040,330040,true,1,31,31,31,31
+release,J18,left,968290,,,,,,,31,31,31,31
+release,J18,right,867985,867985,0,867985,867985,true,1,31,31,31,31
+release,J19,left,227154,,,,,,,31,31,31,31
+release,J19,right,144629,,,,,,,31,31,31,31
+release,J20,left,203032,,,,,,,31,31,31,31
+release,J20,right,143688,,,,,,,31,31,31,31
+release,J21,left,144555,,,,,,,31,31,31,31
+release,J21,right,143678,,,,,,,31,31,31,31
+release,J22,left,144607,,,,,,,31,31,31,31
+release,J22,right,144628,,,,,,,31,31,31,31
+release,J23,left,144629,,,,,,,31,31,31,31
+release,J23,right,145333,,,,,,,31,31,31,31
+release,J24,left,1484715,,,,,,,8,8,8,8
+release,J24,right,142662,,,,,,,31,31,31,31
+release,J25,left,1484716,,,,,,,8,8,8,8
+release,J25,right,1484719,,,,,,,8,8,8,8
+release,J26,left,55490,,,,,,,3,3,3,3
+release,J26,right,55452,,,,,,,3,3,3,3
+release,J27,left,1484704,1484703,0,1484703,1484703,false,1,1,1,1,1
+release,J27,right,1484710,,,,,,,8,8,8,8
+release,R01,left,129336,,,,,,,31,31,31,31
+release,R01,right,246041,,,,,,,31,31,31,31
+release,R02,left,1043710,1043709,0,1043709,1043709,false,1,31,31,31,31
+release,R02,right,1043712,,,,,,,31,31,31,31
+release,R03,left,1119506,,,,,,,31,31,31,31
+release,R03,right,1119511,,,,,,,31,31,31,31
+release,R04,left,630364,,,,,,,31,31,31,31
+release,R04,right,630369,,,,,,,31,31,31,31
+release,R05,left,899759,891249,0,891249,891249,true,2,31,31,31,31
+release,R05,right,899760,899760,0,899760,899760,true,1,31,31,31,31
+release,R06,left,110332,,,,,,,31,31,31,31
+release,R06,left,110333,,,,,,,31,31,31,31
+release,R06,left,1065959,,,,,,,31,31,31,31
+release,R06,left,1065960,,,,,,,31,31,31,31
+release,R06,right,395952,395952,0,395952,395952,true,1,31,31,31,31
+release,R06,right,396315,,,,,,,31,31,31,31
+release,R07,left,1334326,,,,,,,31,31,31,31
+release,R07,left,1338114,,,,,,,31,31,31,31
+release,R07,right,1347445,,,,,,,31,31,31,31
+release,R07,right,1363240,,,,,,,31,31,31,31
+release,R07,right,1363699,,,,,,,31,31,31,31
+release,R07,right,1380729,,,,,,,31,31,31,31
+release,R08,left,1334409,,,,,,,31,31,31,31
+release,R08,left,1338359,,,,,,,31,31,31,31
+release,R08,right,1362908,,,,,,,31,31,31,31
+release,R08,right,1362909,,,,,,,31,31,31,31
+release,R08,right,1363699,,,,,,,31,31,31,31
+release,R08,right,1380729,,,,,,,31,31,31,31
+wider,A22,no pinned Lean target,,,,,,,,,,,
+wider,A23,no pinned Lean target,,,,,,,,,,,
+wider,A24,no pinned Lean target,,,,,,,,,,,
+wider,A25,no pinned Lean target,,,,,,,,,,,
+wider,A26,no pinned Lean target,,,,,,,,,,,
+wider,C01,outside five,,,,,,,,,,,
+wider,C02,outside five,,,,,,,,,,,
+wider,C03,in all five,233345,233345,1,,,,,31,31,31,31
+wider,C04,in all five,1271649,,,,,,,31,31,31,31
+wider,C05,outside five,,,,,,,,,,,
+wider,C06,in all five,571321,,,,,,,31,31,31,31
+wider,C07,in all five,1249487,,,,,,,31,31,31,31
+wider,C08,in all five,217728,,,,,,,31,31,31,31
+wider,C09,in all five,654846,,,,,,,31,31,31,31
+wider,C09,in all five,1021391,1016913,0,1016913,1016913,true,2,31,31,31,31
+wider,C10,in all five,749336,,,,,,,31,31,31,31
+wider,C10,in all five,921023,749339,0,936506,936506,false,1,31,31,31,31
+wider,C11,outside five,,,,,,,,,,,
+wider,C11,outside five,,,,,,,,,,,
+wider,C12,in all five,553152,520972,0,520972,520972,true,4,31,31,31,31
+wider,C13,in all five,831366,,,,,,,31,0,0,0
+wider,C14,in all five,1398762,,,,,,,31,31,31,31
+wider,C15,in all five,1382003,,,,,,,31,31,31,31
+wider,C16,in all five,1411304,,,,,,,31,31,31,31
+wider,D01,no pinned Lean target,,,,,,,,,,,
+wider,D02,no pinned Lean target,,,,,,,,,,,
+wider,D03,no pinned Lean target,,,,,,,,,,,
+wider,D04,no pinned Lean target,,,,,,,,,,,
+wider,D05,no pinned Lean target,,,,,,,,,,,
+wider,D06,no pinned Lean target,,,,,,,,,,,
+wider,D07,no pinned Lean target,,,,,,,,,,,
+wider,D08,no pinned Lean target,,,,,,,,,,,
+wider,D09,no pinned Lean target,,,,,,,,,,,
+wider,D10,no pinned Lean target,,,,,,,,,,,
+wider,D11,no pinned Lean target,,,,,,,,,,,
+wider,D12,no pinned Lean target,,,,,,,,,,,
+wider,D13,no pinned Lean target,,,,,,,,,,,
+wider,D14,no pinned Lean target,,,,,,,,,,,
+wider,D15,no pinned Lean target,,,,,,,,,,,
+wider,D16,no pinned Lean target,,,,,,,,,,,
+wider,D17,no pinned Lean target,,,,,,,,,,,
+wider,D18,no pinned Lean target,,,,,,,,,,,
+wider,D19,no pinned Lean target,,,,,,,,,,,
+wider,D20,no pinned Lean target,,,,,,,,,,,
+wider,D21,no pinned Lean target,,,,,,,,,,,
+wider,D22,no pinned Lean target,,,,,,,,,,,
+wider,D23,no pinned Lean target,,,,,,,,,,,
+wider,D24,no pinned Lean target,,,,,,,,,,,
+wider,D25,no pinned Lean target,,,,,,,,,,,
+wider,D26,no pinned Lean target,,,,,,,,,,,
+wider,D27,no pinned Lean target,,,,,,,,,,,
+wider,D28,no pinned Lean target,,,,,,,,,,,
+wider,D29,no pinned Lean target,,,,,,,,,,,
+wider,D30,no pinned Lean target,,,,,,,,,,,
+wider,D31,no pinned Lean target,,,,,,,,,,,
+wider,D32,no pinned Lean target,,,,,,,,,,,
+wider,D33,no pinned Lean target,,,,,,,,,,,
+wider,D34,no pinned Lean target,,,,,,,,,,,
+wider,D35,no pinned Lean target,,,,,,,,,,,
+wider,D36,no pinned Lean target,,,,,,,,,,,
+wider,D37,no pinned Lean target,,,,,,,,,,,
+wider,D38,no pinned Lean target,,,,,,,,,,,
+wider,D39,no pinned Lean target,,,,,,,,,,,
+wider,D40,no pinned Lean target,,,,,,,,,,,
+wider,D41,no pinned Lean target,,,,,,,,,,,
+wider,D42,no pinned Lean target,,,,,,,,,,,
+wider,D43,no pinned Lean target,,,,,,,,,,,
+wider,D44,no pinned Lean target,,,,,,,,,,,
+wider,D45,no pinned Lean target,,,,,,,,,,,
+wider,D46,no pinned Lean target,,,,,,,,,,,
+wider,D47,no pinned Lean target,,,,,,,,,,,
+wider,D48,no pinned Lean target,,,,,,,,,,,
+wider,D49,no pinned Lean target,,,,,,,,,,,
+wider,D50,no pinned Lean target,,,,,,,,,,,
+wider,D51,no pinned Lean target,,,,,,,,,,,
+wider,D52,no pinned Lean target,,,,,,,,,,,
+wider,D53,no pinned Lean target,,,,,,,,,,,
+wider,D54,no pinned Lean target,,,,,,,,,,,
+wider,D55,no pinned Lean target,,,,,,,,,,,
+wider,G28,outside five,,,,,,,,,,,
+wider,G36,no pinned Lean target,,,,,,,,,,,
+wider,G37,no pinned Lean target,,,,,,,,,,,
+wider,G38,no pinned Lean target,,,,,,,,,,,
+wider,G39,no pinned Lean target,,,,,,,,,,,
+wider,G40,no pinned Lean target,,,,,,,,,,,
+wider,G41,no pinned Lean target,,,,,,,,,,,
+wider,G42,no pinned Lean target,,,,,,,,,,,
+wider,G43,no pinned Lean target,,,,,,,,,,,
+wider,G44,no pinned Lean target,,,,,,,,,,,
+wider,G45,no pinned Lean target,,,,,,,,,,,
+wider,G46,no pinned Lean target,,,,,,,,,,,
+wider,G47,no pinned Lean target,,,,,,,,,,,
+wider,G48,no pinned Lean target,,,,,,,,,,,
+wider,H01,no pinned Lean target,,,,,,,,,,,
+wider,H02,no pinned Lean target,,,,,,,,,,,
+wider,H03,no pinned Lean target,,,,,,,,,,,
+wider,H04,no pinned Lean target,,,,,,,,,,,
+wider,H05,no pinned Lean target,,,,,,,,,,,
+wider,H06,no pinned Lean target,,,,,,,,,,,
+wider,H07,no pinned Lean target,,,,,,,,,,,
+wider,H08,no pinned Lean target,,,,,,,,,,,
+wider,H09,no pinned Lean target,,,,,,,,,,,
+wider,H10,no pinned Lean target,,,,,,,,,,,
+wider,H11,no pinned Lean target,,,,,,,,,,,
+wider,H12,no pinned Lean target,,,,,,,,,,,
+wider,H13,no pinned Lean target,,,,,,,,,,,
+wider,H14,no pinned Lean target,,,,,,,,,,,
+wider,H15,no pinned Lean target,,,,,,,,,,,
+wider,L01,no pinned Lean target,,,,,,,,,,,
+wider,L02,no pinned Lean target,,,,,,,,,,,
+wider,L03,no pinned Lean target,,,,,,,,,,,
+wider,L04,no pinned Lean target,,,,,,,,,,,
+wider,L05,no pinned Lean target,,,,,,,,,,,
+wider,L06,no pinned Lean target,,,,,,,,,,,
+wider,L07,no pinned Lean target,,,,,,,,,,,
+wider,L08,no pinned Lean target,,,,,,,,,,,
+wider,L09,no pinned Lean target,,,,,,,,,,,
+wider,L10,no pinned Lean target,,,,,,,,,,,
+wider,L11,no pinned Lean target,,,,,,,,,,,
+wider,L12,no pinned Lean target,,,,,,,,,,,
+wider,L13,no pinned Lean target,,,,,,,,,,,
+wider,L14,no pinned Lean target,,,,,,,,,,,
+wider,L15,no pinned Lean target,,,,,,,,,,,
+wider,L16,no pinned Lean target,,,,,,,,,,,
+wider,L17,no pinned Lean target,,,,,,,,,,,
+wider,L18,no pinned Lean target,,,,,,,,,,,
+wider,L19,no pinned Lean target,,,,,,,,,,,
+wider,L20,no pinned Lean target,,,,,,,,,,,
+wider,L21,no pinned Lean target,,,,,,,,,,,
+wider,L22,no pinned Lean target,,,,,,,,,,,
+wider,L23,no pinned Lean target,,,,,,,,,,,
+wider,L24,no pinned Lean target,,,,,,,,,,,
+wider,L25,no pinned Lean target,,,,,,,,,,,
+wider,L26,no pinned Lean target,,,,,,,,,,,
+wider,L27,no pinned Lean target,,,,,,,,,,,
+wider,L28,no pinned Lean target,,,,,,,,,,,
+wider,L29,no pinned Lean target,,,,,,,,,,,
+wider,L30,no pinned Lean target,,,,,,,,,,,
+wider,L31,no pinned Lean target,,,,,,,,,,,
+wider,L32,no pinned Lean target,,,,,,,,,,,
+wider,L33,no pinned Lean target,,,,,,,,,,,
+wider,L34,no pinned Lean target,,,,,,,,,,,
+wider,L35,no pinned Lean target,,,,,,,,,,,
+wider,L36,no pinned Lean target,,,,,,,,,,,
+wider,L37,no pinned Lean target,,,,,,,,,,,
+wider,L38,no pinned Lean target,,,,,,,,,,,
+wider,L39,no pinned Lean target,,,,,,,,,,,
+wider,M01,no pinned Lean target,,,,,,,,,,,
+wider,M02,no pinned Lean target,,,,,,,,,,,
+wider,M03,no pinned Lean target,,,,,,,,,,,
+wider,M04,no pinned Lean target,,,,,,,,,,,
+wider,M05,no pinned Lean target,,,,,,,,,,,
+wider,M06,no pinned Lean target,,,,,,,,,,,
+wider,M07,no pinned Lean target,,,,,,,,,,,
+wider,M08,no pinned Lean target,,,,,,,,,,,
+wider,M09,no pinned Lean target,,,,,,,,,,,
+wider,M10,no pinned Lean target,,,,,,,,,,,
+wider,M11,no pinned Lean target,,,,,,,,,,,
+wider,M12,no pinned Lean target,,,,,,,,,,,
+wider,M13,no pinned Lean target,,,,,,,,,,,
+wider,M14,no pinned Lean target,,,,,,,,,,,
+wider,M15,no pinned Lean target,,,,,,,,,,,
+wider,M16,no pinned Lean target,,,,,,,,,,,
+wider,M17,no pinned Lean target,,,,,,,,,,,
+wider,M18,no pinned Lean target,,,,,,,,,,,
+wider,M19,no pinned Lean target,,,,,,,,,,,
+wider,M20,no pinned Lean target,,,,,,,,,,,
+wider,S01,no pinned Lean target,,,,,,,,,,,
+wider,S02,no pinned Lean target,,,,,,,,,,,
+wider,S03,no pinned Lean target,,,,,,,,,,,
+wider,S04,no pinned Lean target,,,,,,,,,,,
+wider,S05,no pinned Lean target,,,,,,,,,,,
+wider,S06,no pinned Lean target,,,,,,,,,,,
+wider,S07,no pinned Lean target,,,,,,,,,,,
+wider,S08,no pinned Lean target,,,,,,,,,,,
+wider,S09,no pinned Lean target,,,,,,,,,,,
+wider,S10,no pinned Lean target,,,,,,,,,,,
+wider,V01,no pinned Lean target,,,,,,,,,,,
+wider,V02,no pinned Lean target,,,,,,,,,,,
+wider,V03,no pinned Lean target,,,,,,,,,,,
+wider,V04,no pinned Lean target,,,,,,,,,,,
+wider,V05,no pinned Lean target,,,,,,,,,,,
+wider,V06,no pinned Lean target,,,,,,,,,,,
+wider,V07,no pinned Lean target,,,,,,,,,,,
+wider,V08,no pinned Lean target,,,,,,,,,,,
+wider,V09,no pinned Lean target,,,,,,,,,,,
+wider,V10,no pinned Lean target,,,,,,,,,,,
+wider,V11,no pinned Lean target,,,,,,,,,,,
+wider,V12,no pinned Lean target,,,,,,,,,,,
+wider,V13,no pinned Lean target,,,,,,,,,,,
+wider,V14,no pinned Lean target,,,,,,,,,,,
+wider,V15,no pinned Lean target,,,,,,,,,,,
+wider,V16,no pinned Lean target,,,,,,,,,,,
+wider,V17,no pinned Lean target,,,,,,,,,,,
+wider,V18,no pinned Lean target,,,,,,,,,,,
+wider,V19,no pinned Lean target,,,,,,,,,,,
+wider,V20,no pinned Lean target,,,,,,,,,,,
+wider,V21,no pinned Lean target,,,,,,,,,,,
+wider,V22,no pinned Lean target,,,,,,,,,,,
+wider,V23,no pinned Lean target,,,,,,,,,,,
