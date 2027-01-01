@@ -1,0 +1,10 @@
+record,name,file,start,end,in_cone,unique_tail,same_raw
+22,GlobalTheory.CovolGL.isFiniteMeasure_quotMeasure,src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/IsFiniteMeasureQuotMeasure.lean,46,81,1,1,0
+27,GroundTheory.LocalField.exists_eq_of_forall_smul_eq,src/GroundTheory/LocalFields/UnramifiedNorms.lean,24,48,1,1,0
+85,GlobalTheory.chowla_selberg,src/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/DedekindZetaEqSumRealEisenstein.lean,325,346,0,1,0
+126,GlobalTheory.HasseFld.hasse_norm,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GlobalNormOfLocalNorms.lean,38,79,1,1,0
+149,ReciprocityTheory.Gal.Z1,src/ReciprocityTheory/GaloisValuations/SeparatedDvrSecondCohomologyMem.lean,42,48,1,0,1
+149,Neutral.B1.Z1,src/ReciprocityTheory/NeutralLocalFields/Duality.lean,49,55,1,0,1
+152,GlobalTheory.CatCoh.H2,src/Development/AbelianVarietyTheory/Definitions/Divisors/CommAlgFunctorCoboundaryZeroMemCocyclesOne.lean,105,105,1,0,1
+174,GlobalTheory.chowla_selberg,src/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/DedekindZetaEqSumRealEisenstein.lean,325,346,0,1,0
+192,GlobalTheory.Forms.pullback_injective,src/Development/AbelianVarietyTheory/Definitions/ShimuraVarieties/GlActionMemBalFormsOfSemilinear.lean,67,73,0,1,0

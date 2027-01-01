@@ -1,0 +1,21 @@
+population,key,requested_per_row,covered_rows,resources,minimum_revisit,max_first_losses_one_withdrawal,largest_losses_at,distinct_within_row,no_reuse_max,cover_left,cover_right
+operation,resource,1,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,34,33,32,1
+operation,resource,2,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,49,43,16,27
+operation,repository_or_resource,1,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,34,33,32,1
+operation,repository_or_resource,2,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,49,43,16,27
+junction,resource,1,2,2,1,1,tsurugi18/V5A10/V5A10.tex,2,2,2,0
+junction,resource,2,2,2,1,1,tsurugi18/V5A10/V5A10.tex,3,2,0,2
+junction,repository_or_resource,1,2,2,1,1,tsurugi18/V5A10,2,2,2,0
+junction,repository_or_resource,2,2,2,1,1,tsurugi18/V5A10,3,2,0,2
+wider,resource,1,113,119,105,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,113,107,101,6
+wider,resource,2,113,119,105,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,127,119,24,95
+wider,repository_or_resource,1,113,117,104,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf igraph/igraph,113,106,99,7
+wider,repository_or_resource,2,113,117,104,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf igraph/igraph,126,117,22,95
+local,resource,1,15,27,14,1,WangFrankie/QuadraticNumberFields/QuadraticNumberFields/ClassGroup/Ambiguous/Relation/Imaginary.lean isabelle-prover/mirror-afp-devel/thys/Diagonal_Ramsey/Far_From_Diagonal.thy leanprover-community/mathlib4/Mathlib/RingTheory/Invariant/Basic.lean planetmath/11_Number_theory/11A55-SylvestersSequence.tex,15,15,15,0
+local,resource,2,15,27,14,1,WangFrankie/QuadraticNumberFields/QuadraticNumberFields/ClassGroup/Ambiguous/Relation/Imaginary.lean isabelle-prover/mirror-afp-devel/thys/Diagonal_Ramsey/Far_From_Diagonal.thy leanprover-community/mathlib4/Mathlib/RingTheory/Invariant/Basic.lean planetmath/11_Number_theory/11A55-SylvestersSequence.tex,26,25,18,7
+local,repository_or_resource,1,15,10,6,3,AlexenderSokolov/cross-theory-formal-database,15,9,5,4
+local,repository_or_resource,2,15,10,6,3,AlexenderSokolov/cross-theory-formal-database,22,10,2,8
+pooled,resource,1,164,189,147,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://math.berkeley.edu/~swshin/StableGal.pdf https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,164,156,148,8
+pooled,resource,2,164,189,147,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://math.berkeley.edu/~swshin/StableGal.pdf https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,205,187,58,129
+pooled,repository_or_resource,1,164,163,134,4,AlexenderSokolov/cross-theory-formal-database,164,146,132,14
+pooled,repository_or_resource,2,164,163,134,4,AlexenderSokolov/cross-theory-formal-database,200,163,32,131
