@@ -1,0 +1,107 @@
+c,left,right,lo,hi,verdict,reason
+867985,772777,781240,50,53,both,"The geometric lemma enters hPM at 49, which is the first argument of the rational weights theorem together with row rationality and the listed local hypotheses."
+867985,772777,802635,54,54,both,"The geometric lemma reaches saturation through hPM and hH, while the repeated call in the later multiplicity proof at 57 plays no part here."
+867985,772777,867963,62,63,second,The geometric lemma is carried in hPM and hence hH. PositionMv is separately obtained from the origin parameters and meets them in the Weil block application.
+867985,772777,867984,62,63,both,"The Weil block application uses hPM explicitly as well as hH derived from it. The geometric lemma is carried in hPM, independently of the multiplicative closure proof."
+867985,780438,802635,54,54,both,The saturation theorem consumes the independently obtained hA and hH directly. Its conclusion is the weight-one saturated state hW.
+867985,780438,867963,62,63,second,"The origin slot theorem takes hL, cDep and anyGeometry alone. Its result joins hA and hH as a separate premise of the Weil block theorem."
+867985,780438,867984,62,63,both,"The Weil block theorem directly takes hA and hH to establish ExBL on the strengthened extension, independently of the MemberE projection at 61."
+867985,781240,802635,54,54,both,The saturation theorem consumes the independently obtained hA and hH directly. Its conclusion is the weight-one saturated state hW.
+867985,781240,867963,62,63,second,"The origin slot theorem takes hL, cDep and anyGeometry alone. Its result joins hA and hH as a separate premise of the Weil block theorem."
+867985,781240,867984,62,63,both,"The Weil block theorem directly takes hA and hH to establish ExBL on the strengthened extension, independently of the MemberE projection at 61."
+867985,867963,867984,62,63,both,The slot theorem at 63 supplies the final PositionMv argument of the Weil block application begun at 62. The law witness is the separate projection x.1.1.
+968290,315104,315681,48,48,both,The proved unramified Howe assertion is an argument of the separation theorem alongside F and the convergent Siegel–Weil hypothesis.
+968290,315104,315764,49,50,both,Separation hS reaches row rationality through the assembled row test. The conversion to RowRat takes that test as its only explicit premise.
+968290,315104,315923,52,54,second,"The grid theorem combines twisted Weil convergence with hS, which carries the Howe input. The proof of twisted Weil convergence at 53–54 is independent of hS."
+968290,315104,358835,52,54,second,"The grid theorem combines twisted local matching with hS, which carries the Howe input. The proof of twisted local matching at 53–54 is independent of hS."
+968290,315104,358836,52,54,second,"The grid theorem combines twisted theta integral agreement with hS, which carries the Howe input. The proof of twisted theta integral agreement at 53–54 is independent of hS."
+968290,315104,411761,49,50,second,The separation assertion is the last argument of the test vector assembly. The outer conversion from the resulting test to row rationality follows that application.
+968290,315104,454905,51,51,both,"The Fourier coefficient fit takes hS explicitly. The Howe assertion reaches this call via separation at 48, independently of the lower lambda projection."
+968290,315104,620641,51,51,second,"The separation proof, carrying unramified Howe, and the lambda lower bound meet as parallel arguments of the fit. The paired surjectivity and lambda theorem itself takes P alone."
+968290,315104,620732,52,54,both,"The evaluation grid takes hS as its last argument. The Howe result is passed through separation, with all twisted inputs supplied separately."
+968290,315104,622505,55,56,both,"The row functional theorem takes hFit at 56, carrying separation and its unramified Howe premise through the Fourier coefficient fit."
+968290,315104,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using separation via both threshold choices. The grid assertion hEv plays no part in proving openness.
+968290,315104,780357,59,61,second,The maximum carries separation via both threshold choices into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,315681,315764,49,50,both,"The unramified Howe result reaches RowRat through hS and then the test vector assembly, with the completed row test passed to the conversion theorem."
+968290,315681,315923,52,54,second,"The grid theorem combines twisted Weil convergence with hS, which carries the Howe input. The proof of twisted Weil convergence at 53–54 is independent of hS."
+968290,315681,358835,52,54,second,"The grid theorem combines twisted local matching with hS, which carries the Howe input. The proof of twisted local matching at 53–54 is independent of hS."
+968290,315681,358836,52,54,second,"The grid theorem combines twisted theta integral agreement with hS, which carries the Howe input. The proof of twisted theta integral agreement at 53–54 is independent of hS."
+968290,315681,411761,49,50,second,The unramified Howe assertion is carried by hS into the test vector assembly. Row rationality is a downstream output of the enclosing conversion.
+968290,315681,454905,51,51,both,"The Fourier coefficient fit takes hS explicitly. The Howe assertion reaches this call via separation at 48, independently of the lower lambda projection."
+968290,315681,620641,51,51,second,"The separation proof, carrying unramified Howe, and the lambda lower bound meet as parallel arguments of the fit. The paired surjectivity and lambda theorem itself takes P alone."
+968290,315681,620732,52,54,both,"The evaluation grid takes hS as its last argument. The Howe result is passed through separation, with all twisted inputs supplied separately."
+968290,315681,622505,55,56,both,"The row functional theorem takes hFit at 56, carrying separation and its unramified Howe premise through the Fourier coefficient fit."
+968290,315681,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using unramified Howe via hS in both threshold choices. The grid assertion hEv plays no part in proving openness.
+968290,315681,780357,59,61,second,The maximum carries unramified Howe via hS in both threshold choices into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,315764,411761,49,50,both,"The row test assembled with hS at 49–50 is the sole explicit input of rowRatW_of_rowTest, yielding hRat."
+968290,315923,358835,52,54,second,The grid application takes twisted Weil convergence and twisted local matching as parallel arguments. Both are proved separately from the original theta data.
+968290,315923,358836,52,54,second,The grid application takes twisted Weil convergence and twisted theta integral agreement as parallel arguments. Both are proved separately from the original theta data.
+968290,315923,454905,57,57,both,The common maximum combines twisted convergence via CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,315923,620641,57,57,both,The common maximum combines twisted convergence via CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,315923,620732,52,54,second,The evaluation grid theorem explicitly consumes twisted Weil convergence as one of three separate twisted inputs to obtain CF1 and its eventual condition.
+968290,315923,622505,57,57,both,The common maximum combines twisted convergence via CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,315923,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using twisted convergence via CF1. The grid assertion hEv plays no part in proving openness.
+968290,315923,780357,59,61,second,The maximum carries twisted convergence via CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,358835,358836,52,54,second,The grid application takes twisted local matching and twisted theta integral agreement as parallel arguments. Both are proved separately from the original theta data.
+968290,358835,454905,57,57,both,The common maximum combines twisted matching via CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358835,620641,57,57,both,The common maximum combines twisted matching via CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358835,620732,52,54,second,The evaluation grid theorem explicitly consumes twisted local matching as one of three separate twisted inputs to obtain CF1 and its eventual condition.
+968290,358835,622505,57,57,both,The common maximum combines twisted matching via CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358835,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using twisted matching via CF1. The grid assertion hEv plays no part in proving openness.
+968290,358835,780357,59,61,second,The maximum carries twisted matching via CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,358836,454905,57,57,both,The common maximum combines twisted theta agreement via CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358836,620641,57,57,both,The common maximum combines twisted theta agreement via CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358836,620732,52,54,second,The evaluation grid theorem explicitly consumes twisted theta integral agreement as one of three separate twisted inputs to obtain CF1 and its eventual condition.
+968290,358836,622505,57,57,both,The common maximum combines twisted theta agreement via CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358836,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using twisted theta agreement via CF1. The grid assertion hEv plays no part in proving openness.
+968290,358836,780357,59,61,second,The maximum carries twisted theta agreement via CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,454905,620641,51,51,both,Only the second projection of the paired theorem supplies the lambda lower bound required by the Fourier coefficient fit. The surjectivity assertion is unused at this call.
+968290,454905,620732,57,57,both,The common maximum combines the evaluation threshold CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,454905,622505,55,56,both,The row functional theorem takes the constant function fit hFit as its last premise to produce CF0 with a uniform functional statement.
+968290,454905,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using the fit via CF0. The grid assertion hEv plays no part in proving openness.
+968290,454905,780357,59,61,second,The maximum carries the fit via CF0 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,620641,620732,57,57,both,The common maximum combines the evaluation threshold CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,620641,622505,55,56,both,The lambda lower bound reaches the row functional theorem through hFit at 51. The surjectivity projection is unused in this derivation of CF0.
+968290,620641,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using the lambda lower bound via hFit and CF0. The grid assertion hEv plays no part in proving openness.
+968290,620641,780357,59,61,second,The maximum carries the lambda lower bound via hFit and CF0 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,620732,622505,57,57,both,The common maximum combines the evaluation threshold CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,620732,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using the evaluation threshold CF1. The grid assertion hEv plays no part in proving openness.
+968290,620732,780357,59,61,second,The maximum carries the evaluation threshold CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,622505,779817,58,58,both,The open parameter theorem takes P and hL at the maximum selected using the functional threshold CF0. The grid assertion hEv plays no part in proving openness.
+968290,622505,780357,59,61,second,The maximum carries the functional threshold CF0 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,779817,780357,62,62,second,"The second projection of hMono is applied to hOpen1 at 62. The comparison at 59–61 was established without the openness proof, and its linked-row projection is unused here."
+1132084,1088967,1132082,22,22,both,The lift weight numerator is the second argument of the budget theorem with the universal host bound and the size hypothesis. Both readings locate the same inner application.
+1132084,1088967,1132083,22,22,both,The host estimate for every real M and the lift weight numerator are separate premises combined with size in the budget. No choice of M is made in this wrapper.
+1132084,1129135,1131578,22,22,both,The reference weight is the first argument of the carrying section theorem. Its multiplicity estimate is passed to the outer height theorem.
+1132084,1129135,1132009,22,22,both,"The carrying section theorem directly uses the Bergman section assertion, which fixes a nonnegative cost with lenT·cc ≤ C·unitE before the component is chosen."
+1132084,1131578,1132009,22,22,both,"The separate reference weight and bounded section results meet inside the carrying section theorem, which produces a common multiplicity cost. Both readings give that same composition."
+1132084,1132082,1132083,22,22,both,"The budget theorem receives hostN_forall unchanged as its first premise, retaining the universal quantifier. The resulting budget then enters the mean bound."
+1133333,1126408,1133329,42,44,second,The rank equality from 31–32 rewrites hcl at 39. It meets the independent cast of 1 ≤ X.n only in the numerical conversion receiving hcl at 44.
+1133333,1132431,1132570,30,30,both,The slope estimate takes the system hypotheses and irreducibility of f separately. The latter descends from hf.irred. The implicit scalar tower changes no named premise here.
+1133333,1132431,1133316,30,30,both,Irreducibility and flatness away from the zero locus of Q meet as separate inputs hirr and hFlat to the slope estimate. Only the filtration argument uses the Bertini section criterion.
+1133333,1132431,1133329,42,44,second,Irreducibility and filtration reach the numerical conversion through the rewritten slope claim hcl. The unit lower bound on X.n is independently cast at 43.
+1133333,1132570,1133316,30,30,both,"The slope estimate uses hHyp and hFlat separately on sysOf X Λ₀. The filtration at 28 uses the original GeoHyp and the Bertini criterion, independently of hHyp."
+1133333,1132570,1133329,42,44,first,"The conversion receives the D, T, Λ and β checks from hHyp alongside the independent cast of 1 ≤ X.n. The grouped checks at 43 do not produce the geometric inequality from hHyp."
+1133333,1133316,1133329,42,44,second,Irreducibility and filtration reach the numerical conversion through the rewritten slope claim hcl. The unit lower bound on X.n is independently cast at 43.
+1133333,1133322,1133329,42,44,second,Degree invariance rewrites hcl at 39. The geometric bound 1 ≤ X.n is an independent size check for the conversion using hcl at 44.
+1133333,1133326,1133329,42,43,both,The cast of X.one_le_n is the explicit unit lower bound on n supplied to the numerical conversion. The height comparison fills a different premise at 45–47.
+1133880,1133334,1133879,20,20,both,"The top lattice slope estimate is the final explicit premise of the arithmetic Hilbert–Samuel theorem, after the quoted input, Bertini and height comparison."
+1133880,1133522,1133879,20,20,second,BertiniNF is obtained from hQ and the top slope estimate is supplied independently. They meet as parallel arguments of the outer arithmetic bound.
+1133880,1133530,1133535,20,20,both,HeightTieProof.heightTie takes htMul as its argument. Both readings give the same height comparison from the product and scalar laws.
+1133880,1133530,1133879,20,20,second,The height comparison and off-hypersurface slope estimate are independent premises of the outer arithmetic bound. Neither theorem consumes the other.
+1133880,1133535,1133879,20,20,second,The product law reaches the outer bound only through HeightTie. The off-hypersurface slope assertion is an independent final argument there.
+1133905,1126337,1126398,30,30,both,The image degree identity takes hp.2 from the presentation and hb from the geometric hypothesis. The field and scalar tower are implicit context.
+1133905,1126337,1126411,36,36,second,The presentation supplies the dimension via hp.1 and the two image identities via hp.2. The rank equality uses readiness and the frames independently. They meet in the rewrite at hc.
+1133905,1126337,1132443,31,31,both,The image height theorem uses hp.2 directly with birationality and the totally complex condition to certify the tuple height predicate.
+1133905,1126337,1133881,32,32,both,The presentation reaches the arithmetic estimate through the height witness hh at 31. The degree identity from the same presentation is reserved for the rewrite at 36.
+1133905,1126398,1126411,36,36,second,"The reverse degree identity and the terminal rank equality are successive independent substitutions in hc, relating the image degree to del and the rank to cusp dimension."
+1133905,1126411,1132349,36,36,second,"The rank equality and the T, n and constant identities arise separately from readiness. They meet as substitutions in hc, with the auxiliary J identity discarded."
+1133905,1126411,1132443,36,36,second,The image height witness is carried in hc from 32. The terminal rank equality is introduced only when rewriting that estimate into component variables.
+1133905,1126411,1133881,36,36,second,The arithmetic theorem yields hc at 32 before the independent terminal rank identity is supplied as a rewrite at 36.
+1133905,1126411,1133904,36,36,second,The terminal rank equality and the degree equality hm at j = P.T are parallel substitutions for different entries of the same component estimate.
+1133905,1132443,1133881,32,32,both,The arithmetic bound consumes hh as its height witness for precisely the datum and Λ₀ in hH. The two implicit instances do not alter this application.
+1133907,1126063,1133329,74,74,second,"The choice at 53 supplies readiness h. The cast of one_le_n uses h.geo with the frames, zero section and constants, independently of the short basis estimate and its rank rewrite."
+1133907,1126217,1133329,74,76,second,Both ratio-generation calls reach the second conjunct through hyp and hC. The independent first conjunct uses h.geo to prove the frame size lower bound.
+1133907,1132282,1133329,74,76,second,"The two short family constructions reach hC through the level zero, dimension and terminal inputs of hyp. Their only meeting with the frame size bound is the final conjunction."
+1133907,1132351,1133329,74,76,second,The constructed geometric hypothesis hyp supplies the component estimate at 69. The frame size bound at 74 uses the separate ready geometry h.geo directly. The two results are paired.
+1133907,1133329,1133906,74,76,second,"The component bound with log and rank rewritten supplies the second conjunct. The first is the independent unit lower bound from h.geo, with no estimate needed."

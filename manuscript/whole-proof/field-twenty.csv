@@ -1,0 +1,41 @@
+c,left,right,lo,hi,verdict,reason
+144628,143689,144409,55,56,first,"The threshold theorem is used as hx₁ with hostFactsS φ H as an argument. Constructing hostFactsS itself uses only φ and H, independently of the opening of CoreAtH."
+144628,143694,144409,55,60,first,The LargeX estimate passes through hLX′ to the covered gap bound at 59. Only the full hx₁ application needs that bound together with hostFactsS.
+227154,171681,210809,31,31,second,The joint closure fixes K at 26 and the design at 27 supplies hDG for muDGam_of_fact. This conversion does not take the Tu size proof.
+227154,171681,227153,31,31,second,The closure choice fixes the family for which hT is available. muTu_of_tuSize takes hT and positive ε independently of the DGam conversion.
+227154,210809,227153,31,31,second,The two mass conversions supply separate arguments to linkMu_of_linkDIV alongside hD and the two rank projections. There is no intermediate conjunction of the two conversions.
+238747,238738,238746,74,81,first,The page rule fixes hWV at 11 and 35 for the field at e(x′). VVle.mono weakens its cutoff and budget without the restricted PairGood proof at 68.
+238747,238743,238746,65,81,first,PairGood.mono restricts the analytic interval at 68 and VVle.mono changes the field cutoff and budget at 76–81. They are sibling fields of the same WinDatum.
+240310,238732,240280,29,29,second,The factor c and its lower bound from fieldChi enter winPairs alongside the independent universal PairEx proof. The exponent threshold e0 is used later.
+240310,238747,240280,29,29,both,PairEx is the last argument of winPairs at this single call. Separating that supplied theorem from the application adds no mathematical inference.
+242365,240473,242276,194,198,revise,The temporary choice enables the conductor estimate hN at 190. Its relaxation from coefficient 2 to 3 supplies ModAt for hL. The level threshold alone is unused in temporary admission.
+242365,240473,242320,248,249,second,"The level primes enter D at 210. Only the underlying QS of this host is carried to hof_odd after substitution, while the divisibility hQ comes from the hypotheses."
+242365,241970,242276,247,255,revise,"The temporary choice leads to hN, supplied after casting condN at 250–255 to the thin estimate. The threshold xb plays no part in choosing the temporary host."
+242365,241970,242320,247,255,first,The odd-part bound is the first missing argument of hThin at 247. Its proof at 248–249 uses hQ and hMC without any thin estimate.
+242365,242145,242276,218,218,revise,"The temporary conductor bound enables level selection, hence D and its new row at 217. The top-set theorem uses that row at 218 and does not enter temporary admission."
+242365,242145,242320,247,255,first,The new TT from 218 reaches hThin through the RealBox proof bR at 221. It does not enter the odd-part estimate on D.QS.
+242365,242200,242276,188,188,first,The temporary host obtained from the auxiliary choice at 184–187 is passed to hP for its final PairRow logarithm. Neither hP nor the later log comparison is needed to obtain D0.
+242365,242200,242320,248,249,second,"The first use of pairRows contributes through hN and the construction of D. Its second use at 217 supplies no premise of hof_odd, which uses D.QS and the original divisibility."
+242365,242207,242276,210,215,revise,The thick set T chosen at 207 and the prime data obtained via the temporary logarithm first enter the same construction in hof_exists_host. The shared cutoff does not construct D0.
+242365,242207,242320,248,249,second,"T and its constraints enter the chosen D, whose underlying QS is retained. The inequalities for T and its cardinality are not premises of the odd-part calculation."
+242365,242208,242276,246,246,revise,The conductor calculation with D0 permits the eventual choice of D. Its new QDq estimate hq is combined with hlog at 246 to bound the logarithmic derivative.
+242365,242208,242320,223,255,revise,The derivative bound at 246 and ThinOK at 247–255 are distinct HostGood fields assembled at 223–227. The odd-part proof never uses 4 log x ≤ x^ε.
+242365,242212,242276,184,185,second,Temporary admission hA takes the auxiliary choice and hqd from qdBig with the field rows. The separate bound 100 ≤ d is only used later.
+242365,242212,242320,248,249,second,"The q and d bounds enter the final admission at 210, hence the selected host. Its QS is carried into the odd-part estimate, which uses no lower bound on q or d."
+242365,242276,242279,188,190,second,The temporary row gives the modulus logarithm bound at Y. The independent z_log_sq_le comparison from hW joins it by linear arithmetic at 190 to bound the same logarithm at x.
+242365,242276,242320,248,249,second,The temporary choices yield hN for the construction of D. Only D.QS is retained here. The separate reuse of hN for the conductor is at 250–255.
+242365,242279,242320,248,249,second,"The scale comparison is carried through hN, level selection and D. It supplies no inequality on the odd part itself and the direct conductor estimate is a different thinness premise."
+242365,242284,242301,214,215,second,For p and p′ the product-to-lcm conversion at 205–206 enables the mod-N projections passed to hof_coprime. The two norm primes and q₀ follow other routes.
+242365,242284,242320,248,249,second,The two lcm conversions permit the residue tests used to construct D. They are carried by that host and do not establish the independent power-of-two lcm divisibility hQ.
+242365,242286,242298,212,215,second,The norm residues for the two gᵢ and the mod-N projections for p and p′ cover different branches of the same coprimality proof. The mod-15 projections at 211 serve another premise.
+242365,242286,242301,214,214,second,The first two applications of hof_coprime use hgm 0 and hgm 1 from NormOne. They require neither the p and p′ residue projections nor the completed host.
+242365,242286,242320,248,249,second,The norm congruences enter the coprimality cases used to obtain D. The odd-part proof depends on its underlying QS and does not reuse any norm congruence.
+242365,242297,242298,210,215,both,The host constructor takes the mod-15 projections at 211 and uses the mod-N projections for coprimality at 214–215. Splitting these supplied arguments preserves the same application.
+242365,242297,242301,210,215,both,The five applications of hof_coprime prove the final premise of hof_exists_host. Inlining the cases or naming their intermediate results gives the same host.
+242365,242297,242320,248,249,second,The substitution at 216 identifies H0 with the host underlying D. The proof uses D.QS_pos and hQ to bound the odd part before thinness is assembled.
+242365,242298,242301,214,215,second,Only the mod-N components of the two lcm projections feed hof_coprime for p and p′. The mod-15 components and the other three cases are separate.
+242365,242298,242320,248,249,second,The mod-15 and mod-N projections contribute to the choice of D. Only its QS is carried onward and no projection from those congruences proves hQ.
+242365,242301,242320,248,249,second,The five coprimality cases permit the choice of D. Their conclusions are not arithmetic premises of hof_odd on its underlying QS.
+242365,242320,242339,247,255,second,"The odd-part bound and bR from hof_box supply separate arguments to hThin. Neither proves the other, and only the real-character box projection is used here."
+242365,242320,242364,247,255,both,The odd-part bound feeds hThin and its result is converted by the reverse implication of thinScales_iff_hostBound. Both readings retain that enclosing application.
+245421,240310,245420,23,23,both,hostOfField fills the first argument of supplyOfAdmOf directly. The window and admissibility conditions remain hypotheses of the resulting theorem.
