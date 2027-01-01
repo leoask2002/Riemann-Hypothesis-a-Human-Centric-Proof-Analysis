@@ -1,0 +1,17 @@
+source,occurrences,distinct_here,outside_both_inside,outside_cone
+analysis/pillars/witness_paths.json,451,35,5,0
+backwards-audit/junctions.csv,36,32,2,0
+manuscript/v2/checks/endpoint-edges.tsv,41,41,18,0
+manuscript/v2/checks/endpoint-replay.py,1,1,0,0
+manuscript/v2/route/paths.json,1479,308,3,0
+proof-comprehension-v3/checks/junction-paths.json,76,57,4,0
+reconstruction-v2/independent-paths.json,76,57,4,0
+reconstruction-v2/junction-routes.json,15,15,2,0
+reconstruction-v2/omission-routes.json,67,46,0,0
+reconstruction-v3-1/routes.json,1853,84,16,0
+reconstruction-v3-2/routes.json,3316,125,3,0
+reconstruction-v3-3/routes.json,2639,135,3,0
+reconstruction-v3-4-followup/routes.json,381,31,6,0
+reconstruction-v3-4/routes.json,4469,169,8,0
+reconstruction-v3/adjacent-route.json,315,39,7,2
+reconstruction-v3/route-evidence.json,3722,170,27,0
