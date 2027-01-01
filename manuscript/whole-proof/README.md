@@ -2,6 +2,10 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## What remains after reviewing every recorded pair?
+
+[Review and replay](source-evidence.md) accounts for all 803,528 previously unassigned declarations and 807,670 individually recorded pairs at structural scope. The [61 new exclusions](receipts/source-exclusions.csv) explain why a recorded name need not supply a proof step. **7,389,975 pairs** are still outside the two registers. [The character transfer](transfers-sixteen.md) gives J24 a whole application at its stated scope. Together with J26 that leaves **32 of 34** tests without a comparable whole placement. The [G31](g31-sixteen.md) and [Case V](odd-sixteen.md) results are conditional. [Five generated proofs](copy-sixteen.md) and [a search over the 197 wider methods](wider-sixteen.md) show where further checking has practical consequences.
+
 ## How much does a matching inventory establish?
 
 [Review and replay](environment.md) gives [two earlier applications of the exterior zeta test](j26-second.md), a [signed cost bound on the common family](cost-fifteen.md), [one charge per arithmetic slot](budget-fifteen.md) and [a smaller analytic test family](location.md). Two synthetic graphs satisfy the same public traversal summaries while disagreeing on 52 pairs. The structural queues now contain **345 declarations and 7,390,336 pairs**. The six joint reconstructions and five local reconstructions remain open. [All 34 compatibility tests](receipts/env-junctions.csv) retain their own denominator.

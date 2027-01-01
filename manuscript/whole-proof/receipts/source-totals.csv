@@ -1,0 +1,6 @@
+role,pairs,declarations,environment_input,environment_consumer,both_kernel_nodes,multiple_candidates
+direct,69,67,63,63,63,0
+mediated,160,150,32,1,1,43
+other proof body,20,20,2,19,2,0
+shared input,71,71,7,1,0,20
+unreferenced simp helper,41,37,11,41,11,0
