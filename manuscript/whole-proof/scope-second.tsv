@@ -1,0 +1,121 @@
+144635	142799	context	22	22	Nonemptiness of the word type is inferred in the tuple.
+144635	144632	identify_table	20	20	Injectivity gives the reverse substitution in the TT membership proof.
+144635	144634	digit_membership	26	26	The extracted digit index gives cyclic subgroup membership.
+144636	144629	window_bound	30	30	Apply the window inequality rule to the tied core implication.
+144636	144635	window_bound	30	30	The implication is passed directly under a family binder.
+203034	203028	s_order	224	224	Establish the first component for S.
+203034	203033	w_order	224	224	Establish the second component for W at each successor index.
+245508	145339	primitive_exclusion	14	14	Apply the final zero exclusion rule at three halves.
+245508	145497	top_goal	15	15	Derive the global goal from the shape and the unpacked hypotheses.
+245508	237846	green_shape	15	15	Convert the Green hypothesis to the required shape.
+245508	245507	host_supply	15	15	Build the supply separately for each character from its VWin proof.
+245509	142662	extend_to_all	18	18	Pass from primitive exclusion to every character.
+245509	245508	primitive_exclusion	18	18	First derive ZeroFreeAll from Green, VWin and the inhabited hypotheses.
+967884	181034	symbol_form	602	602	The first part of Lemma 5.2 at D supplies a direct premise for RestForm.
+967884	202453	paired_lifts	599	599	Combine the projected identity, raw tail and form into paired lifts.
+967884	203004	symbol_form	602	602	Construct RestForm from the lemma at D and the direct sum result.
+967884	203006	symbol_form	602	602	Supply the direct sum premise of the RestForm construction.
+967884	203009	raw_tail	600	600	Assemble the third key, fourth local result and remaining assumptions.
+967884	203019	third_key	600	600	Obtain the third key from its order bound.
+967884	203034	third_key	600	600	Supply the order bound directly for the third key.
+967884	203037	local_identity	600	600	Convert the fourth local order result to the required local conclusion.
+967884	203044	local_order	600	600	Derive the order result from divisibility.
+967884	203052	local_divisibility	600	600	Derive divisibility from the residue statement.
+967884	203070	local_divisibility	600	600	Supply the residue premise directly for divisibility.
+967884	203290	tail_assumptions	601	601	Combine the three interfaces with hA to obtain the remaining assumptions.
+967884	203777	tail_assumptions	601	601	Supply the columns interface directly.
+967884	204107	tail_assumptions	601	601	Supply the preliminary interface directly.
+967884	204179	tail_core	601	601	Pass from a segment core to the tail core.
+967884	204357	segment_core	601	601	Obtain the segment core from the numerical core.
+967884	967872	tensor_closure	598	598	Turn a construction of paired lifts into tensor closure.
+967884	967883	segment_core	601	601	Supply the numerical core premise directly for the segment core.
+967885	179279	combined_weight	635	635	The integral form result at D supplies the weight premise of the nested sets rule.
+967885	190547	dual_inclusion	622	622	Fill hyperDualInclusion.
+967885	190578	perfect_pairing	623	623	Fill tBePerfect.
+967885	190629	lp_one	626	626	Fill tLPOneEvery.
+967885	190798	flat_top	619	619	Fill tFlatTop.
+967885	190799	lattice_basis	621	621	Fill hyperLatticeBasis.
+967885	190803	hl_spans	624	624	Fill tHLSpans.
+967885	191674	test_side	625	625	Fill tTestSide.
+967885	191726	witt_identity	618	618	Fill lWitt.
+967885	191849	weyl	617	617	Fill lWeylV.
+967885	192968	key_positivity	629	629	Fill tKP1 with key positivity.
+967885	193070	positivity_threshold	633	633	Fill thresholdClauseOne.
+967885	193111	exponent_threshold	634	634	Fill thresholdClauseThree.
+967885	193133	combined_weight	635	635	Apply the nested sets rule to both inputs for instanceClauseEight.
+967885	193140	combined_weight	635	635	Supply b15 at D directly to the nested sets rule.
+967885	195611	theorem_i	612	612	Supply the closed form for p13B.
+967885	200469	theorem_a	613	613	Supply the closed form for p13A.
+967885	204375	branching_dimension	615	615	Fill windowClauseTwo.
+967885	204376	dual_admissibility	616	616	Fill windowClauseThree.
+967885	204377	flat_hh	620	620	Fill tFlatHH.
+967885	204379	cartan_domain	627	627	Fill tCartanDomain.
+967885	204424	cartan_onto	628	628	Fill tCartanOnto.
+967885	204533	saturated_restriction	630	630	Fill tKP2 with saturated restriction.
+967885	204657	restriction_dimension	631	631	Fill tKP3 with the dimension result.
+967885	204736	residue_transfer	632	632	Fill tRES.
+967885	967884	tensor	614	614	Fill p15 with tensor closure.
+967886	192921	choose_thresholds	640	640	Apply the threshold existence theorem to two supplied packages.
+967886	967857	choose_thresholds	640	640	Supply tools directly to the threshold theorem.
+967886	967885	choose_thresholds	640	640	Supply the Loc8All record directly to the threshold theorem.
+967888	145462	transfer_closed	42	42	Transfer the combined closed assertion along the pointwise implication.
+967888	171681	add_signs	41	41	First conjunction joins the closed form to the signs assertion.
+967888	191874	first_closed	41	41	Construct the first closed assertion from rangeOne_abs.
+967888	204739	add_signs	41	41	Supply the signs assertion for the first conjunction.
+967888	204748	add_log_bound	42	42	Supply the log bound for the second conjunction.
+967888	967886	first_closed	41	41	Supply threshold existence directly for the first closed assertion.
+967888	967887	pointwise_weight	42	42	Deduce the pointwise result from three projections of h.
+967956	245417	small_prime	33	33	Supply the prime relation directly to derive hS.
+967956	967405	small_prime	33	33	Convert the prime relation to SmallPrimeOne.
+967956	967610	twist_objects	34	34	Obtain hO from the level prime fact and hR hM.
+967956	967631	twist_objects	34	34	Its second projection supplies the level prime premise for hO.
+967956	967797	host_window	35	35	Assemble hW from the host, weakened objects and window proof.
+967956	967855	prime_host	35	35	Construct the host premise from hS and hH.
+967956	967856	weaken_objects	35	35	Weaken the object condition of hO for use in hW.
+967956	967889	host_window	35	35	Supply the window proof directly in the construction of hW.
+967956	967924	design	36	36	Apply the design rule to the assembled kit and other hypotheses.
+967956	967955	assemble_kit	36	36	Combine hW and the original hO into a kit.
+968118	355349	eventual_large_base	24	24	Convert r to the required eventual assertion.
+968118	621602	weaken_selection	19	19	Weaken the selected predicate to True to obtain hs.
+968118	967387	extract_slot	16	16	Extract the extra slot, large base and residual row.
+968118	967399	weaken_selection	19	19	The canonical selection at the chosen slot and predicate directly supplies the stronger assertion.
+968118	967400	extract_predicate	17	17	Extract E, its proof and the family assertion from the residual row.
+968118	967956	design_existence	22	22	Reduce the design component to a recurrence under MinkDiv.
+968118	967957	strengthen_slot	24	24	Transport SecondG to the slot conjoined with R.
+968118	968114	parameter_context	25	25	Construct the parameter conclusion using the strengthened d' and hE.
+968118	968116	duties	20	20	Prove the duties and stability component for each class member.
+968118	968117	project_selection	21	21	Drop the extra slot in the selection component.
+968121	113962	context	19	101	The CM host instance has no named proof application.
+968121	123198	context	19	101	The number field instance has no named proof application.
+968121	225344	restrict_count	68	68	First restriction transfers hn4 along s1.
+968121	621609	join_rows	23	23	First conjunction joins hn4 to the remaining row assertions.
+968121	621651	lift_mass_row	22	22	Supply the trivial large base directly for the row lift.
+968121	965833	transfer_design	59	59	Transfer design existence for the hEx field using the second projection.
+968121	967372	lift_mass_row	22	22	Lift the mass row to RowL with the trivial large base.
+968121	967384	mass_row	22	22	Derive the mass row from hU and hG before lifting it.
+968121	968118	select_class	49	51	Obtain the common class and selection with the combined assertions.
+968121	968120	transfer_three	52	52	First use transfers D3 membership to W3 to obtain s3.
+968289	578472	context	41	61	The nonzero instance has no named proof application.
+968289	620641	surjection_and_lower	45	45	Obtain the two conclusions in hOL from P.
+968289	663479	assemble_hypotheses	57	57	Supply the decay result directly to the nonemptiness theorem.
+968289	675682	assemble_hypotheses	58	58	Supply type P positivity directly to the nonemptiness theorem.
+968289	762004	ngp_row	58	58	Derive the NGP row from the Siegel-Weil hypothesis.
+968289	779817	open_parameters	46	46	Obtain the initial open condition hO.
+968289	780357	strengthen_extension	49	50	Construct the two transport maps hmono for the stronger extension.
+968289	780435	assemble_hypotheses	57	57	Supply finite dimensionality directly to the nonemptiness theorem.
+968289	826189	third_layer	44	44	Obtain prN and serN for the norm link.
+968289	862230	volume_ratio	60	60	Derive the volume ratio from the Siegel-Weil hypothesis.
+968289	867986	unramified_bundles	43	43	Obtain hP, hMem and hEx from the bundle existence theorem.
+968289	912000	norm_link	47	48	Prove hNrow using the third layer conclusions and hN.
+968289	967365	complete_rows	54	56	Combine the transported conditions, hOL projections and further inputs to obtain hAll.
+968289	968121	assemble_hypotheses	57	57	Apply the nonemptiness theorem to the direct and derived inputs.
+968289	968223	assemble_hypotheses	57	57	Supply the thin scale result directly to the nonemptiness theorem.
+968289	968287	main_equation	59	59	Derive the main equation row from the Siegel-Weil hypothesis.
+968289	968288	assemble_hypotheses	60	60	Supply genus mass at two directly to the nonemptiness theorem.
+1484701	1388518	character_from_row	11	11	Apply the every character rule to the supplied row.
+1484701	1484700	character_from_row	11	11	Supply the parameter row directly to the every character rule.
+1484722	1484702	half_plane	16	16	Supply the first conjunct directly.
+1484722	1484719	strip	16	16	Derive the strip conjunct from allChi.
+1484722	1484721	zeta	16	16	Derive the zeta conjunct from allChi.
+1484727	1484702	primitive_line	13	13	Supply allChi directly to the primitive character line rule.
+1484727	1484726	primitive_line	13	13	Apply the line rule to allChi and the character and zero hypotheses.
