@@ -1,0 +1,21 @@
+source,id,scope,grade,application
+methods40-uses.csv#L2,1271979,additional,W,https://github.com/qkwang98/Arxivs/blob/9110b09284e20f7a4ad69012771418e25b44b0c1/2611.06300_source/main.tex#L864-L869
+methods40-uses.csv#L3,1271037,additional,C,https://github.com/qkwang98/Arxivs/blob/9110b09284e20f7a4ad69012771418e25b44b0c1/2611.06300_source/main.tex#L995-L1003
+methods40-uses.csv#L4,1271985,additional,C,https://github.com/qkwang98/Arxivs/blob/9110b09284e20f7a4ad69012771418e25b44b0c1/2611.06300_source/main.tex#L1014-L1019
+methods40-uses.csv#L5,1271985,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/Discriminant/Different.lean#L134-L144
+methods40-uses.csv#L6,G31,extremal model,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Combinatorics/Configuration.lean#L120-L162
+methods40-uses.csv#L7,G31,extremal model,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Combinatorics/SimpleGraph/Hall.lean#L57-L79
+methods40-uses.csv#L8,G17,tower descent,C,https://github.com/stacks/stacks-project/blob/71a3f612448e3144462aca60e5b8868469d1265c/cohomology.tex#L1479-L1506
+geometry40-uses.csv#L2,1075226,additional,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/186873/source0.tex#L1682-L1695
+geometry40-uses.csv#L3,1209863,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Algebra/Module/ZLattice/Basic.lean#L522-L602
+geometry40-uses.csv#L4,1209866,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean#L62-L83
+geometry40-uses.csv#L5,1209866,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/Units/Regulator.lean#L328-L355
+lemma40-uses.csv#L2,1269872,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/GroupTheory/GroupAction/Quotient.lean#L239-L263
+lemma40-uses.csv#L3,1271328,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/GroupTheory/FiniteAbelian/Duality.lean#L101-L119
+lemma40-uses.csv#L4,1271777,additional,C,https://github.com/stacks/stacks-project/blob/71a3f612448e3144462aca60e5b8868469d1265c/fields.tex#L3628-L3648
+lemma40-uses.csv#L5,1272145,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean#L217-L240
+twist40-uses.csv#L2,1360418,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/GroupTheory/FiniteAbelian/Duality.lean#L107-L119
+twist40-uses.csv#L3,1360972,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/GaussSum.lean#L287-L319
+twist40-uses.csv#L4,1365450,additional,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/138536/source0.tex#L3777-L3792
+twist40-uses.csv#L5,1378834,additional,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/138536/source0.tex#L3758-L3775
+twist40-uses.csv#L6,1378834,additional,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/193091/source0.tex#L771-L787
