@@ -2,6 +2,8 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+[Review 43](guide43.md) traces two more uses of restriction, locates 32 [consumers at their own scope](receipts/consumers43.csv) and tests [frame rank](capacity43.md), [strict lengths](dual43.md), [weight selection](prime43.md) and [shared host layers](host43.md). [Reproduce the review](replay43.md).
+
 [Review 42](guide42.md) completes the 330 selected input pairs, identifies 11,425 outside that selection and gives [105 historical comparisons for 64 proof bodies](receipts/crosswalk42.csv). See the [simultaneous slope test](margins42.md), [improved tower bound](middle42.md), [remaining gaps](receipts/gaps42.csv) and [reproduction](replay42.md).
 
 [Review 41](guide41.md) traces 225 of 330 immediate input pairs and checks 21 earlier applications. See the [common flag test for all deficits](ranks41.md), [convolution powers and the tensor lift](powers41.md), [remaining readings](receipts/pending41.csv) and [reproduction](replay41.md).

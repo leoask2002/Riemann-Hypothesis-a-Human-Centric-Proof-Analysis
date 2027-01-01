@@ -1,0 +1,14 @@
+source,id,scope,grade,application
+capacity43-uses.csv#L2,G31,frame calculation,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/178462/source0.tex#L708-L728
+capacity43-uses.csv#L3,G31,frame calculation,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/182674/source0.tex#L531-L548
+capacity43-uses.csv#L4,G31,unsuccessful tower comparison,U,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/194227/source0.tex#L902-L924
+capacity43-uses.csv#L5,G31,unsuccessful tower comparison,U,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/197233/source0.tex#L895-L900
+dual43-uses.csv#L2,G08,strict input,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/209329/source0.tex#L1461-L1474
+dual43-uses.csv#L3,G08,strict input,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/200195/source0.tex#L1273-L1288
+prime43-uses.csv#L2,1361234,G13 point comparison,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/209329/source0.tex#L1692-L1736
+prime43-uses.csv#L3,1361234,G13 point comparison,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RepresentationTheory/Character.lean#L132-L142
+prime43-uses.csv#L4,1359914,G14 exterior,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/208361/source0.tex#L2207-L2280
+prime43-uses.csv#L5,1359914,G14 exterior,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/LSeries/PrimesInAP.lean#L216-L233
+host43-uses.csv#L2,G17,restricted layers,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/209406/source0.tex#L474-L489
+cluster43-uses.csv#L2,C02,wider method after extensionality,W,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean#L619-L641
+cluster43-uses.csv#L3,C02,wider method after extensionality,W,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.lean#L264-L292
