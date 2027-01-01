@@ -1,0 +1,21 @@
+population,key,requested_per_row,covered_rows,resources,minimum_revisit,max_first_losses_one_withdrawal,largest_losses_at,distinct_within_row,no_reuse_max,cover_left,cover_right
+operation,resource,1,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,34,33,32,1
+operation,resource,2,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,49,43,16,27
+operation,repository_or_resource,1,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,34,33,32,1
+operation,repository_or_resource,2,34,43,29,2,https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf,49,43,16,27
+junction,resource,1,2,2,1,1,tsurugi18/V5A10/V5A10.tex,2,2,2,0
+junction,resource,2,2,2,1,1,tsurugi18/V5A10/V5A10.tex,3,2,0,2
+junction,repository_or_resource,1,2,2,1,1,tsurugi18/V5A10,2,2,2,0
+junction,repository_or_resource,2,2,2,1,1,tsurugi18/V5A10,3,2,0,2
+wider,resource,1,111,113,103,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,111,105,99,6
+wider,resource,2,111,113,103,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,121,113,16,97
+wider,repository_or_resource,1,111,111,102,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf igraph/igraph,111,104,97,7
+wider,repository_or_resource,2,111,111,102,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf igraph/igraph,120,111,14,97
+local,resource,1,11,20,10,1,leanprover-community/mathlib4/Mathlib/RingTheory/Invariant/Basic.lean seewoo5/math-notes/number-theory/p-adic_numbers/padicprop.tex,11,11,11,0
+local,resource,2,11,20,10,1,leanprover-community/mathlib4/Mathlib/RingTheory/Invariant/Basic.lean seewoo5/math-notes/number-theory/p-adic_numbers/padicprop.tex,20,19,14,5
+local,repository_or_resource,1,11,7,3,2,AlexenderSokolov/cross-theory-formal-database leanprover-community/mathlib4,11,7,4,3
+local,repository_or_resource,2,11,7,3,2,AlexenderSokolov/cross-theory-formal-database leanprover-community/mathlib4,17,7,0,7
+pooled,resource,1,158,176,141,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://math.berkeley.edu/~swshin/StableGal.pdf https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,158,150,142,8
+pooled,resource,2,158,176,141,2,arxiv:1512.00699 arxiv:1710.04936 https://doi.org/10.1037/edu0000367 https://math.berkeley.edu/~swshin/StableGal.pdf https://people.math.wisc.edu/~tonghaiyang/2013-Du-YangFinal.pdf https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/ https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,193,175,46,129
+pooled,repository_or_resource,1,158,156,130,3,AlexenderSokolov/cross-theory-formal-database leanprover-community/mathlib4,158,142,128,14
+pooled,repository_or_resource,2,158,156,130,3,AlexenderSokolov/cross-theory-formal-database leanprover-community/mathlib4,189,156,26,130
