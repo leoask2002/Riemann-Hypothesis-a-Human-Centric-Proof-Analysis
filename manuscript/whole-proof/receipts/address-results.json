@@ -1,0 +1,37 @@
+{
+  "ids": 197,
+  "slots": 394,
+  "urls": 308,
+  "selected_urls": 173,
+  "whole_urls": 90,
+  "distinct_one": 195,
+  "distinct_both": 140,
+  "components": 116,
+  "trees": 113,
+  "deficient": [
+    {
+      "component": 5,
+      "entries": 31,
+      "urls": 29,
+      "one": 29,
+      "both": 11,
+      "ids": "D22 D25 D27 D28 D29 D44 H02 H03 H04 H05 H08 H10 H11 H12 H13 H14 H15 L06 L14 S02 S05 S06 V01 V02 V03 V07 V08 V09 V17 V18 V23",
+      "unassigned_one": "V08 V09",
+      "selected_both": "D22 D28 H04 H08 H11 H13 L06 L14 V07 V17 V18"
+    }
+  ],
+  "grade_changes": 47,
+  "method_spans": 109,
+  "files": 44,
+  "augmented_one": 197,
+  "any_first": {
+    "C": 83,
+    "W": 83,
+    "lead": 31
+  },
+  "whole_first": {
+    "C": 81,
+    "W": 84,
+    "lead": 32
+  }
+}

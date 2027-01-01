@@ -1,0 +1,77 @@
+{
+  "raw_pairs": 14180180,
+  "internal": 17045,
+  "full_links": 13994041,
+  "full_covers": 3005432,
+  "proof_links": 3022595,
+  "proof_covers": 2176993,
+  "named_blocks": 804910,
+  "named_covers": 2022995,
+  "named_proof_covers": 1158587,
+  "only_in_proof": 47530,
+  "only_in_full_between_theorems": 2564,
+  "previous_declarations": 331881,
+  "new_declarations": 327354,
+  "pending_declarations": 4527,
+  "declaration_denominator": 803528,
+  "previous_pairs": 7579594,
+  "new_pairs": 184832,
+  "pending_pairs": 7394762,
+  "pair_denominator": 8197645,
+  "distributions": [
+    {
+      "th": false,
+      "n": 153136,
+      "no_inputs": 26353,
+      "one_input": 47087,
+      "multiple": 79696,
+      "with_hidden": 12817,
+      "max_inputs": 54,
+      "no_proofs": 153136,
+      "one_proof": 0,
+      "several_proofs": 0,
+      "with_helper": 0,
+      "max_proof": 0
+    },
+    {
+      "th": true,
+      "n": 651774,
+      "no_inputs": 65023,
+      "one_input": 227858,
+      "multiple": 358893,
+      "with_hidden": 3057,
+      "max_inputs": 142,
+      "no_proofs": 227306,
+      "one_proof": 185419,
+      "several_proofs": 239049,
+      "with_helper": 6271,
+      "max_proof": 142
+    }
+  ],
+  "changes": [
+    {
+      "role14": "named cover via helpers",
+      "n": 13644,
+      "new_pairs": 13643,
+      "new_declarations": 12116
+    },
+    {
+      "role14": "named cover, direct",
+      "n": 617325,
+      "new_pairs": 68123,
+      "new_declarations": 159211
+    },
+    {
+      "role14": "via one maximal input",
+      "n": 101131,
+      "new_pairs": 52873,
+      "new_declarations": 89055
+    },
+    {
+      "role14": "via several maximal inputs",
+      "n": 70113,
+      "new_pairs": 50193,
+      "new_declarations": 66972
+    }
+  ]
+}
