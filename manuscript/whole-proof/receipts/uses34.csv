@@ -1,0 +1,145 @@
+body,consumer,placement
+82373,82388,L210-L216 Choose a lift to cancel the common degree shift d in ActsAs after composing with the identity.
+82373,86380,L231-L231 The generated frob._proof_1 applies mem_Weil_of_isFrob to choose_spec for the chosen element. It supplies membership to 86381 at this same site.
+82373,86381,L231-L231 The definition chooses the underlying Frobenius element and pairs it with the membership proof 86380. One definition accounts for both dependencies.
+82373,86790,L233-L233 Recover the IsFrob specification of the chosen Weil element by choose_spec.
+82373,453968,"L194-L199 In the forward direction of the CompanionTheory uniformizer criterion, multiply a Frobenius lift by an inertia element to attain the required abelian image."
+82373,454042,L228-L234 Evaluate the character and its Artin image at a common lift over P. L243-L244 Substitute the reciprocity formula in the power comparison.
+82373,531167,L328-L333 In the two-place branch use a lift and its conjugate at the conjugate prime. Evaluate the two factors and cancel via the anti relation.
+82373,774814,L132-L142 Iterate a lift to compare its action on β with the residue power and use uniqueness of a congruent root to fix the adjoined field. L146-L147 Apply the comparison to its integers.
+82373,803088,L39-L43 Restrict a lift over the crossing field to exhibit the degree-one prime and its Frobenius. L53-L60 Use its residue action on roots of unity to test the crossing condition.
+82373,811960,L266-L279 Use the lift to build the cyclic power map from its action on a primitive root. L292-L303 Use generation with inertia and compare arbitrary Frobenius values with the chosen one to normalize the degree map.
+82373,811971,L710-L718 Reduce the kernel claim to a lift and inertia by closure. Evaluate the cyclotomic character on the lift using the norm congruence.
+82373,812005,L964-L971 Evaluate unramified cocycles at one lift to express each as a multiple of χ and reduce the cup product to the self-pairing.
+82373,812015,L1046-L1057 Evaluate the vanishing multiple of the normalized character at a lift in the unit argument for the invariant map. The final formula quantifies over its own lift.
+82373,819345,L270-L272 Specialize existence directly to the prescribed valuation over P in D.
+82373,823064,L139-L143 Use the same lift over w for both Weil–Deligne Frobenius formulas and compare polynomial roots via the Galois isomorphism.
+82373,824719,L32-L36 Rewrite the split norm and use the lift to conjugate inertia. L40-L43 Express the discrepancy from the power action in the required order modulo wild inertia.
+82373,826020,L46-L55 Choose the split-place lift and isolate the wild discrepancy from conjugating the tame generator. L57-L68 Kill that discrepancy in the reduction using its characteristic polynomial.
+82373,829080,L303-L306 Evaluate both Frobenius families at the same lift to transfer the established equality back to the polynomials at w.
+82373,832261,L69-L72 Compare the two local polynomial readings at one lift and substitute the equality after applying the coefficient map.
+82373,833442,"L197-L211 Conjugate γ by a lift, compute its action on π1 using the power action on roots of unity, and compare character values. L215-L219 Deduce the power relation used for tame values."
+82373,833857,L349-L351 Supply the existence premise of epsilon_spec to certify frobOf at placeOf.
+82373,834047,L174-L178 Use one lift for the reciprocity value and Xv_def in the product identity.
+82373,835457,L89-L103 Evaluate the conjugated generator on π1 and compare the abelian character with its conjugate. L109-L112 Derive the power relation used to identify a tame representative.
+82373,835582,L14-L15 Return the witness with its decomposition membership projected separately as well as the full Frobenius property.
+82373,842629,L339-L355 Choose a base lift and exclude identity restriction in the inert case. L359-L365 Express its square by two automorphisms over E. L375-L383 Iterate the congruence for the larger residue norm.
+82373,842630,"L417-L424 In the distinct-prime branch transport the lift by conjugation, rewrite both Hecke values and cancel them by the anti relation."
+82373,844086,L231-L235 At the split place kill the wild discrepancy of the lift acting on tame inertia in the residual representation.
+82373,844365,L291-L297 Test a fixed vector at a lift against purity. L298-L313 In the dual case choose a lift again and compute the cyclotomic factor to test the resulting eigenvalue.
+82373,844635,L227-L230 Combine the character correspondence and reciprocity formula evaluated at the same lift in the toric sum comparison.
+82373,845398,L145-L150 Use a lift at the selected or conjugate place to obtain scalar action of its inverse. L162-L162 Apply the inverse Frobenius reading. L179-L181 Substitute the residual scalar into the determinant.
+82373,845478,L373-L373 Choose a family over the selected primes. L386-L386 Extract exponents for the right summand. L392-L392 Apply det_factor with this family and L406-L406 specialize again at level zero.
+82373,845708,"L459-L461 Choose lifts and identify Xv with their character values. L472-L491 Use them in the polynomial factors, removal formula and Artin evaluations. L510-L535 Specialize at level zero and test the left factors for units. L550-L551 Use the right factors for the residue calculation."
+82373,846694,L320-L323 Use a lift to get a norm congruence and decomposition subgroup containment. L411-L418 Choose a lift at P2 a and supply its prescribed conjugacy modulo U.
+82373,846879,L300-L306 Evaluate the residual scalar and the dual cyclotomic correction at a lift. L312-L321 Supply the lift to the local argument and force both scalar eigenspaces to vanish.
+82373,847229,L30-L30 Choose a lift over A. L55-L69 Use its tame conjugation relation and the cocycle law to identify the norm eigenspace condition and kill the inertia generator.
+82373,847257,L74-L80 Extract a nontrivial scalar from the lift and its reciprocal for the dual. L86-L95 Test invariants and the norm eigenspace with the same lift.
+82373,847327,L371-L381 Compare lifts over the conjugate pair by inertia to invert δ and obtain inertia containment. L382-L385 Form the generator polynomial from the first lift. L415-L421 Supply both lifts in the comparison. L431-L435 Evaluate the prescribed coordinate.
+82373,847380,L66-L75 Put a lift at p in L by normality and derive the norm and decomposition conditions. L119-L126 Correct its character by inertia while preserving Frobenius and the required conjugacy modulo U.
+82373,847568,L59-L65 Use a lift in the first branch to evaluate the dual scalar and force a fixed vector to vanish.
+82373,847640,L126-L127 Specialize the fixed-vector obstruction at a lift over B. L129-L130 Apply fix0 to a lift over the designated place to eliminate a decomposition invariant.
+82373,847809,"L318-L325 Generate the decomposition group topologically by inertia and a lift, then place the closure in the closed kernel."
+82373,847812,L357-L360 Use the lift in the Kummer subgroup to supply fixed roots for the residue character. L362-L366 Use its fixed roots of units to pass to an ideal character.
+82373,848201,L174-L177 Transport a lift to bound the second norm by the first. L178-L181 Transport a lift back for the reverse inequality. L202-L205 Use equality of the norms to preserve Weil degree.
+82373,848499,"L68-L69 Take the lift over K and express the norm as a prime power. L81-L85 Apply its residue action on embedded elements of K, which the lift fixes."
+82373,848513,L117-L126 Iterate the lift to construct the correction d⁻¹ times its j-th power. L130-L138 Lift the residual action with a fixing condition. L145-L151 Recover the power action by composing with the inertia correction.
+82373,891381,L47-L53 Compare a lift upstairs with the Artin lift of a uniformizer downstairs via inertia to force the residue-degree power of the character to be trivial.
+82373,1006624,L194-L199 Multiply a lift by inertia in the forward uniformizer criterion. This PositivityTheory span repeats the CompanionTheory text at 453968.
+82373,1033429,"L65-L69 Factor a decomposition element relative to a lift, force the exponent to vanish using the fixed root, and evaluate χ."
+82373,1033458,L53-L57 Factor a decomposition element relative to one lift and evaluate both characters on the same factors for uniqueness.
+82373,1041924,L553-L560 Obtain closure generation and degree maps normalized on one lift. L574-L575 Supply these with the inertia conditions to annihilators_of.
+82373,1271638,L12-L16 Compute the Artin class of a lift and use it in decomposition generation. L21-L24 Give the lift as a preimage of the prime class for the reverse inclusion.
+82373,1271661,L52-L55 Replace the prime class by the Artin class of a lift and apply decomposition vanishing to the pulled-back character.
+82373,1271674,L104-L105 Choose a lift representing the prime class. L108-L119 Transport it by conjugation to evaluate the transformed class at the other prime.
+82373,1281695,L70-L76 Restrict a lift from upstairs in the equal-norm branch and use triviality on inertia to compare its sign with the given lift.
+82373,1281717,L41-L47 Return a base lift and compare its f-th power with the restricted lift modulo inertia under an unramified representation.
+82373,1282155,L22-L22 Choose a common lift. L33-L35 Use it for uniqueness of the character value. L36-L45 Compare polynomial roots and invoke injectivity for the Satake parameters.
+82373,1282231,L73-L84 Compare inverse Frobenius spectra at the lift and its conjugate via duality and evaluate the cyclotomic factor. L90-L99 Compute the twist on the inverse.
+82373,1282480,L71-L82 Apply duality to a lift and its conjugate and evaluate the cyclotomic norm. L88-L97 Read the inverse twist in this copy of frob_dual.
+82373,1288153,L188-L190 Specialize to the rational place and rewrite its norm as q to give the required lift.
+82373,1288349,L60-L72 Select a generator modulo inertia and prove closure generation. L100-L117 Compute its action on roots to control the cyclic image. L118-L130 Produce finite degree maps sending the generator to one.
+82373,1288965,L85-L93 Evaluate the characteristic polynomial and determinant power at inverse Frobenius. L94-L97 Relate the product to the twisted central character.
+82373,1289141,"L79-L84 Use the lift to test stability of the roots, the unramified character value and the cyclotomic norm. L96-L96 Express the twist on its inverse."
+82373,1289937,L80-L89 Compare the two inverse Frobenius polynomials using trace equality at a lift and its square to recover the determinant.
+82373,1290293,L92-L104 Obtain a generator modulo inertia over ℚ. L132-L149 Evaluate its action on a root of unity and bound the image by the generated cyclic subgroup. L150-L162 Normalize the finite quotient maps.
+82373,1290305,L73-L75 Supply a decomposition element with the rational prime as exponent. L85-L87 Upgrade the residue congruence on roots of unity using uniqueness.
+82373,1301402,L114-L120 Use a lift to see the norm is a unit after reduction. L129-L138 Recover Hecke data from its inverse and compare with arbitrary lifts using inertia triviality.
+82373,1303258,L23-L26 Show the norm is a unit by the cyclotomic evaluation. L32-L39 Express a Hecke coefficient using the projected inverse of the same lift for the surjectivity argument.
+82373,1304018,"L23-L31 Read the two Satake multisets at one lift, compare polynomial roots and cancel the common nonzero scaling."
+82373,1304296,"L93-L96 Read the attached Frobenius polynomial at one lift, rewrite by the comparison formula and apply Satake injectivity to obtain the combined parameters."
+82373,1304388,L46-L51 Evaluate the unramified character at a lift and its conjugate to apply the conjugate-dual relation at paired places.
+82373,1305909,L128-L132 Specialize hecke_part_frobenius to a lift and rewrite the common polynomial identity to obtain the k-th Hecke value.
+82373,1306215,L53-L57 In the residue-degree-one case embed a lift from K over ℚ and compare modulo inertia to contradict nonmembership in galOf.
+82373,1306352,L70-L81 Use a lift and its conjugate in the dual eigenvalue comparison and compute the cyclotomic factor. L87-L96 Derive the inverse twist value in this copy of frob_dual.
+82373,1306987,"L134-L147 Read the inverse determinant, unramified character and cyclotomic factor from the same lift. L149-L151 Compare the inverse character evaluations for the central character formula."
+82373,1307164,L110-L115 Supply a lift and inertia to dec_le for the first flag character. L116-L126 Use continuity to extend membership in U l through the closure.
+82373,1311049,L102-L112 Relate the class character to the value on a base lift and use its residue action. L118-L122 In the reverse direction compare with a restricted lift upstairs modulo inertia.
+82373,1315359,L35-L37 Evaluate two candidate eigenvalue polynomials at one lift and compare their roots.
+82373,1315543,L111-L116 Use a lift and inertia to control the first flag character via dec_le. L117-L127 Extend the unit condition by continuity in this repeated argument.
+82373,1315657,L43-L47 Choose the lift with exponent one and split its two-dimensional polynomial to study the adjoint. L54-L60 Apply the root bound and identify the possible adjoint absolute values.
+82373,1315850,L112-L117 Apply dec_le with a lift and inertia for the first diagonal character. L118-L128 Extend the unit condition through the closure in this repeated argument.
+82373,1334519,L114-L116 Return the lift with decomposition membership. L131-L139 Use its powers and inertia to generate the group topologically. L146-L146 Compute its cyclotomic value at the rational prime.
+82373,1335739,L59-L71 Use the lift for topological generation over ℚ. L99-L116 Evaluate the finite cyclotomic character and restrict the image to the generated subgroup. L117-L129 Send its generator to one in the cyclic quotient.
+82373,1338440,L116-L120 Use one lift for uniqueness of the root multiset. L131-L135 Choose a reference lift for existence. L143-L154 Compare other lifts by conjugation and inertia to preserve the inverse characteristic polynomial.
+82373,1344761,L38-L42 Apply eigenvalue duality at inverse Frobenius and compute the cyclotomic norm. L49-L60 Use the character reading to evaluate the inverse twist.
+82373,1349882,L202-L210 Use closure generation by inertia and a lift with the open preimage of U1 l to extend character congruence to every decomposition element.
+82373,1349960,L70-L74 Evaluate the character at a lift to prove the norm-one condition in the relevant branch of eisT at a place above l. Later universally supplied lifts are separate.
+82373,1354380,L324-L326 Obtain a candidate multiset B by evaluating at a reference lift. L328-L330 Identify other readings with B by uniqueness in the twist argument.
+82373,1354385,L137-L139 Compare both candidate eigenvalue multisets as roots of the polynomial at a common lift.
+82373,1358655,L42-L45 Define the root multiset at a reference inverse lift. L49-L56 Use the inertia discrepancy after conjugation to transfer the polynomial to arbitrary lifts.
+82373,1358665,L67-L75 Compare powers of the given and chosen lifts modulo inertia to identify their representation powers. L76-L80 Transfer the resulting absolute-value relation to the inverse spectrum.
+82373,1360875,L183-L189 Reduce the local pairing by generation to evaluation at a lift. L192-L204 Use generation again for a cross-product identity and scale the coboundary witness by the value at that lift.
+82373,1361351,L89-L93 Choose a rational Frobenius and compare its residue-degree power with the restricted lift modulo inertia after rewriting the norm.
+82373,1362744,L60-L72 Use a rational lift for topological generation with inertia. L100-L117 Compute its character on roots of unity and control the cyclic image. L118-L130 Give the finite quotient maps normalized at the lift.
+82373,1369875,L24-L31 Rewrite the norm as q and use decomposition membership and the residue congruence to exhibit a lift preserving the valuation subring.
+82373,1371536,L28-L30 Rewrite the rational prime norm and supply the same element with decomposition membership and the Frobenius property.
+82373,1373914,L47-L48 Pair the selected valuation over w with a lift and both certificates.
+82373,1374264,L140-L141 Choose a lift separately from the tame generator. L151-L156 Induce its operator on the quotient by coboundaries. L162-L172 Use its cyclotomic value in the shifted cocycle relation.
+82373,1374351,L164-L180 Obtain the tame conjugation relation modulo J and the finite cyclotomic values of the lift. L203-L218 Form a common finite order and compare higher levels. L224-L237 Use its inverse and conjugation action in the coboundary argument.
+82373,1377667,L33-L39 Multiply a rational lift by an inertia element chosen to cancel its cyclotomic value while preserving the Frobenius property.
+82373,1378999,L56-L59 Supply a lift to the twisted newform root formula and define the correcting unit at the same lift. L95-L100 Identify the unit with a character value in the finite-order argument.
+82373,1380474,L21-L31 Give a lift as the decomposition witness and exclude a trivial nonzero cyclotomic power by the strict lower bound on the place norm.
+82373,1380727,"L331-L334 Rewrite the inert norm, restrict the lift to ℚ and use the range description to obtain kernel membership before passing to the inverse."
+82373,1391586,L141-L146 Use a base lift with splitting to prove equality of norms. L147-L157 Restrict an upstairs lift to read its order and apply the degree criterion to the next extension.
+82373,1391699,L61-L62 Use decomposition invariance to fix y. L81-L96 Apply the residue power relation to get a root modulo p. L99-L111 Upgrade to equality for a primitive root of order prime to p and deduce that n divides p−1.
+82373,1391721,L61-L80 Compare a restricted upstairs lift with the f-th power of the given lift by subtracting residue congruences. L85-L95 Use inertia triviality to show the power fixes the embedded extension.
+82373,1391783,L66-L74 Regard the lift as a Weil element fixing F and combine this with its residue action. L75-L80 Obtain the polynomial congruence used to compare norms.
+82373,1391790,L20-L22 Apply degOf to the lift with exponent one because decomposition elements fix the extension. L23-L25 Use this norm equality in the local Satake transfer.
+82373,1392174,L79-L79 Choose a common lift. L96-L105 Represent two actions by its powers on the fixed finite set and determine the possible signs. L108-L115 Use parity to deduce fixation.
+143682,143685,L24-L29 Combine the opposite ε/8 exponents to cancel the power after multiplying the lower bound on nT.
+143682,143686,L59-L62 Combine the three positive-base real powers by two rewrites and identify the product with Y to bound the weighted m factor.
+143682,143687,L84-L88 Cancel opposite exponents to clear the denominator. L93-L97 Split the exponent twice to apply the bound on k. L99-L100 Recombine powers and use x ≥ 1 for the comparison with Y.
+240304,242207,L84-L90 Rewrite the rank lower bound at the specified exponent and weaken it to half the specified power of x. L93-L95 Supply it with the separate upper bound to obtain the thick set.
+240304,355452,L12-L19 Use n_lo and strict positivity of the real power to prove n positive. The upper bound has a separate input.
+358835,359340,L29-L29 Obtain local matching. L40-L40 Extract the real quotient maps. L52-L55 Obtain the compatible finite factorization. L101-L102 Use both factors in the scalar comparison. L133-L139 Descend the integral along the second surjection.
+358835,392739,L28-L28 Obtain local matching. L39-L39 Choose the real quotient and its maps. L51-L54 Split the matched model into real and finite factors. L100-L101 Apply finite matching. L142-L151 Descend the integral and lift a nonzero quotient element.
+358835,393434,L28-L28 Obtain local matching. L38-L39 Choose the real quotient and a right inverse. L44-L48 Factor the transferred model and use both surjections in the stage scalar formula.
+358835,394120,L32-L32 Obtain local matching. L41-L41 Choose the common real quotient. L49-L55 Use the finite splitting and deduce nontriviality of the real factor. L60-L62 Lift a nonzero element through the second map.
+358835,394293,L55-L61 Choose the second real map and a test polynomial for its vanishing. L88-L96 Factor through the tensor equivalence and use a dual functional in the nonzero branch to force the finite factor to vanish.
+358835,394312,L31-L31 Obtain local matching. L39-L39 Extract real quotient data. L44-L52 Split the matched model and lift a nonzero real element through the second surjection in the large-rank case.
+358835,394336,L257-L263 Keep the first real map and obtain the compatible finite tensor factorization. L264-L270 Compose with the integral factor and transfer the zero-or-injective alternative.
+358835,394669,L200-L201 Supply local matching to the tied-pair square relation. L230-L231 Extract the existence component of a match for the chosen parameters.
+358835,395269,L57-L57 Obtain local matching. L94-L96 Match the second real image by surjectivity of the first map. L109-L112 Factor the square model and supply both real and finite data to the stage comparison.
+358835,395572,L62-L68 Use the existence component of local matching for triple Weil transfer. L78-L79 Supply stability from the transferred model in the pure-tensor comparison. This step does not invoke the finite splitting component.
+358835,414910,L39-L39 Obtain local matching. L50-L52 Pass the real quotient data to the bottom-degree comparison. L65-L68 Obtain the finite splitting. L114-L115 Compare scalars. L146-L155 Descend the integral through the second quotient.
+358835,446837,L15-L16 Pass local factor matching to thetaLift_row_properties alongside convergence and square integral agreement.
+358836,359340,L30-L30 Obtain square integral agreement. L56-L56 Extract the scalar and comparison. L75-L75 Choose the finite-relation representative. L99-L99 Pass agreement to defect vanishing. L101-L107 Combine the scalar with κ and apply the comparison again.
+358836,392739,L29-L29 Obtain square integral agreement. L55-L55 Extract the scalar and comparison. L74-L74 Choose a representative. L98-L98 Use agreement for defect vanishing. L100-L106 Combine with the finite scalar and select the comparison representative again.
+358836,393233,L76-L83 Choose the nonzero scalar and a representative equal modulo finite relations with the required image. L85-L94 Use integrability and vanishing on the difference to return to the original input.
+358836,394118,L80-L80 Obtain agreement. L127-L135 Choose a scalar and a comparison representative for a kernel vector. L136-L146 Cancel the nonzero scalar against the zero input and use vanishing on finite relations.
+358836,394327,L83-L95 Apply agreement at zero and compare the identities at a kernel vector and zero without cancelling a scalar. L109-L112 Descend the integral through the quotient by that kernel.
+358836,394669,L233-L236 Pass square integral agreement and convergence into tied_pair_regularization_constant and supply the specialized comparison hypothesis.
+358836,395269,L58-L58 Obtain square integral agreement. L119-L120 Pass it to the regularized comparison. L145-L153 Use the resulting comparison at zero and matched data. L188-L192 Identify the regularization product.
+358836,414910,L40-L40 Obtain square integral agreement. L69-L69 Extract the nonzero scalar. L88-L88 Select a finite-relation representative. L112-L112 Use agreement for defect vanishing. L114-L120 Combine with κ and apply the comparison to matched data.
+358836,446837,L15-L16 Pass square integral agreement as the final argument of thetaLift_row_properties after convergence and local matching.
+772777,779816,"L56-L59 Project the geometric lemma for the real-group inputs. L60-L63 Supply it again, together with those inputs, to the Harish-Chandra construction. L69-L69 Return both packages."
+779817,968289,L46-L46 Obtain open parameter statements for the original extension. L49-L51 Transport them along the stronger extension. L54-L56 Supply the transported statements to the all-rows argument.
+802645,867983,"L31-L33 Supply MultiplicityCondition for the extension with the additional property to geometric_parameter_uniform_alt, separately from the movable-position input."
+826189,968289,L44-L48 Keep the third-layer inputs and SerN to construct the linked row. Discard the elliptic and existential Local Langlands components. L52-L56 Transport the row to the stronger extension for the all-rows argument.
+867963,867964,L70-L72 Supply PositionMv at extensionWithOrigin and geoCl anyGeometry to exists_baseLattice_of_pair_alt alongside the separate multiplicity hypothesis.
+1336863,1336972,L138-L140 Choose coefficients supporting roots of the combined power of two and enlarge both coefficient rings. L162-L166 Use divisibility to supply each root condition and coefficient independence to descend the bound.
+1336863,1345676,L135-L137 Use the order-one existence result only to seed the empty finite-set case. Discard the roots certificate. L138-L144 The induction step uses a separate common enlargement.
+1336863,1359839,L105-L106 Choose a coefficient ring with enough roots of order φ(N) and install the certificate as a local instance. L157-L165 Use that ring for the character sets and case estimates. L201-L210 Apply reduction and sumBack over the same coefficients.
+1361184,1361200,L75-L75 Convert kernel equality into orbit membership for a witness. L99-L99 Apply the same direction to the character’s own kernel. L109-L111 Include a kernel fiber in the orbit for the sum inequality.
+1361184,1361227,L100-L100 Read kernel equality to define the forward map. L105-L106 Read it again at the chosen base character to represent a target as a power. L108-L109 Convert kernel equality back to membership for its preimage.
