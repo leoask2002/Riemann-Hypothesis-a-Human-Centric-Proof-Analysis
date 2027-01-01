@@ -1,0 +1,2 @@
+id,relation,observed,next_test
+1361224,shared helper,Browning uses a stabilizer action. The finite presentations example transfers kernels through an isomorphism. Both use the same Mathlib kernel lemma.,Trace the presentations argument outside Mathlib and check for independent derivation.
