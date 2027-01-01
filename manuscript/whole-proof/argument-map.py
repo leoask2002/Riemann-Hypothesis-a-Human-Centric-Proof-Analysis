@@ -25,9 +25,11 @@ def save(out, name, header, rows):
         w.writerows(rows)
 
 
-def read():
+def read(source=None):
     data = {}
-    for line in (HERE/"argument-map.txt").read_text().splitlines():
+    if source is None:
+        source=(HERE/"argument-map.txt").read_text()
+    for line in source.splitlines():
         if line.isdigit():
             c = int(line)
             assert c not in data
@@ -40,7 +42,7 @@ def read():
     return data
 
 
-def replay(lean,out):
+def replay(lean,out,source=None,positions=None):
     out.mkdir(exist_ok=True,parents=True)
     sites, labels, suppliers = {}, defaultdict(set), defaultdict(dict)
     for r in table("family-sites"):
@@ -51,7 +53,7 @@ def replay(lean,out):
             labels[c].add(r['id'])
     for r in table("family-priority"):
         suppliers[int(r["c"])][int(r["p"])]=r
-    data=read()
+    data=read(source)
     assert data.keys()==sites.keys() and len(data)==36
     pairs={(int(r["c"]),int(r["left_id"]),int(r["right_id"])):r for r in table("family-pairs")}
     assert len(pairs)==1680
@@ -106,7 +108,11 @@ def replay(lean,out):
                     pos=f'{j}:{m.start()+1}'
                     found=[tag for a,b,tag in occurrences[p] if a<=j<=b and p not in hidden]
                     if found:
-                        assert len(found)==1
+                        if len(found)>1 and positions is not None:
+                            chosen=positions[c,p,pos]
+                            assert chosen in found
+                            found=[chosen]
+                        assert len(found)==1,(c,p,pos,found)
                         marks[found[0]].append(pos)
                         covered.update(found)
                         explicit+=1

@@ -1,0 +1,184 @@
+88181
+12-13 scope - - contract Fix E, t and a real budget B before universally quantifying the algebraic closure and a simultaneous choice of LData for every prime.
+14 finite - scope contract Require shaLen to be finite at each prime and each natural e with 0 < e < t, evaluated at its integer cast.
+15-17 partial - scope contract For every finite prime set bound the sum of log-prime weights times the inner sums of real casts of shaLen.toNat over [1,t) by the same B.
+13-17 both - finite,partial pack Conjoin the independent finiteness and partial-sum conditions because conversion to a natural number alone cannot exclude infinite lengths.
+144628
+16-20 scalar - - bound Nonnegativity of the level order puts the inverse of 3Λ.o + 1 in the absolute unit interval.
+21-22 core A scalar pick Obtain the character-sum threshold with exponent constant max(eD + eL,0) + 3 and coefficients fixed by the level before seeing the host.
+23 large B - pick Choose the threshold for both large-x inequalities at the external K, cHH and eK using ε > 0.
+24-25 absorb - - pick Use growth of x^ε to dominate 1 + 4Λ.o eventually.
+26-29 common - core,large,absorb pick Take the maximum of all three thresholds and recover each lower bound uniformly for every frame, host and TT.
+30-32 data - common project Open CoreAtH to identify the data scale and ε with the test parameters and retain the character compatibility, covering map and window hypotheses.
+33-37 windows - data,large project Specialize LargeX and unpack a copy of the error windows for their scalar and constant bounds while retaining the intact windows for the gap estimate.
+38-41 local - windows bound Reduce cHH to its internal value in KBig using the nonnegative square factor and 1 + eK ≥ 0 while retaining the logarithm estimate.
+42-47 signs - windows,core rewrite Extract positive b, x and k and nonnegative a, then use the internal exponent lower bounds to remove the maximum since eD + eL ≥ 0.
+48-50 bracket - signs bound Show the entire size-window error bracket is nonnegative before scaling the power comparison.
+51-54 exponent - windows bound Bound CErr by eD + eL + 3 and use ε ≥ 0 and x ≥ 1 to compare the powers in the correct direction.
+55-56 host C data apply Supply arithmetic facts for this host with q inserted into its small-prime set.
+57 characters D data,signs apply Convert EAtH and the compatible logarithmic derivatives into CharsA for the kept characters of this same host.
+57-58 lift - data pick For each element of the subgroup A0 choose a preimage under tr and substitute its image for the element.
+59 gap E lift,local apply Apply ch_top at that preimage with the identification, size, full error windows, BN bounds and internal LargeX to control gapA at the internal exponent.
+59-60 upgrade - gap,bracket,exponent bound Enlarge the exponent in the pointwise gap inequality by multiplying the power comparison by the nonnegative bracket.
+55-60 sum - core,signs,host,characters,upgrade apply Specialize the uniform character-sum estimate using the size, thinness, cost, remainder and T2 conditions to obtain the power with loss eD + eL + 6 plus SigA.
+61 identify G sum rewrite Use the level and compatibility data to replace GmA by Λ.Gm in the main estimate.
+62 remainder F data,signs bound With the same EAtH and compatibility bound SigA by 4Λ.o times x^(1/2 + ε).
+63-64 compare - signs bound Since x ≥ 1 and eD + eL ≥ 0 the main power dominates x^(1/2 + ε).
+65-69 factor - signs rewrite Split the target power at positive x as x^ε times the main power with loss eD + eL + 6.
+70-71 reserve - common,signs bound Multiply the threshold inequality 1 + 4Λ.o ≤ x^ε by the nonnegative main power.
+72 scaled - compare,scalar bound Multiply the smaller-power comparison by 4Λ.o without reversing the inequality.
+73-74 finish - identify,remainder,factor,reserve,scaled bound Add the main and remainder bounds and absorb their total coefficient into the extra ε to obtain the loss eD + eL + 7.
+144629
+17-20 inputs - - project Unpack the uniform EAtH constants and the eventual tied-window constants separately for the given family and positive ε.
+21 threshold A inputs pick Specialize core_gm to these constants before choosing x, the index or the host.
+22-23 common - threshold pick Use the maximum of the core, tied and EAtH thresholds for each sufficiently large x in the family window.
+24 index - common apply Apply the assumed conversion to the tied statement at x to obtain an index with CoreAtH, with CL needed only on the tied side.
+25 bound - index,threshold apply Specialize the all-index EAtH estimate at that very index and apply the core estimate to its host and TT.
+227154
+23 closures A - pack Eight nested uses of Closed.and combine the nine closure claims into a single range for ε and a common largeness requirement.
+24-25 range - closures pick Keep eD and eL fixed and take the positive minimum of the closure and design thresholds for all smaller positive ε.
+26 demand - range pick Obtain the common transported bound K from closure before choosing the family.
+27 design - demand pick Use design existence at this K to obtain one smooth twisted family, CH, largeness, ChosenE and both sizes, discarding the separate sign of CH.
+28 links - design,closures apply Transport the base class by h1 while retaining smoothness and twisting, then use the same CH, size data and largeness to activate all nine links.
+29 valuation - design apply Use h2 to place that family in ℰ and obtain HypV there from hV.
+29 divisor C valuation,links apply Combine positive ε, HypV, LinkN and the small-level rank equality to obtain DIVinN.
+29 division - divisor,links apply Feed both sizes, LinkEta and DIVinN into the conditional division link to produce LinkDIV at the chosen CH.
+31 ranks - links,design project Project NuFullF and MuRank from two occurrences of the rank link evaluated on the same ChosenE.
+31 tu E design apply Convert TuSize to MuTu using positivity of ε.
+31 gamma B design apply Convert the uniform FactDGam data in DGamSize into MuDGam.
+31 mu D division,ranks,tu,gamma apply Combine LinkDIV, fullness and the three μ conditions to obtain LinkMu for this family.
+30-31 global - links,division,mu apply Activate LinkS with TuSize and combine it with LinkG, LinkIRR, LinkDIV and LinkMu to apply LinkGLOBAL with both sizes and ChosenE.
+30-31 finish - global,valuation pack Reuse h2 for membership in ℰ and return the family with its eventual ChainTied constants on the window for each ε in the common range.
+238747
+10 page A - pick Choose one natural-valued function e on the reals giving the factor-two dyadic bounds for every argument at least one.
+11 window - page pick Apply VWinAt at exponent 401 to this function to fix J ≥ 1 and X0 independently of the requested starting point.
+12-13 pairs - window pick Use positivity of the character modulus and the same J to obtain the PairEx threshold Y1 for the upper endpoint Y^J.
+14-19 scale - - pick For a = 2 + 8ε > 0 and c ≥ 1 take k = c^(1/a) ≥ 1 with k^a = c.
+20-26 start - pairs,scale pick After fixing J and receiving y, take M above 1, y, Y1, k³ and k^400, then X at least X0 and M^J.
+27-33 root - start bound Use J > 0 and the nonnegative bases to obtain M ≤ Y = X^(1/J) and Y^J = X.
+34 good - root,pairs pick Choose q and d once at Y ≥ Y1 with PairGood through Y^J.
+35 inner - good,window pick Apply the 401 window at X to this pair to find W ≥ Y with W² ≤ X and the field estimate throughout [W,W²].
+36-39 lower - inner,root bound Propagate the lower bounds M ≥ 1 and M ≥ k³ to W.
+40-51 fit - lower,scale bound Compare square roots of (kW)³ and W⁴ using k³ ≤ W and W³ ≥ 0 to fit (kW)^(3/2) below W².
+52 outer - lower,start,scale pick Choose Z = kW ≥ y before taking any x in [Z,Z^(3/2)].
+53-57 limits - outer,fit,inner bound The outer interval gives W ≤ x ≤ W² ≤ X and hence x ≥ 0.
+58-62 reduced - limits,scale rewrite Divide by positive k to write x = kx′ with W ≤ x′ ≤ x and x′ ≥ 1.
+63-64 dyadic - reduced,page,scale rewrite Evaluate PageN at x′ and identify x^(2 + 8ε) with c times the corresponding power of x′.
+65-67 coordinates - root,limits,inner,dyadic pack Use Y, q, d and e(x′) as witnesses and bound Y between x^(1/J) and x using x ≤ X and Y ≤ W.
+68 restrict B good,root,limits apply Restrict PairGood to upper endpoint x by x ≤ X = Y^J.
+69-73 order - dyadic bound Multiply both dyadic inequalities by nonnegative c and rearrange the upper one to give x^(2 + 8ε) ≤ c·2^e(x′) ≤ 2x^(2 + 8ε).
+74-75 field - reduced,inner,limits apply For any field satisfying IsChiField at e(x′), use W ≤ x′ ≤ W² to obtain VVle with cutoff floor(x′^401).
+77-80 cutoff - reduced,start,lower bound Since k^400 ≤ M ≤ W ≤ x′, multiplying by x′^400 gives x^400 ≤ x′^401 and preserves the inequality after flooring.
+81 budget - reduced bound Increase the budget from √exp(x′^ε) to √exp(x^ε) by monotonicity at nonnegative arguments.
+76-81 finish C coordinates,restrict,order,field,cutoff,budget apply Apply VVle.mono with the smaller cutoff and larger budget to finish the universal field condition of WinDatum.
+240310
+24-28 field A - pick Fix the positive character modulus and obtain c ≥ 1 and e0 making the field construction available for all e ≥ e0.
+29 pairs D - forward Supply the independent PairEx theorem for the requested modulus and pair windows.
+29 windows C field,pairs pick Combine VWinAt at 401 with PairEx and the field factor c to fix J and arbitrarily far windows of WinDatum.
+30-35 envelope - windows pick Take C0 = J + (Level.cyc ψ).o + 8ψ.N to dominate 1, J, the level order and eight times the modulus.
+36 supply - envelope pick Instantiate the assumed host supply at C0 to fix CT2, C8, c6, Cb and its scale threshold x0A.
+37 admission - - pick Obtain the admission threshold x0B at this ε before choosing the frame or host.
+38 rank E - pick Use 0 < ε < 1/52 to choose x0T uniformly for the later bound R.t ≤ x^400.
+39-46 power - field pick Choose K = 5 + 4ψ.N and A = K^(5/ε) ≥ 0 so that A^(ε/5) equals K.
+47-54 threshold - supply,admission,rank,power,windows pick Choose x1 above the three thresholds and A^J and strictly above c·2^e0 by summing absolute values and nonnegative terms with one.
+55-57 scales - threshold,windows pack Fix the constants including C5 = 4 and the scales defined by J and existence of WinDatum, then unpack an arbitrary eligible scale and its witnesses.
+58-67 size - scales,power bound Because J > 0 and x ≥ A^J, deduce A ≤ x^(1/J) ≤ Y and consequently K ≤ Y^(ε/5).
+68 pair F scales project Extract HostHyp and the small odd-prime Jacobi condition from WinPair, leaving the additional reciprocity statement unused.
+69-77 exclude - size,scales case If q were 3 its logarithm would be at most 2, contradicting log q > Y^(ε/5)/2 ≥ 5/2.
+78-86 exponent - scales,threshold case If e < e0 then x ≤ x^(2 + 8ε) ≤ c·2^e ≤ c·2^e0 contradicts the strict threshold since x > 1 and c ≥ 0.
+87-92 floor - size,pair bound Pass 4ψ.N ≤ Y^(ε/5) to the natural floor and lift each odd prime below the floor back to the real Jacobi range.
+93-94 frame - field,exponent,pair,exclude,floor apply Use the field construction with coprimality and the floor cutoff to obtain the frame, matching q and d, field rows, conductor bounds, kept characters, kernel and twist data.
+95-97 admit - frame,admission,scales apply Rewrite both order inequalities using ord = c·2^e and use the matching level order and kernel to obtain admitted ranks, then identify their frame with the original.
+98-99 lower G admit project Extract x^(2 + 8ε) ≤ R.n from RankVal and rewrite the scale exponent to the chosen ε.
+100-109 conductor - frame,lower,envelope,scales bound Chain QS ≤ 4ψ.N·ord with ord ≤ 2x^(2 + 8ε) and the rank lower bound to reach QS ≤ C0·R.n using nonnegative factors.
+110-115 host - supply,conductor,admit,scales apply Use M = ψ.N, the rewritten scale and pair indices, divisibility, field rows and admission to obtain H and q0, then identify the underlying HostAx with H0.
+117-124 primes - host,frame case Every prime of QS divides 2^(e+2)·ψ.N, so it equals 2 or divides ψ.N and in either case divides 2ψ.N.
+125-126 twist H primes,frame,scales apply Use the twist representation, the kernel divisibility and the matching PairGood to control pointwise character sums and bound primitive logarithmic derivatives by 4 log x.
+127-128 error - twist,host pack Rewrite the scale ε in Shares and combine it with the order identity, both keeping properties and both twist estimates to obtain EAtH.
+129-131 specialize I frame,host,scales apply Turn KerChi into IsChiField, align e, q and d with the window data and specialize the universal VVle bound to H.E.
+133-134 cutoff - rank,admit,scales bound Apply the uniform rank estimate and pass to the floor to get R.t ≤ floor(x^400).
+135 budget - scales rewrite Unfold the scale functions b and L and substitute the scale ε to identify √b with the window budget.
+132-135 lengths B specialize,cutoff,budget apply Use VVle.mono to decrease the cutoff to R.t at equal budget.
+116-135 finish - host,error,lengths pack Return the same ranks, host and q0 with RankVal, the fixed CT2, HostGood and the simultaneous analytic and length bounds.
+242365
+167-168 level A - pick Combine ShortNorm and SmallOne to get a uniform prime-size exponent C1 and then the threshold xa for level data at this ε.
+169-170 thin B - pick Choose c6 > 0 and then xb for the character bound under the odd-part, conductor and real zero-free conditions at C0.
+171 tops C - pick Fix Cb > 0 and xc for selection of TT with the cardinality, bad-prime and sharing bounds.
+172 pairs D - pick Choose xd for the pair-row estimates uniformly over hosts satisfying the C0 bounds.
+173-174 thick E - pick Fix CT2 and then xe for a second set satisfying the no-relation condition and both lower and upper size constraints.
+175 logarithm F - pick Obtain xf beyond which 4 log x ≤ x^ε.
+176 big G - pick Choose xg for the two lower bounds against 4R.t·R.r + 1 and the extra bound d ≥ 100.
+177-181 common - level,thin,tops,pairs,thick,logarithm,big pick Set C8 = max(C0,C1) and use the maximum of all seven thresholds before taking the scale and input host, then extract each inequality and identify ε.
+182 sizes - common,big apply Apply the large-prime statement to the scale, ranks and pair to secure the admission bounds on q and d and the minimum size of d.
+184-187 temporary H sizes pick Choose arbitrary auxiliary data and apply admission with FieldRows and the prime bounds to produce a temporary host D0 over H0.
+188 rowlog - temporary,pairs project Specialize pairRows to D0 and extract only its final PairRow inequality controlling log(QS·q·d) by 2Y^(ε/5)(log Y)².
+189-190 conductor I rowlog bound Use PairWin to transfer the Y estimate to log(QS·q·d) ≤ 2x^(ε/5)(log x)² independently of the temporary host.
+191-193 modulus - sizes bound Show N = QS·q·d is positive and exceeds one using d ∣ N and d ≥ 100, and reduce d ≡ 7 mod 16 to d ≡ 3 mod 4.
+194-198 primes - level,conductor,modulus apply Relax the logarithmic coefficient from 2 to 3 by nonnegativity and apply levelData at N to obtain g₀, g₁, p, p′, q0 with their norm, separation, size and congruence conditions.
+199-204 powers - common,primes,modulus bound Since the positive natural N is at least one, enlarge C1 to C8 in each of the three bounds for p, p′ and q0.
+205 congruence J primes,modulus rewrite Convert the residue of p modulo 15N into residue one modulo lcm(15,N).
+206 secondmod J primes,modulus rewrite Make the same modulus conversion separately for p′.
+207 second - thick,common pick Use the rank and order bounds to select T with element sizes, NoRel, two cardinality lower bounds, a packing bound and Lwv ≥ 2.
+208-209 norms K primes,modulus project Project the congruence from NormOne for each gᵢ and use N > 1 to write the residue as one.
+211 fifteen M congruence,secondmod project Project the mod-15 residues from both lcm statements for the two distinguished primes.
+212-214 firstpair N norms case In the first two membership cases use each gᵢ residue to prove coprimality with QS.
+214-215 nextpair MN congruence,secondmod case For p and p′ separately project the mod-N residues and deduce coprimality with QS.
+215 lastprime N primes case In the q0 case use its direct residue modulo N to prove coprimality with QS.
+210-216 host L sizes,primes,second,fifteen,firstpair,nextpair,lastprime apply Construct D over H0 by admission with these choices and identify its g, distinguished primes, T2 and CT2, retaining the equalities for splitBound, levelPrimes, ccK and Lw.
+217 row - host,pairs project Apply pairRows again on D for PairRow, QDq at 4 and Boxq, discarding its repeated large-prime conclusion.
+218 choice - row,tops pick Choose TT using the final host row and the C0 bounds to obtain its size interval, BadOK and Shares for the updated host.
+219 elements O host,primes apply Convert each NormOne witness into an integer π lying in the host subfield with π times its conjugate equal to gᵢ and π congruent to one modulo N.
+220 split Q host forward Specialize splitting to D, leaving the prime and residue-one arguments open for the counting and classification goals.
+221 boxes S choice apply Apply the box lemma to D with TT replaced using M > 0, the divisibility of QS and PairGood to get BoxH and RealBox.
+222-225 constants - choice,powers,second,host bound Transfer J, the order and QS from C0 to C8 using R.n ≥ 0 and record the chosen cardinality and prime bounds in HostVal.
+228 cutoff T host bound Use x^(s.ez/5) ≤ Y^(s.eps/5), monotonicity of the natural floor and the splitBound equality to certify the cutoff.
+229-230 weak - elements project Forget the congruence on π for HostArith while retaining the stronger witnesses for HostGood.
+231 count MP split,congruence apply Project p modulo N and combine the splitting count with the reverse placesOver equality to count prime ideals over p by the field degree.
+232 countother MP split,secondmod apply Repeat the projection and the places-to-ideals count at p′ to obtain the second field-degree equality.
+233-236 cases - host case Rewrite membership using the exact level-prime set and split it into the five listed possibilities.
+237-238 gclass - cases,split,norms case Use the classification component of splitting at g₀ and at g₁ with the two norm congruences.
+239-240 pclass M cases,split,congruence,secondmod case Recover both mod-N residues again and apply the classification component at p and p′.
+241 qclass - cases,split,primes case Use q0 primality and the direct residue-one congruence for its split class.
+242-245 cardinality - second,host rewrite Twice replace Lwv by the actual host Lw to transfer the exponential lower bound and the upper packing inequality for T2.
+246 derivative U row,choice,logarithm bound On the updated host combine QDq with the quadratic logarithmic derivative estimate and then 4 log x ≤ x^ε.
+248-249 odd R host,common bound Project ordCompl[2] QS ∣ M and use 0 < M and M ≤ C0 to bound that part.
+250-255 logcast - host,conductor rewrite Expand condN as QS·q·d and move the natural cast through the product to reuse the earlier conductor estimate.
+247-255 character V thin,boxes,odd,logcast apply Feed the odd-part bound, conductor estimate and RealBox to thinH and use the reverse implication of the equivalence to obtain ThinOK.
+223-255 finish - constants,cutoff,weak,count,countother,gclass,pclass,qclass,cardinality,derivative,character pack Return the host obtained by replacing only TT in D, with q0 as a separate witness, collecting HostGood with the boxes, disjointness, full norm witnesses, lcm residues and exact level-prime set alongside Shares.
+245421
+17-22 assumptions - - contract Retain VWinAt at 401 and the admission implication uniform in the scale for frames with the specified two-sided order bound, level order and kernel.
+23 host B - forward Supply the established host construction with its uniform constants, preservation of HostAx and CT2, HostGood at 4 and Shares.
+23 supply A assumptions,host apply Partially apply supplyOfAdmOf to this construction to yield the conditional HostExW at 3/2 with EAtH at 4 and VVle at R.t and √b.
+1268099
+810 inputs - - contract Assume the three-field literature record O and separately the window property hV for every primitive character at exponent 401.
+811 eigen C inputs apply Instantiate the third-place unitary hypotheses at O, including the regular-character and local inputs used by the final theorem.
+811 theta D inputs apply Instantiate the separate ThetaLocalInputs record at the same O.
+811 integral E inputs project Take the first projection of the theta conjunction at O to obtain agreement of theta integrals.
+811 matching E inputs project Take the second projection of a repeated application of that same theorem for local matching.
+812 geometry GHI inputs apply Supply resolution and principalisation in characteristic zero and inverse Poincaré–Lelong through three wrappers that accept O but whose proof bodies omit it.
+812 positivity JK - forward Supply Hilbert–Samuel and Moriwaki bigness directly as closed inputs to the covolume theorem.
+812 arithmetic LMN inputs apply Specialize the Fargues exactness, Zarhin and nef Riemann–Roch statements at O for the remaining arithmetic hypotheses of the height argument.
+812 toroidal OP inputs apply Provide both the integral Siegel toroidal statement and the fan statement for the toroidal charts, whose wrappers each ignore O.
+812 separation QR inputs apply Pass semi-abelian Lie seminegativity and point separation as separate geometric inputs whose wrappers also omit O from their proof bodies.
+812 degree S inputs apply Instantiate the arithmetic degree statement for the height comparison, with O unused in that wrapper.
+812 hodge U inputs apply Supply the full Hodge bundle record at O, including the Chow form and section results used in the covolume comparison.
+812 deformation T inputs apply Supply the additional Grothendieck deformation statement after the Hodge bundle record.
+812 volume F geometry,positivity,arithmetic,toroidal,separation,degree,hodge,deformation apply Combine all fifteen hypotheses in the covolume theorem to produce CovolumeBoundOfX as one argument to the outer character theorem.
+813 local B inputs apply Obtain RecTExists through the GL correspondence theorem at O, whose inputs already include the local existence field of O.
+811-813 conclusion A eigen,theta,integral,matching,volume,local,inputs apply Pass both records, the two theta projections, the covolume bound, local existence and hV to deduce nonvanishing for Re s > 1/2 except the trivial-character point s = 1.
+1388518
+7 row - - contract Assume Row0b for the specified IsRecT predicate, which is definitionally the row used in both outer fields of OpenLiteratureStatements.
+8 local B - forward Supply the separate local correspondence existence theorem as the middle field of the record.
+8 record - row,local pack Reuse h in both the Caraiani local-global dual and polarized-pair Galois fields around the local existence proof.
+8 window C row apply Use the same row a third time to derive the universal VWin hypothesis.
+8 conclusion A record,window apply Feed the record and the window theorem to the literature implication to obtain EveryCharacter under the single row assumption.
+1394667
+20 assumptions - - contract Assume the odd-rank seed, odd-rank congruence and the theta lift TLiftK separately.
+22 limit E assumptions apply Combine the seed and congruence hypotheses to obtain LimFinOdd for unitary data in odd rank with two separated split places above the coefficient prime.
+22 closure D - forward Supply ClosedPhi for passage from joint approximation by crystalline representations with prescribed jumps to the limiting Weil–Deligne power sums.
+22 descent A - forward Supply descent to a unitary representation matching off a nonsplit set T chosen disjoint from the prescribed finite set.
+22 core C assumptions,closure,descent,limit apply Use the theta lift with closure, descent and the odd-rank limit to establish existence and all spherical conditions under Good and χ = (quadChar E)^a.
+21-22 all B core apply Extend Core to CoreAll, carrying existence and every spherical condition to all regular algebraic polarized pairs by dropping the Good and character restrictions.
+1484700
+6 lift B - forward Supply TLiftK with its lift for sufficiently large target dimension subject to the character and weight conditions.
+6 row A lift apply Apply the theta-lift implication to obtain Row0b at recT, giving continuous semisimple Galois representations with weights and compatibility for regular algebraic polarized pairs.

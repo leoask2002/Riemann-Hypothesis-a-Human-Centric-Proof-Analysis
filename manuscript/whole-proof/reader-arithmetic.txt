@@ -1,0 +1,182 @@
+1038944
+13-14 data - - contract Fix the finite subfield, prime power with positive exponent, primitive root, normalized invariant family, places over S, cyclotomic factor and continuous finite discrete representation.
+14-16 quotient A data context Normality of NS is available for the quotient group GS, but neither application names the normality instance.
+14-16 dual C data context The Tate dual carries the discrete topology, with no explicit choice of that instance in this proof.
+14-16 action B dual context Discreteness permits continuity of constant scalar multiplication, though the body does not identify which action receives that instance.
+15 compare D data,quotient,action apply Bundle K with its inferred number field structure and obtain nonempty comparison data for these places, root, character and representation.
+15 witness - compare pick Eliminate nonemptiness inside the proposition so the continuation receives a single compatible comparison datum d.
+16 nine E witness apply Use d with the same field and representation, now supplying the odd prime or totally complex condition and the normalized invariants, to get the additive exact sequence with six signed comparisons.
+1038945
+19 additive C - forward Supply the finite subfield theorem giving the additive nine term exact sequence with six comparisons up to sign.
+19 linear B additive apply Transfer the additive comparisons to the module version NineCmpFS for the same finite subfield data.
+19 normalized A linear apply Apply the normalization theorem to that linear comparison to conclude the published Poitou–Tate statement.
+1359579
+41-43 height - - pick For fixed ψ, Ct ≥ 1, 0 < ε < 1/52 and a PageN function e, take t(x) = ⌊x^Ct⌋ before choosing any window.
+44 admissible B height apply Use PageN to make e and t admissible with exponent 4 for every x ≥ 2.
+45 joint - admissible pick Specialize JointWin at this pair of functions to obtain J > 0 together with C, P, XJ and a common window assertion.
+46 minus - - project Extract the uniform constant Cb and the minus estimate from ThmBc.
+47 envelope C minus pick Fix K ≥ 0 for Cb and the degree attached to ψ so that a logarithm bound of 2W gives a minus bound of K exp(8W).
+48 error D envelope,joint pick Choose xT from ε, K and C for absorption of all three error terms into √exp(x^ε).
+49 conductor E height pick Choose xN from ε, Ct and the modulus of ψ for the later bound on the logarithm of conductor times height.
+50 pairlog F height pick Choose Y₀ so that any window pair at scale U ≥ Y₀ satisfies log(qd) ≤ U^(ε/4).
+51-53 enlarge - joint pick Set J′ = max(J,1) and P′ = max(P,ψ.N), keeping J′ positive and both original thresholds dominated.
+54 large G enlarge,height pick Choose XB so that pairs at scale X^(1/J′) have both primes above 2X^Ct + 1 and above P′.
+55-59 floor - error,conductor,pairlog pick Take L to dominate xT, xN, Y₀ and 2 so that L ≥ 1 and its real powers have nonnegative base.
+60-64 cutoff - large,floor,enlarge pick Commit to J′ and max(XJ,XB,L^J′) before taking X and its pair, then recover all three lower bounds on X.
+65-71 scale - cutoff bound Raise L^J′ ≤ X to the positive reciprocal exponent to deduce L ≤ X^(1/J′), and use L ≥ 1 to obtain X ≥ 1.
+72 primes - cutoff,large apply Specialize the large pair estimate at X to get the four strict prime inequalities.
+73 initial - scale,pairlog apply Apply the pair logarithm estimate at U = X^(1/J′), using Y₀ ≤ L ≤ U.
+74-82 original - initial,enlarge,scale bound Rewrite U^(ε/4) as X^(ε/(4J′)) and use X ≥ 1 and 0 < J ≤ J′ to upper bound it by X^(ε/(4J)).
+83-87 coprime - height bound A prime larger than the positive modulus ψ.N cannot divide it, so is coprime to it.
+88-90 pair - coprime,primes,enlarge pack Apply the coprimality argument separately to q and d and combine their product with the two primality and residue conditions.
+91-92 window - joint,cutoff,pair,primes,original pick Use the original J and P tests to choose one Y with X^(1/J) ≤ Y, Y² ≤ X and both estimates throughout the interval.
+93-95 lower - window,enlarge,scale bound Weaken the lower endpoint to X^(1/J′) by reciprocal monotonicity and keep Y² ≤ X unchanged.
+96-100 point - lower,scale,floor bound For any x in [Y,Y²], chain L ≤ X^(1/J′) ≤ Y ≤ x to ensure x ≥ 2 and x ≥ 1.
+101 parts - point,window project Take the common two-place and plus estimates at this x before choosing any field.
+102-107 field - point,pair rewrite For an arbitrary character field E at this x, retain positivity of both primes and reduce q ≡ 3 modulo 8 to q ≡ 3 modulo 4.
+108 cm I field apply Use the prime q and its residue modulo 4 to install the CM structure on E.
+109 composite H field rewrite Convert the character field hypothesis to the compositum formulation for the abelian field of ψ.
+110 two - composite,parts apply Obtain the estimate at 2 with bound exp(x^(4ε/5)) from the compositum description.
+111 plus - cm,parts apply Use the character description and CM structure to get the plus estimate with the same C as the joint window.
+112 negative - cm,composite,minus,pair,admissible,point apply Apply the uniform minus estimate at x ≥ 2 to the same field and the same height function.
+113 size J field bound Bound the conductor N of E between 1 and 2^(e(x)+2) ψ.N q d and bound the degree of E by N.
+114-115 small - admissible,point project Recover 2 ≤ t(x) and t(x) ≤ x^Ct, weakening the lower bound to 1.
+116-119 local - pairlog,point,scale bound Apply the pair logarithm estimate again at U and use 0 ≤ U ≤ x to deduce log(qd) ≤ x^(ε/4).
+120 product - conductor,size,small,local,point bound Apply the threshold xN with PageN at x and both conductor and height bounds to get log(N t(x)) ≤ 2x^(ε/4).
+121 explicit - envelope,size,small,product bound Use the degree bound and the logarithmic estimate with W = x^(ε/4) to bound the minus term by K exp(8W).
+122 relax K negative,explicit apply Enlarge the minus estimate to this explicit exponential bound while retaining the height cutoff.
+123 total L two,relax,plus apply Combine the contributions at 2, minus and plus with the factor log 2 on the first term alone.
+124-127 positive - size,small bound Cast N ≥ 1 and t(x) ≥ 1 to the reals and multiply to obtain N t(x) ≥ 1.
+128 absorb - error,positive,product,point bound At x ≥ xT use both product bounds to dominate the combined expression by √exp(x^ε).
+129 finish A total,absorb apply Keep t(x) unchanged by reflexivity and enlarge only the total bound to obtain the required VVle.
+1359914
+53-54 first - - pick Specialize CountI at χ to fix C₁ and two auxiliary primes with their primality proofs and a bound for sets of Case I primes.
+55-57 others - - pick Specialize CountZ, CountII and CountIII separately at the same χ to fix CZ, C₂ and C₃.
+58-60 uniform - first,others pack Commit to exponent C₁ + 3 max(CZ,C₂,C₃) + 4 and the two primes before taking the host, t, field, local data and finite S, then identify χ with the host character.
+61 closure K uniform pick Choose one characteristic zero algebraic closure Ω₀ of ℚ for the character counts, keeping Ω for the given local data over E.
+62-68 scale A uniform bound Put K = max(CZ,C₂,C₃) and M = h.N t, then cast positivity of h.N and t ≥ 2 to obtain M ≥ 2 and t ≤ M.
+69 totient A uniform apply Use positivity of h.N again to install nonvanishing of its totient for the coefficient choice.
+70 prime F uniform context Primes indexing c carry a primality instance by coercion, though the instance name is absent from the source.
+70 coefficients E totient,prime pick Choose a coefficient ring for every prime ℓ with enough roots of unity of order φ(h.N), independently of the exponent e.
+71-72 facts D uniform project Restrict the large host facts to ℓ in S using ℓ ≠ 2 and exclusion from Bchi, retaining index nondivisibility and the conditional size bound.
+73-78 level B uniform context The host supplies a nonzero level instance for character constructions, with no explicit invocation of that instance here.
+73-78 character C coefficients,level,closure project For ℓ in S, 0 < e < t and a character in X outside Case I, extract the host character condition from membership.
+79 split H character case Use the character condition, large host and exclusion from Bchi to obtain the four alternatives I, Z, II and III.
+80-83 divides - character,facts bound Since ℓ is outside Bchi, failure of Case I forces ℓ−1 to divide 2e, so the prime facts yield ℓ ≤ 2t.
+84-91 lower - divides,scale bound Cast the prime and exponent bounds and use ℓ, h.N and e each at least one to obtain ℓ h.N e ≥ 1.
+92-104 upper - lower,scale bound Bound ℓ h.N e by 2Mt and then M³ using nonnegative factors, M ≥ 2 and t ≤ M.
+105-111 change L lower,upper apply For any C′ ≤ K enlarge the power first in its exponent and then in its base, converting VLe at (ℓ h.N e)^C′ to VLe at M^(3K).
+112-113 exclude - split case Reject the Case I alternative by the standing negation.
+114 zero - split,change,others apply Apply CountZ to the Case Z witness and use CZ ≤ K to reach the common bound.
+115-116 second - split,change,others apply Apply CountII to the Case II witness and use C₂ ≤ K to reach the same bound.
+117-118 third - split,change,others apply Apply CountIII to the Case III witness and use C₃ ≤ K to reach the same bound.
+112-118 other - exclude,zero,second,third pack Thus every character under the non-Case I hypothesis has both finite length and logarithmically weighted Vn at most M^(3K).
+119-126 singleton - uniform,coefficients case To establish finiteness for all characters split on Case I, checking the singleton prime set satisfies the oddness and Case I requirements in the positive branch.
+127-128 finitefirst - singleton,first,closure apply Invoke CountI on that singleton with both auxiliary prime restrictions and take its finiteness component for this character.
+129 finiteother - singleton,other project In the complementary branch take the finiteness component of the common VLe estimate.
+130-137 index - coefficients,facts project At a fixed ℓ in S use the chosen discrete valuation ring, module finiteness and roots of unity, and extract ℓ ∤ h.H.index.
+138 host G uniform apply Identify E as having the host level h.N and subgroup h.H by its character field hypothesis.
+139-143 even C coefficients,level rewrite Expand membership in X again, now retaining both the character and parity conditions to identify the underlying set with the prescribed even characters.
+144-145 reduce M index,host,even,closure apply For nonzero e compare plusLen for the supplied local datum times the ramification index with the sum of Vlen over X in Ω₀.
+146-155 support - coefficients,level pack Use X at e < t and the empty set thereafter, proving containment in the finite union of the X sets for e below t.
+146-159 back J support,reduce,finitefirst,finiteother apply With zero correction use both finiteness branches and the prime reduction for 0 < e < t to deduce finite plus lengths and a normalized sum bound.
+160-166 perprime - back rewrite Remove the zero correction and simplify the truncated character sets on [1,t) to obtain the per-prime comparison with the sum of Vn.
+167-175 partition - uniform case For each fixed 0 < e < t split the weighted prime sum by Case I and verify the positive filter consists of odd Case I primes.
+176 main - first,partition,closure,coefficients apply Invoke CountI again on the entire positive filter and now take its aggregate estimate M^C₁.
+177-187 individual - partition,other bound On the negative filter distribute log ℓ over the character sum and commute multiplication to use the weighted component of VLe for each character.
+188-191 count I individual,level bound Replace the constant sum by its cardinality times M^(3K) and use the level bound on the character count with a nonnegative multiplier.
+192-199 primes N partition,facts bound Re-derive ℓ−1 ∣ 2e and ℓ ≤ 2t for every prime in the negative filter independently of character existence, bounding its cardinality by 2t.
+200-208 remainder - count,primes,scale bound Sum the per-prime bound h.N M^(3K) over at most 2t primes and rewrite the result as 2M M^(3K).
+209 step - main,remainder bound Add the two filter estimates to bound the prime sum at each e by M^C₁ + 2M M^(3K).
+210 finiteness - perprime project Supply the required finiteness of plusLen for every ℓ in S and every 0 < e < t.
+211-217 weighted - perprime bound Multiply each per-prime comparison by the nonnegative log ℓ and sum over S.
+218-221 exchange - weighted rewrite Distribute the logarithm and interchange the finite sums so the exponent e is outermost.
+222-226 constant - exchange,step bound Apply the two-filter estimate for each e in [1,t), using membership to obtain both strict inequalities.
+227-230 length - constant bound Replace the count t−1 of exponents by t against the nonnegative common bound.
+231 finish O finiteness,length,scale bound With M ≥ 2 and t ≤ M absorb the factor t and both powers into M^(C₁+3K+4), completing the bound paired with finiteness.
+1359915
+18 large C - apply Combine global Poitou–Tate duality, local finiteness, local Tate duality and LemmaK at CK to obtain CountVs for the large side of Case V.
+18 fourth D - forward Use the existing Case IV count as a separate input for primes in Bchi.
+18 inside B large,fourth apply Combine CountII and the given CountV with CountVs and CountIV to obtain the inside estimate SumIn.
+18 outside E - apply Use CountI, CountZ, the same CountII and CountIII to obtain SumOut away from Bchi.
+18 point A inside,outside apply Combine both prime ranges into PointHV with the layer contribution retained in the plus bound.
+1361203
+39-42 constants - - pick Keep the constants c₅ and A supplied by PropGK for K before taking Ω, e, the level, subgroup, two distinct allowed primes, coefficients and finite prime set.
+42-43 algebra A constants context The self instance for complete local coefficient algebras is present in the dependency list, but no explicit application or particular ring is identified here.
+42-43 prime B constants context A prime subtype can supply the corresponding primality instance implicitly, with no named selection visible in this proof.
+43-48 empty - constants case For an empty prime set finiteness is vacuous and both natural logarithms are nonnegative, so zero satisfies the bound even without e ≥ 1.
+49-51 positive - constants,prime case In the nonempty case extract a GD witness at one member to recover e ≥ 1.
+52 first - positive pick Apply PropGK at p to choose a nonzero integer n with a log size bound and orbit control away from p.
+53 second - positive pick Apply PropGK separately at p′ with its own exclusion condition to choose n′ with the corresponding bounds.
+54-58 valuations - first,second,prime bound For each ℓ in the set both integer valuations are nonnegative after casting to the reals.
+59-62 equal - valuations,second case If ℓ = p, distinctness gives ℓ ≠ p′, so use the n′ estimate and add the nonnegative twice-valuation of n.
+63-64 unequal - valuations,first case If ℓ ≠ p use the n estimate and add the nonnegative twice-valuation of n′.
+65 finite - equal,unequal,algebra project Both choices give finiteness for every character of the orbit at every prime in the set.
+66 logfirst C first bound For nonzero n bound its sum of valuations weighted by log ℓ over this finite set by log |n|.
+67 logsecond C second bound Apply the same logarithmic divisibility estimate separately to the nonzero integer n′ over the same set.
+68-69 weighted - equal,unequal bound Multiply the common orbit bound by log ℓ ≥ 0 for each prime and sum.
+70-72 separate - weighted rewrite Distribute the logarithms to split the sum into twice the weighted valuations of n plus twice those of n′.
+73 finish - empty,finite,separate,logfirst,logsecond bound In the nonempty case apply both logarithmic estimates and both size bounds to get 2c₅ φ(H.index) (N(e+1))^A (log p + log p′), completing the two cases.
+1361218
+49-51 domains - - contract Quantify over a CM field K and a common algebraic closure Ω of ℚ and K, a prime ℓ, coefficients c, nonzero level N, exponent e and a character ψ.
+52 tests - domains contract Assuming GD for ψ, allow any coefficient field identification ι with ℂ, any σ in the Galois group over K and any target t in the ℓ-adic algebraic closure.
+53-54 target - tests contract Require t to be the image of u + 1 + u⁻¹ with u the twisted character Ψ at the image of σ in the rational Galois group.
+55-56 exclusion - target contract Require trace at σ to differ from t for every three-dimensional representation satisfying either Adm3U_s at N or Adm2A at N times the absolute discriminant.
+57 finite - exclusion contract Under those premises require Vlen to be finite and a finite set X of representations to exist for these particular data.
+58 admissible - finite contract Each member of X must meet one of the same two admissibility conditions at its stated level.
+58 unique - finite contract Any two isomorphic members of X must be equal, without a requirement to represent every isomorphism class.
+59 estimate - admissible,unique,target contract For this same X require Vn ≤ 2 times the sum of the ℓ-adic valuations of trace at σ minus t.
+1361234
+112-114 split - - case Fix K after the two hypotheses and split on K having rational degree two and being totally complex.
+115-117 vacuous - split case If the conjunction fails choose both constants zero and integer 1, since any required GD witness would imply both excluded field properties.
+118 cm G split apply In the positive case install the CM field structure using the degree and total complexity.
+119-120 constants - cm pick Obtain c₅ and A from NumberU3U_s for K before fixing positive e, level N, subgroup H and the allowed prime p.
+121-122 exclusions - constants project From p ∤ 30N |discr K| exclude divisibility of the level and of the signed integer discriminant.
+123-129 large - constants bound Exclude p dividing 30, then eliminate every p below 7 using primality and this exclusion.
+130 place H constants pick Choose a prime w of K above p before the auxiliary prime ℓ or a coefficient field is specified.
+131-133 orbit - constants,place pick Index the complex orbit by all level N characters with unit kernel H and assign the inverse of each value at norm w.
+134-136 roots I orbit,exclusions bound Use coprimality of norm w and N to evaluate at a unit, making the positive character order a root-of-unity exponent for the inverse value.
+137-140 symmetry J orbit pack Compose characters with a complex automorphism and its inverse, preserving kernels in both directions and checking the resulting permutation transports inverse values.
+132-141 integer - large,exclusions,place,roots,symmetry pick Apply the number hypothesis to this finite family to choose one nonzero integer NN with logarithmic size and product estimates uniform in subsequent ℓ and test families.
+142-145 size K integer bound Replace the complex orbit cardinality in the logarithmic estimate by φ(H.index) using nonnegativity of log p and the remaining factors.
+141-146 seed - integer pick For arbitrary Ω and ℓ ≠ p with coefficients c, extract a character ψ₀ of kernel H satisfying GD from the conditional premise.
+147-149 torsion E seed context Field algebras admit the torsion-free module instance, but the closure construction does not explicitly select that instance.
+147-149 closure - seed,torsion pack Obtain algebraic closedness of Ω over ℚ and algebraicity over K by the tower, hence an algebraic closure of K.
+150 identification C seed pick Choose a ring equivalence ι from the ℓ-adic algebraic closure to ℂ.
+151 extension B closure,place pick Extend the fixed prime w to a valuation subring B of Ω.
+152 frobenius A extension pick Choose σ over K acting as Frobenius at B for norm w.
+153 family - frobenius,identification,integer,seed apply Use ℓ ≠ 2 from GD and ℓ ≠ p to specialize the product and trace exclusion theorem at this ι, B and σ.
+154-155 equiv L identification,seed,orbit pick Use ψ₀ as a witness and the injective coefficient map through ι to identify the coefficient orbit bijectively with the complex characters of kernel H.
+156 values M frobenius,exclusions,seed rewrite Identify both the class modulo N and the ℓ-adic cyclotomic value of the embedded Frobenius with norm w.
+157-158 kernels F seed rewrite Read membership for ψ and for ψ₀ separately as equality with H, then compose with the reversed second equality.
+158 good N kernels apply Transfer GD from ψ₀ to every ψ in the coefficient orbit by their equal kernels.
+157-160 algebra D good context The complete local self-algebra instance occurs in the supplied dependencies, with no named invocation or specific specialization identified in the application.
+159-160 target O equiv,values rewrite Rewrite the complex character through the orbit equivalence and commute the Galois embedding with inversion to identify the inverse-value Eisenstein target at σ⁻¹.
+161-163 singleton - family,equiv apply For any admissible ρ apply the family theorem to constant singletons, using membership for admissibility and uniqueness, and take trace exclusion at E ψ.
+157-163 character - good,algebra,target,singleton apply Apply OneCharU_s to each ψ at σ⁻¹ with the identified target and universal exclusion just obtained.
+164 finite - character project Extract orbitwise finiteness from the first component for each member.
+165 sets - character pick Choose a finite representation set X for each ψ together with admissibility, uniqueness within that set up to isomorphism and the factor-two bound.
+166 product - sets,equiv,family apply Apply the family theorem again to X indexed through E⁻¹, obtaining all trace exclusions and one simultaneous lower bound on the product of norms.
+167 valuation P product,integer bound Nonzero NN and nonzero trace differences permit converting the norm inequality to an upper bound by vℓ(NN) for the full valuation sum.
+168-170 sum - sets rewrite Express the character sum over the orbit subtype, sum the individual inequalities and pull the factor 2 outside.
+171-172 finish - vacuous,size,finite,sum,valuation,equiv bound Reindex by E using E⁻¹(E ψ) = ψ and multiply the valuation bound by nonnegative 2 to complete the positive case alongside the vacuous one.
+1363699
+49 inputs - - contract Assume the printed hypotheses hH, existence of a real constant for LemmaK, KatoTwoW and the alternative unramified coefficient automorphy statement.
+49-54 rational A inputs context The rational torsion-free instance is available for characteristic zero fields, but the wrapper does not specify a use or a field.
+49-54 fields B inputs context The general torsion-free instance for a field algebra is also present without a named occurrence locating its specialization.
+50 cohomology G inputs apply Build CohInp from the rank N literature component of hH and the existential LemmaK input, keeping its constant existential.
+51 linked I inputs apply Derive the linked unramified assertion from the full hH.
+51 norm H linked apply Convert that assertion to the endomorphism logarithmic norm estimate shared by first-case rigidity and type I admissibility.
+52 number M inputs apply Project hH to its classical theorems to supply the uniform integer and product assertion NumberU3U_s.
+53 main C - forward Supply LemmaM for finite covers and the cotangent length estimate by twice a valuation sum.
+53 derivative D - forward Supply LemmaM′ for comparison of module length with the cotangent length via lifted derivations.
+53 presentation E - forward Supply LemmaP for a universal framed lift and its graded relative presentation.
+53 lifting F inputs apply Derive the adjoint lifting theorem from hH for the first rigidity argument.
+53 first P cohomology,lifting,norm apply Combine CohInp, hH, adjoint lifting and the shared logarithmic norm estimate for first-case rigidity.
+54 repeated F inputs apply Invoke adjoint lifting from hH again inside the second rigidity argument.
+54 second Q cohomology,repeated apply Obtain second-case rigidity from CohInp, hH and this lifting theorem without a logarithmic norm argument at this call.
+54 admissible O cohomology,norm apply Use CohInp, hH and the same logarithmic norm estimate for type I even-level admissibility.
+53-54 character N cohomology,main,derivative,presentation,first,second,admissible,rational,fields apply Combine these inputs with KatoTwoW and unramified coefficient automorphy to obtain the conditional trace valuation bound OneCharU_s.
+52-54 integer L number,character apply Combine the uniform number theorem with the single-character bound to produce PropGK for character orbits.
+52-54 primes K integer apply Pass from the single auxiliary prime integer estimate to CorGK for the logarithmically weighted sum using two distinct primes.
+52-54 count J primes apply Apply the unitary group count theorem to CorGK to conclude Case I finiteness and the weighted power bound.

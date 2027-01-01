@@ -1,0 +1,14 @@
+first,second,pairs
+context,context,186
+feed,feed,600
+feed,join,64
+feed,multiple,44
+join,feed,36
+join,join,547
+join,multiple,2
+multiple,feed,1
+multiple,multiple,33
+together,feed,49
+together,join,106
+together,multiple,1
+together,together,11

@@ -1,0 +1,224 @@
+142798
+17 data - - contract Fix the indexed word spaces, finite top set and dimensions in Dd together with one set of constants C and one real Xpp.
+18 signs - data contract Require the Hida sign and slope conditions including positive ranks and counts, δ̄ < 1 and 0 ≤ ē ≤ 1/4.
+18 div - data contract Impose DIV for every word with both the nT·a·La cost and the m(B0+Nc)x^(eDiv·ε) cost.
+18 compare - data contract Require EComp5 for the total Ee with tolerance cE·m·B0 and HComp for pairwise differences of h corrected by the weighted log count.
+18 count - data contract Require Count5 to bound log T from both sides and its variation between words, alongside a lower bound on μM and an upper bound on μMaxM.
+19 quotient - data contract Bound μMaxN from above and μN from below using Ga+Fo−Ee, with Xpp entering the lower estimate through Lo5.
+19 losses - data contract Require ASK−Ga and IO separately to be at most LoP at each base index.
+19 slope - data contract Include the conditional lower bound for μCC with the logarithmic word count and the penalty scaled by 1/(1−δ).
+19 limits - data contract Require each positive HH to dominate s−μMinCC and stay below x^cHH·b, with δ, η and e between zero and their respective global bounds.
+17-19 all - signs,div,compare,count,quotient,losses,slope,limits contract SizeData₂ requires all eleven predicates for the same data, so the bounds on the local parameters and HH match the premises of SlopeIneq.
+142831
+97-98 points - - contract For the given family, x and external constants require a base index i0, dimensions m and f, a point pt for every base group element and two common integer sequences av and bv.
+99-100 data - points contract Quantify a finite Top and one Dd with word fibres taken at pt, together with common C and Xpp.
+101-103 arith - data contract Quantify ell, N, TT, T2, a, w, the equivalences Top ≃ TT and Fin f ≃ PhiSet, and η, X′, θ in the same existential scope.
+104 ties - points contract Tie every selected point to the base frame, dimensions, q and d, matching the host index and both integer sequences on its top set.
+105 global - data,arith contract Require common scales, error quantities, logarithmic data and Xpp, η, X′ to agree with those at every selected point.
+105 local - data contract Require the ranks, counts, slopes, heights and local sums of Dd to agree with the selected word and host data at each base element.
+106 characters - points,arith contract Impose the TT and T2 identifications, a from av, agreement of weights under matching codes and the primitive character condition on ell for the base arithmetic.
+107 constants - data contract Match x and ε exactly and bound the internal constants eDiv, eLoss and cHH from above by the supplied limits.
+108 ident - arith contract Use the two equivalences in Ident to match aT and w and require the Euler constant, the real part of ell at chC and the ASK sum at cutoff N.
+109 sizes - data contract Require the full SizeData₂ conjunction for this Dd, C and Xpp.
+110-111 errors - data,arith contract Impose ErrWindows with eK and K including the combined η̄ and √ē cost, and bound B0 and Nc using the same group and T2.
+112 growth - arith contract Require the remaining size, thin scale and value conditions for the base arithmetic at x and ε using CL and the shared cutoff and weights.
+113 costs - arith contract With fPl of the base group impose 2·fPl·(x+1)θ ≤ 1/x and 6·fPl·(x+1)(η+1) ≤ b/x.
+114 rest - arith contract For n the group order require a ≤ 2xb, |TT| ≥ x^(−ε/8)n/2, |T2|/n ≥ x^(−ε), m ≥ x^(1/2−ε) and k ≤ n²x^(1/2−ε).
+97-114 all - ties,global,local,characters,constants,ident,sizes,errors,growth,costs,rest contract One tuple of witnesses must satisfy all ties and windows simultaneously at x, with no separate HostFacts conjunct in ChainTied.
+143688
+507-509 inputs - - project Fix arbitrary sizes, Err and Gx, retaining the weighted growth inequality while unpacking the size windows including 26 ≤ x^(3ε/8).
+510-514 powers - inputs bound From x ≥ 3 and n > 0 obtain real positivity, positivity of every real power of x and monotonicity in its exponent.
+515-517 scales - powers bound For P = x^(Cε), Y = x^(1/2+13ε/8) and X = x^(1/2+ε), use C ≥ 0 and ε > 0 to get P,Y ≥ 1 and X ≤ Y.
+518-521 positive - powers bound The lower windows for m, nT and k give strict positivity of all three and hence of Q = nT·m·b.
+522-526 split A powers bound Split x into X times x^(1/2−ε) by the positive base power law and use the lower bound on m to get x ≤ X·m.
+527 linear B split,scales,positive bound Apply T1 with aE ≤ 2xb and X ≤ Y to bound nT·aE by 2YQ.
+528 quadratic C scales,positive bound Apply T2 using 0 < x, 0 < k and xm ≤ k to control m²/k by m/x and bound nT·aE·m²/k by 2YQ.
+529 middle D positive bound Apply T3 with the upper window for m and lower density of nT to bound m·(2n·m·b·x^ε) by 4YQ.
+530 last E positive bound Apply T4 with n > 0, nT2 ≤ n, the nT density and k ≤ n²x^(1/2−ε) to bound the term with denominator n²x^(−ε) by 2YQ.
+533-540 sum - linear,quadratic,middle,last bound Expand the error bracket exactly and add the four bounds with coefficients 2+2+4+2 to obtain 10YQ.
+531-546 error - sum,powers bound Multiply the bracket estimate by nonnegative P and use the supplied upper bound for Err to conclude Err ≤ 10PYQ.
+547-553 normalize - error,positive,scales rewrite Name the common factors and δ = nT2/n in the inequalities to obtain Q·(δ/2)·(Gx−4X) ≤ Err+2Q/x.
+554-558 density A normalize bound From δ ≥ x^(−ε) deduce δ > 0 and multiply by x^ε using the power law to prove 1 ≤ x^ε·δ.
+559-560 spare - scales bound Bound 2/x by 1 using x ≥ 3 and bound 1 by PY using the two unit lower bounds.
+561-566 cancel - normalize bound Substitute the bound for Err, factor out Q and cancel it using strict positivity to get (δ/2)·(Gx−4X) ≤ 10PY+2/x.
+567-569 main - cancel,spare bound Double the inequality and absorb 2/x into PY to obtain δ·(Gx−4X) ≤ 22PY.
+570-573 nonpositive - scales case If Gx−4X ≤ 0 the desired excess bound follows from 0 ≤ 22PY·x^ε.
+574-579 strictlypositive - density,main case For Gx−4X > 0 enlarge it by the factor x^ε·δ ≥ 1, then multiply the δ estimate by positive x^ε to obtain 22PY·x^ε.
+570-579 excess - nonpositive,strictlypositive bound Conclude Gx−4X ≤ 22PY·x^ε for either sign of the excess.
+580-581 merge A normalize rewrite Use the power law twice to identify PY·x^ε with Z = x^(1/2+(C+21/8)ε).
+582-583 smaller - scales bound The nonnegative product Cε and ε > 0 imply X ≤ Z by exponent monotonicity.
+584-585 finalpower A powers rewrite Combine x^(3ε/8) with Z by exponent addition to obtain x^(1/2+(C+3)ε).
+586-589 total - excess,merge,smaller bound Record positivity of Z and add 4X ≤ 4Z to the excess estimate to obtain Gx ≤ 26Z.
+590-592 finish - total,finalpower bound Multiply 26 ≤ x^(3ε/8) by nonnegative Z and substitute the final exponent to bound Gx.
+203032
+132-136 inputs - - contract Work over an arbitrary commutative ring with w² = p, entrywise p^e power congruences modulo p and both coefficient families divisible by w away from row zero.
+138-140 quotient - inputs rewrite Reduce divisibility of the difference to its vanishing under the quotient map φ modulo the principal ideal of w and record φ(w) = 0.
+141 scalar - quotient rewrite Apply φ to w² = p to kill the scalar p without using the primality hypothesis.
+142-148 row - quotient rewrite For any coefficient family divisible by w off zero, split the finite column sum at zero and kill all successor terms under φ.
+149-152 power - scalar rewrite For every column use the row zero congruence and φ(p) = 0 to identify φ(M 0 a)^(p^e) with φ(N′ 0 a).
+153-154 columns - row rewrite Map the subtraction, products and powers and apply the row formula to u′ with N′ at c and 0 and to u with M at 0 and c.
+154 match - columns,power rewrite Distribute both powers over products and replace the powered row zero entries in columns 0 and c by the corresponding N′ images.
+155 cancel - match apply The two products now differ only in factor order, so commutativity gives zero in the quotient and hence the required divisibility.
+867985
+34-63 fields AB - context The CM host and coefficient number field instances are implicit in the member and bundle setting, with no named application here to isolate their exact use.
+34-41 inputs - fields contract With P and row rationality given, fix arbitrary reciprocity proof hL, real cDep and property A satisfying EvLgG, using the origin extension with SExt.none and geoCl anyGeometry.
+42 convergent - inputs project Select the convergent Siegel–Weil statement in the second formulation from P.
+43-46 compatible D convergent apply Combine reciprocity, the CM curve and Weber inputs, representation theory, formal degree and convergence to obtain the compatible system hypotheses hA.
+47-49 members C inputs pack Assemble MemberHypotheses from the analytic and factorisation statements, the polynomial ring input, the derived geometric lemma and Green cuspidality.
+50-53 rational E members apply Use row rationality with the member, local and doubling hypotheses to get MultiplicityCoverHypotheses, with the simple pole argument occupying the trivial UnusedSlot72.
+54 saturated F compatible,rational apply Obtain an unlocalized saturated state at weight one from the compatible system and multiplicity cover hypotheses.
+55-58 closure CG inputs apply Invoke the geometric lemma again among the separate representation inputs to obtain the multiplicity condition on the origin extension before adding A.
+59 local H inputs project Extract the elliptic hypothesis and a local Langlands hypothesis indexed by an existential proof hL′ from nonendoscopic and geometric Galois inputs, discarding the third layer and SerN fields.
+60 mass - compatible project Take the CM Siegel mass ratio from field a18 of hA.
+61 proof - local rewrite The two indices hL′ and hL prove the same proposition RecTExists, so proof irrelevance allows hN at the fixed hL.
+61 base K compatible,rational,saturated,closure,proof apply Apply the base lattice theorem with the elliptic and local hypotheses at cDep to obtain both MemberE and ExBL for the origin extension.
+61 member - base project Retain just the first conjunct MemberE of the origin result.
+61 enhanced I member,inputs apply Transport MemberE to the extension imposing A using EvLgG A.
+62 law - inputs project For every origin witness x the two successive first projections give a law witness, yielding the required pointwise nonemptiness.
+63 move J inputs apply Obtain PositionMv at the origin extension with the fixed dependence parameter and closed geometry.
+62-63 bundles L compatible,rational,members,law,move apply Use the Weil block theorem at A with the law witnesses and origin movability to produce ExBL for the strengthened parameters independently of the transported MemberE.
+60-63 finish - mass,enhanced,bundles pack Pair the mass ratio with membership and bundle existence at the same strengthened extension.
+968290
+44-68 fields AB - context The CM host and coefficient number field instances are implicit in this family setting, and no named call identifies a specific inference site.
+44-45 inputs - fields contract Fix P, the theta data, integral agreement, local matching, the covolume bound and hL with a closed norm linkage available for every real dependence parameter.
+46 join - inputs project Use P.litN as the common source of the join and the Hecke–Tate functional equation.
+47-48 howe D - forward Supply the unramified Howe result for the separation argument.
+47-48 separation C inputs,howe apply Combine the local theta inputs, unramified Howe result and convergent Siegel–Weil hypothesis to separate the functionals.
+49-50 test I join,separation apply Assemble the row test at each datum using the Siegel set, real Howe duality, Green cuspidality, the join and functional equation, theta agreement, matching and separation.
+49-50 rational E test apply Convert the family of row tests into the row rationality statement.
+51 lambda K inputs project Retain the second conjunct LambdaLowerBound₂ from the unitary group result on surjectivity and the lambda bound.
+51 fit J lambda,join,separation apply Combine this lower bound with the joined theta, matching and separation data to prove that the constant function fits.
+53 convergence F inputs apply Obtain twisted Weil convergence from the unitary Siegel set and theta inputs.
+53 matching G inputs apply Use real Howe duality with theta agreement and local matching to obtain the twisted local matching statement.
+54 integrals H inputs apply Obtain twisted square theta integral agreement from the same theta model inputs.
+52-54 evaluation L join,separation,convergence,matching,integrals pick Choose CF1 so every grid parameter at least CF1 satisfies EvLgG, using both the original and twisted theta statements.
+55-56 functional M fit pick Choose CF0 before the extension data so the functional linkage holds at every parameter at least CF0 subject to the list witness and openness hypotheses.
+57 common - evaluation,functional pick Fix a single parameter t = max CF0 CF1 for both the evaluation grid and the functional condition.
+57 ev - common,evaluation apply Use CF1 ≤ t to obtain EvLgG for GridA t.
+58 initial N common apply Derive the open parameter statements for the dependence parameters at hL and t.
+59-61 forget - common project Dropping the grid property and the origin data from a strengthened witness x gives the list witness x.1.1 at t.
+59-61 monotone O forget apply Use this pointwise forgetful map to obtain transport of linked rows and open statements to the strengthened extension with fixed SExt.none and closed geometry.
+62 opened - initial,monotone apply Apply only the openness implication of the transport pair to obtain openness on the grid extension.
+63-64 list - common project Project x.1 from each origin witness to exhibit the list extension required by the functional theorem.
+63-64 funrow - functional,list,opened apply Specialize the functional estimate using CF0 ≤ t, the origin extension, the list witnesses and openness on its grid strengthening.
+65-67 law - common project Project x.1.1.1 from a grid witness to obtain the law witness beneath the origin and list data.
+65-67 covol P law,opened,inputs apply Use the supplied covolume bound and the representation and ray class inputs with openness to obtain the linked third place covolume statement.
+68 norm - inputs,common apply Specialize the universal closed norm linkage at t on the original dependence parameters.
+68 finish Q rational,ev,norm,funrow,covol apply Combine row rationality, grid evaluation, original norm linkage and both strengthened linkages at t to obtain a proof of Nonempty for the definite side hypothesis type.
+1132084
+21-22 inputs - - contract Keep the self intersection, deformation, quoted, Hodge, height and deep inputs together with deep goodness, size, cover degree and flat degree.
+22 short C inputs apply Use the Hodge hypotheses with deep goodness, size and flat degree for short generators with one controlled logarithmic bound across components for each admissible weight.
+22 toroidal - inputs project Select the integral Siegel toroidal hypothesis from hH and the fan and Lie seminegativity hypotheses from hX.
+22 geometry D toroidal apply With deformation, quoted, Hodge, deep goodness and size inputs obtain component goodness, birationality and (1−ρ)·dg ≤ delPrime.
+22 reference F inputs apply Obtain the reference weight condition from the Hodge, deep goodness, size and flat degree hypotheses.
+22 sections G inputs apply For each admissible weight obtain cc ≥ 0 with lenT·cc ≤ C·unitE before choosing component sections and local bounds of cost at most cc.
+22 multiplicity E reference,sections apply Combine the reference weight and the carrying sections with integral and archimedean bounds to obtain the multiplicity condition with a common cost bound.
+22 host I - forward Supply HostNAlt for every real M, retaining the universal quantifier for the budget argument.
+22 numerator A - forward Supply the lift weight numerator estimates used to control the weight gap.
+22 budget H host,numerator,inputs apply Combine both numerical inputs with size to bound the number of distinct prime factors by 15 and control the nonnegative error and weighted height costs after multiplication by lenT.
+22 finish B short,geometry,multiplicity,budget,inputs apply Apply the mean bound theorem with the uniform MeanAll constant from hD, the volume and Hodge hypotheses, deep goodness, size and cover degree to obtain HeightCondition including the lower bound on the component mean.
+1133333
+23-24 inputs - - contract Fix the quoted, Bertini, height comparison and slope statements and an arbitrary number field, geometric datum X, Λ₀ and height h.
+25 chow - inputs pick Open the height witness to obtain a positive degree dd, a Chow form f and its height identity.
+26 bertini - chow pick Apply Bertini with the geometric and birational hypotheses to identify dd with X.del and choose a nonzero Q whose nonvanishing implies simplicity over number fields.
+27 system D inputs apply Turn GeoHyp into the lattice system hypotheses for sysOf X Λ₀.
+28 flat E bertini apply Use the quoted filtration result to get flatness for every F section outside the zero locus of Q.
+29 irred C chow apply Descend irreducibility of the mapped Chow form to irreducibility of f over F.
+23-47 tower A inputs context The integer ring, field and section space carry an implicit scalar tower, whose exact insertion is not named in the slope calculation.
+30 slope - system,flat,irred,tower apply Apply the slope estimate using dd ≥ 1, multihomogeneity, irreducibility and Q ≠ 0 to obtain positive top rank and ClaimS at the normalized form height.
+31-32 rank B inputs rewrite Identify the rank of the top inclusion range with X.d using the finrank identity and the inverse direction of finrank preservation by inclEquiv.
+33-36 isometry - inputs rewrite Give the inclusion range the Hermitian form pulled back by the inverse equivalence so the two squared norms of every linear combination agree.
+34-37 degree F isometry rewrite Apply degree invariance to the finitely generated top lattice under this equivalence to identify the system degree with X.degM X.T.
+38 tie - system,chow project Reconstruct the height witness, specialize the height comparison to exponent one and scalar one, and take its lower inequality.
+39 transport - slope,rank,degree rewrite Rewrite the rank and degree in ClaimS to the original data, retaining the determinant inequality without using the separate rank positivity conclusion.
+40-41 delta - bertini rewrite Reverse the Bertini degree equality and simplify integer and real casts so the goal has degree dd.
+42-44 sizes H system,chow bound Check D ≥ 1, D+1 ≤ T, n ≥ 1, Λ ≥ 1, β ≥ 1 and dd ≥ 1, casting the geometric lower bound on n.
+45-47 normalized - tie bound Simplify the unit scalar and exponent to obtain h−(log n+1)/2 ≤ ht(f)/((D+1)dd).
+42-47 finish G transport,delta,sizes,normalized apply Convert ClaimS at the normalized Chow height into HSClaimS with constant 26 at h using the lower comparison and log Λ₀.
+1133880
+19 quoted - - contract Retain the same quoted results for both the number field Bertini theorem and the explicit geometric estimate.
+20 bertini B quoted apply Obtain BertiniNF from the quoted results.
+20 product D - forward Supply the product and scalar height laws in HtMul.
+20 tie C product apply Derive the normalized Chow form height comparison and its logarithmic lower bound from HtMul.
+20 slope E - forward Supply the top lattice slope estimate assuming flatness away from a nonzero hypersurface equation.
+20 finish A quoted,bertini,tie,slope apply Instantiate the explicit arithmetic Hilbert–Samuel theorem with these three inputs and the original quoted results to obtain GeoBound.
+1133905
+26-27 inputs - - contract Fix the component Z, the ready modification, both cusp frames, section, constants and geometric hypothesis at Λ₀ for a single datum.
+28 presentation C inputs apply Present the Hermitian system by the component at weight u₁, obtaining both a dimension identity and the presentation used for the image.
+29 bir - inputs project Extract birationality of this datum from its geometric hypothesis.
+26-37 fields AB inputs context The coefficient number field and scalar tower for the submodule enter implicitly, with no named application specifying each instance insertion.
+30 degree D presentation,bir,fields rewrite Identify the integer cast of the image degree with the tuple invariant del using the quoted results and the second part of the presentation.
+31 height G presentation,bir,fields apply Use that the field is totally complex together with geometry, birationality and the same presentation to show that the image height satisfies the tuple height predicate.
+32 estimate H height apply Apply the arithmetic Hilbert–Samuel bound at Λ₀ with this height witness to obtain the estimate in the tuple variables.
+33 top I inputs rewrite Specialize the lattice degree identity at j = P.T to replace the top degree by the component degree at the terminal weight.
+34 dimension - presentation project Read the equality D = dimFlag from the first part of the component presentation.
+35 numbers F inputs project Extract T, n, Λ, β, ΛD and ΛT from the numerical identities, leaving the auxiliary J field unused.
+36 rank E inputs rewrite Replace the datum rank d by the dimension of the cusp space at weight P.wt P.T.
+36-37 finish - estimate,degree,top,dimension,numbers,rank rewrite Reverse the image degree equality, substitute the terminal rank and degree, frame size, dimension and constants, and simplify the degree cast to obtain the component claim with log Λ₀.
+1133907
+33-43 inputs - - contract At a fixed good cover and component use a large weight path good through T, nonnegative PP and κ, two cusp frames, unit lower bounds on Λ and β, frame and Bergman estimates and both birationality statements.
+44-49 spans - inputs contract Keep separate the level zero spanning family bounded by exp(D·PP·(κ/T+1)) and the families for each i ≤ T bounded by exp(PP·κ), where D is the flag dimension.
+53 choice C inputs pick Use the geometric and generation hypotheses, field degree condition and goodness along the weight path to choose one toroidal flag, modification, canonical identification and readiness witness.
+54-55 constants - inputs pack Since PP·κ ≥ 0, take both ΛD and ΛT equal to exp(PP·κ) ≥ 1 with Λ and β as given and auxiliary J set to zero.
+56 section - choice pick Use the zero section of the chosen line bundle throughout.
+33-76 fields AB inputs context The host CM field and coefficient number field instances support the flag and component expressions implicitly, with no named invocation locating their individual insertions.
+57 first D choice,fields apply Use the chosen modification and the first birationality hypothesis to prove generation by ratios at u₁.
+58 second D choice,fields apply Apply the same generation theorem to u₂ with the second birationality hypothesis on that modification.
+59 zeroexp - inputs bound The nonnegative exponent D·PP·(κ/T+1) gives the separate unit lower bound for Λ₀ = exp(D·PP·(κ/T+1)).
+60-61 family - spans pick For each i ≤ T take its own finite integral spanning family with the bound at every embedding.
+62 short E family,section,constants,fields apply Convert these spanning vectors to a short family for the ready datum at each i, retaining the bound exp(PP·κ).
+63-64 origin - spans pick Take the separately assumed spanning family at level zero with bound Λ₀.
+65 zeroshort E origin,section,constants,fields apply Apply the spanning conversion again at 0 ≤ T to obtain a short family at the level zero budget.
+66 dimension - choice bound Weaken D+1 ≤ T to D ≤ T to allow specialization of the uniform short family at D.
+68 atdim - dimension,short apply Use the short family at the flag dimension with bound ΛD.
+68 attop - short apply Specialize the same statement at T ≤ T with bound ΛT.
+67-68 hypothesis F first,second,zeroexp,zeroshort,atdim,attop,inputs apply Combine the ratio statements, frame and Bergman controls, unit lower bounds and all three short families to obtain GeoHyp at Λ₀.
+69 estimate H hypothesis apply Apply the component short basis theorem to this ready datum with the quoted results and the geometric hypothesis.
+70-72 rank - choice rewrite Unfold the terminal lattice rank and use goodness at T to identify its span with the full cusp space, giving the finrank equality.
+73 logarithm - estimate rewrite Simplify log Λ₀ to D·PP·(κ/T+1) in the component bound.
+74 positive G choice,section,constants bound Cast the geometric inequality 1 ≤ n to obtain the real lower bound for the first frame size.
+74-76 finish - rank,logarithm,positive pack Pair the frame size bound with the component estimate after rewriting the target terminal rank to the cusp space dimension.
+1133912
+84 parameters - - contract Under deep goodness, size and flat degree quantify n, Λ, β, ΛD, ΛT and J separately for each component after fixing the cover and its weight path of length T = lenT.
+84 logs - parameters contract Require the first five parameters to be at least one, log n, log β and log dg at most PP, log Λ at most PP·(κ/T+1) and log ΛD and log ΛT at most PP·κ.
+84 cost - parameters contract Require only the upper bound J ≤ 4(D·PP·(κ/T+1)+T·PP)+2·PP·(κ/T)·D for D the flag dimension and κ = kap.
+84-85 finish A logs,cost forward Forward the single result giving these budgets and HSClaimS 26 for the initial component degree and height and the terminal rank and degree, with the tactic alternatives all naming the same supplier.
+1133929
+128 premise - - contract Keep cover degree and share alongside deep goodness, size and flat degree under the geometric, Hodge and quoted hypotheses.
+128-129 finish A premise forward Forward the single component estimate theorem yielding CoverHeightSum, with A > 0 and R ≥ 0 satisfying A·log(max A 1)+R ≤ C·unitE before the degree bound for every component at each admissible weight.
+1133961
+11 premise - - contract Retain deep goodness, size, degree, share, the two height conditions and the comparison of the summed component degrees and ranks with the cover slope.
+11-12 finish A premise forward Forward the same seven inputs to the one cover theorem yielding −C·unitE ≤ μ at uM with C ≥ 0 uniform over the eventual good covers.
+1138088
+39-41 inputs - - contract Fix the volume, covering, Hodge, height, deformation, quoted and deep hypotheses for the family covolume estimate.
+42 siegel - inputs project Take the integral Siegel toroidal input from the height hypotheses.
+43 fan - inputs project Take the toroidal fan hypothesis from hX.
+44 lie - inputs project Extract the semiabelian Lie seminegativity input from hX.
+45 gram A inputs apply Obtain the Gram condition, finite generation of the full lattice, nonzero good lattice and required weight goodness from the Hodge inputs.
+46 size B - forward Supply the size bounds including 1 ≤ b ≤ unitE, control of mainT and the existence and parameter inequalities for admissible weights at interior levels.
+47 measure C inputs apply Obtain for each embedding a positive comparison factor between the two norms with absolute logarithm bounded by C·unitE.
+48 anchor D - forward Supply control of the discrepancy between mainT and the anchor sum together with the bounds on the absolute anchor terms and the dimension cost.
+49 existence E inputs apply Use the Hodge hypotheses to get a good cover at each interior index i+1 < m.
+50 good G siegel,fan,lie,inputs apply Use deformation, quoted and Hodge results with the toroidal and Lie hypotheses for the required good weights, positive rank and finite nonempty component set on every good cover.
+51 flatdegree F inputs apply Obtain the flat line degree condition on good covers from the Hodge hypotheses.
+52 degree H good,size,flatdegree,siegel,fan,lie apply Use the geometric inputs and cover conditions to obtain a common δ > 0 for each admissible weight with δ ≤ dg(Z) ≤ δ/(1−ρ) across components.
+53 share I good,size,flatdegree,degree,siegel,fan,lie apply Obtain the component comparison (1−zed)·rkC ≤ binT·dg ≤ rkC using the degree condition and the same cover hypotheses.
+54 height J inputs,good,size,degree,flatdegree apply Bring in the volume, height and deep hypotheses for the component height condition, including the lower bound on the mean and the three nonnegative error allowances.
+55 estimate K good,size,flatdegree,degree,share,siegel,fan,lie apply Obtain the Hilbert–Samuel component degree lower bound with common A > 0 and R ≥ 0 satisfying A·log(max A 1)+R ≤ C·unitE.
+56 sums M good apply Use deep goodness to bound twice the ratio of the summed component degrees to summed ranks from above by the cover slope at uM.
+56 uniform L good,size,degree,share,height,estimate,sums bound Combine both height statements with the sum comparison and the size and component controls to get −C·unitE ≤ μ(uM) uniformly on good covers.
+57 terminal O gram,anchor apply Use the Hodge, Gram and anchor conditions to bound μCore from below by −mainT−C·unitE at the terminal index i+1 = m.
+57 ring P gram,good apply Obtain the deep lattice slope minus 2b as a lower bound on μCore.
+57 maps Q gram,good,size,flatdegree,siegel,fan,lie apply Use the geometric and cover data to obtain jointly injective maps into the deep space preserving lattice membership, with squared norm sum bounded by exp(2b) times the input square and a rank constraint.
+57 rank R good,size,flatdegree,degree,share,siegel,fan,lie apply Bound the positive shift rank by 1+b/(PP·κ) times the negative shift rank using degree and share.
+57 generators S gram,good,size apply Obtain vectors of the deep lattice bounded by exp(PP·κ) at every embedding whose field span contains that lattice.
+57 flat T good,flatdegree,anchor apply Compare the negative shift slope from below with μ(uM)−mainT−C·unitE using the flat degree and anchor estimates.
+57 low N size,terminal,existence,good,ring,maps,rank,generators,flat,uniform bound Combine the terminal estimate with the interior cover data and the uniform slope lower bound to obtain −mainT−C·unitE ≤ μCore at all levels.
+58 recursive V gram apply From the Gram condition bound the normalized log covolume above by the negative good lattice slope.
+58 truncation W inputs apply Obtain an idempotent orthogonal truncation preserving the type lattice after scaling by the group order, with twice its log order at most b.
+58 green - inputs project Extract Green cuspidality from hX for the exceptional rank estimate.
+58 bad X green,gram,existence,good,size,flatdegree,degree,share,siegel,fan,lie bound Use the geometric and cover inputs with Green cuspidality to bound the bad rank by 3·exp(−x^(ez/7)) times the type rank.
+58 lambda Y gram,measure bound Use the Hodge, Gram and measure inputs for an upper bound x^A·b on the full lattice maximal slope.
+58 rational a inputs apply Identify the type lattice with the integral span of the vectors in both the ambient lattice and the type subspace.
+58 core Z gram,measure,rational bound Combine rationality, Gram and measure to bound the type lattice slope from below by μCore−C·unitE.
+58 finish U gram,recursive,truncation,bad,lambda,size,core,low apply Assemble the eight lift conditions to obtain a family threshold C₀ ≥ 0 such that eventually at all eligible points the L3 upper bound on normalized log covolume holds at every level for every C ≥ C₀.
