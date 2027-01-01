@@ -2,6 +2,8 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+[Review 39](guide39.md) reviews all 221 further calls, tracks two additional methods with earlier applications and gives a [simultaneous flag test](incidence39.md) and [single-level lifting criterion](adic39.md). [Reproduce the review](replay39.md).
+
 [Review 38](guide38.md) reads 81 suppliers at their consumers, locates the first meetings of all 3,240 pairs and tracks 64 additional candidates separately. [The G31 rank calculation](extrema38.md) retains attained extrema. [Reproduce the tests](replay38.md).
 
 [Review 37](guide37.md) traces 218 declarations to their original consumers and adds six comparable uses. [The G31 projection](owners37.md) and [the G14 orbit count](orbits37.md) refine the reconstruction. [Reproduce the results](replay37.md).

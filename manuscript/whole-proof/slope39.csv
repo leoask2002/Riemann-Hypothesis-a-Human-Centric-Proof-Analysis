@@ -1,0 +1,77 @@
+supplier,user,lines,role,inference,limit
+1143646,1143840,71-71,field,Place the principal fibre bound ninth in Top.Given between GAGA and PB.Inputs.,A projection past that position can mention its type without using the estimate.
+1143646,1144164,35-35,alias,Define Prov.LemmaS by the very same slope statement.,This supplies no second proof.
+1143646,1145759,94-97 114-121 126-143,proof,Use short vectors after base change and the key degree estimate to prove the logarithmic cap with constant C+2.,Both returned conjuncts reuse hS. Principal polarization and metric compatibility matter.
+1143646,1146236,24-24,insert,Fill the ninth slot with the first projection of the large degree line implication.,Implicit slot. The line theorem and remaining inputs come separately.
+1143646,1166363,92-92,bypass,Take N1c for moduli nonemptiness in the maximal point argument.,Implicit in Given. Finiteness uses Noetherianity.
+1143646,1167278,51-51 59-59,bypass,Take ResK for coordinates after finite field extension in the cover construction.,Implicit in Given. The Weil input remains separate.
+1143646,1169395,161-163,bypass,Take PB.Inputs to promote local analytic bounds to an inverse.,Implicit in Given. The entire package also goes to local_bounds.
+1143646,1169846,89-89 98-98 100-100,bypass,Take N1c for uniformizations at the embedding and its conjugate.,Implicit in Given. Neither branch evaluates a slope.
+1143646,1169944,149-149 174-176 191-191 196-196,bypass,Take N1c to transfer period lattices and fibre ranks across both embedding cases.,Implicit in Given. Rank comes from the period calculation.
+1143646,1169992,250-250,bypass,Take ResK and supply Given for the interior lattice used to read frame values.,Implicit in Given. No maximum comparison here.
+1143646,1170477,104-104 110-110,bypass,Take N1c to choose the analytic family for base uniformization.,Implicit in Given. The local sheet data are separate.
+1143646,1170572,62-62 65-65,bypass,Take ResK for interior lattice data and use the frame values on this side.,Implicit in Given. The frame premise receives the package too.
+1143646,1170581,57-57 62-62,bypass,Take PB.Inputs for the antisymmetric degree polynomial in gap positivity.,Implicit in Given. The degree sign needs separate geometry.
+1143646,1170601,214-214 236-238,bypass,Take PB.Inputs for nef polarization and combine with gap positivity to obtain a section.,Implicit in Given. Positivity and the lattice degree identity are separate.
+1143646,1170729,42-43 49-49,bypass,Use ResK for reference geometry and pass Given for the inverse and effective section.,Implicit in Given. No local use of the slope bound.
+1143646,1173719,21-21 23-23,bypass,Project FarguesHodgeTate for free root line weight bounds in model nefness.,Implicit in Given. Freeness is still required.
+1143646,1174365,179-181 206-206 208-208,bypass,Project FarguesHodgeTate and PB resolution for sandwiches and real tower data.,Implicit in Given. Nefness enters through a separate call.
+1143646,1177285,53-53 58-58 80-80 102-102 113-116,apply,Specialize the cap on a principal extended Hodge fibre and enlarge the constant for the metric comparison.,"Also needs kernel vectors, rank, surjectivity and norm bounds."
+1143646,1177592,78-78 81-81 88-88,relay,Pass the explicit slope hypothesis into the compactified Lie metric bound and specialize its output at the fibre.,The root flag data and field extension remain separate.
+1143646,1177752,33-33 41-46,relay,Extract the ninth field as hsl and pass it to root_model_flag_height for I5.,I6 uses the reference directly. The flat unit is separate.
+1143646,1177760,24-26 29-29,bypass,"Take ResK, FarguesHodgeTate and GAGA for flatness and sandwiches and pass Given to the joint I5 and I6 theorem.",The ninth field is used downstream for I5 only.
+1143646,1178948,15-15 25-25 28-28,bypass,Take PB.Inputs for comparison on the tied square model.,Implicit in Given. The tied model is obtained separately.
+1143646,1179989,50-50 81-81,bypass,Use N1c twice for family periods on the two local charts.,Implicit in Given. No height bound is applied.
+1143646,1180005,52-52,bypass,Use N1c to get a holomorphic period family for the immersion argument.,Implicit in Given. Immersion needs a separate derivative argument.
+1143646,1180017,119-119 146-146 163-163 168-168,bypass,Use N1ab for a family extending the fixed level and pass Given for period and immersion estimates.,Implicit in Given. The base metric needs the other chart data.
+1143646,1180306,57-58 61-61 65-66 83-83 88-88,bypass,"Use ResK and PB.Inputs for the base, boundary dimension and flag cover realization.",Implicit in Given. The metric is supplied separately.
+1143646,1180307,24-25,bypass,Use PB.Inputs with antisymmetry and agreement on the square to obtain I8.,Implicit in Given. The square also receives Given.
+1143646,1181273,199-199 203-203 215-215,bypass,Take numerical Segre and PB.Inputs for linking models across levels with convergence.,The ninth slot is discarded. Lattice flag bounds are distinct hypotheses.
+1143646,1181631,24-26,bypass,Use PB.Inputs for convergence in the vector bundle proof of PropA.,The ninth slot is skipped. Comparison and twisting remain separate.
+1143646,1182015,84-90,bypass,"Use PartI, ResK and GAGA to compare flat frames with prescribed period data.",The tail containing the slope field is discarded. Degree uses FlatDegree.
+1143646,1182353,38-38 41-42 52-52,bypass,Take FarguesHodgeTate and PB.Inputs for the flat Hodge line and its degree.,The ninth slot is discarded. The norm data come separately.
+1143646,1182365,92-92 94-94,bypass,Use N1c to choose the uniformization supplying periods over the component.,Implicit in Given. No numerical slope estimate here.
+1143646,1184111,392-392 399-400,bypass,Project ResK for the base of a global normal crossings chart.,Implicit in Given. A separate Weil input supplies projective geometry.
+1143646,1184208,92-92,bypass,Use ResK for integrability in the pushforward comparison proving volume equality.,Implicit in Given. Sheet counts and local volumes remain necessary.
+1143646,1184289,70-70 84-84,bypass,Take resolution from Given to pass to a smooth open in one sheet.,The entire later tail is discarded. No degree cap here.
+1143646,1184747,47-47 49-49 82-82 85-85,bypass,"Use PB.Inputs for proportionality, the test class and the projection formula.",Implicit in Given. The mass comparison is separate.
+1143646,1184955,56-56,bypass,Use ResK and Given for an interior Riemann lattice giving the weight data.,No specialization of the ninth field.
+1143646,1185161,324-325,bypass,Use ResK and Given for interior lattice data underlying the boundary chart uniformization.,No direct estimate on the Hodge fibre.
+1143646,1187058,235-235 237-238,bypass,Use metric locality in PB.Inputs for both regularizations of the arithmetic limit.,Implicit in Given. Equality comes from the common limit.
+1143646,1187125,29-29 32-32 36-36,bypass,Use ResK for geometric degree identification after comparing regularized heights.,Implicit in Given. The model comparison is a separate call.
+1143646,1187410,72-73 90-90 154-154 165-165,bypass,Use PB.Inputs and ResK for the common analytic model and two metric locality steps.,Implicit in Given. The common geometric data are separate.
+1143646,1187467,73-73 160-160,bypass,Take FarguesHodgeTate for the sandwich and pass Given into the metric comparison.,No direct use of the maximum slope field.
+1143646,1187585,40-40 44-44 48-48 52-52,bypass,Use PB.Inputs for proportionality before identifying the test polynomial with the slope expression.,Implicit in Given. This intersection slope is a different quantity.
+1143646,1188032,98-98 100-102,bypass,"Take homomorphism extension, resolution, GAGA, PB and analytic inputs for the final intersection estimate.",The ninth slot is discarded. The model comparison is upstream.
+1143646,1190302,76-76 100-100 117-121,bypass,"Take PB, Hilbert–Samuel, height and perturbation inputs for the tower chain. Pass Given to I5.",The ninth slot is discarded locally but supplies a premise within I5.
+1143646,1190561,50-50,bypass,Take FarguesHodgeTate for a sandwich at primes in the integral point comparison.,Implicit in Given. This controls lattice membership.
+1143646,1190663,84-85 156-164 212-214,apply,"Extract the ninth field, bound the principal quotient fibre and enlarge the constant for the eigenspace sum.","Also uses saturation, rank bounds and signed degree comparisons."
+1143646,1190685,34-34 38-38,bypass,"Take PartI, N1ab, resolution and GAGA to handle the flat point of principal sign.",The tail containing the slope field is discarded.
+1143646,1190795,34-34 40-40,bypass,Use ResK for the Lie metric height bound and N1ab and PartI to extend the signature.,This metric bound does not specialize SlopeBoundSt.
+1143646,1191292,61-61,bypass,Take FarguesHodgeTate to bound root weights in the block nefness argument.,Implicit in Given. The free prime condition remains.
+1143646,1191350,29-29 34-34 87-87 90-90,bypass,Use PB.Inputs for degree scaling and coordinate reindexing on the signed cover.,Implicit in Given. Block nefness is supplied separately.
+1143646,1191356,24-25,bypass,Use PB.Inputs to obtain positivity from the full intersection system and the upper comparison.,Implicit in Given. The upper estimate also receives Given.
+1143646,1195351,40-43 48-50,bypass,"Take resolution, FarguesHodgeTate, GAGA and PB for the tower and volume package.",Implicit here. Passing Given onward preserves both real slope applications.
+1143646,1195361,16-18,discard,"Destructure Given from the external inputs, bind _hSlope and leave it unused.",The large degree line premise is sent to the final theorem separately.
+1143646,1195806,281-281 285-285 301-301,bypass,Use PB.Inputs to obtain a section by nefness alongside strict weight growth.,Implicit in Given. The small basis construction needs further estimates.
+1143646,1195831,19-21 28-28,bypass,Extract PB degree data to check generic nefness for the Riemann–Roch count.,The ninth slot is discarded. NefRR is an independent premise.
+1143646,1196256,286-286 297-297 331-335 342-342 363-363,bypass,Use PB.Inputs for nefness and geometric degree in the comparison with section growth.,Implicit in Given. Small bases and section counts enter separately.
+1143646,1197022,35-35 47-47,bypass,Project semiabelian homomorphism extension for pullback over a complete DVR.,Implicit in Given. The triangular eigenspace basis needs the integral point.
+1143646,1197055,209-209,bypass,Take FarguesHodgeTate for a sandwich in the Lie eigenspace dual calculation.,Implicit in Given. No logarithmic estimate here.
+1143646,1197217,32-32 73-73 122-122,bypass,Project semiabelian homomorphism extension for two integral frame comparisons.,Implicit in Given. The complete DVR data remain necessary.
+1143646,1197392,91-91 106-106,bypass,Use N1ab and N1c to produce component laws for good datum parameters.,Discard the tail containing the slope bound.
+1159262,1188299,135-135 168-171 191-193 209-218,proof,Combine wall smallness with antisymmetric perturbation to choose one pair of correction functions per large B.,Uses positive total volume and both I8 and I9. The monomial comes last.
+1159262,1188333,67-67 70-78 83-93,apply,Evaluate the same corrections on relabeled monomials and average to scalar corrections at the same error.,"Uses PropA transitivity, height invariance and degree symmetries for B at least two."
+1159262,1190259,28-28 38-38 43-44 49-53,relay,"Derive ThmB from wall control, use its averaged form en route to T2 and also return ThmB.",Test height and the base lower bound are independent inputs to the T2 step.
+1159262,1190302,118-121,insert,Pass the chain result hch.2.1 into the fourth field of VolumeTheoremX.,Implicit ThmB. Its constants stay inside the field.
+1159262,1195404,49-50,discard,Skip fields four and five of the volume result when selecting good level estimates.,Implicit ThmB. Its earlier use in obtaining the mean still matters.
+1159275,1190259,29-29 49-53,proof,Use proportionality and equal volumes to convert T2 to a component mean bound at the same constant.,"Weight, threshold and bad prime hypotheses remain."
+1159275,1190302,80-80 118-121,insert,Store the final mean estimate hch.2.2.2 with the shared T2 constant.,Implicit MeanSlope. The chain also needs volume equality.
+1159275,1195404,18-18 20-21 47-50,relay,Specialize the volume result at the chosen tower and retain h6 as MeanSlope.,Uses the actual prime count and component equivalence. No per-component bound follows.
+1159275,1197376,69-70 76-76 84-94 107-112,apply,"Apply the implicit mean field at the reindexed weight and floored cutoff, then reindex the component sum.",The uniform norm estimate and level cost still enter separately.
+1159276,1190302,73-73 76-81 112-121,proof,"Assemble VolumeTheoremX from proportionality, volume equality, the base bound and the four chain outputs.",The outer constant precedes all models and towers. ThmB has internal constants.
+1159276,1195351,38-38 46-50,insert,Pair good tower existence with the independent application of volume_theorem_of_inputs.,The two clauses have different geometric assumptions and quantifiers.
+1159276,1195361,14-14 16-19,relay,Reconstruct the pair including VolumeTheoremX from external statements through the right final theorem.,No particular tower is selected here.
+1159276,1195404,18-21 29-31 47-50,apply,Choose the volume constant before the level and specialize to a global model and good tower.,The component equivalence and bad set identity need separate proofs.
+1159276,1197376,54-58 69-70,relay,Pass VolumeTheoremX into good level selection to obtain the constant and tower used for MeanAll.,The good tower existence statement and intersection system enter separately.
+1159276,1197420,22-25 55-58,relay,"Pass the volume statement with tower existence to the component laws bound, then specialize at the good datum.","The prime count, embedding norms and uniformizations remain separate."

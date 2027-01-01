@@ -1,0 +1,16 @@
+supplier,user,lines,role,inference,limit
+1001990,1001991,259-260,forward,Return the base-change theorem unchanged.,The open-literature binder is unused in this proof.
+1032539,1032584,277-282 297-306,reverse,Use transport at 1/n then identify a unit from equality of Weber values and correct the idele diagonally.,The input has discriminant below minus four and a standard-open representative. Uniqueness is discarded.
+1032539,1032586,239-245 255-260,forward implication,Transport all torsion points under the congruence subgroup and separately compare j by uniformization.,Uses existence and compatibility. No uniqueness or recovery of the subgroup occurs.
+1161371,1161436,156-167,integrality,Convert group-like divisibility to integral character values for the scaled functional and hence bounded powers.,The primitive-defect bound and norm comparison are additional inputs.
+1269155,1269230,107-107,premise,Place the odd-degree rank bound as a premise after the chain statement.,This definition produces no estimate.
+1269155,1269252,170-174,dispatch,Pass hB to the upper estimate together with the same chain input used for theta and class data.,Only the upper branch directly consumes hB.
+1269155,1269886,21-23 48-55,rank,Introduce hO through SUpperOf and apply it to the zSeq span at the common rank n in rankCount_mod.,The prime-power map is evaluated at lev l n k. Rank at the original n and finite torsion at the enlarged rank have separate roles.
+1269155,1272146,28-31,dispatch,Pass hB to lemmaK_of_steps with all twenty-one step proofs.,The theorem remains conditional on hB and three duality or finiteness inputs.
+1270962,1272873,15-21,exactness,Supply augmentation and both exactness statements to the finite generation shift.,The orbit and stabilizer hypotheses enter separately.
+1271036,1272873,17-23,stabilizer,Use the common power of three for every required stabilizer in the same finite generation shift.,This caller asks for finite generation. The torsion size argument occurs elsewhere.
+1271037,1271985,78-79 108-117,quantitative,Use both finiteness and the logarithmic torsion estimate in obtaining constant 24.,The numerical step also needs orbit and stabilizer bounds within the rank and degree range.
+1357864,1358468,83-87,induction,Convert indCs to the induction input of rank-four automorphy in SeedIVAlt.,Two lifts and the remaining rank-four data come from separate inputs.
+1388579,1394693,45-45 53-63 71-78,reuse,Move both auxiliary places before applying hG. A fixed base gives r and the moved witnesses are then compared separately at each place.,The two conclusions at the coefficient prime may start with different representations. Comparison via hr matters.
+1388579,1395683,13-15,dispatch,Specialize seedFinOdd_of with the supplied comparison and transport facts and leave the geometric input variable.,No compatibility of the geometric witnesses is proved in this wrapper.
+1388579,1396967,27-28,dispatch,Obtain SeedFinOdd from geo and pass it with congruence and lifting data to coreAll_of and rest.,The resulting row still depends on up and the separate congruence construction.
