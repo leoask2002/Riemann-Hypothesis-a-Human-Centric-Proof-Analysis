@@ -1,0 +1,126 @@
+file,record,id,source_grade,target_hits,consumer_hits,stages,reading,limit
+additional-uses.csv,1,V08,W,,,,outside,
+additional-uses.csv,2,V09,C,,,,outside,
+additional-uses.csv,3,G13 J14,C,,,,no overlap,
+additional-uses.csv,4,J12,C,p238746,c238747 p238747,238747.arithmetic,part,Enlarging the summation range enters through the monotonicity input.
+additional-uses.csv,5,J12,C,p238746,c240310 p240310,240310.specialize,part,"Same monotonicity, separate application. Does not supply the scale identification."
+additional-uses.csv,6,Audit covers,W,,,,outside,
+additional-uses.csv,7,Audit covers,W,,,,outside,
+antecedents-eighteen-uses.csv,1,A16,W,,,,no overlap,
+antecedents-eighteen-uses.csv,2,D06,C,,,,outside,
+antecedents-eighteen-uses.csv,3,D08,C,,,,outside,
+antecedents-eighteen-uses.csv,4,D10,W,,,,outside,
+antecedents-eighteen-uses.csv,5,D50,W,,,,outside,
+applied-uses.csv,1,G31 J20,trade-off only,,,,no overlap,
+applied-uses.csv,2,G31 J20,same lineage,,,,no overlap,
+applied-uses.csv,3,G31 J20,conditional control,,,,no overlap,
+applied-uses.csv,4,C04,W,,,,no overlap,
+applied-uses.csv,5,C07,C,,,,no overlap,
+applied-uses.csv,6,C16,W,,,,no overlap,
+applied-uses.csv,7,61281,W for binary product,,,,no overlap,
+applied-uses.csv,8,61281,W for binary product,,,,no overlap,
+budget-fifteen-uses.csv,1,1336198,C,,,,no overlap,
+c13-uses.csv,1,C13,C,,,,no overlap,
+cases-seventeen-uses.csv,1,1295384,C,,,,no overlap,
+character-uses.csv,1,229708,W,,,,no overlap,
+character-uses.csv,2,229706,W,,,,no overlap,
+character-uses.csv,3,229709,C,,,,no overlap,
+character-uses.csv,4,229709,C,,,,no overlap,
+classes-seventeen-uses.csv,1,88007,C,p88007,,1038944.types,context,Normality of the closure is an implicit input. Its exact insertion point is unresolved.
+classes-seventeen-uses.csv,2,1365145,C,,,,no overlap,
+column-eighteen-uses.csv,1,G31 J20,C,,,,no overlap,
+copy-sixteen-uses.csv,1,733333 plus four inputs,C,,,,no overlap,
+copy-sixteen-uses.csv,2,733333 plus four inputs,C,,,,no overlap,
+cutoff-uses.csv,1,Audit cutoff,C,,,,outside,
+dual-eighteen-uses.csv,1,1038792,C,,,,no overlap,
+dual-eighteen-uses.csv,2,1038914,C,,,,no overlap,
+earlier-seventeen-uses.csv,1,J10,C,p238732,c240310 p240310,240310.field,part,Field characters from the subgroup. Consumer lines alone would assign this too late.
+earlier-seventeen-uses.csv,2,J10,C,,,,no overlap,
+earlier-seventeen-uses.csv,3,J10,C,,c240310 p240310,240310.analytic,nearby,The character intersection is further upstream. The consumer does not exhibit it.
+earlier-seventeen-uses.csv,4,J24,C,,,,no overlap,
+earlier-seventeen-uses.csv,5,J25,C,,,,no overlap,
+end-combined-uses.csv,1,J26,W,,,,no overlap,
+end-combined-uses.csv,2,J24,C,,,,no overlap,
+end-combined-uses.csv,3,J24,C,,,,no overlap,
+end-combined-uses.csv,4,J25,C,,,,no overlap,
+exterior-eighteen-uses.csv,1,G13 J14,C,p1361202,c1361203 p1361203,"1361203.sum,1361203.again",part,Product divisibility via congruences inside the supplier used twice.
+exterior-eighteen-uses.csv,2,G13 J14,C,p1361202,c1361203 p1361203,"1361203.sum,1361203.again",part,Coprime powers in a polynomial ring inside the same supplier comparison.
+exterior-eighteen-uses.csv,3,G13 J14,C,p1361202,c1361203 p1361203,"1361203.sum,1361203.again",part,Product divisibility for first powers only.
+exterior-eighteen-uses.csv,4,G13 J14,C,p1361202,c1361203 p1361203,"1361203.sum,1361203.again",part,Log of the prime-power product. Full support in the earlier example.
+exterior-eighteen-uses.csv,5,G14 J14,C,c1359914 p1359914,c1359915,"1359914.base,1359914.exceptional,1359914.local",part,Split on the weight divisibility condition and retain complementary information. The later operation differs.
+further-uses.csv,1,G17 J16,C,c238747 p238747,c240310 p240310,238747.parameters,nearby,Selection is an input to the window argument. These lines do not prove a fibre estimate.
+further-uses.csv,2,G17 J16,C,c238747 p238747,c240310 p240310,238747.parameters,nearby,Earlier one-cell averaging does not imply the conditional window supply.
+g31-sixteen-uses.csv,1,G31 J20,C,,,,no overlap,
+host-eighteen-uses.csv,1,1359330,C,,,,no overlap,
+host-eighteen-uses.csv,2,620674,C,,p620732,968290.grid,nearby,Only the singleton variant in the new reduction. No primitive element test at this call.
+host-uses.csv,1,G13,C,,c1361234 p1361234,1361234.number,part,Positive integer controlling primary parts. Not the one-character argument.
+host-uses.csv,2,G13,C,,c1361234 p1361234,1361234.number,part,Common integer before testing primes. No fixed-kernel multiplicity control.
+host-uses.csv,3,G17 J16,C,c242365,c240310 p240310,242365.cutoff,part,Common maximum only.
+host-uses.csv,4,G17,C,c240310 p240310,c245421,240310.host,part,Use the same chosen object after uniform estimates. No varying host construction.
+host-uses.csv,5,J18,C,c968290,p968289,968290.volume,nearby,"Reference to an integral lattice, with no invocation of the volume estimate proved by the example."
+host-uses.csv,6,J18,C,c968290,p968289,968290.volume,part,"Volume using the same lattice, no grid comparison."
+host-uses.csv,7,J03,C,,,,no overlap,
+host-uses.csv,8,J-frame,C,c240310 p240310,c245421,240310.ranks,part,Equality transfer at the selected object. Here the data are richer.
+host-uses.csv,9,J-frame,C,c240310 p240310,c245421,240310.ranks,part,"Equality of the base to reuse a fibre object, without the arithmetic outputs."
+j26-second-uses.csv,1,J26,W,,,,no overlap,
+lattice-uses.csv,1,G31 J20,C,,,,no overlap,
+lattice-uses.csv,2,G31,C,,,,no overlap,
+lattice-uses.csv,3,G31,C,,,,no overlap,
+lattice-uses.csv,4,G31,C,,,,no overlap,
+location-uses.csv,1,1470391,C,,,,no overlap,
+location-uses.csv,2,1470391,C,,,,no overlap,
+location-uses.csv,3,G24 substep,C,,,,no overlap,
+mesh-uses.csv,1,G17 J16 G31 J20,C,,,,no overlap,
+mesh-uses.csv,2,G17 J16,C,,,,no overlap,
+mesh-uses.csv,3,G17 J16 G31 J20,C,,,,no overlap,
+mesh-uses.csv,4,G17 J16,C,,,,no overlap,
+odd-sixteen-uses.csv,1,1380094,C,,,,no overlap,
+outside-uses.csv,1,C01,C,,,,no overlap,
+outside-uses.csv,2,C02,C,,,,no overlap,
+outside-uses.csv,3,C05,C,,,,no overlap,
+outside-uses.csv,4,C11,C,,,,no overlap,
+outside-uses.csv,5,G28,C,,,,no overlap,
+peer-uses.csv,1,J20,C,p1126398,c1133905,1133905.degree,part,Top intersection transport inside image degree. No arithmetic height or lattice bound.
+period-seventeen-uses.csv,1,G31 J20,C,,,,no overlap,
+period-uses.csv,1,G31 J20,C,,,,no overlap,
+period-uses.csv,2,G31 J20,C,,,,no overlap,
+prime-uses.csv,1,G02 J11,C,,,,no overlap,
+prime-uses.csv,2,G02 J11,C,,,,no overlap,
+priority-sources.csv,1,P01,constituent,,,,no overlap,
+priority-sources.csv,2,P02,constituent of reduction,,c1361234 p1361234,1361234.number,nearby,Exact order is used in the number input upstream. The label alone does not certify the orbit.
+priority-sources.csv,3,P03,constituent of reduction,,c1361234 p1361234,1361234.number,nearby,Repetition of a value upstream. Not the cardinality estimate on the orbit here.
+priority-sources.csv,4,P04,constituent,,,,no overlap,
+priority-sources.csv,5,P05,selection constituent,c240310 p240310,c245421 p245420,240310.point,part,One choice satisfying two tests. No arithmetic host supply.
+priority-sources.csv,6,P06,trade-off candidate,c143688,p143689,143688.total,trade,Multiplicity comparison only. The release also needs four separate estimates.
+priority-sources.csv,7,P07,trade-off candidate,c143688,p143689,143688.total,trade,Residue and analytic trade-off. Does not bound the four terms.
+priority-sources.csv,8,P08,constituent of local calculation,,,,no overlap,
+priority-sources.csv,9,P09,mixed origin dependency,,,,no overlap,
+priority-sources.csv,10,P10,dependency with shared antecedent,,,,no overlap,
+row-uses.csv,1,J09,C,,,,no overlap,
+second-uses.csv,1,G18,W,,p1268819,1388518.literature,nearby,Completion is upstream of the local parameter package. No comparison of the package.
+second-uses.csv,2,G50,C,,,,no overlap,
+second-uses.csv,3,R01,W,,,,no overlap,
+second-uses.csv,4,R02,C,,,,no overlap,
+second-uses.csv,5,R03,W,,,,no overlap,
+second-uses.csv,6,R04,C,,,,no overlap,
+second-uses.csv,7,R05,C,,,,no overlap,
+second-uses.csv,8,R06,C,,,,no overlap,
+second-uses.csv,9,R07,C,p1338114,c1363699,1363699.single,part,Length inside the supplied estimate. Does not combine the three one-character hypotheses.
+second-uses.csv,10,R08,C,p1338359,c1363699,1363699.single,part,"Tangent cohomology inside one input, without the rigidity and automorphy step."
+signed-uses.csv,1,G14 J14,C,,,,no overlap,
+signed-uses.csv,2,G14,C,,,,no overlap,
+signed-uses.csv,3,G08,C,,,,no overlap,
+signed-uses.csv,4,restriction,C,,,,no overlap,
+signed-uses.csv,5,G14 signs,C,,,,no overlap,
+slope-uses.csv,1,G31 J20,C,,,,no overlap,
+slope-uses.csv,2,G31 J20,C,,,,no overlap,
+slope-uses.csv,3,G31 J20,C,,,,no overlap,
+slope-uses.csv,4,G31,C,,,,no overlap,
+slope-uses.csv,5,G31 J20,C,,,,no overlap,
+transfers-sixteen-uses.csv,1,J24,W,,,,no overlap,
+transfers-sixteen-uses.csv,2,J25,C,,,,no overlap,
+transfers-sixteen-uses.csv,3,J02,C,,,,no overlap,
+transfers-sixteen-uses.csv,4,J02,C,,,,no overlap,
+transfers-sixteen-uses.csv,5,J01,C,,,,no overlap,
+wider-sixteen-uses.csv,1,S05,C,,,,outside,
+wider-sixteen-uses.csv,2,S06,C,,,,outside,

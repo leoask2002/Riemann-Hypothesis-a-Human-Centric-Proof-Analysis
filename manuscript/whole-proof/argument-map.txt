@@ -1,0 +1,346 @@
+88181
+12-14 finite - - contract Require finite strict lengths at every prime and every weight below t for the same local data.
+15-17 sum - finite contract Bound the log-weighted sum for every finite prime set after natural-number conversion.
+142798
+17-18 frame - - contract Impose the Hida setting, divisors, two comparisons, count and slopes on one datum.
+19 rest - frame contract Require the quotient slopes, losses, numerical slope inequality, height and frame parameters there.
+142831
+97-103 choice - - contract Quantify one index, point map, datum, constants, weights, equivalences and error parameters.
+104-108 ties - choice contract Tie the points, global and local data and arithmetic to the same host, scale and labels.
+109-111 size - ties contract Use SizeData₂ on the chosen datum together with its error and bad-set bounds.
+112-114 growth - size contract Require the arithmetic growth inputs and both cost and residual size windows on the chosen sets.
+1361218
+49-54 value - - contract Specify the coefficient ring, good data and value of the three-term character trace at one element.
+55-56 separation - value contract Require simultaneous avoidance for both admissibility alternatives.
+57-59 bound - separation contract Require finite length and a finite isomorphism-separated set giving the trace-valuation bound.
+1038944
+13-16 types ABC - context Supply quotient normality, scalar continuity and dual discreteness through generated terms.
+15 data D - pick Eliminate nonemptiness to choose foundation data for the action.
+16 nine E data,types apply Supply those data with the original invariants and normalization to the additive sequence.
+1038945
+19 compare BC - apply Convert the additive exact sequence to its comparison form.
+19 normalized A compare apply Pass the comparison to normalized duality.
+1388518
+8 literature B - pack Use the row twice in the literature hypothesis with the local parameter existence theorem.
+8 window C - apply Use the same row to obtain the window.
+8 conclude A literature,window apply Supply both outputs to the every-character result.
+1394667
+22 limit E - apply Build the finite odd limit from the seed and congruence.
+22 core ACD limit pack Combine the lift with congruence, off-set descent and the finite limit.
+21-22 finish B core apply Convert the core to CoreAll.
+1484700
+6 row AB - apply Specialize the representation theorem at the supplied theta lift.
+1268099
+811 eigen C - apply Extract the eigenvalue results from the literature bundle.
+811 first D - apply Extract the first set of published results from the same bundle.
+811 match E - project Project integral agreement and local matching separately from the same result.
+812 volume FGHIJKLMNOPQRSTU - pack Supply resolution, principalisation, curvature, volume, bundle, degree and deformation inputs to the slim covolume estimate.
+813 local B - apply Extract existence of the local parameter.
+811-813 result A eigen,first,match,volume,local apply Combine these inputs with the given window for all characters.
+1359915
+18 small C - apply Obtain Case Vs using global duality, both local hypotheses and the same K bound.
+18 inside BD small apply Combine II, V, Vs and IV in the interior estimate.
+18 outside E - apply Combine I, Z, II and III in the exterior estimate.
+18 point A inside,outside apply Assemble the two estimates for the pointwise conclusion.
+1363699
+49-54 context AB - context The compiled term uses both torsion-free facts without naming them here.
+50 cohom G - apply Build cohomology data from the literature projection and the K bound.
+51 end HI - apply Extract the unlabelled endomorphism condition from the linkage.
+52 number M - apply Obtain the count of representations from the classical projection.
+53 rigone FP cohom,end apply Use adjoint lifting, the cohomology input and the endomorphism condition for first rigidity.
+54 rigtwo FQ cohom apply Use adjoint lifting and the same cohomology input for second rigidity.
+54 admissible O cohom,end apply Establish admissibility at even level.
+53-54 single CDEN cohom,rigone,rigtwo,admissible,context apply Supply M, M-prime and P with Kato, the rigidity pair, admissibility and automorphy to the one-character estimate.
+52-54 joint L number,single apply Combine that estimate with the representation count in propGK.
+52-54 corollary K joint apply Pass to the corollary on the same data.
+52-54 count J corollary apply Obtain CountI.
+1138088
+38-44 setup - - project Extract the Siegel, toroidal and semiabelian hypotheses.
+45 gram A - apply Obtain the covering Gram condition.
+46 size B - apply Fix the size estimate.
+47 measure C - apply Supply the covering measure.
+48 anchor D - apply Obtain the anchor bound.
+49 deep E - apply Obtain existence of deep data.
+50 good G setup apply Build deep goodness with the three extracted hypotheses.
+51 flat F - apply Build the flat degree condition.
+52 degree H good,size,flat,setup apply Bound cover degree by deformation and the same geometric estimates.
+53 share I good,size,flat,degree,setup apply Derive the share at that degree.
+54 height J good,size,degree,flat apply Establish the general height lower bound.
+55 sum K good,size,flat,degree,share,setup apply Derive the cover height sum.
+56 correction M good apply Bound the correction from deep goodness.
+56 uniform L good,size,degree,share,height,sum,correction apply Combine both heights with the correction and share.
+57 lowdef O gram,anchor apply Obtain the lower defining estimate.
+57 ring P gram,good apply Provide the covering ring.
+57 maps Q gram,good,size,flat,setup apply Build the covering maps.
+57 rank R good,size,flat,degree,share,setup apply Bound the covering rank by degree and share.
+57 minimum S gram,good,size apply Establish the lower Gram estimate.
+57 flatness T good,flat,anchor apply Establish flatness using the anchor.
+57 lower N size,lowdef,deep,good,ring,maps,rank,minimum,flatness,uniform apply Pass all covering estimates to the lower bound for the lift.
+58 recursion V gram apply Get recursion from the Gram estimate.
+58 truncation W - apply Supply truncation.
+58 bad X gram,deep,good,size,flat,degree,share,setup apply Control the bad set together with the Green hypothesis.
+58 lambda Y gram,measure apply Control lambda with the covering measure.
+58 rational a - apply Supply rationality of the lift.
+58 core Z gram,measure,rational apply Pass rationality, Gram and measure to the core estimate.
+58 final U gram,recursion,truncation,bad,lambda,size,core,lower apply Supply one lower bound and the companion estimates to obtain the covolume bound.
+1132084
+22 short C - apply Obtain short covering data.
+22 geometry D - apply Obtain geometric height information at the same host.
+22 frame EFG - apply Supply the reference and a Bergman-bounded section to the carrying frame.
+22 budget AHI - apply Combine the host count and lift weight numerator with size.
+22 mean B short,geometry,frame,budget apply Pass to the height lower bound via the mean estimate.
+1133880
+20 bertini B - apply Extract Bertini from the quoted input.
+20 tie CD - apply Derive the height tie from multiplicativity.
+20 explicit AE bertini,tie apply Supply Bertini, the tie and off-hypersurface slope to the arithmetic estimate.
+1133912
+83-85 pass A - forward Forward the short Hilbert–Samuel claim with tactic alternatives.
+1133929
+127-129 pass A - forward Forward the component estimates with tactic alternatives.
+1133961
+10-12 pass A - forward Forward the uniform lower bound on sums with tactic alternatives.
+143688
+507-521 base - - bound Extract the window inequalities, positivity and monotonicity of the powers.
+522-526 product A base rewrite Split x into complementary powers and use the lower bound for m.
+527 first B product,base bound Control the first error with that product.
+528 second C base bound Bound the second term with the lower cutoff on k.
+529 third D base bound Use the upper bound on m and the first size inequality.
+530 fourth E base bound Use the second size estimate and upper cutoff on k.
+531-546 total - first,second,third,fourth bound Expand the error, add the four estimates and restore the nonnegative power.
+547-554 scale - total,base rewrite Name the common factors and use positivity of the density.
+555-558 density A base,scale rewrite Multiply the lower density bound by its reciprocal power.
+559-569 cancel - scale,total bound Absorb the small error and cancel the positive mass to get the coefficient 22.
+570-579 sign - cancel,density case Treat the sign before multiplying by the density majorant.
+580-585 powers A base,scale rewrite Combine the powers and reserve exponent slack.
+586-592 absorb - sign,powers bound Bound by 26 times the comparison power then use the large-scale assumption.
+203032
+132-141 quotient - - rewrite Pass to the quotient by w where p vanishes by the square relation.
+142-148 row - quotient rewrite Collapse either weighted sum to row zero in the quotient.
+149-152 power - quotient rewrite Specialize the entrywise congruence to the first row.
+153-155 minor - row,power apply Substitute the four row reductions and the two power identities to cancel the minor.
+1133333
+23-47 tower A - context The scalar tower input appears in the compiled term without a named call.
+24-26 bertini - - pick Select a polynomial and its Bertini data at its degree.
+27 lattice D - apply Verify the lattice system assumptions.
+28 filtration E bertini apply Obtain the filtration at good sections.
+29 irreducible C bertini apply Descend irreducibility from the mapped polynomial.
+30 slope - lattice,filtration,irreducible apply Invoke the supplied slope bound for this polynomial and filtration.
+31-32 rank B - rewrite Identify the dimension through the inclusion equivalence.
+33-37 degree F tower rewrite Transport degree across the same isometric identification.
+38 height - lattice,bertini apply Specialize the tie at power one and the selected polynomial.
+39-41 change - slope,rank,degree,bertini rewrite Rewrite rank, degree and the chosen degree parameter.
+42-47 result GH lattice,change,height apply Use the determinant slope inequality and normalized height comparison.
+1133905
+26-37 context AB - context Number field and tower instances appear without written calls.
+28-29 data C - apply Obtain the presentation and retain birationality.
+30 degree D data apply Identify the degree of the image.
+31 height G data apply Identify image height with the tuple height.
+32 hilbert H height apply Apply the arithmetic bound.
+33 lattice I - apply Identify degree at the final lattice component.
+34-35 parameters F data project Extract dimension and numerical parameter identities.
+36-37 result E degree,hilbert,lattice,parameters,context rewrite Rewrite the estimate in the original parameters.
+1133907
+33-52 field AB - context Keep the implicit host and field data.
+53 model C field pick Choose one bundle, modification and system.
+54-56 constants - - bound Use nonnegativity to fix exponential constants and the zero section.
+57 first D model apply Generate the first ratios using the first birationality hypothesis.
+58 second D model apply Generate the second ratios using the second birationality hypothesis.
+59-62 short E model,constants apply Obtain short families at all allowed levels from spanning.
+63-65 origin E model,constants apply Obtain the separately scaled family at zero.
+66-68 geometric F first,second,short,origin apply Use the dimension cutoff and top level on the same system.
+69 estimate H geometric apply Invoke the component bound.
+70-73 rank - model,estimate rewrite Recover top rank and remove the exponential from the estimate.
+74-76 finish G rank,model pack Supply positivity of the frame size and the rewritten estimate.
+144628
+16-22 core A - bound Normalize the reciprocal coefficient before choosing the core threshold.
+23 large B - pick Obtain the separate large-scale threshold.
+24-29 threshold - core,large pick Take the maximum with the threshold for absorbing the character count.
+30-47 open - threshold project Open the core witness, lower the height constant and resolve the maximum of the error exponent.
+48-54 exponent - open bound Bound the error bracket and raise its exponent using positivity.
+56 host C - apply Specialize the host facts.
+57 chars D open apply Supply the kept characters and analytic estimates.
+57-60 top E exponent apply Choose a covering preimage before invoking the top estimate.
+55-60 main - core,host,chars,top apply Apply the core bound to this frame with its original window and costs.
+61 mainterm G main rewrite Identify the main term with the level statistic.
+62 error F open bound Estimate the remaining character sum.
+63-74 finish - mainterm,error,threshold bound Absorb the fixed multiplicity with one spare power.
+144629
+20-22 threshold A - pick Take the maximum of the core, tie and analytic thresholds.
+23-25 finish - threshold apply Obtain the index from the tie and apply both estimates at that same index.
+227154
+23 closed A - pack Intersect nine closed properties before choosing the dependence parameter.
+24-27 family - closed pick Take the smaller epsilon cutoff and realize one family at the chosen parameter.
+28 unpack - family project Extract all nine consequences for that family.
+29 division C unpack apply Obtain divisibility from HypV and use it in the division link.
+31 mass BE family apply Derive the two mass conditions from size and DGam.
+31 link D division,mass,unpack apply Use both rank projections from the same chosen element and the division link.
+30-31 finish - link,unpack,division pack Feed the links including the chosen geometry into the global assembly.
+238747
+9-13 parameters A - pick Choose the page rule before the arithmetic window and the analytic threshold.
+14-19 rescale - - pick Take the positive root of c giving the rescaling factor.
+20-33 thresholds - parameters,rescale bound Raise a common threshold covering the two powers of the rescaling and invert the scale.
+34-39 pair - thresholds pick Choose the good pair and then its window, keeping its lower endpoint.
+40-51 fit - pair bound Use the cube cutoff to fit the three-halves power in the square.
+52-64 page - fit,parameters,rescale rewrite Pull x back by the scaling factor and obtain the page bounds there.
+65-68 analytic B pair,page apply Restrict the analytic good-pair estimates to x.
+69-73 pages - page bound Multiply both page inequalities by the nonnegative constant.
+74-81 arithmetic C page,pair,thresholds apply Restrict the arithmetic estimate using the power-400 cutoff and monotonicity of the budget.
+65-81 output - analytic,pages,arithmetic pack Give the pair, exponent and both estimates for every x in the interval.
+240310
+24-28 field A - pick Fix the field construction, including the page factor and exponent threshold.
+29 window CD field apply Use the analytic pair supplier with the arithmetic window at that factor.
+30-36 hostbound - window bound Dominate J, the order and eight times the modulus before demanding the host constants.
+37-38 rank E - pick Obtain admissibility and rank thresholds.
+39-55 cutoff - field,hostbound,rank bound Combine all thresholds and force the modulus and exponent lower bounds at the later scale.
+56-67 point - cutoff,window pick Take one window point with Y, both primes and the page, and transfer the lower bound to Y.
+68-77 prime F point apply Extract the Jacobi conditions and exclude the small first prime.
+78-92 level - point,prime bound Check the page exponent, floor and Jacobi bounds.
+93-94 frame - field,prime,level pick Obtain one frame with its field, row data, kernel and twists.
+95-97 ranks - frame,rank,point pick Extend that frame to admissible ranks and substitute its identification.
+98-109 order G ranks,hostbound bound Use the rank lower bound to bound QS by C0 times the rank.
+110-115 host - frame,ranks,order,point,hostbound pick Realize the host while preserving the underlying field and the good-pair data.
+117-124 support - host,frame bound Restrict prime support to twice the modulus.
+125-128 analytic H support,host,point apply Combine bounded twists with the kept characters and sharing estimate.
+129-131 arithmetic I host,frame,point apply Identify the selected character field and apply the window estimate there.
+132-135 specialize B arithmetic,rank,ranks apply Lower the cutoff to the actual rank parameter and identify the scale budget.
+116-135 finish - analytic,specialize,host pack Return the two estimates on the same host.
+245421
+23 finish AB - apply Specialize the conditional supply theorem to the proved host constructor.
+242365
+166-168 level A - pick Set the exponent and level threshold using short norm and small one.
+169-170 thin B - pick Fix the thinness constants.
+171 tops C - pick Obtain the top-set threshold before introducing the host.
+172 rows D - pick Fix the pair-row threshold.
+173-174 thick E - pick Fix the thickness constant and threshold.
+175 log F - pick Fix the logarithmic threshold.
+176 primes G - pick Fix the threshold for the large primes.
+177-181 cutoff - level,thin,tops,rows,thick,log,primes bound Take the common maximum and recover all thresholds on the given scale.
+182 large - cutoff,primes apply Obtain both prime lower bounds.
+183-190 temporary HI large,rows pick Choose a temporary host and use its pair row to bound the conductor logarithm.
+191-198 choices - temporary,large,level pick Use the conductor estimate to choose the two norm primes, two split primes and auxiliary prime.
+199-206 lcm J choices rewrite Enlarge the power bounds and pass both product congruences to the least common multiple.
+207 thickness - thick,cutoff pick Obtain the large thick set used in the initial construction.
+208-209 norms K choices rewrite Obtain the norm congruence at both primes.
+210-216 build LMN norms,lcm,choices,thickness,large pick Use coprimality at the five primes to build a host on the given base.
+217 row - rows,build apply Apply the pair-row estimate anew to that host.
+218 replace - row,tops pick Choose the replacement set with bad-set and sharing bounds.
+219 normsout O build,choices rewrite Convert the chosen norm conditions to the host.
+220 split Q build apply Obtain the splitting criterion.
+221-222 box S replace,build apply Construct the boxes after replacing the top set.
+228 cutoffrow T build bound Compare the row cutoff with the available one.
+229-230 witness - normsout project Retain the norm witnesses.
+231-232 count MP split,build,lcm rewrite Count all places above each splitting prime.
+233-241 support M split,norms,lcm,build case Treat the two norm primes, the two split primes and the auxiliary prime.
+242-245 ties - build,thickness rewrite Transfer the two thickness restrictions.
+246 logbound U row,log,replace bound Combine the logarithmic derivative estimate with its scale threshold.
+247-255 thinbound RV temporary,thin,box,build apply Use the odd conductor bound, the earlier logarithmic estimate and the box for thinness.
+223-255 final - replace,box,cutoffrow,witness,count,support,ties,logbound,thinbound pack Return the updated host with the same underlying data, good-set and sharing estimates.
+867985
+33-63 context AB - context Supply the host and number field instances through generated terms.
+42-46 member D - apply Build the compatible-system member hypotheses from the unitary hypotheses.
+47-49 properties C - pack Include the geometric lemma in the analytic hypotheses.
+50-53 rational E properties apply Produce rational weights with row rationality.
+54 saturated F member,rational apply Establish weight-one saturation.
+55-58 closure CG context apply Use the geometric lemma again to obtain multiplicative closure on the original extension.
+59 layer H - project Extract the geometric and Galois layer hypotheses.
+61 base K member,layer,rational,saturated,closure apply Take the member assertion from existence of the base lattice.
+61 transfer I base apply Extend membership using the eventual large-grid condition.
+62-63 block JL member,rational,properties apply Use the slot condition with origin to establish nonvanishing on the matching extension.
+60-63 result - transfer,block,member pack Provide the mass ratio, membership and lattice assertions on that extension.
+968290
+44-68 context AB - context Supply host and number field instances through generated terms.
+47-48 separate CD - apply Use unramified Howe with Siegel–Weil convergence to separate the functionals.
+49-50 rational EI separate apply Assemble the test vectors and derive rationality of the row.
+51 fit JK separate apply Use the lower lambda projection to obtain the Fourier coefficient fit.
+52-54 grid FGHL separate apply Combine convergence, matching and integral equality to obtain a grid threshold.
+55-56 functional M fit apply Obtain the independent threshold for row functionals.
+57 maximum - grid,functional bound Fix the larger threshold for the eventual grid condition.
+58 open N maximum apply Obtain openness at that same dependence parameter.
+59-62 stronger O open,maximum,context apply Transport openness to the stronger extension.
+63-64 rows - stronger,functional,maximum apply Use the functional estimate on the extension with the common threshold.
+65-67 volume P stronger,maximum apply Use the supplied covolume estimate on that same extension.
+68 finish Q rational,rows,volume,maximum pack Combine row rationality, the grid assertion, the norm, the functional and the covolume estimates.
+1361203
+37-73 context AB - context Prime and algebraic instance dependencies are unnamed at this scope.
+39-43 split - - case Keep both constants and separate the empty prime set.
+44-48 empty - split bound Use nonnegativity of both logarithms for the empty sum.
+49-51 positive - split project Obtain positive exponent from one chosen prime and character.
+52 first - positive pick Obtain the integer for the first prime.
+53 second - positive pick Obtain the integer for the second prime.
+54-64 local - context,first,second case At the first prime use the second integer, elsewhere the first. Add the unused nonnegative valuation.
+65 finite - local project Extract the finite lengths.
+66 sum C first apply Apply the log bound to the first integer.
+67 again C second apply Apply the log bound to the second integer.
+68-72 distribute - local rewrite Sum with nonnegative log weights and separate the valuations.
+65-73 finish - empty,finite,distribute,sum,again bound Apply both size estimates to return the uniform bound with finiteness.
+1361234
+110-172 context DE - context Retain the unnamed algebraic dependencies of the compiled declaration.
+113-117 trivial - - case Supply the unit witness away from the imaginary quadratic case by contradiction.
+118-120 cm G - pick Use the CM instance and fix the number constants.
+121-129 exclude - - bound Exclude level, discriminant and small prime divisors.
+130 place H - pick Choose a place above the prime.
+134-136 order I place,exclude rewrite Use the coprime norm to evaluate the inverse power on each character.
+137-140 orbit J - rewrite Preserve the kernel in both directions of conjugation.
+131-141 number - cm,place,exclude,order,orbit,context pick Obtain a single integer over all characters with the fixed kernel.
+142-145 size K number bound Convert its cardinality factor to the orbit bound.
+146-150 complex C - pick Obtain the complex comparison and closure instances after receiving a character.
+151 above B place,complex pick Take an extension of the chosen place.
+152 lift A above pick Choose its Frobenius.
+153 divisibility - number,complex,above,lift apply Specialize divisibility to this closure, place and lift.
+154-155 identify L complex pick Identify the whole orbit with the complex characters.
+156 values M place,exclude,above,lift apply Compute the two needed Frobenius values.
+158 good FN - apply Transfer the good-data condition by comparing the two orbit memberships.
+160 trace O identify,values rewrite Compute the trace argument using the orbit comparison and both Frobenius values.
+161-163 avoid - divisibility,identify apply Test on singleton families for the separation condition.
+157-165 sets - trace,good,avoid pick Apply the one-character input, retaining finiteness and choosing the separated sets.
+166 together - sets,identify,divisibility apply Test divisibility again on the full transported family.
+167 valuations P together,number bound Control the combined valuation by the integer.
+164-172 finish - trivial,size,sets,valuations,identify pack Reindex the sum and combine the length and size bounds.
+1359579
+41-45 admitted B - pick Choose the floor function and get joint-window constants for it.
+46-47 minus C - pick Obtain the minus estimate constants from ThmBc.
+48 error D admitted,minus pick Obtain the error threshold for both sets of constants.
+49 height E - pick Fix the conductor-height threshold.
+50 log F - pick Fix the log threshold.
+51-54 boundary G admitted pick Enlarge the exponent and prime thresholds before choosing the eventual pair cutoff.
+55-59 cut - error,height,log bound Take a common maximum including two.
+60-71 root - cut,boundary bound Enforce the joint threshold, the pair cutoff and the root lower bound.
+72 primes - boundary,root apply Obtain pair bounds strictly above the enlarged thresholds.
+73-82 logJ - log,root,boundary rewrite Convert the prime log estimate back to the original window exponent.
+83-90 coprime - primes,boundary bound Use the modulus threshold to get coprimality.
+91-95 point - admitted,primes,coprime,logJ pick Obtain one window with the weakened lower endpoint.
+96-101 all - point,root project Extract both estimates and the common lower cutoff throughout that window.
+102-109 cm I all apply Establish CM from the first prime residue.
+109-112 field H cm,all,coprime,admitted apply Obtain the composite field and specialize the three given estimates.
+113 conductor J all apply Bound conductor and degree there.
+114-119 growth - admitted,all,log,root bound Recover the height bounds and apply the log estimate again at the point.
+120 product - conductor,growth,height,all apply Bound the log of conductor times height.
+121 budget - minus,product,conductor,growth apply Bound the minus error.
+122 weaken K field,budget apply Raise its allowed error.
+123 combine L field,weaken apply Assemble the two sides and the additional estimate.
+124-128 total - conductor,growth,product,error,all bound Use positivity and the error threshold to absorb the total.
+129 finish A combine,total apply Increase the budget to the requested exponential error.
+1359914
+49-231 context BF - context Retain unnamed level and prime instances.
+53-60 inputs - - pick Choose all four exponents and the Case I thresholds.
+61 closure K - pick Use a single algebraic closure for the estimates.
+62-68 size A inputs bound Bound the level and t by their common product M.
+69-70 ring AE context pick Choose coefficient data at each prime using positivity of the totient.
+71-72 facts D - apply Specialize character facts to primes in the given set.
+73-79 cases CH ring,inputs apply Split by cases for a character in X.
+80-104 base - facts,size bound Outside Case I use divisibility to bound the base between one and M cubed.
+105-111 common L base,closure,ring apply Raise the exponent and then the base by monotonicity.
+112-118 other - cases,common,inputs case Exclude Case I and apply the respective Z, II and III estimates.
+119-129 finite - other,inputs,closure,ring case Use Case I on a singleton for finiteness and the common bound otherwise.
+134-138 level G facts,ring apply Obtain the level and index conditions.
+139-143 even C ring rewrite Identify X with the even character set.
+144-145 reduce M even,level,closure apply Supply the prime reduction at every nonzero exponent.
+146-159 return J reduce,finite apply Transfer finite lengths and the sum estimate through a finite union with zero auxiliary loss.
+160-166 simplify - return rewrite Remove zero terms and restrict to the exponent interval.
+167-176 exceptional - inputs,closure,ring apply Split the prime sum and apply Case I to the entire first filter.
+177-191 each I other bound Bound each sum on the complementary filter by the character count times the common power.
+192-199 count N facts bound Bound its prime count by twice t.
+200-209 local - each,count,exceptional,size bound Sum the complementary estimate and add the Case I bound.
+210-221 exchange - simplify rewrite Retain finite lengths, weight by log and interchange the sums.
+222-230 multiply - exchange,local bound Count at most t exponents.
+231 finish O multiply,size apply Absorb both terms in the final power of M.
