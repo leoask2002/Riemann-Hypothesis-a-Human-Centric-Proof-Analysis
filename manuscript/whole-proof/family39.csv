@@ -1,0 +1,131 @@
+supplier,user,lines,role,inference,limit
+1075300,1075301,91-91,premise,Require an intersection family for every finite block presentation.,No comparison of different presentations follows.
+1075300,1138773,34-34 45-46,mixed,The metric change statement supplies the family implicitly. Split off the weight line and recurse with section one.,The weight must be smooth and invariant under block scaling.
+1075300,1138803,69-69 131-133,symmetry,Move each changed factor to the end and use metric change to sum a constant correction.,Evaluation of the mixed integrals as geometric degree is separate.
+1075300,1139090,146-146 164-164,recursion,Expand with a monomial outside the prime ideal to induct on horizontal components.,Relative semipositivity and bounded monomials control the integral.
+1075300,1139107,112-112,premise,State the top intersection difference for a smooth change of weight.,This quantifies over families and supplies no telescoping proof.
+1075300,1139113,40-40 62-62 66-66 68-68,symmetry,"Use the implicit family in two swaps per step, then metric change and a finite telescoping sum.",Smoothness and scaling invariance of the weight are needed.
+1075300,1139190,235-235 239-239,recursion,Specialize last-section recursion to a curve with an empty prefix.,The homogeneous section must avoid the curve ideal.
+1075300,1139191,242-242 245-245,addition,Specialize tensor additivity to the single entry of a curve intersection.,Both lines must be smooth.
+1075300,1139198,257-257 260-261,derived,Apply curve recursion to the unit section and reduce the unit metric to zero.,The degree-zero chart monomial must give section one.
+1075300,1139200,282-282 286-286 288-288,derived,Start at the unit metric and iterate curve tensor additivity to scale by a natural power.,The argument handles natural exponents.
+1075300,1139243,128-128 141-144,derived,Specialize the system on the given blocks. Subtract two section formulas and use tensor and power identities to isolate the height.,Section order comparison and positive exponent are additional inputs.
+1075300,1139347,14-14,premise,Require the AllFam assignment to satisfy the family laws on every block system.,The universal condition alone provides no assignment.
+1075300,1139599,29-30,projection,"Project the final conjunction to IsRFamily, retaining tensor additivity and section recursion.",The weaker assertion supplies no symmetry.
+1075300,1142882,290-290 308-311,symmetry,Swap each updated entry to the end in both adjacent mixed tuples before telescoping.,This records differences without evaluating them as integrals.
+1075300,1142914,122-122,premise,State the comparison of a constant line with vertical and integral terms at a prime.,The family is a hypothesis of conservation.
+1075300,1142922,96-96 102-103 113-114,recursion,"Use the implicit family twice on the same line, with constant sections p and one, to identify both terms.",Primality and the arithmetic variety conditions control vertical support.
+1075300,1143047,26-26,premise,State invariance under coordinatewise isometries on the variety.,Smoothness and isometry are separate hypotheses.
+1075300,1143057,75-75,premise,State a last-slot formula using a rational section represented by two polynomials.,The original recursion is for one regular section.
+1075300,1143073,28-28 44-44,derived,Use rational recursion twice to compare isometric final entries.,"Needs a rational section, divisor identities and agreement of norms."
+1075300,1143074,73-73 97-98,symmetry,Permute the changed slot to the end in both tuples and invoke final-entry invariance.,Requires the rational recursion theorem and a specified isometry.
+1075300,1143075,104-104 122-122,derived,Iterate single-entry invariance over a finite set of replacements using the implicit family.,Each coordinate needs its own isometry.
+1075300,1143084,118-119 122-124,mixed,"Unpack the implicit family. Recurse on numerator and denominator after a common metric adjustment, then subtract by additivity.",Subtracting integrals needs integrability and almost everywhere nonvanishing.
+1075300,1143687,92-92,premise,State that equal degrees and equal metrics on complex points preserve intersections.,This is a locality claim to prove.
+1075300,1148647,19-19 35-36 45-45 74-75,generated,"The generated recursive function shares the locality induction, comparing section formulas on divisor components before cancelling a common twist.",Same source as 1148648.
+1075300,1148648,19-19 35-36 45-45 74-75,mixed,"Use a common section for each nonnegative degree comparison, recurse on horizontal components and cancel a common tensor correction.",Needs matching degrees and metrics on the variety.
+1075300,1148649,92-93,derived,Pass the implicit family to the metric locality induction at the requested dimension.,The recursive proof occurs in 1148648.
+1075300,1155956,51-51 61-61,recursion,Use section one to reduce a degree-zero final line to minus the integral of its log norm.,The divisor of one must be empty.
+1075300,1155957,20-20 75-76,mixed,"Specialize the system, swap the updated factor to the end, split the twist and evaluate its degree-zero term.",The arbitrary-degree version still needs embedding pieces and generic degree.
+1075300,1156009,60-60 68-68 91-91,derived,"Apply metric change to the log difference, then locality to identify the changed last line.",The two degrees must agree and the log difference must be smooth on the relevant locus.
+1075300,1156015,96-97 110-110,projection,Pass the implicit family through isRFamily before the locality induction.,Only additivity and recursion survive this projection.
+1075300,1156023,59-59 70-70 72-72,symmetry,Move the edited position to the end and use the one-line metric comparison.,A locally constant metric in another slot makes the integral vanish.
+1075300,1156024,81-81 120-120,derived,Iterate position_change through mixed words to replace all entries before a fixed line.,Matching degrees and a locally constant last metric are essential.
+1075300,1156112,24-24,premise,State the constant metric shift as a correction proportional to geometric degree.,The family assumption itself gives no degree evaluation.
+1075300,1156145,144-144 155-155,symmetry,Swap a specified updated entry with the final position and identify the remaining tuple.,Requires smoothness of both unchanged and substituted entries.
+1075300,1156147,81-81 86-86,addition,Express the zero power as its own tensor square and cancel one copy of the intersection.,Uses the specific zero-power metric identity.
+1075300,1156148,90-90 96-96 103-103,addition,"Use the zero-power base case, split off one factor, and induct on natural powers.",Negative exponents require another argument.
+1075300,1156150,107-107 111-111 113-113 122-124 140-140,mixed,Add opposite powers and compare their tensor with the zero power by two unit-section formulas.,The equality on the nonzero block locus is needed for the integral.
+1075300,1156153,219-219 247-249,derived,Convert updates to final slots and apply the power formula at each entry to obtain the top scaling factor.,The simultaneous exponent here is natural.
+1075300,1156158,337-337 357-358,derived,Specialize the system and combine top power scaling with the constant shift in the volume comparison.,"The volume bounds, local representation and packing argument remain separate."
+1075300,1156172,71-71 119-119 124-124,symmetry,Swap adjacent stages into final-slot form and accumulate the constant metric change with the implicit family.,Identifying each integral with degree requires a separate calculation.
+1075300,1156196,20-20 75-76,mixed,"In the integer version, move one twist to the end, use additivity and evaluate the degree-zero line.",The embedding decomposition and generic degree are still required.
+1075300,1156671,50-50 60-60,recursion,Use section one to annul a trivial last metric.,Both degree zero and metric one on complex points are required.
+1075300,1156674,64-64 69-69 76-77,addition,"Compare last entries by tensoring with the inverse, using triviality of the quotient and the negative power rule.",Requires equal degrees and metrics on complex points.
+1075300,1156676,82-82 86-87,addition,Replace a sum of Fubini–Study degrees by a tensor and use congruence in the last entry.,Metric agreement needs the Fubini–Study product calculation.
+1075300,1156677,91-91 104-107,derived,Move three updated tuples to final-slot form and use Fubini–Study additivity.,The unchanged factors must remain smooth.
+1075300,1156678,109-109 112-123,generated,A generated proof in fsMultilin shares the coordinate addition and integer scaling obligations.,Those obligations occur in the same source as 1156680.
+1075300,1156679,109-109 112-123,generated,A second generated proof belongs to the same fsMultilin construction using additive coordinate maps.,No second multilinear construction is implied by the separate node.
+1075300,1156680,109-109 116-116 121-123,derived,"Build an integer multilinear map from coordinate addition, deriving scaling by the integer action on additive homomorphisms.",Specific to the chosen Fubini–Study lines.
+1075300,1156681,125-126,derived,Unfold the bundled map at an input to recover the original intersection.,The equality is definitional and imposes no new law.
+1075300,1156682,128-128 132-132 134-134,derived,Distribute the bundled multilinear map over finite sums and pull the integer coefficients out of every slot.,The expansion requires a finite index set.
+1075300,1156687,216-216 225-225,derived,Specialize the system implicitly to flag blocks and expand a product of linear forms through the intersection sum.,Arithmeticity of the flag variety is a separate input.
+1075300,1156741,55-55 62-65,derived,Reduce prefix updates to final-slot additivity while retaining an appended smooth line.,Only the Fubini–Study entries of the prefix vary.
+1075300,1156742,67-67 70-82,generated,A generated proof inside snocMultilin shares the addition and scaling checks for a fixed last line.,The enclosing construction is 1156744.
+1075300,1156743,67-67 70-82,generated,The other generated proof belongs to the same appended-line map using integer linearity of an additive homomorphism.,The shared source supplies no second map.
+1075300,1156744,67-67 74-74 79-82,derived,"Bundle coordinate addition into a multilinear map with fixed last line, using integer scaling of additive maps.",The fixed line must be smooth.
+1075300,1156745,84-85 87-88,derived,Invoke conservation at two to realize the appended-line intersection as log two times a point integral.,Uses the specific constant metric and primality of two.
+1075300,1156746,93-93 99-99 101-101,derived,Expand the appended-line map and cancel log two to obtain multilinearity for point integrals.,Requires the conservation identity and nonzero logarithm.
+1075300,1156750,160-160 168-168,derived,Take the system implicitly on flag blocks and expand the point integral into linear forms for flagInt.,The dimension and flag intersection identification must match.
+1075300,1158606,169-169 171-172,derived,Use the implicit family on flag blocks to expand both original weights and gap coordinates.,Identifying the resulting flag polynomials requires the change of coordinates.
+1075300,1158835,120-120 128-128 135-135,mixed,Unpack symmetry and recursion from the system. Evaluate a constant line with section one and rotate it to the front.,The chosen log norm is minus one and the divisor is empty.
+1075300,1158970,105-105 122-122,derived,Apply the appended-line map to all negative unit degrees and extract one minus sign per entry.,Conversion to geometric degree uses the positive degree normalization.
+1075300,1164788,10-11 19-19,symmetry,Use a permutation deleting the chosen position and appending it last.,The remaining factors must have the specified order.
+1075300,1164826,247-247 254-254 270-271 275-276,mixed,Split two auxiliary tensors and compare the two section recursions to express a single-slot difference as minus a defect integral.,"Uses the line isomorphism, resolution bridge and good projection. The rational recursion and avoidance premises are discarded."
+1075300,1164834,100-100 116-116,derived,Apply the defect formula to the two realized model lines and transfer to a degree-scaled integral on the model.,Requires the realization data and the identified potential difference.
+1075300,1164844,154-154 176-179 181-181,derived,Specialize the system and use symmetry twice per position before the model step and a telescoping limit.,Tending to zero needs the analytic comparison hypotheses.
+1075300,1173428,30-30 38-38 42-49,mixed,"Use a common adjustment to align section degrees, then cancel it by additivity, leaving the cycle difference.",The norm relation is needed to cancel the integrals.
+1075300,1175770,115-115 173-173 234-234,mixed,"Recurse on a monomial for a curve, transport via block renaming, then remove a positive auxiliary line by additivity.",Degree positivity and the orbit height calculation are separate.
+1075300,1177669,470-471 507-508,mixed,"Extract recursion and additivity implicitly from the system. Evaluate a point curve by section, then remove the square metric twist.","The point field, chart and positive degree must be justified."
+1075300,1177976,38-38 42-42,symmetry,Rotate the leading line to the last position.,Requires smoothness of the concatenated tuple.
+1075300,1178003,48-48 78-78 81-81 89-89 94-94 96-96,mixed,Use additivity and symmetry to cancel mixed terms in a difference of squares via a half-inverse line.,The trivial doubled correction and compatible degrees need proof.
+1075300,1178004,105-105 130-130 134-134 156-156,derived,"Specialize to the auxiliary variety and combine rational recursion, rotation and the square difference formula.",The vertical perturbation estimate is an additional step.
+1075300,1181212,61-61 67-67,recursion,Apply section one to replace a final oneLine by minus the integral of one.,The divisor vanishes but the logarithmic weight is one.
+1075300,1181229,78-78 87-87,symmetry,Convert a list permutation into a permutation of tuple indices and use symmetry.,The list length and smoothness come from the supplied tuple.
+1075300,1181260,52-53 72-77,mixed,Add the same auxiliary line on both sides and evaluate both sections to isolate a sum of local vertical differences.,Isometry and vertical agreement away from the finite set control cancellation.
+1075300,1181264,24-24 37-37 46-46,derived,"Reorder the list to expose a single replacement, then use vertical comparison with empty exceptional set.",Requires an isometric pair with no vertical exceptions.
+1075300,1181266,51-51 75-75,derived,Iterate the one-entry swap to compare mapped lists with a common prefix.,Each unequal pair must be the permitted substitution.
+1075300,1181267,100-100 131-131 140-140,derived,"Specialize to the root model, reorder monomial factors and apply the mapped-list replacement.",The changed model needs the isometry and compatibility assumptions.
+1075300,1181299,91-91 96-97,derived,Append a list symmetry consequence to the polynomial linearity package using arList_eq_of_perm.,Only the second conjunct asks for an intersection family.
+1075300,1181300,60-61,derived,Supply the family implicitly through the system to the symmetry half of the package and identify the lifted monomial list.,Its degree must match the flag dimension plus one.
+1075300,1181371,59-59 85-85 109-109,derived,Reorder a monomial and apply vertical comparison to the distinguished factor to obtain the weighted local cycle sum.,The local pair and monomial degree are constrained.
+1075300,1181372,119-120 141-141,derived,Apply the monomial comparison termwise in a mixed polynomial expansion.,The expansion identity and finite exceptional set are additional data.
+1075300,1181374,24-24 27-27,incidental,Only polynomial linearity and renaming from the first conjunct enter the mixed difference calculation.,The unused second conjunct mentions the family. No family premise is needed here.
+1075300,1181565,78-78 97-98,recursion,Compare sections one and two on the same trivial line and divide out log two to identify mass with a vertical number.,Needs the support calculation at two and a nonzero logarithm.
+1075300,1181568,185-187,derived,"Invoke the vertical mass formula at two, then pass to the generic intersection number.",Base change from the special calculation is separate.
+1075300,1181702,27-27 32-32,recursion,Recurse on section one of the weight line to obtain minus the point integral of the weight.,Requires an invariant smooth weight.
+1075300,1181705,76-76 81-81 84-85,generated,Generated recursion for the tensor product identity uses the zero weight line and the successor tensor split.,Shared source with 1181706.
+1075300,1181706,76-76 81-81 84-85,addition,Evaluate the empty tensor by the zero weight and split off the final factor at every successor.,All factors must be smooth.
+1075300,1181748,23-23 37-37,addition,Construct a positive tensor power in the final slot with intersection multiplied by the exponent.,The existence claim assumes a positive exponent.
+1075300,1181792,58-59 61-63,mixed,Unpack the implicit family and subtract two section recursions after splitting the auxiliary square metric.,Horizontal supports and multiplicities must agree and the norm relation must cancel the integral.
+1075300,1181796,51-51 55-55 80-80 83-83 88-88,derived,"Combine metric change, a positive tensor power and the vertical formula to evaluate a flat line by a negative integral.",The flat trivialization and prescribed place weight are additional data.
+1075300,1181818,18-19 28-28 36-36,addition,"Cancel the doubled zero line, then use a flat twist to reduce the integral to an embedding mean.","Requires integrability, conjugation symmetry and prescribed values over embeddings."
+1075300,1181822,16-16 19-19 21-22,derived,Combine the flat twist and place weight formulas to express intersection by the flat height times mass.,Requires a flat metric and the integrability statement.
+1075300,1181824,89-90 100-100 115-117,addition,"Identify the tensor product by locality, split off its weight, and combine flat height with the correction integral.",Both total degree and product metric identities are required.
+1075300,1187049,147-147 180-182,symmetry,Permute consecutive words to place the changed line last and apply the metric comparison step.,The two line degrees must agree.
+1075300,1187052,186-186 195-195,derived,Take the family from the full system and iterate word_step to telescope the top intersections.,The one-slot comparison still assumes metric locality.
+1075300,1187506,11-11 32-33 37-38,mixed,Apply two tensor splits and two section formulas to reduce a coordinate change to the negative defect integral.,"Requires a line isomorphism, the defect relation, resolution and good projection."
+1075300,1187507,38-38 58-58,derived,Apply the single-coordinate defect identity to a varying family to obtain a zero limit.,Uniform convergence and the analytic controls are separate.
+1075300,1187624,116-116 122-123,recursion,Evaluate a degree-zero line by section one to obtain the log metric integral.,Uses empty support and the sign change of the logarithm.
+1075300,1187629,133-133 138-138 150-151,addition,Append a common block indicator by tensoring and cancel its contribution to compare two lines.,Needs agreement of degrees and metrics on nonzero blocks.
+1075300,1187630,185-185 190-191 206-206 212-212 220-220 226-227,mixed,"Permute successive mixed tuples, split off the metric ratio and use degree-zero recursion to express the telescope by integrals.",The metrics must have matching degrees.
+1075300,1187634,237-237 242-242,derived,Bound the sum from top_sub_top by a multiple of its first mixed integral.,The Stokes inequality and positivity conditions supply the order comparison.
+1075300,1187674,11-11,premise,"State the binomial expansions of intersections of integer combinations, including a distinguished first entry.",The family hypothesis gives no expansion without further proof.
+1075300,1187675,35-35 45-47,addition,Move a chosen slot to the end and use tensor additivity and integer powers to split a linear combination.,Requires smoothness of both component lines.
+1075300,1187690,70-70 79-79,symmetry,Transfer permutation symmetry to the multilinear extension on two generators.,Uses the basis evaluation of that extension.
+1075300,1187695,77-77 95-95 100-100 122-122 130-130,symmetry,Use implicit symmetry on the tail while fixing the first entry. Combine coordinate expansion and symmetry for both binomial formulas.,Counting mixed terms uses a separate combinatorial expansion.
+1075300,1188004,110-110 133-133 136-136 140-140 155-155,symmetry,Permute both positions into final form and apply locality and metric change to evaluate the word difference.,Requires matched degrees and an index in the changed prefix.
+1075300,1188005,161-161 167-167 177-177,derived,Sum word_step on the prefix to compare two tuples with a common tail.,The prefix length is bounded by the tuple length.
+1075300,1188214,86-87 95-96 100-100 116-116,mixed,"Unpack the full system implicitly. Swap the section and constant line, recurse, and convert horizontal terms to point integrals.",Needs arithmeticity of horizontal components and vanishing of the other terms.
+1075300,1190284,248-248 254-255,derived,Specialize the system implicitly to flag blocks and expand weights in original and gap coordinates.,Vanishing at a zero gap uses an additional flag intersection identity.
+1075300,1190298,167-167 172-172 197-197,derived,Use the implicit flag family for a multilinear expansion and for vanishing when one coordinate is zero.,Dominance and self-intersection positivity supply the inequality.
+1075300,1197426,18-18 25-28,mixed,Unpack symmetry and additivity implicitly to move arbitrary updates to the end and split the tensor there.,Only smooth inputs on an arithmetic variety are covered.
+1075300,1204224,80-80,premise,State density of arithmetic curves with uniformly bounded normalized height.,A smooth line of all degrees one is assumed.
+1075300,1204664,199-199 207-207,derived,Specialize the system implicitly and use coordinate linearity of integer combinations to evaluate a multilinear extension.,The generic degree comparison requires separate polynomiality.
+1075300,1205381,97-97,premise,Define the family requirement for this namespace's assignment over all finite block data.,Shared condition with 1139347 under a separate declaration.
+1075300,1206681,246-246 250-252 255-257,mixed,Specialize implicitly to two blocks. Swap each distinguished factor to the end and recurse on the corresponding block section.,Comparing the two cycles also needs the horizontal divisor theorem.
+1075300,1206890,71-71 81-81,recursion,Extract recursion implicitly on the single-block presentation and use section one for a degree-zero metric.,The resulting integral uses the vanishing divisor of one.
+1075300,1207912,119-119 134-135,mixed,Move the updated line last and double its intersection by tensor additivity. Iteration gives the factor two to the arity.,Only the tensor square of a smooth line is used.
+1075300,1208597,307-307 311-311,derived,Evaluate the curve by a chart monomial to prove nonnegativity.,Requires a norm bound and verticality of curve divisors.
+1075300,1208600,292-292 296-297,derived,Use curve recursion at degree zero to bound the constant line by log metric times degree.,The upper estimate assumes metric at least one and positive degree.
+1075300,1208604,248-248 253-254,derived,Apply curve recursion twice with the same monomial to compare metrics.,Requires a common nonnegative degree and equality on complex points.
+1075300,1208605,269-269 271-271 273-273 279-279,derived,"Apply curve tensor additivity, compare the product with the unit metric and cancel to get the inverse sign.",Requires smoothness and the unit-line calculation.
+1075300,1208606,13-13 47-47 50-50 53-59,derived,"Use the implicit family for two nonnegativity tests, then expand powers, inverses and constants to bound absolute height.","Requires verticality, chosen metric bounds and a positive normalizing degree."
+1075300,1208610,21-21 25-26,derived,Evaluate the constant line by curve recursion and compute the integral exactly as log metric times degree.,"Uses multihomogeneity, positive degree and a positive metric."
+1075300,1208611,54-54 56-56 58-58 97-100,derived,"Specialize the system, obtain bounded curves and height comparison, then expand the shifted powers to separate sections.",Uses the small-section theorem and a suitable dense curve.
+1075300,1208899,24-24 61-61,derived,Specialize the system and distribute the integer combination at each slot to obtain a polynomial in the shift.,The polynomial coefficients require the separate finite expansion.
+1075300,1208932,92-92 122-126,mixed,"Specialize implicitly to the curve, split a tensor and subtract two chart-section formulas to isolate the vertical contribution.","The chart, degree relation and vertical support data are required."
+1075300,1209298,73-73 82-82 90-90 104-104,mixed,"Specialize the system implicitly, split the scaled metric, and recurse on the Fubini–Study and constant factors.",Uses nonnegative lower-dimensional intersections and positive geometric degree.
+1075300,1209849,45-45 54-55,addition,"Move the updated entry last, split the tensor and extract its natural power coefficient.",The second coefficient is fixed at one.
+1075300,1209850,59-59 114-114,derived,Iterate the one-coordinate formula on a finite subset to evaluate the multilinear extension.,Uses the two specified smooth basis lines.
+1075300,1209852,120-120 127-127,derived,"Evaluate every position by the extension formula, scale and pass to the normalized limit.",The scaling step needs eventual nonvanishing of the natural parameter.
