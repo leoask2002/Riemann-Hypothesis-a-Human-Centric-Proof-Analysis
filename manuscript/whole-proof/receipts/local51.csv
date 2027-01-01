@@ -1,0 +1,6 @@
+id,inference,count,first_gap,second_gap,independent_gap,exact_gap,refs
+1155957,Retain the single constant twists and multiply by the degree.,2,0,0,1,1,twist51-uses.csv#L2 twist51-uses.csv#L3 twist51-uses.csv#L4 twist51-uses.csv#L5
+1156196,Repeat the same shift in the second declaration.,2,0,0,1,1,twist51-uses.csv#L6 twist51-uses.csv#L7 twist51-uses.csv#L8 twist51-uses.csv#L9
+1188125,Pass from two signed endpoint bounds to one absolute bound.,2,0,0,1,1,squeeze51-uses.csv#L2 squeeze51-uses.csv#L3
+1205400,Apply a common scalar in all multilinear slots.,2,0,0,1,1,tensor51-uses.csv#L2 tensor51-uses.csv#L3 tensor51-uses.csv#L4
+1364559,Use reciprocity and local detection at one remaining place.,3,0,0,1,1,last51-uses.csv#L2 last51-uses.csv#L3 last51-uses.csv#L4 last51-uses.csv#L5

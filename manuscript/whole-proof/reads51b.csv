@@ -1,0 +1,384 @@
+meeting,dependency,target_name,role,lines
+1156743,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,81
+1156743,1156741,GlobalTheory.CompanionTheory.Ar.Giv.Push.snoc_update_add,apply,81
+1156744,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,74 81
+1156744,1156742,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin._proof_1,bundle,70
+1156744,1156743,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin._proof_2,bundle,75
+1156745,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,87
+1156745,1142923,GroundTheory.Heights₂.Heights.Inter.Conservation.proof,apply,87
+1156746,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,99 101
+1156746,1156744,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin,apply,99 101
+1156746,1156745,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin_apply,apply,99 101
+1156750,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,168
+1156750,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,160
+1156750,1156746,GlobalTheory.CompanionTheory.Ar.Giv.Push.pts_fsHerm_sum,apply,168
+1158639,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,126
+1158639,1142923,GroundTheory.Heights₂.Heights.Inter.Conservation.proof,apply,126
+1158646,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,219
+1158646,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,219
+1158646,1158639,GlobalTheory.CompanionTheory.Ar.Top.FlDeg.Base.ptsIntegral_bot,apply,219
+1158648,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,61
+1158648,1158647,GlobalTheory.T.flag_chain_unit_log_integral,apply,61
+1158835,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,120 128
+1158835,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,120
+1158864,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,79
+1158864,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,79
+1158864,1158863,GlobalTheory.T.arith_intersection_constant_metric,apply,79
+1158876,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,nested,107
+1158876,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,107
+1158878,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,28
+1158878,1158876,RootFieldNumerics.intersection_multilinear_one_position,apply,28
+1158881,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,106 107 151
+1158881,1158864,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_eq_II,apply,106 151
+1158881,1158880,GlobalTheory.T.arith_intersection_multilinear_all,apply,107
+1158882,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,14
+1158882,1143524,GlobalTheory.CompanionTheory.Ar.Giv.degree_of_isIntersectionSystem,apply,14
+1158884,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,182
+1158884,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,182
+1158884,1158883,GlobalTheory.T.intersection_system_degree,apply,182
+1158885,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,projection,175
+1158885,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,174 175
+1158885,1158864,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_eq_II,apply,174
+1158886,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,196 198 199
+1158886,1158881,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_comb,apply,196
+1158886,1158884,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_deg,apply,198
+1158886,1158885,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_perm,apply,199
+1158970,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,122
+1158970,1156744,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin,apply,122
+1158970,1156745,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin_apply,apply,122
+1159043,1075342,PositivityTheory.MbHsUse.HSUse,relay,16 17
+1159043,1075346,ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.MoriwakiBigStatement,relay,16 17
+1159043,1138710,ReciprocityTheory.ChartRestriction.G.Geo.ArithIntersectionSystemStatement,relay,16 17
+1159043,1146237,GlobalTheory.T.final_theorem_of_inputs_left,apply,14
+1159043,1155251,GlobalTheory.CompanionTheory.Ar.Giv.inputs_of_use,apply,16
+1159043,1156234,GlobalTheory.CompanionTheory.Ar.Link.provHS_of_use,apply,16
+1159043,1159042,GlobalTheory.CompanionTheory.Ar.Link.nineFree_of_use,apply,17
+1164826,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,270 275
+1164826,1143057,ReciprocityTheory.ChartRestriction.G.AI.I2.RatRStatement,unused,254
+1164834,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,116
+1164834,1143057,ReciprocityTheory.ChartRestriction.G.AI.I2.RatRStatement,relay,116
+1164834,1164827,GlobalTheory.T.intersection_family_defect_formula,apply,116
+1166340,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,73
+1166340,1164561,GlobalTheory.CompanionTheory.Ar.Cmp.CmpSt,apply,73
+1170572,1169617,RootFieldNumerics.FrameVals,apply,65
+1170572,1169951,GlobalTheory.T.interior_point_lattice_data,apply,62
+1170945,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,88 91
+1170945,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,apply,91
+1170945,1170943,GlobalTheory.CompanionTheory.Ar.PB.Known.metricChange,apply,88
+1173328,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,41
+1173328,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,41 71
+1173328,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,apply,41
+1173332,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,117 150
+1173332,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,117 150
+1173332,1173328,_private.Development.WeilBound.CoreStatements.PluriharmonicCharts.XReComb.0.II_update_combLine,apply,117 150
+1173333,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,203
+1173333,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,203
+1173333,1173332,_private.Development.WeilBound.CoreStatements.PluriharmonicCharts.XReComb.0.II_combLine_eq_polar,apply,203
+1173359,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,185
+1173359,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,182 185
+1173359,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,apply,182 185
+1173359,1173335,GlobalTheory.T.arithmetic_intersection_multilinear_polar,apply,182
+1173378,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,248
+1173378,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,248
+1173378,1173374,GlobalTheory.T.monomial_lines_permutation,apply,248
+1173382,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,284 287
+1173382,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,284
+1173382,1173359,GlobalTheory.CompanionTheory.Ar.Top.RootNum.word_eq,apply,284
+1173382,1173378,GlobalTheory.CompanionTheory.Ar.Top.RootNum.arFun_lin,apply,287
+1173385,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,314
+1173385,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,314
+1173385,1173359,GlobalTheory.CompanionTheory.Ar.Top.RootNum.word_eq,apply,314
+1173426,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,projection,82
+1173426,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,82
+1173877,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,nested,28
+1173877,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,28
+1174309,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,133 138
+1174309,1173878,GlobalTheory.T.realisation_pullback_compatible,apply,133 138
+1175770,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,115
+1175770,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,115
+1175840,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,151
+1175840,1175772,GlobalTheory.T.height_of_zero_dim_variety,apply,151
+1175841,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,232
+1175841,1175840,GlobalTheory.CompanionTheory.Ar.Ht.RefTower.point_bound,apply,231
+1175976,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,14
+1175976,1175842,GlobalTheory.T.tower_i5_of_reference,apply,14
+1175978,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,25
+1175978,1175977,GlobalTheory.T.tower_i5_of_fibre_input,apply,25
+1177592,1143646,GlobalTheory.CompanionTheory.Ar.SlopeBoundSt,relay,81
+1177592,1177286,GlobalTheory.T.hodge_cpt_lie_metric_bound,apply,81
+1177669,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,470 507
+1177669,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,470 507
+1177750,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,113
+1177750,1177670,GlobalTheory.T.number_field_point_height,apply,113
+1177923,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,projection,30
+1177923,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,30
+1178003,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,78 81 89
+1178003,1156671,GroundTheory.Heights₂.Heights.Inter.DiagRAux.I_snoc_triv,apply,89
+1178003,1177976,PositivityTheory.Xgp.sq_R.cons_eq_snoc,apply,94 96
+1178948,1178900,SquareStatements.StTie,apply,25
+1180584,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,50
+1180584,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,50
+1180584,1173374,GlobalTheory.T.monomial_lines_permutation,apply,50
+1181210,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,nested,111
+1181210,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,111
+1181213,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,152 156
+1181213,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,139 152 156
+1181213,1181212,GlobalTheory.CompanionTheory.Ar.Num.PullModel.snoc_oneLine,apply,152 156
+1181214,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,175 176
+1181214,1181210,GlobalTheory.CompanionTheory.Ar.Num.PullModel.arMono_eq,apply,175
+1181214,1181213,GlobalTheory.CompanionTheory.Ar.Num.PullModel.geoMono_eq,apply,176
+1181264,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,37 46
+1181264,1181229,GlobalTheory.CompanionTheory.Ar.Num.arList_eq_of_perm,apply,37
+1181264,1181261,GlobalTheory.T.isometric_vertical_intersection_eq,apply,46
+1181266,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,75
+1181266,1181264,GlobalTheory.CompanionTheory.Ar.Num.Swap.arList_swap_one,apply,75
+1181267,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,131 140
+1181267,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,100
+1181267,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,100
+1181267,1181229,GlobalTheory.CompanionTheory.Ar.Num.arList_eq_of_perm,apply,131
+1181267,1181266,GlobalTheory.CompanionTheory.Ar.Num.Swap.arList_swap_map,apply,140
+1181272,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,166 173 181
+1181272,1181215,GlobalTheory.T.root_model_block_pullback,apply,166 181
+1181272,1181268,GlobalTheory.T.arMono_eq_relined_isometric_vert,apply,173
+1181299,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,97
+1181299,1181229,GlobalTheory.CompanionTheory.Ar.Num.arList_eq_of_perm,apply,97
+1181300,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,60
+1181300,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,60
+1181300,1181299,GlobalTheory.CompanionTheory.Ar.Num.arNum_linear_arList_symm,apply,60
+1181301,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,81
+1181301,1181300,GlobalTheory.CompanionTheory.Ar.Num.arMono_mapDomain_some,apply,81
+1181371,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,85 109
+1181371,1181229,GlobalTheory.CompanionTheory.Ar.Num.arList_eq_of_perm,apply,85
+1181371,1181261,GlobalTheory.T.isometric_vertical_intersection_eq,apply,109
+1181372,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,141
+1181372,1181371,GlobalTheory.CompanionTheory.Ar.Num.TopLink.link_monomial,apply,141
+1181374,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,nested,24
+1181374,1181299,GlobalTheory.CompanionTheory.Ar.Num.arNum_linear_arList_symm,apply,24
+1181568,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,187
+1181568,1181565,GlobalTheory.CompanionTheory.Ar.Num.GenInt.ptsIntegral_one_eq_vertAt,apply,187
+1181571,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,48
+1181571,1181569,GlobalTheory.T.log_integral_eq_generic_intersection,apply,48
+1181572,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,76
+1181572,1181571,GlobalTheory.CompanionTheory.Ar.Num.GeoModel.geoMono_mapDomain_some,apply,76
+1181574,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,85 91 114
+1181574,1181301,GlobalTheory.CompanionTheory.Ar.Num.arFun_toA_eq_arNum,apply,85 88
+1181574,1181373,GlobalTheory.T.isometric_family_intersection_eq,apply,91
+1181574,1181374,GlobalTheory.CompanionTheory.Ar.Num.Prop6Model.arNum_mixDiff,apply,96
+1181574,1181573,GlobalTheory.T.root_model_geometric_generic_number,apply,114
+1181589,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,18
+1181589,1181575,GlobalTheory.T.power_sum_height_change_model,apply,18
+1181602,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,51
+1181602,1173374,GlobalTheory.T.monomial_lines_permutation,apply,51
+1181604,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,80 84
+1181604,1181602,GlobalTheory.CompanionTheory.Ar.Top.PermInv.arMono_word,apply,80 84
+1181605,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,120
+1181605,1181604,GlobalTheory.CompanionTheory.Ar.Top.PermInv.limUnder_arMono_perm,apply,120
+1181614,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,40
+1181614,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,40 59
+1181614,1165381,GlobalTheory.CompanionTheory.Ar.Cmp.CmpPair,apply,59
+1181614,1181606,GlobalTheory.T.tower_symmetry_limit_compat,apply,40
+1181629,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,64
+1181629,1165381,GlobalTheory.CompanionTheory.Ar.Cmp.CmpPair,relay,64
+1181629,1181615,GlobalTheory.T.hodge_tie_galois,apply,64
+1181705,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,81 84
+1181705,1181702,GlobalTheory.CompanionTheory.Ar.Flat.SumRoots.inter_ofWeight,apply,81
+1181706,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,85
+1181706,1181705,GlobalTheory.CompanionTheory.Ar.Flat.SumRoots.inter_tens._f,apply,80 83 85
+1181796,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,80 83 88
+1181796,1138773,ReciprocityTheory.ChartRestriction.G.Geo.metricChange,apply,80
+1181796,1181748,GlobalTheory.CompanionTheory.Ar.Flat.exists_tensorPow_last,apply,83
+1181796,1181794,GlobalTheory.T.vertical_statement_holds,apply,88
+1181818,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,28 36
+1181818,1181797,GlobalTheory.T.intersection_family_flat_twist,apply,36
+1181822,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,21 22
+1181822,1181797,GlobalTheory.T.intersection_family_flat_twist,apply,21
+1181822,1181819,GlobalTheory.T.intersection_family_place_weight,apply,22
+1181824,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,100 115 117
+1181824,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,apply,100
+1181824,1181702,GlobalTheory.CompanionTheory.Ar.Flat.SumRoots.inter_ofWeight,apply,116
+1181824,1181706,GlobalTheory.CompanionTheory.Ar.Flat.SumRoots.inter_tens,apply,115
+1181824,1181823,GlobalTheory.T.intersection_family_flat_herm,apply,117
+1181844,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,48 51
+1181844,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,46
+1181844,1181825,GlobalTheory.T.intersection_family_multilinear,apply,46
+1181844,1181836,GlobalTheory.CompanionTheory.Ar.Flat.arMono_add_single,apply,51
+1181846,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,70
+1181846,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,70
+1181846,1181844,GlobalTheory.CompanionTheory.Ar.Flat.RootSum.sum_arMono,apply,70
+1181847,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,89
+1181847,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,89
+1181847,1181846,GlobalTheory.CompanionTheory.Ar.Flat.RootSum.PP_mono,apply,89
+1181870,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,35
+1181870,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,35
+1181870,1181848,GlobalTheory.T.root_flat_pushforward_geoFun,apply,35
+1182015,1181881,RootFieldNumerics.RF.PeriodOf,apply,84
+1184151,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,125
+1184151,1184146,GroundTheory.Heights₂.Heights.HilbertSamuel.SmallGenHeightsNonneg.proof,apply,125
+1184152,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,145
+1184152,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,145
+1184152,1184151,GlobalTheory.CompanionTheory.Ar.FS.heights_fsMulti,apply,145
+1184596,1170521,SheetDecomposition.baseUnifEx2,relay,23
+1184596,1182565,SheetDecomposition.DegPush,relay,24
+1184596,1184208,SheetDecomposition.volEq_of,apply,23
+1184596,1184289,SheetDecomposition.onePiece,relay,23
+1184596,1184595,SheetDecomposition.ballVolEq,relay,24
+1187049,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,180 181 182
+1187049,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,182
+1187049,1156009,GlobalTheory.CompanionTheory.Ar.Tele.step,apply,182
+1187052,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,195
+1187052,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,186
+1187052,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,186
+1187052,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,195
+1187052,1187049,GlobalTheory.CompanionTheory.Ar.Tele.word_step,apply,195
+1187056,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,212
+1187056,1143687,ReciprocityTheory.ChartRestriction.G.AI.I2.MetricLocalStatement,relay,212
+1187056,1187053,GlobalTheory.T.intersection_number_metric_change,apply,212
+1187114,1138710,ReciprocityTheory.ChartRestriction.G.Geo.ArithIntersectionSystemStatement,relay,15
+1187114,1143525,GlobalTheory.CompanionTheory.Ar.Giv.degree_of_system,apply,15
+1187320,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,41
+1187320,1138748,GroundTheory.Heights₂.Heights.LowerBoundFree.ZhangLowerX.Statement,apply,40
+1187321,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,101
+1187321,1138748,GroundTheory.Heights₂.Heights.LowerBoundFree.ZhangLowerX.Statement,relay,101
+1187321,1187320,GlobalTheory.CompanionTheory.Ar.Top.slX_lower_of_stokesAt,apply,101
+1187322,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,118
+1187322,1138748,GroundTheory.Heights₂.Heights.LowerBoundFree.ZhangLowerX.Statement,relay,118
+1187322,1187321,GlobalTheory.CompanionTheory.Ar.Top.ppc_lower_of_setting,apply,118
+1187400,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,90
+1187400,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,90
+1187400,1173374,GlobalTheory.T.monomial_lines_permutation,apply,90
+1187401,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,100 108
+1187401,1158880,GlobalTheory.T.arith_intersection_multilinear_all,apply,100
+1187401,1187400,LevelTowerAlt.Comparison₂.arFun_word,apply,108
+1187410,1187352,LevelTowerAlt.Comparison₂.Common,apply,83
+1187467,1187415,LevelTowerAlt.Comparison₂.MuHodge,apply,160
+1187507,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,58
+1187507,1187506,LevelTowerAlt.Comparison₂.one_coord₂,apply,58
+1187510,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,85
+1187510,1158880,GlobalTheory.T.arith_intersection_multilinear_all,apply,85
+1187511,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,173 186 190
+1187511,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,173 186 198
+1187511,1164789,GlobalTheory.T.intersection_family_symmetric,apply,186 190
+1187511,1187507,LevelTowerAlt.Comparison₂.position_zero,apply,173
+1187511,1187510,LevelTowerAlt.Comparison₂.ii_comb_snoc,apply,198 199
+1187553,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,36 51
+1187553,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,36 51
+1187553,1148930,GlobalTheory.T.projection_formula_of_arith_system,apply,36
+1187553,1184816,SheetDecomposition.PF.ii_cast,apply,51
+1187553,1187408,LevelTowerAlt.ii_cst_int,apply,51
+1187629,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,138 150 151
+1187629,1187624,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.fam_degZero,apply,138
+1187630,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,190 191 220 227
+1187630,1187624,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.fam_degZero,apply,227
+1187630,1187629,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.fam_congr_blocks,apply,220
+1187634,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,242
+1187634,1187630,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.top_sub_top,apply,242
+1187641,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,271
+1187641,1187634,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.top_sub_top_le,apply,271
+1187675,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,45 46 47
+1187675,1156145,GroundTheory.Heights₂.Heights.Inter.fam_update_eq_snoc,apply,45 46
+1187675,1156150,GroundTheory.Heights₂.Heights.Inter.fam_snoc_zpow,apply,46 47
+1187695,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,95 100 122 130
+1187695,1187675,GroundTheory.Heights₂.Heights.HilbertSamuel.ZCombLimit.fam_update_zcomb_int,apply,95 130
+1187695,1187690,GroundTheory.Heights₂.Heights.Inter.famExt_symm,apply,100
+1187698,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,104 106
+1187698,1143047,GroundTheory.Heights₂.Heights.HilbertSamuel.IsomInvariance.Statement,apply,104
+1187698,1187695,GroundTheory.Heights₂.Heights.HilbertSamuel.ZCombExpand.proof,apply,106
+1187704,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,147 149
+1187704,1143047,GroundTheory.Heights₂.Heights.HilbertSamuel.IsomInvariance.Statement,apply,147
+1187704,1187695,GroundTheory.Heights₂.Heights.HilbertSamuel.ZCombExpand.proof,apply,149
+1187846,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,15
+1187846,1187845,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitTTop.Statement,apply,15
+1187848,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,26 33
+1187848,1187596,GroundTheory.Heights₂.Heights.LowerBoundFree.TopNMixedLimit.Statement,apply,26
+1187848,1187665,GroundTheory.Heights₂.Heights.LowerBoundFree.TopNMixedExpand.Statement,apply,33
+1187863,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,70 71 72 73
+1187863,1187066,GroundTheory.Heights₂.Heights.LowerBoundFree.MuMeasureLimit.Statement,apply,73
+1187863,1187699,GroundTheory.Heights₂.Heights.LowerBoundFree.TopNPoly.Statement,apply,71
+1187863,1187844,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitT.Statement,apply,70
+1187863,1187851,GroundTheory.Heights₂.Heights.LowerBoundFree.OmNPoly.Statement,apply,72
+1187909,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,37 59 68
+1187909,1187605,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.Statement,apply,37
+1187909,1187844,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitT.Statement,apply,59
+1187909,1187849,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitEps.Statement,apply,68
+1188004,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,133 136 140 155
+1188004,1138773,ReciprocityTheory.ChartRestriction.G.Geo.metricChange,apply,155
+1188004,1148650,GlobalTheory.CompanionTheory.Ar.Giv.metricLocal,apply,140
+1188005,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,relay,177
+1188005,1188004,GlobalTheory.CompanionTheory.Ar.Giv.Mix.Tele.word_step,apply,177
+1188008,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,256
+1188008,1188006,GlobalTheory.T.intersection_number_telescoping,apply,256
+1188096,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,32
+1188096,1188094,GlobalTheory.T.arith_intersection_multilinear,apply,32
+1188111,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,128
+1188111,1158887,GlobalTheory.T.log_integral_multilinear,apply,128
+1188116,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,52
+1188116,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,45 52
+1188116,1158878,RootFieldNumerics.intersection_multilinear_expansion,apply,45
+1188116,1173372,RootFieldNumerics.intersection_monomial_lines,apply,52
+1188119,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,36
+1188119,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,31 36 40 42
+1188119,1138751,ReciprocityTheory.ChartRestriction.G.Geo.SuccessiveMinimaLowerBound,apply,36
+1188119,1188097,GlobalTheory.T.root_model_point_height_degree,apply,31
+1188119,1188113,GlobalTheory.T.root_model_log_integral_formula,apply,40
+1188119,1188118,GlobalTheory.T.root_model_arith_intersection_formula,apply,42
+1188121,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,32
+1188121,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,23 24 32 37
+1188121,1138743,ReciprocityTheory.ChartRestriction.G.Geo.SuccessiveMinimaUpperBound,apply,32
+1188121,1188097,GlobalTheory.T.root_model_point_height_degree,apply,37
+1188121,1188113,GlobalTheory.T.root_model_log_integral_formula,apply,24
+1188121,1188118,GlobalTheory.T.root_model_arith_intersection_formula,apply,23
+1188125,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,66 70
+1188125,1138743,ReciprocityTheory.ChartRestriction.G.Geo.SuccessiveMinimaUpperBound,relay,70
+1188125,1138751,ReciprocityTheory.ChartRestriction.G.Geo.SuccessiveMinimaLowerBound,relay,66
+1188125,1188120,GlobalTheory.T.zhang_lower_bound_rational,apply,66
+1188125,1188122,GlobalTheory.T.zhang_upper_bound_dense_points,apply,70
+1188174,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,85
+1188174,1188113,GlobalTheory.T.root_model_log_integral_formula,apply,85
+1188175,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,bundle,18
+1188175,1143525,GlobalTheory.CompanionTheory.Ar.Giv.degree_of_system,apply,18
+1188180,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,41
+1188180,1158887,GlobalTheory.T.log_integral_multilinear,apply,41
+1188182,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,97
+1188182,1188180,RootFieldNumerics.DegB.geomDeg_comb,apply,97
+1188183,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,119 120 122
+1188183,1188174,RootFieldNumerics.DegB.geo_mixed,apply,119
+1188183,1188177,GlobalTheory.T.ptsIntegral_log_nonneg,apply,120
+1188183,1188182,RootFieldNumerics.DegB.nef_comb,apply,122
+1188214,1075300,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionFamily,projection,87
+1188214,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,87 95 116
+1188214,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,86
+1188214,1158861,RootFieldNumerics.intersection_constant_metric_line,apply,95 116
+1188215,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,projection,223 226 229
+1188215,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,223 226 229
+1188215,1158861,RootFieldNumerics.intersection_constant_metric_line,apply,223
+1188222,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,256 257 258
+1188222,1188214,RootFieldNumerics.points_integral_section_snoc,apply,256 257
+1188222,1188215,GlobalTheory.CompanionTheory.Ar.Top.EffLat.deg_tensor,apply,258
+1188226,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,85
+1188226,1158887,GlobalTheory.T.log_integral_multilinear,apply,85
+1188227,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,19 31 33
+1188227,1188177,GlobalTheory.T.ptsIntegral_log_nonneg,apply,19
+1188227,1188223,GlobalTheory.T.arith_intersection_section_recursion,apply,31
+1188227,1188226,RootFieldNumerics.EffN.last_lin,apply,33
+1188230,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,133 142 145
+1188230,1188174,RootFieldNumerics.DegB.geo_mixed,apply,133
+1188230,1188182,RootFieldNumerics.DegB.nef_comb,apply,145
+1188230,1188229,GlobalTheory.T.arith_intersection_section_bound,apply,142
+1188232,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,185 196
+1188232,1188183,RootFieldNumerics.DegB.nef_prod,apply,185
+1188232,1188230,RootFieldNumerics.DegB.eff_prod,apply,196
+1188241,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,relay,127 174
+1188241,1138743,ReciprocityTheory.ChartRestriction.G.Geo.SuccessiveMinimaUpperBound,relay,127
+1188241,1138751,ReciprocityTheory.ChartRestriction.G.Geo.SuccessiveMinimaLowerBound,relay,127
+1188241,1188126,GlobalTheory.T.tower_gap_height_uniform_bound,apply,127
+1188241,1188234,GlobalTheory.T.tower_component_height_bound,apply,174
+1188255,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,59
+1188255,1156686,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.hFlMono_sum_single,apply,59
+1188256,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,apply,37 75
+1188256,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,37 75
+1188256,1156680,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.fsMultilin,apply,36
+1188256,1156681,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.fsMultilin_apply,apply,49
+1188256,1188255,RootFieldNumerics.HH.hhFl_word,apply,75
+1188321,1075301,ReciprocityTheory.ChartRestriction.G.Geo.IsIntersectionSystem,relay,155 156
+1188321,1138709,ReciprocityTheory.ChartRestriction.G.Geo.IsFullIntersectionSystem,projection,138 155 156
+1188321,1188255,RootFieldNumerics.HH.hhFl_word,apply,155 156

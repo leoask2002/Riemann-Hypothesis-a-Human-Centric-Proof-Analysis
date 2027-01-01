@@ -1,0 +1,182 @@
+model,supplier1,supplier2,meeting,change
+also internal type edges,1075300,1143646,1146236,lost
+also internal type edges,1269155,1270962,1275417,gained
+also internal type edges,1269155,1271036,1275417,gained
+also internal type edges,1269155,1272594,1275417,gained
+also internal type edges,1269155,1272594,1275419,lost
+also internal type edges,1269155,1272636,1275417,gained
+also internal type edges,1269155,1272636,1275419,lost
+also internal type edges,1269155,1273298,1275417,gained
+also internal type edges,1269155,1273298,1275419,lost
+also internal type edges,1269155,1274875,1275417,gained
+also internal type edges,1269155,1274875,1275419,lost
+also internal type edges,1269155,1275416,1275417,gained
+also internal type edges,1269155,1275416,1275419,lost
+also internal type edges,1269155,1275418,1275418,gained
+also internal type edges,1269155,1275418,1275419,lost
+also internal type edges,1363851,1364656,1365450,gained
+also internal type edges,1363851,1364656,1378855,lost
+also internal type edges,1363851,1364668,1365450,gained
+also internal type edges,1363851,1364668,1378855,lost
+also internal type edges,1363851,1365439,1365450,gained
+also internal type edges,1363851,1365439,1378855,lost
+also internal type edges,1363851,1365450,1365450,gained
+also internal type edges,1363851,1365450,1378855,lost
+also internal type edges,1388579,1464462,1477572,gained
+also internal type edges,1388579,1464462,1480551,lost
+also internal type edges,1388579,1480548,1480550,gained
+also internal type edges,1388579,1480548,1480551,lost
+also omit type and nested,1001990,1363851,1388517,lost
+also omit type and nested,1025924,1363851,1388518,lost
+also omit type and nested,1032539,1363851,1388516,lost
+also omit type and nested,1043986,1363851,1388518,lost
+also omit type and nested,1045071,1363851,1388518,lost
+also omit type and nested,1045106,1363851,1388518,lost
+also omit type and nested,1045542,1363851,1388516,lost
+also omit type and nested,1045627,1363851,1388516,lost
+also omit type and nested,1061664,1363851,1388518,lost
+also omit type and nested,1064209,1363851,1388518,lost
+also omit type and nested,1065885,1363851,1388518,lost
+also omit type and nested,1065941,1363851,1388518,lost
+also omit type and nested,1075226,1363851,1388518,lost
+also omit type and nested,1075300,1143646,1143840,lost
+also omit type and nested,1075300,1143646,1146236,lost
+also omit type and nested,1075300,1143646,1177752,gained
+also omit type and nested,1075300,1143646,1180307,gained
+also omit type and nested,1075300,1143646,1181273,gained
+also omit type and nested,1075300,1143646,1184208,gained
+also omit type and nested,1075300,1143646,1187058,gained
+also omit type and nested,1075300,1143646,1187545,gained
+also omit type and nested,1075300,1143646,1191105,gained
+also omit type and nested,1075300,1143646,1191356,gained
+also omit type and nested,1075300,1143646,1195806,gained
+also omit type and nested,1075300,1143646,1196369,gained
+also omit type and nested,1075300,1143646,1196807,gained
+also omit type and nested,1075300,1145037,1146236,lost
+also omit type and nested,1075300,1145037,1159043,gained
+also omit type and nested,1075300,1145037,1195353,gained
+also omit type and nested,1075300,1145645,1146236,lost
+also omit type and nested,1075300,1145645,1159043,gained
+also omit type and nested,1075300,1145645,1195353,gained
+also omit type and nested,1075300,1145677,1146236,lost
+also omit type and nested,1075300,1145677,1159043,gained
+also omit type and nested,1075300,1145677,1195353,gained
+also omit type and nested,1075300,1145698,1146236,lost
+also omit type and nested,1075300,1145698,1159043,gained
+also omit type and nested,1075300,1145698,1195353,gained
+also omit type and nested,1075300,1146149,1146236,lost
+also omit type and nested,1075300,1146149,1159043,gained
+also omit type and nested,1075300,1146149,1195353,gained
+also omit type and nested,1075300,1146158,1146236,lost
+also omit type and nested,1075300,1146158,1159043,gained
+also omit type and nested,1075300,1146158,1195353,gained
+also omit type and nested,1075300,1159262,1159276,lost
+also omit type and nested,1075300,1159262,1197376,gained
+also omit type and nested,1075300,1159275,1159276,lost
+also omit type and nested,1075300,1159275,1197376,gained
+also omit type and nested,1075300,1159276,1159276,lost
+also omit type and nested,1075300,1159276,1190302,gained
+also omit type and nested,1075300,1159276,1197376,gained
+also omit type and nested,1075300,1161371,1173719,lost
+also omit type and nested,1075300,1161371,1182353,lost
+also omit type and nested,1075300,1161371,1190561,lost
+also omit type and nested,1075300,1161371,1191105,gained
+also omit type and nested,1075300,1161371,1191292,lost
+also omit type and nested,1075300,1161371,1191356,gained
+also omit type and nested,1075300,1161371,1197055,lost
+also omit type and nested,1075300,1161371,1197329,gained
+also omit type and nested,1075300,1161391,1173719,lost
+also omit type and nested,1075300,1161391,1182353,lost
+also omit type and nested,1075300,1161391,1190561,lost
+also omit type and nested,1075300,1161391,1191105,gained
+also omit type and nested,1075300,1161391,1191292,lost
+also omit type and nested,1075300,1161391,1191356,gained
+also omit type and nested,1075300,1161391,1197055,lost
+also omit type and nested,1075300,1161391,1197329,gained
+also omit type and nested,1075300,1198429,1198958,lost
+also omit type and nested,1075300,1198429,1199440,gained
+also omit type and nested,1075300,1198522,1198958,lost
+also omit type and nested,1075300,1198522,1199440,gained
+also omit type and nested,1075300,1198958,1198958,lost
+also omit type and nested,1075300,1198958,1199440,gained
+also omit type and nested,1075300,1207673,1207674,lost
+also omit type and nested,1075300,1207673,1207942,gained
+also omit type and nested,1075300,1363851,1388518,lost
+also omit type and nested,1143646,1145037,1145759,lost
+also omit type and nested,1143646,1145037,1195353,gained
+also omit type and nested,1143646,1145645,1145759,lost
+also omit type and nested,1143646,1145645,1195353,gained
+also omit type and nested,1143646,1145677,1145759,lost
+also omit type and nested,1143646,1145677,1195353,gained
+also omit type and nested,1143646,1145698,1145759,lost
+also omit type and nested,1143646,1145698,1195353,gained
+also omit type and nested,1143646,1146149,1146157,lost
+also omit type and nested,1143646,1146149,1195353,gained
+also omit type and nested,1143646,1146158,1146158,lost
+also omit type and nested,1143646,1146158,1195353,gained
+also omit type and nested,1143646,1363851,1388518,lost
+also omit type and nested,1145037,1363851,1388518,lost
+also omit type and nested,1145645,1363851,1388518,lost
+also omit type and nested,1145677,1363851,1388518,lost
+also omit type and nested,1145698,1363851,1388518,lost
+also omit type and nested,1146149,1363851,1388518,lost
+also omit type and nested,1146158,1363851,1388518,lost
+also omit type and nested,1159262,1363851,1388518,lost
+also omit type and nested,1159275,1363851,1388518,lost
+also omit type and nested,1159276,1363851,1388518,lost
+also omit type and nested,1161371,1363851,1388518,lost
+also omit type and nested,1161391,1363851,1388518,lost
+also omit type and nested,1190260,1363851,1388518,lost
+also omit type and nested,1190303,1363851,1388518,lost
+also omit type and nested,1195361,1363851,1388518,lost
+also omit type and nested,1197377,1363851,1388518,lost
+also omit type and nested,1198429,1363851,1388518,lost
+also omit type and nested,1198522,1363851,1388518,lost
+also omit type and nested,1198958,1363851,1388518,lost
+also omit type and nested,1199747,1363851,1388518,lost
+also omit type and nested,1199750,1363851,1388518,lost
+also omit type and nested,1199760,1363851,1388518,lost
+also omit type and nested,1199762,1363851,1388518,lost
+also omit type and nested,1207673,1363851,1388518,lost
+also omit type and nested,1208475,1363851,1388518,lost
+also omit type and nested,1209863,1363851,1388518,lost
+also omit type and nested,1209866,1363851,1388518,lost
+also omit type and nested,1235749,1363851,1388518,lost
+also omit type and nested,1269155,1363851,1380729,lost
+also omit type and nested,1269872,1363851,1380729,lost
+also omit type and nested,1270752,1363851,1380729,lost
+also omit type and nested,1270962,1363851,1380729,lost
+also omit type and nested,1271036,1363851,1380729,lost
+also omit type and nested,1271037,1363851,1380729,lost
+also omit type and nested,1271328,1363851,1380729,lost
+also omit type and nested,1271346,1363851,1380729,lost
+also omit type and nested,1271777,1363851,1380729,lost
+also omit type and nested,1271979,1363851,1380729,lost
+also omit type and nested,1271985,1363851,1380729,lost
+also omit type and nested,1272145,1363851,1380729,lost
+also omit type and nested,1272146,1363851,1380729,lost
+also omit type and nested,1272594,1363851,1380729,lost
+also omit type and nested,1272636,1363851,1380729,lost
+also omit type and nested,1273298,1363851,1380729,lost
+also omit type and nested,1274875,1363851,1380729,lost
+also omit type and nested,1275416,1363851,1380729,lost
+also omit type and nested,1275418,1363851,1380729,lost
+also omit type and nested,1293922,1363851,1380729,lost
+also omit type and nested,1294477,1363851,1380729,lost
+also omit type and nested,1357864,1363851,1380729,lost
+also omit type and nested,1360418,1363851,1380729,lost
+also omit type and nested,1360972,1363851,1380729,lost
+also omit type and nested,1363851,1364656,1378855,lost
+also omit type and nested,1363851,1364668,1378855,lost
+also omit type and nested,1363851,1365439,1378855,lost
+also omit type and nested,1363851,1365450,1378855,lost
+also omit type and nested,1363851,1370720,1378855,lost
+also omit type and nested,1363851,1377509,1378855,lost
+also omit type and nested,1363851,1378834,1378855,lost
+also omit type and nested,1363851,1379361,1380729,lost
+also omit type and nested,1363851,1388579,1484701,lost
+also omit type and nested,1363851,1390941,1484701,lost
+also omit type and nested,1363851,1394920,1484701,lost
+also omit type and nested,1363851,1464462,1484701,lost
+also omit type and nested,1363851,1480548,1484701,lost
+also omit type and nested,980827,1363851,1388517,lost
