@@ -1,0 +1,168 @@
+{
+  "choice_histogram": {
+    "1": 55410,
+    "2": 9772,
+    "3": 1571,
+    "4": 484,
+    "5": 186,
+    "6": 124,
+    "7": 55,
+    "8": 39,
+    "9": 20,
+    "10": 13,
+    "11": 13,
+    "12": 13,
+    "13": 5,
+    "14": 1,
+    "15": 4,
+    "16": 3,
+    "17": 2,
+    "18": 3,
+    "20": 1,
+    "21": 1,
+    "24": 1,
+    "27": 2,
+    "30": 2,
+    "32": 1
+  },
+  "coupled": [
+    {
+      "classes": [
+        259651,
+        259652
+      ],
+      "possible_pairs": 20,
+      "acyclic": 12,
+      "minimum_pairs": 10,
+      "cost": 5
+    },
+    {
+      "classes": [
+        261112,
+        261267
+      ],
+      "possible_pairs": 10,
+      "acyclic": 9,
+      "minimum_pairs": 9,
+      "cost": 6
+    },
+    {
+      "classes": [
+        266930,
+        283320
+      ],
+      "possible_pairs": 12,
+      "acyclic": 10,
+      "minimum_pairs": 10,
+      "cost": 4
+    },
+    {
+      "classes": [
+        361554,
+        1072654
+      ],
+      "possible_pairs": 4,
+      "acyclic": 3,
+      "minimum_pairs": 2,
+      "cost": 6
+    },
+    {
+      "classes": [
+        441690,
+        456103
+      ],
+      "possible_pairs": 60,
+      "acyclic": 59,
+      "minimum_pairs": 59,
+      "cost": 4
+    }
+  ],
+  "fraction": "59/320",
+  "digits": 4383,
+  "minimum": 1808906,
+  "forced_routes": {
+    "prefixes": [
+      [
+        1484704,
+        1484703
+      ],
+      [
+        1484707,
+        1484703
+      ],
+      [
+        1484709
+      ],
+      [
+        1484723,
+        1484722
+      ],
+      [
+        1484728,
+        1484727
+      ]
+    ],
+    "common": [
+      1484702,
+      1484701,
+      1388518,
+      1268099,
+      968294,
+      245509,
+      245508,
+      245507,
+      245421,
+      245420,
+      242365,
+      241970,
+      241953,
+      241936
+    ],
+    "tails": [
+      [
+        241935
+      ],
+      [
+        241925,
+        241921,
+        241920,
+        241874
+      ]
+    ]
+  },
+  "swaps": {
+    "227088": {
+      "old": 1484718,
+      "new": 241935,
+      "cost": 16,
+      "contained_cost": 22
+    },
+    "241874": {
+      "old": 1484725,
+      "new": 243715,
+      "cost": 4,
+      "contained_cost": 5
+    }
+  },
+  "contained_minimum": 1808913,
+  "forced_gains": [
+    {
+      "id": 1484717,
+      "name": "Claim.gamma_ne_zero",
+      "before": 8,
+      "after": 31
+    },
+    {
+      "id": 1484718,
+      "name": "Claim.prim_reflect",
+      "before": 8,
+      "after": 31
+    },
+    {
+      "id": 1484725,
+      "name": "Formalism.VW.gammaFactor_ne_zero",
+      "before": 16,
+      "after": 31
+    }
+  ]
+}

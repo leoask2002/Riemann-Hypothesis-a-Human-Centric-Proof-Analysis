@@ -1,0 +1,26 @@
+{
+  "first_rep": {
+    "changed": 94880,
+    "inside_cycle": 0,
+    "cyclic_components": 0,
+    "merged_blocks": 0
+  },
+  "cheap_rep": {
+    "changed": 94880,
+    "inside_cycle": 18,
+    "cyclic_components": 9,
+    "merged_blocks": 27
+  },
+  "naive_rep": {
+    "changed": 94880,
+    "inside_cycle": 41065,
+    "cyclic_components": 41036,
+    "merged_blocks": 41145
+  },
+  "direct_rep": {
+    "changed": 94880,
+    "inside_cycle": 133,
+    "cyclic_components": 72,
+    "merged_blocks": 287
+  }
+}
