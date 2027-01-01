@@ -1,0 +1,22 @@
+source,id,scope,grade,application
+methods41-uses.csv#L2,1199762,additional,W,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/PolynomialLaw/Basic.lean#L442-L455
+methods41-uses.csv#L3,1199762,additional,W,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/Ideal/Quotient/ChineseRemainder.lean#L28-L44
+methods41-uses.csv#L4,1199750,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/DedekindDomain/LinearDisjoint.lean#L178-L203
+methods41-uses.csv#L5,1199750,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/LinearAlgebra/Dual/Lemmas.lean#L852-L859
+methods41-uses.csv#L6,1161371,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/Nullstellensatz.lean#L170-L181
+methods41-uses.csv#L7,1161371,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Analysis/Normed/Unbundled/SpectralNorm.lean#L493-L507
+methods41-uses.csv#L8,1199747,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/Polynomial/GaussNorm.lean#L274-L289
+methods41-uses.csv#L9,1199747,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/MvPowerSeries/GaussNorm.lean#L241-L263
+methods41-uses.csv#L10,1207673,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/Computability/AkraBazzi/AkraBazzi.lean#L654-L664
+methods41-uses.csv#L11,G31,extremal model,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/172254/source0.tex#L857-L871
+methods41-uses.csv#L12,G31,extremal model,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/207332/source0.tex#L643-L651
+volume41-uses.csv#L2,1145037,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean#L583-L614
+volume41-uses.csv#L3,1145645,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean#L396-L424
+chain41-uses.csv#L2,1198522,additional,C,https://github.com/stacks/stacks-project/blob/71a3f612448e3144462aca60e5b8868469d1265c/obsolete.tex#L4105-L4192
+chain41-uses.csv#L3,1198958,additional,C,https://github.com/stacks/stacks-project/blob/71a3f612448e3144462aca60e5b8868469d1265c/chow.tex#L4947-L4992
+arithmetic41-uses.csv#L2,1364656,additional,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/181141/source0.tex#L1710-L1715
+arithmetic41-uses.csv#L3,1364656,additional,C,https://github.com/Multramate/ArithmeticStatistics/blob/09e9f8012ee22ac574147f42d526018819ba894e/report/main.tex#L911-L914
+arithmetic41-uses.csv#L4,1364668,additional,C,https://github.com/Multramate/ArithmeticStatistics/blob/09e9f8012ee22ac574147f42d526018819ba894e/report/main.tex#L673-L682
+arithmetic41-uses.csv#L5,1364668,additional,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/181141/source0.tex#L1710-L1715
+arithmetic41-uses.csv#L6,1364668,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RepresentationTheory/Irreducible.lean#L80-L84
+arithmetic41-uses.csv#L7,1390941,additional,C,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RepresentationTheory/Character.lean#L115-L119

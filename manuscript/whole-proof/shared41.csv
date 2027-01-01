@@ -1,0 +1,37 @@
+meeting,input1,input2,role1,role2,interaction,limit
+1268099,1045955,1200125,bundle,apply,The character proof receives the eigen record and the completed top covolume estimate through separate arguments.,The eigen data do not enter the construction of this estimate at line 812.
+1268099,1075226,1200125,projection,apply,Both analytic projections enter the character proof alongside the top covolume estimate.,Compatibility at the chosen grid is imposed downstream.
+1268099,1045955,1209863,bundle,relay,The Hilbert–Samuel input reaches the deep estimate inside the geometric branch. The eigen record is passed to the enclosing argument.,No eigen hypothesis is used to prove the Hilbert–Samuel input here.
+1268099,1045955,1209866,bundle,relay,"The volume lower bound goes into the geometric construction, with the eigen record passed separately.",The eigen record supplies no positivity condition in this call.
+1268099,1200125,1209863,apply,relay,The top covolume call passes HSUse through the deep estimate that supplies the geometric upper side.,The construction also requires the lower side and the covering data.
+1268099,1200125,1209866,apply,relay,The covolume proof uses the positive-dimensional volume lower bound through the deep estimate.,That estimate needs the common shifted bundle and upper comparison.
+1268099,1045955,1075226,bundle,projection,The two theta projections and the eigen record go to the same character proof.,Bundling these arguments does not verify the later geometric compatibility.
+1268099,1075226,1209863,projection,relay,The theta fit and the upper comparison from HSUse reach the common grid through different branches.,The upper comparison alone cannot choose the compatible theta evaluations.
+1268099,1075226,1209866,projection,relay,The theta data and the volume lower bound are used through the analytic and geometric branches.,A single extension and the same row selection remain necessary.
+1146236,1143697,1146158,relay,projection,Given receives the pullback data separately from the first projection of the slope implication.,The repeated slope conjunct is discarded.
+1272146,1269872,1271987,relay,relay,The separated classes contribute to a uniform strict order bound. The logarithm of that bound needs the two torsion estimates.,Neither the denominator choices nor the cycles can be recovered from the torsion bound.
+1272146,1271328,1271987,relay,relay,The homomorphism count retains two torsion factors after cancellation. Their logarithms are bounded at rank 4E+6.,Match both adjacent degrees on the enlarged field.
+1272146,1271348,1271987,relay,relay,The primitive evaluation product gives the finite Few bound with two torsion factors through the upper estimate. Their logarithms enter after strict descent.,Detection over a common set of places is needed before counting.
+1272146,1271777,1271987,relay,relay,"The all-layer estimate passes to strict length, after which both torsion logarithms bound its cost.",The same enlarged field is used for both factors.
+1272146,1271987,1272145,relay,relay,Torsion estimates enter the strict bound on the original field used by the final local calculation.,"Poitou–Tate, local finiteness and duality supply the remaining cost."
+1272146,1271089,1271348,relay,relay,Step 16 applies the upper image estimate to an injective family of scaled primitive evaluations.,A count without separation does not bound the original family.
+1272146,1269872,1271089,relay,relay,Cycle data and the primitive image bound meet at Step 16 after choice of admissible places and evaluation.,The cycle ranks may vary. The residue choice at each place is shared.
+1272146,1271089,1271328,relay,relay,"The primitive image estimate enters Few, then the homomorphism count at the next index.","The layer, generators and correction costs must agree."
+1272146,1271089,1271777,relay,relay,The image bound reaches the strict estimate through Few and a uniform count across the layers.,A single finite image gives no such uniformity.
+1272146,1271089,1272145,relay,relay,The primitive bound reaches the local argument through the uniform strict estimate and descent.,The local length correction has separate hypotheses.
+1146236,1143646,1143697,type,relay,The slope predicate identifies a slot of Given. The pullback package is supplied in another slot.,There is no common inequality at this constructor.
+1190259,1143057,1159262,type,definition,Rational recursion appears inside the type of PB.Inputs. ThmB is one of the returned predicates.,The projection for the wall calculation skips the recursion proof.
+1190259,1143057,1159275,type,definition,MeanSlope is returned after averaging and the cutoff argument. The recursion predicate is in the earlier input type.,The recursion proof is not selected by this projection.
+1272146,1269872,1271348,relay,relay,Step 16 takes the cycle and denominator for each element from Step 12. Excluding the product of denominators permits joint evaluation.,A single eligible prime need not separate the family.
+1272146,1271328,1271348,relay,relay,The separation estimate is used at e in the count at E=e+1.,Cancellation of the common positive power also uses the same layer.
+1272146,1271348,1271777,relay,relay,The separation bound reaches strict length through the layer count.,The strict argument requires one bound across all depths.
+1272146,1271348,1272145,relay,relay,Separation feeds the strict bound before the final local correction on the original field.,Local duality still has to be supplied.
+1190259,1159262,1159275,definition,definition,ThmB and MeanSlope name two outputs. The averaged coefficient identity derived from the former enters the proof of the latter.,The eventual ThmB threshold is different from the fixed cutoff.
+1190302,1159276,1190260,bundle,apply,The chain implication supplies four of the six outputs in the volume statement on the same tower.,Proportionality and equal volumes also appear separately in the output.
+1268099,1209863,1209866,relay,relay,The upper and lower geometric comparisons enter the injection estimate on one shift and subsequence.,Separate bounds do not select the injection with its required metrics.
+1272146,1269872,1271328,relay,relay,Step 12 supplies the cycle tests behind the finite separation estimate used by the count.,"The values counted are scaled, and the cancellation uses identical positive factors."
+1272146,1269872,1271777,relay,relay,Cycle separation reaches the strict length via the uniform homomorphism count.,The strict argument receives no individual cycle.
+1272146,1269872,1272145,relay,relay,"Step 12 enters the strict estimate via separation, counting and passage to length before the local argument.",The final proof requires descent and the independent local inputs.
+1272146,1271328,1271777,relay,relay,Step 17 receives the common bound across all layers obtained by Step 15 after cancellation.,The generator and valuation costs must remain uniform.
+1272146,1271328,1272145,relay,relay,Step 15 feeds the strict-length transfer and field comparison before the final estimate.,The final calculation uses local bounds on the original field.
+1272146,1271777,1272145,relay,relay,Strict length on the enlarged field is compared back to the original field and then used with local duality.,Finiteness and quantitative local correction are still needed.

@@ -1,0 +1,18 @@
+meeting,input1,input2,role1,role2,interaction,limit
+1388518,1268099,1388517,apply,apply,"One row h fills two slots of the open literature record, and the window proof from h supplies the last argument of the character proof.",The two slots share the identical proof. The window also needs base change.
+1484701,1388518,1484700,apply,relay,Apply the row-conditional character implication to the row obtained from theta lifting.,Discharging the premise adds no second derivation of the implication.
+1380729,1275419,1379304,apply,apply,"K supplies cohomology input for Count I, where the Kato package enters the one-character argument.","Rigidity, admissibility and automorphy are further arguments."
+1380729,1275419,1334068,apply,apply,K contributes cohomology on the first branch of ends and host vanishing on the second.,The two end conclusions are used in Counts I and V respectively.
+1380729,1275419,1360973,apply,apply,The core consumes K for the bound at 401 and for CountVs in the inside sum.,An existential K constant does not identify all other branch constants.
+1380729,1275419,1359147,apply,apply,K supplies residual and finite estimates to the joint symplectic calculation for Counts II and III.,"Density, adjoint lifting and rigidity remain separate."
+1380729,1275419,1379362,apply,apply,K supplies cohomology and the endpoint supplies unramified coefficients for Count I.,The unramified proof itself uses the rank-N input and first endpoint.
+1380729,1334068,1379304,apply,apply,The first endpoint gives the unramified input alongside Kato in Count I.,The second endpoint goes to Count V.
+1380729,1360973,1379304,apply,apply,The Kato argument reaches the core through Count I and then the outside sum.,The other counts and the bound at 401 remain separate.
+1380729,1359147,1379304,apply,apply,Kato enters I and symplectic density gives II and III. These meet in the outside sum.,Only II also enters the inside sum from the latter pair.
+1380729,1379304,1379362,apply,apply,The one-character argument uses the Kato and unramified automorphy inputs together.,Its other hypotheses include rigidity and admissibility.
+1380729,1334068,1360973,apply,apply,The first endpoint enters I and the second enters V. The core uses them on different sides of the pointwise estimate.,The core takes the resulting counts rather than the endpoint conjunction.
+1380729,1334068,1359147,apply,apply,"The endpoints feed I and V. Symplectic density feeds II and III. I meets II and III outside, V meets II inside.",The branches have different intermediate hypotheses.
+1380729,1334068,1379362,apply,apply,The first endpoint and the common rank-N literature input give unramified automorphy.,The second endpoint is unused in this particular implication.
+1380729,1359147,1360973,apply,apply,"The symplectic calculation supplies II and III to the core. II enters both sums, III only the outside sum.",The two counts originate from the same argument.
+1380729,1360973,1379362,apply,apply,Unramified automorphy enters Count I in the core through the one-character estimate.,It supplies no Count V input.
+1380729,1359147,1379362,apply,apply,The symplectic branch and the unramified coefficient branch meet via II and III with I outside.,The coefficient branch enters only I at this caller.
