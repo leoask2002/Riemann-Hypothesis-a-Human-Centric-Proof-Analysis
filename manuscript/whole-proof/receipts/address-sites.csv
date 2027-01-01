@@ -1,0 +1,197 @@
+c,prior_ids,added_scope,name,file,start,end,inputs,pairs,first,last,full_mask,body_mask
+55452,J26,,Formalism.VW.rh_of_right,src/Formalism/GammaFactorNonvanishing/RhOfRight.lean,5,62,0,0,,,3,3
+55490,A20 J26,,Formalism.VW.rh_of_every,src/Formalism/GammaFactorNonvanishing/CritLine.lean,29,32,1,0,,,3,3
+82851,G18,,GlobalTheory.LocalData.isLocalField,src/Development/AbelianVarietyTheory/Proofs/FoundationProofs/ExistsContinuousPadic.lean,194,206,1,0,,,31,31
+86929,G05,,UpperTheory.GalStar.PropsB,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean,54,67,,,,,31,31
+86932,G05,,UpperTheory.GalStar.Row0b,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/TypeConditions/WeightsConjBis.lean,69,73,,,,,31,31
+88181,J12,,UpperTheory.Top.VVle,src/Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean,12,17,,,,,31,31
+89051,G50,,Formalism.BasicNotions.Ranks,src/Formalism/LocalRingCardinality/Params.lean,6,22,,,,,31,31
+90165,G49,,Formalism.BasicNotions.D7,src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean,76,334,,,,,31,31
+110171,G19,,GlobalTheory.WeilM.thetaSum,src/Development/AbelianVarietyTheory/Definitions/Divisors/HilbertNinetyQuotientHomEqIff.lean,107,108,,,,,31,31
+110172,G19,,GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.theta,src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean,286,286,,,,,31,31
+110293,G20,,GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.IsFinMaps,src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean,458,470,,,,,31,31
+110296,G20,,GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.IsMatched,src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean,493,496,,,,,31,31
+110332,R06,,GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.StepBeta,src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean,557,567,,,,,31,31
+110333,R06,,GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.StepAlpha,src/Development/AbelianVarietyTheory/BlockTheory/DivisorBase/WeilTensorModels.lean,569,579,,,,,31,31
+129336,R01,,Formalism.L2.Col.mem_localization_standardLattice,src/Formalism/LocalToGlobal/Columns/StdLatUnimodular.lean,558,574,3,3,4404,4406,31,31
+139744,G30,,Formalism.F.slopeInequality_of,src/Formalism/LatticeSlopes/LatticeSlopesProofs/SlopeInequality.lean,111,191,4,6,7554,7559,31,31
+139745,G30,,Formalism.F.degree_le_rank_mul_maxSlope_of_injective,src/Formalism/LatticeSlopes/LatticeSlopesProofs/OrthSum.lean,84,100,5,10,7560,7569,31,31
+142662,J24,,UpperTheory.Top.imprimitive,src/Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean,5,35,0,0,,,31,31
+142798,G31,,Formalism.LFunctionChainParameters.LChain.SizeData₂,src/Formalism/SizeWindowBrackets/SChain.lean,17,19,,,,,31,31
+142831,G31,,Formalism.MainNotions.ChainTied,src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean,97,114,,,,,31,31
+142976,A07,,Formalism.HC.Level.ofSub,src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean,103,114,,,,,31,31
+142977,A07,,Formalism.HC.Level.cyc,src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/ExplicitFormulaErrorOfHostConditions.lean,121,121,,,,,31,31
+143000,A02 J02,,Formalism.HC.level_of_tiedWin,src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean,68,81,3,3,11299,11301,31,31
+143001,A02,,Formalism.HC.zeroFreeOn_of_tiedWin,src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean,83,88,2,1,11302,11302,31,31
+143006,J10,,Formalism.HC.zeroFreeOn_of_tiedWin_cyc,src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/TopWin.lean,90,93,2,1,11305,11305,31,31
+143017,J-native,,UpperTheory.Comparison₂.CoreAtH,src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreAtH.lean,29,41,,,,,31,31
+143628,G33,,Formalism.LFunctionChainParameters.characterSumData.ortho_coset,src/Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean,273,304,4,6,11382,11387,31,31
+143629,G33,,Formalism.LFunctionChainParameters.characterSumData.orthogonality_ramified,src/Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean,311,316,2,1,11388,11388,31,31
+143650,G32,,Deduction.CharacterBalance.askExp,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean,122,196,7,21,11394,11414,31,31
+143669,G32,,Deduction.ch_balance,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean,200,260,9,36,11436,11471,31,31
+143678,J21,,Deduction.CharacterBalanceMoves.sum_Th,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean,56,73,2,1,11472,11472,31,31
+143679,G34,,Deduction.CharacterBalanceMoves.core,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean,283,338,4,6,11473,11478,31,31
+143688,G35 J20,,Formalism.LFunctionChainParameters.ThickSetMeanBounds.proposition_size_bound,src/Formalism/SizeWindowBrackets/ChainSlopeWindows/LipschitzWeightAndMinimum.lean,507,592,5,10,11481,11490,31,31
+143689,G34 G35,,Deduction.ch_core,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean,342,442,6,15,11491,11505,31,31
+144555,J21,,Deduction.ch_top_main_eq,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean,11,35,0,0,,,31,31
+144607,J22,,UpperTheory.Comparison₂.sigA_le,src/Development/AutomorphicArithmetic/PrimitiveCosets/SigALe.lean,38,60,4,6,11990,11995,31,31
+144628,J-native J16 J19 J22,,UpperTheory.Comparison₂.core_gm,src/Development/AutomorphicArithmetic/PrimitiveCosets/CoreGm.lean,12,74,7,21,12033,12053,31,31
+144629,J-native J16 J19 J23,,UpperTheory.Comparison₂.windowInequality_of_artinInputs,src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean,17,25,1,0,,,31,31
+144659,J01,,UpperTheory.Comparison₂.level_family,src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean,41,52,3,3,12059,12061,31,31
+145148,A16,,Deduction.charFamily_LFunction_ne_zero_of_one_le_re,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/CharFamilyLFunctionNeZeroOfOneLeRe.lean,9,20,0,0,,,31,31
+145188,A05,,Deduction.logDeriv_local,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LogDerivLocal.lean,9,39,0,0,,,31,31
+145190,A05,,Deduction.poleData_abstract,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean,22,89,2,1,12070,12070,31,31
+145251,A04,,Deduction.mellin_Gchi_modOne,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiModOne.lean,115,199,5,10,12071,12080,31,31
+145262,A03,,Deduction.mellin_Gchi_of_ne_one_ramp,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean,65,114,4,6,12082,12087,31,31
+145264,A03 J04,,Deduction.mellin_Gchi_of_ne_one,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/mellinGchiOfNeOne.lean,116,142,2,1,12088,12088,31,31
+145265,A04 J-Aζ,,Deduction.poleData_char,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean,137,239,4,6,12089,12094,31,31
+145266,A06 J-Aζ J-log J04,,Deduction.poleData,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean,248,400,7,21,12095,12115,31,31
+145270,A10,,Deduction.landau_tails_chernoff,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean,18,60,2,1,12116,12116,31,31
+145272,A10 J06,,Deduction.landau_tails,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauTails.lean,80,131,2,1,12117,12117,31,31
+145282,J-log J05,,Deduction.landau_window_ineq,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindowIneq.lean,27,111,2,1,12118,12118,31,31
+145289,J-log,,Deduction.iteratedDeriv_laplace,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/IteratedDerivLaplace.lean,84,105,1,0,,,31,31
+145290,A11 J-log J05,,Deduction.landau_coeff,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauCoeff.lean,10,28,1,0,,,31,31
+145291,A09 A11 J-log,,Deduction.landau_window_key,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean,40,73,3,3,12122,12124,31,31
+145300,A14 J07,,Deduction.landau_dichotomy,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauDichotomy.lean,24,87,2,1,12125,12125,31,31
+145309,A12,,Deduction.landau_nearest,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauNearest.lean,36,109,2,1,12126,12126,31,31
+145323,A13 J07,,Deduction.landau_pole_asym,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauPoleAsym.lean,19,79,2,1,12127,12127,31,31
+145324,J08,,Deduction.landau_growth_contra,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/LandauGrowthContra.lean,9,40,0,0,,,31,31
+145326,A09 A12 A13 A14 A15,,Deduction.landau_window,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean,83,166,8,28,12128,12155,31,31
+145329,A08 J-log,,Deduction.windowHypU_of_windowHyp,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean,29,56,2,1,12156,12156,31,31
+145330,A06 A08 A15 A16 J-log J03 J08,,Deduction.lemmaL,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean,13,22,4,6,12157,12162,31,31
+145332,J06,,Deduction.windowHyp_of_rpow,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean,27,57,1,0,,,31,31
+145333,A01 J-log J23,,Deduction.zeroFree_of_rpow_window,src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean,11,14,2,1,12163,12163,31,31
+145334,A01,,UpperTheory.Comparison₂.formB,src/Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean,8,19,2,1,12164,12164,31,31
+145339,J01,,UpperTheory.Top.zeroFreeAll_of_topG,src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean,26,34,5,10,12165,12174,31,31
+150999,G16,,Formalism.FrobeniusOrbits.ThickExists.noRel_image,src/Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean,85,144,4,6,22398,22403,31,31
+151003,G16,,Formalism.FrobeniusOrbits.hostThickExists,src/Formalism/FrobeniusOrbits/FrobeniusOrbitsProofs/ThickExists.lean,179,334,4,6,22407,22412,31,31
+173723,J-native,,Formalism.MainNotions.Lnk.eqTT,src/Formalism/SharpRestriction/GlobalSchurBounds/QuadraticLogDerivCongr.lean,76,85,,,,,31,31
+173758,J-native,,Formalism.MainNotions.Lnk.sum_TT,src/Formalism/SharpRestriction/GlobalSchurBounds/QuadraticLogDerivCongr.lean,87,89,0,0,,,31,31
+203032,G29 J20,,Formalism.MainNotions.ColumnSystems.Pf.key_minor_dvd,src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean,132,155,0,0,,,31,31
+203033,G29,,Formalism.MainNotions.ColumnSystems.Pf.kW_ord,src/Formalism/SharpRestriction/GrowthBounds/CoarseMultiplicity/KeyMinorDvd.lean,157,220,5,10,112858,112867,31,31
+217728,C08,,UpperTheory.fInert_sub_eatI_le_orbit_average_sub_errors,src/Development/AutomorphicArithmetic/OrbitLabellings/FInertSubEatILeOrbitAverageSubErrors.lean,7,71,2,1,145904,145904,31,31
+227154,J16 J19,,UpperTheory.Top.topDesWin,src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean,11,31,5,10,163421,163430,31,31
+233345,C03,,GlobalTheory.UpperUnipotentProductInertiaEigenvalues.isUpUni_mul,src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/IsUpUniMulAlt.lean,9,26,0,0,,,31,31
+237846,J02,,UpperTheory.Top.shape_closed_link_n_of_green,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean,32,55,22,231,182479,182709,31,31
+237886,G01,,UpperTheory.Top.TwistForm,src/Development/AutomorphicArithmetic/CharacterBoxes/TwistForm.lean,14,17,,,,,31,31
+238732,J10,,UpperTheory.Top.fieldChi,src/Development/AutomorphicArithmetic/CharacterBoxes/FieldChi.lean,20,59,13,78,184386,184463,31,31
+238747,G15 J11 J12 J15 J16,,UpperTheory.Top.winPairs,src/Development/AutomorphicArithmetic/CharacterBoxes/WinPairs.lean,5,81,3,3,184464,184466,31,31
+240280,G02 J11,,QH.pairEx,src/Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean,112,169,6,15,186494,186508,31,31
+240310,G01 G02 G15 G17 J-frame J12 J16,,UpperTheory.T3.supplyOfAdmOf,src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean,13,135,9,36,186511,186546,31,31
+240327,,host,UpperTheory.T3.exists_three_primes_one_mod_le_rpow,src/Development/AutomorphicArithmetic/ShortNorms/ExistsThreePrimesOneModLeRpow.lean,10,70,1,0,,,31,31
+240473,,host,UpperTheory.T3.levelData,src/Development/AutomorphicArithmetic/ShortNorms/levelData.lean,36,77,4,6,186569,186574,31,31
+242365,J16,host,UpperTheory.T3.hostOfFieldOf,src/Development/AutomorphicArithmetic/ShortNorms/hostOfFieldOf.lean,159,255,22,231,187841,188071,31,31
+243283,G03,host,UpperTheory.T3.shortNorm,src/Development/AutomorphicArithmetic/ShortNorms/Primes.lean,5,5,1,0,,,31,31
+243349,,host,UpperTheory.T3.smallOne_of,src/Development/AutomorphicArithmetic/ShortNorms/SmallOneOf.lean,8,98,1,0,,,31,31
+245419,,host,UpperTheory.T3.smallOne,src/Development/AutomorphicArithmetic/ShortNorms/Primes.lean,7,7,2,1,189801,189801,31,31
+245420,G03,host,UpperTheory.Top.hostOfField,src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean,8,15,3,3,189802,189804,31,31
+245421,G17 J-frame J16,host,UpperTheory.Top.supplyOfAdm,src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean,17,23,2,1,189805,189805,31,31
+246041,R01,,GlobalTheory.TopStep.mem_stdAt,src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/RedPEqZeroOfDiv.lean,131,131,1,0,,,31,31
+324383,G21,,GlobalTheory.SquareComm.finRel,src/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BlkGLMem.lean,103,104,,,,,31,31
+324385,G21 J17,,GlobalTheory.SquareSt.ThetaIntegralsAgree,src/Development/AbelianVarietyTheory/Statements/HeckeThetaIntegrals/ThetaIntegralsAgree.lean,36,43,,,,,31,31
+329968,G22,,GlobalTheory.SquareAgree.theta_kernels_agree_up_to_scalar,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean,79,175,11,55,423554,423608,31,31
+329969,G22,,GlobalTheory.T.twisted_theta_kernels_agree_up_to_scalar,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/ThetaKernelMatchOnOppositeParabolic.lean,188,203,1,0,,,31,31
+330040,J17,,GlobalTheory.SquareAgree.twisted_theta_integrals_agree,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/TwistedSquareThetaIntegralsEq.lean,17,41,8,28,423719,423746,31,31
+395952,R06,,GlobalTheory.SqStepK.seesaw_first_reduction,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/SeesawFirstReductionLevel.lean,25,99,10,45,632923,632967,31,31
+396315,R06,,GlobalTheory.SqStepBig.theta_tower_step_norm_identity,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/LocalTypeDictionary/WittTowerNormStepOfLargeRank.lean,76,167,24,276,634470,634745,31,31
+553152,C12,,ReciprocityTheory.ChartRestriction.G.AR.Up.DivLC.cpt_zero',src/ReciprocityTheory/ReductiveGroups/ArithmeticGeometry/ArakelovVolumes/UpperBounds/DivStatementPfLC.lean,26,30,1,0,,,31,31
+571321,C06,,GlobalTheory.ScalarStatement.main,src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/Main.lean,7,22,2,1,1385406,1385406,31,31
+630364,R04,,GlobalTheory.CenterLocU.cayley_unitary,src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CenterLocalUnitaryGroupFinitePlaceScalar.lean,37,57,5,10,1592360,1592369,31,31
+630369,R04,,GlobalTheory.CenterLocU.scalar_of_comm_UJ,src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/CenterLocalUnitaryGroupFinitePlaceScalar.lean,144,172,4,6,1592385,1592390,31,31
+654846,C09,,GlobalTheory.Dec.LowKMultOne,src/Development/AbelianVarietyTheory/Statements/CuspFrameWeights/DiscreteSpectrumKFiniteDecomposition.lean,15,17,,,,,31,31
+749336,C10,,Formalism.FourierDecayAlt.S6.DegreeFacts,src/Formalism/HermitianCurvature/PrimeToDifferent.lean,90,92,,,,,31,31
+831366,C13,,CompanionTheory.Groth.GrothendieckCommutativity.formOf_mem,src/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/GrothendieckRingPolynomial/ClassProductIrreducibleCast.lean,77,85,1,0,,,31,31
+867985,J18,,GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean,33,63,12,66,2420659,2420724,31,31
+899759,R05,,GlobalTheory.AdmGThreeRest.litBurnside_host,src/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/BigImageThirdCondition.lean,24,38,1,0,,,31,31
+899760,R05,,GlobalTheory.AdmGThreeRest.main_alt_alt,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsExtraTer.lean,13,18,2,1,2523365,2523365,31,31
+921023,C10,,Formalism.FourierDecayAlt.Final.field_extension_degree_facts,src/Formalism/HermitianCurvature/HeisenbergConjugationMeasurePreserving.lean,766,766,1,0,,,31,31
+967954,J-native,,UpperTheory.Top.FReq.at_of_from,src/Development/AutomorphicArithmetic/CharacterBoxes/Supply.lean,25,34,2,1,2797026,2797026,31,31
+968290,G25 J18,,UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean,44,68,17,136,2797762,2797897,31,31
+968294,G25,,UpperTheory.Lit.every_character_of_theta_integrals_local_matching,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean,69,73,4,6,2797902,2797907,31,31
+1021391,C09,,CompanionTheory.DiscreteSeriesGap.GapInv.lowKMultOne_dec,src/CompanionTheory/AutomorphicTheory/TemperedLocalSpectra/DiscreteSeriesSU/GapInv.lean,14,14,1,0,,,31,31
+1038944,G08,,PositivityTheory.Lit1.PTN.nineAddFS_V,src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean,13,16,5,10,3034131,3034140,31,31
+1038945,G08,,PositivityTheory.Lit1.PTN.poitouTateNormalised_holds,src/Development/WeilBound/CoreStatements/PublishedTheorems/PoitouTateDuality/PoitouTateNineTerm/PoitouTateNormalisedHolds.lean,18,19,3,3,3034141,3034143,31,31
+1043710,J-toric R02,,GlobalTheory.T.powerValuationLowerBound_sum_pow_twelve,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PowerValuationLowerBoundSumPowTwelveStatement.lean,5,7,1,0,,,31,31
+1043712,J-toric R02,,GlobalTheory.ToricDenomRow.toricDenominator,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricDenominatorOfZetaDenominators.lean,39,95,8,28,3057040,3057067,31,31
+1044064,J-toric,,GlobalTheory.JoinFun.joinOut_of_lat,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ToricPeriodZetaOfLatticeValueStatements.lean,21,30,10,45,3058379,3058423,31,31
+1052949,G24,,GlobalTheory.ThK.Dbl.IsGrowForm,src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesE.lean,43,44,,,,,31,31
+1052957,G23,,GlobalTheory.ThK.Dbl.SiegelWeilStd,src/Development/WeilBound/ThetaLifts/LatticeBasics/HypothesesS.lean,11,21,,,,,31,31
+1065959,R06,,PositivityTheory.ThKG.Leaves.kBeta,src/Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean,200,218,5,10,3166963,3166972,31,31
+1065960,R06,,PositivityTheory.ThKG.Leaves.kAlpha,src/Development/WeilBound/ThetaLifts/ConeHypotheses/CtSmallCone.lean,220,231,4,6,3166973,3166978,31,31
+1067113,G23,,PositivityTheory.ThKR.theoremK_head2,src/Development/WeilBound/ThetaLifts/Reductions/FiniteClosure/TheoremKOfMod.lean,26,27,2,1,3184496,3184496,31,31
+1067368,J-Eis,,PositivityTheory.RgEis.Hd.eisBL,src/Development/WeilBound/RepresentationTheoryGL/EisensteinSeries/SiegelEisensteinHalfPlane/SchwartzBruhatMajorants/SiegelMultOf.lean,101,113,36,630,3185080,3185709,31,31
+1075224,J-Eis,,PositivityTheory.SiegelWeilFormula.Fin.siegelWeilStd,src/Development/WeilBound/CoreStatements/AutomorphicKernels/SiegelWeilFormula/SiegelWeilStandard/SiegelWeilStd.lean,8,8,4,6,3218300,3218305,31,31
+1087689,G49 G50,,SelfIntersectionVolumeEstimates.SmallSectionsInject,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/VolumeEstimateHypotheses.lean,10,10,,,,,31,31
+1119506,R03,,GlobalTheory.FlagHodge.isUnit_allDet,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LbIsoOfCoboundary.lean,112,121,6,15,3370042,3370056,31,31
+1119511,R03,,GlobalTheory.FlagHodge.lbIso_detOm_Llam,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LbIsoOfCoboundary.lean,123,158,20,190,3370065,3370254,31,31
+1132084,J18 J20,,SelfIntersectionVolumeEstimates.height_lower_bound_general_alt,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HeightLowerBoundGeneral.lean,20,22,9,36,3449653,3449688,31,31
+1133333,J20,,GlobalTheory.HSShortTop.geoBound_of_abstract,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExplicitArithmeticHilbertSamuelBound.lean,23,47,8,28,3455921,3455948,31,31
+1133880,J20,,GlobalTheory.HSShort.geoBound_of_quoted',src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithmeticHilbertSamuelBound.lean,19,20,5,10,3457423,3457432,31,31
+1133905,J20,,GlobalTheory.HSShort.hsClaimS_component_geo,src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HilbertSamuelComponentShortBasisBound.lean,26,37,9,36,3457546,3457581,31,31
+1133907,J18 J20,,GlobalTheory.HSShortRun.hilbertSamuel_estimate_at_level,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ExistsDegreeParametersBound.lean,33,76,8,28,3457582,3457609,31,31
+1133912,J20,,GlobalTheory.T.exists_degree_parameters_bound_alt_alt,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsDegreeParametersBound.lean,83,85,1,0,,,31,31
+1133929,J18 J20,,GlobalTheory.T.coverHeightSum_of_flatDeg_coverDegree_share,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HilbertSamuelLowerBoundOfComponents.lean,127,129,1,0,,,31,31
+1133961,J18 J20,,GlobalTheory.T.uniform_lower_bound_of_sums',src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ULowOfStatement.lean,10,12,1,0,,,31,31
+1138088,J18 J20,,SelfIntersectionVolumeEstimates.topCovolG_alt_alt,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolG.lean,38,58,27,351,3486639,3486989,31,31
+1138300,G26,,ChowFormHeightComparison₂.chow_form_height_comparison,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/ChowFormHeightComparison.lean,11,12,2,1,3488738,3488738,31,31
+1138392,G27,,PositivityTheory.Xj7N.Inj.small_sections_injective_of_self_intersection_bound,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjectiveOfSelfIntersectionBound.lean,19,74,10,45,3489555,3489599,31,31
+1138666,G27,,PositivityTheory.Xj7N.small_sections_injective,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/HodgeBundleWeights/SmallSectionsInjective.lean,13,14,3,3,3492206,3492208,31,31
+1200125,G26,,SelfIntersectionVolumeEstimates.topCovolSlim2_use_alt_alt,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopCovolSlim2Use.lean,15,22,13,78,3688329,3688406,31,31
+1249487,C07,,GlobalTheory.Cartier.Presents.coe_secEquiv,src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/IsEqnIffGeneratesAtInv.lean,777,778,1,0,,,31,31
+1268099,J-Eis J-local J09,,UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin,src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean,810,813,21,210,4114088,4114297,31,31
+1268819,G18 J-local,,UpperTheory.Zero.LLC.recTExists,src/Development/AutomorphicArithmetic/Foundations/LocalLanglands/LocalCentralUnits/RecTExists.lean,20,66,17,136,4118504,4118639,31,31
+1271649,C04,,CompanionTheory.PlaceDict.exists_cen,src/CompanionTheory/AutomorphicTheory/HeckeStandardModules/ExistsCen.lean,111,113,1,0,,,31,31
+1287539,G09,,UpperTheory.V.Published.FerreroWashington,src/Development/AutomorphicArithmetic/AutomorphicVarieties/PublishedTheorems/FerreroWashington.lean,7,11,,,,,31,31
+1288099,G09,,UpperTheory.V.FW.ferreroWashington,src/Development/AutomorphicArithmetic/AutomorphicVarieties/GaloisLibrary/FerreroWashingtonIndex/FerreroWashington.lean,104,119,3,3,4194663,4194665,31,31
+1324226,,descent,UpperTheory.Gal.Desc.len_one,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean,35,52,0,0,,,31,31
+1324228,,descent,UpperTheory.Gal.Desc.match_of,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean,54,125,11,55,4355058,4355112,31,31
+1324463,,descent,UpperTheory.Gal.Desc.speh,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean,24,24,2,1,4356475,4356475,31,31
+1334326,R07,,UpperTheory.V.Alg.LemmaM,src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/OrbitVanishingLocal.lean,111,118,,,,,31,31
+1334409,R08,,UpperTheory.V.Alg.LemmaP,src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/FramedTwoCoboundaries.lean,249,272,,,,,31,31
+1338114,R07,,UpperTheory.V.Alg.M.main_holds,src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/GradedModulesLength/MainCotSpan.lean,32,70,9,36,4393243,4393278,31,31
+1338359,R08,,UpperTheory.V.Alg.lemmaP,src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/LemmaP.lean,256,424,23,253,4394422,4394674,31,31
+1344260,G04,descent,UpperTheory.Gal.Desc.desc_of,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean,127,139,4,6,4423920,4423925,31,31
+1344262,,descent,UpperTheory.Gal.Desc.weakAll_of,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/Strong.lean,24,33,1,0,,,31,31
+1344448,G51,descent,UpperTheory.Gal.Desc.weakAll,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean,26,26,6,15,4425580,4425594,31,31
+1344449,G04 G51,descent,UpperTheory.Gal.Desc.desc,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean,28,29,10,45,4425595,4425639,31,31
+1344450,,descent,UpperTheory.Gal.Desc.descOffT,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/BaseChangeDescent/BcBackOffT.lean,31,31,2,1,4425640,4425640,31,31
+1347445,R07,,UpperTheory.V.HV.DescentVanishingReductions.countII_and_countIII_of_printsH_of_sp4In,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/AdjointLiftingOfCohomology.lean,33,39,15,105,4439111,4439215,31,31
+1359335,G11 G12 J13,,UpperTheory.V.Win.exc,src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Exc.lean,7,42,1,0,,,31,31
+1359347,G11 G12,,UpperTheory.V.Win.partA,src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/PartA.lean,24,78,9,36,4505410,4505445,31,31
+1359366,J13,,UpperTheory.V.Win.window1,src/Development/AutomorphicArithmetic/AutomorphicVarieties/LayeredIsomorphisms/Window1.lean,6,58,0,0,,,31,31
+1359579,J14,,UpperTheory.V.vwinAt_of_joint,src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean,41,129,12,66,4506133,4506198,31,31
+1359655,G10,,UpperTheory.V.HV.PlusLe,src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean,22,25,,,,,31,31
+1359839,G10,,UpperTheory.V.HV.sumIn,src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean,86,263,20,190,4507088,4507277,31,31
+1359914,G14 J14,,UpperTheory.V.HV.sumOut,src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean,49,231,15,105,4507741,4507845,31,31
+1359915,G14 J14,,UpperTheory.V.HV.pointHV_of_counts,src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean,16,18,5,10,4507846,4507855,31,31
+1361203,J14,,UpperTheory.V.U3.corGK,src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/CorGSumLog.lean,37,73,3,3,4512204,4512206,31,31
+1361218,J09 J14,,UpperTheory.V.Z.J.OneCharU_s,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/NumberU3US.lean,49,59,,,,,31,31
+1361234,G13 J14,trace,UpperTheory.V.Z.J.propGK_of_numberU3U_of_oneCharU,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/FPropGKU.lean,110,172,16,120,4512244,4512363,31,31
+1361378,,trace,UpperTheory.GalN.V.Win.eisenstein_trace_difference_log_bound,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AdmissibleResidues/FrobeniusTraceCountBoundOfRatEigensystemCount.lean,237,315,0,0,,,31,31
+1361385,,trace,UpperTheory.GalN.V.Win.frobenius_trace_norm_nonzero_log_bound,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AdmissibleResidues/FrobeniusTraceCountBoundOfRatEigensystemCount.lean,329,400,4,6,4512674,4512679,31,31
+1361397,,trace,UpperTheory.GalN.V.Win.N.numberU3U_of_adm2A_imp_adm2B,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/KeepNumU.lean,25,78,11,55,4512682,4512736,31,31
+1361407,,trace,UpperTheory.GalN.V.Win.N.numberU3U_of_prints,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/KeepNumU.lean,79,80,6,15,4512768,4512782,31,31
+1362908,R08,,UpperTheory.V.U3.boxPres,src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/BoxPresOf.lean,149,164,8,28,4518207,4518234,31,31
+1362909,R08,,UpperTheory.V.U3.exists_model,src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelEx.lean,156,178,10,45,4518235,4518279,31,31
+1363240,R07,,UpperTheory.V.U3.model_upper,src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/ModelUpper.lean,102,250,16,120,4519106,4519225,31,31
+1363699,G13 J09 J14 R07 R08,,UpperTheory.V.Z.J.count_i_of_printed_bound_k_kato_automorphy,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean,49,54,17,136,4524480,4524615,31,31
+1380729,R07 R08,,UpperTheory.V.HV.DescentVanishingReductions.vwin_of_hypotheses_H_E_alt,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean,25,29,9,36,4577620,4577655,31,31
+1382003,C15,,GroundTheory.Automorphic.ProdSmooth.cosetInd_mul,src/GroundTheory/AutomorphicForms/AdelicDixmierMalliavinProduct.lean,67,73,1,0,,,31,31
+1388517,G07,,UpperTheory.One.vwin_of_row,src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean,4,5,2,1,4608203,4608203,31,31
+1388518,G07 J09,,UpperTheory.FinalTheorems.everyCharacter_of_row,src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean,7,8,3,3,4608204,4608206,31,31
+1394667,G06 J09,,UpperTheory.Gal.Int.coreAll_of,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean,20,22,5,10,4636586,4636595,31,31
+1396967,G06,,UpperTheory.Gal.Int.galoisLocalGlobal_of_geometry_lift,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/Development.lean,27,28,5,10,4642239,4642248,31,31
+1398762,C14,,GlobalTheory.GalV.pullTot_comp,src/Development/AbelianVarietyTheory/Definitions/Divisors/IsCorrOpOfAvg.lean,20,23,1,0,,,31,31
+1411304,C16,,GroundTheory.ProfCoh.isZero_groupCohomology,src/GroundTheory/ProfiniteCohomology/AdditiveHilbert.lean,72,75,1,0,,,31,31
+1484106,G24,,GlobalTheory.ThK.Dbl.eisContinues_of_k,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/ThetaKernels/ThkBaseEisCont.lean,17,55,9,36,4870808,4870843,31,31
+1484700,J-local J09,,UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter,src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/IntegralStructures/RowSrc.lean,6,6,2,1,4880679,4880679,31,31
+1484702,A21,,allChi,src/Supplements/Kernels/MainTheorems.lean,7,7,1,0,,,31,31
+1484703,A20,,rhOfAll,src/Supplements/Kernels/MainTheorems.lean,9,9,2,1,4880681,4880681,3,3
+1484704,J27,,riemannHypothesis,src/Main.lean,4,4,1,0,,,1,1
+1484709,A21,,LFunction_ne_zero_of_half_lt_re,src/Main.lean,8,8,1,0,,,4,4
+1484710,J27,,DirichletLZerosOnLine,src/Statements.lean,10,12,,,,,8,0
+1484715,A17 J24,,Claim.factor_ne_zero,src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean,7,21,0,0,,,8,8
+1484716,A17 J25,,Claim.prim_zero,src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean,23,33,1,0,,,8,8
+1484717,A18 A19,,Claim.gamma_ne_zero,src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean,35,40,0,0,,,8,8
+1484718,A18 A19,,Claim.prim_reflect,src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean,42,57,1,0,,,8,8
+1484719,J25,,Claim.strip,src/Development/AutomorphicArithmetic/CharacterBoxes/ClaimStrip.lean,59,73,2,1,4880682,4880682,8,8
