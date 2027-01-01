@@ -1,0 +1,7 @@
+left,left_id,right,right_id,file,start,end,relation
+early42-uses.csv#L5,1025924,geometry40-uses.csv#L2,1075226,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/186873/source0.tex,1682,1695,equal
+volume41-uses.csv#L2,1145037,middle42-uses.csv#L5,1145698,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/CanonicalEmbedding/ConvexBody.lean,583,614,equal
+volume41-uses.csv#L3,1145645,middle42-uses.csv#L7,1146149,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean,396,424,equal
+first38-uses.csv#L2,1161391,methods41-uses.csv#L8,1199747,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/RingTheory/Polynomial/GaussNorm.lean,274,289,equal
+lemma40-uses.csv#L3,1271328,twist40-uses.csv#L2,1360418,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/GroupTheory/FiniteAbelian/Duality.lean,107,119,overlap
+arithmetic41-uses.csv#L2,1364656,arithmetic41-uses.csv#L5,1364668,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/181141/source0.tex,1710,1715,equal

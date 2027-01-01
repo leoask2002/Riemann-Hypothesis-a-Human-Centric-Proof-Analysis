@@ -1,0 +1,28 @@
+meeting,input1,input2,role1,role2,interaction,limit
+1200124,1197421,1199765,apply,apply,The deep estimate takes the Hodge–Tate implication supplied by Fargues and the separate cokernel bound.,"The estimate also takes the intersection, Hilbert–Samuel and bigness inputs."
+1200124,1197421,1199696,apply,apply,Resolution and principalisation convert the invariant Poincaré–Lelong formula into the intersection system passed to the deep estimate.,The same resolution data also supply resK in a separate argument.
+1200124,1199696,1199765,apply,apply,The intersection proof and the Hodge–Tate implication are distinct arguments in the deep estimate.,Both enter the formation of Given. Neither proves the other.
+1268099,1200125,1240864,apply,relay,The integral Siegel theorem enters the toroidal hypotheses of the covolume proof and supplies nonvanishing with the KS data.,This requires charts for the fan and a separate arithmetic degree estimate.
+1197421,1195361,1197420,apply,apply,Use both the tower and volume outputs in the component bound behind the deep estimate.,The volume constant is uniform before selecting the datum and index.
+1268099,1045955,1240864,bundle,relay,The eigen record and geometric estimate using the integral Siegel theorem enter the character proof separately.,This eigen record does not construct a Siegel model.
+1197376,1159276,1197331,relay,apply,The volume implication travels through the good-level argument. Its proportionality and T1 feed the uniform norm proof on the same components.,The mean goes to the averaging calculation separately.
+1197421,1159043,1197420,apply,apply,The deep estimate uses Given and the birational formula obtained through its HS projection.,The formula alone does not supply the full package.
+1209863,1209855,1209856,apply,apply,The Hilbert–Samuel constructor takes the arithmetic intersection system from Poincaré–Lelong and resolution.,Resolution and dense curves are also supplied explicitly.
+1209866,1209856,1209865,apply,apply,The Moriwaki implication takes the same intersection proof as the Hilbert–Samuel calculation.,Its independent arguments still include resolution and dense curves.
+1268099,1075226,1240864,projection,relay,The two theta projections go to the character proof. The integral Siegel result is used inside its geometric input.,The common grid restriction is downstream.
+1200124,1075346,1199765,type,apply,The bigness predicate types hBig. Its proof is passed separately from the Hodge–Tate implication to the deep estimate.,Neither follows from the name of a predicate.
+1268098,1254111,1257150,relay,relay,The toroidal and arithmetic calculus theorems fill p1 and p4 in the same arithmetic record.,The record constructor gives no numerical comparison.
+1195404,1143840,1159276,relay,projection,Given supplies the component equivalence. Volume supplies four retained conclusions on that same origin.,Check the bad set and size conditions before evaluating the volume implication.
+1199761,1199750,1199760,apply,apply,"The differential inclusion at each level supplies the two families for the lifting argument, once at κ and once at p.",The finite-level witnesses need not themselves be compatible.
+1268099,1209863,1240864,relay,relay,The geometric construction uses the Siegel hypothesis for charts and nonvanishing. HSUse enters the deep bound.,Shared covolume inputs need the same geometry later.
+1268099,1209866,1240864,relay,relay,The geometric construction uses the Siegel hypothesis separately from bigness in the deep estimate.,Neither branch by itself guarantees the shifted injection.
+1197055,1143646,1162035,unused,apply,The sandwich takes the Hodge–Tate field of Given and freeness at the selected prime.,The slope field of Given is skipped in this projection.
+1197055,1143697,1162035,unused,apply,The sandwich takes the Hodge–Tate field before evaluating the scalar over the extension.,The pullback field of Given is skipped in this projection.
+1197376,1159275,1197331,apply,apply,Use the mean at the floored level and the norm estimate indexed by the same component equivalence.,The uniform cost is subtracted before averaging.
+1195404,1143840,1159262,relay,unused,Use Given to obtain the component equivalence. Drop the ThmB field when unpacking the volume conclusions.,ThmB still contributed to the construction of the retained mean.
+1195404,1143840,1159275,relay,projection,Given supplies the equivalence for the same tower whose MeanSlope field is retained.,No mean inequality is evaluated inside this proof.
+1198958,1198429,1198523,apply,apply,The semipositive case yields section symmetry after twisting and additivity. Supply this symmetry to the swap.,The swap also takes the geometric number cut and cycle equality.
+1198958,1198429,1198666,apply,apply,"Semipositivity reaches the existence proof through the swap, then both well-definedness and symmetry.",One must also establish regularity independence and multiplication.
+1198958,1198523,1198666,apply,apply,Pass the same swap into well-definedness and symmetry before constructing the intersection system.,RPositionAdd is required on both routes.
+1199747,1161371,1199734,apply,apply,Integrality of the scaled character functional gives bounded convolution powers in the norm lemma.,The approximate product rule supplies the primitive error independently.
+1207674,1205381,1207673,type,apply,"The family predicate types hI. This proof enters reduction at the Veronese datum, giving the scaled doubling defect.",At dimension zero the direct equality bypasses the closing estimate.

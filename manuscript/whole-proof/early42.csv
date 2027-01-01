@@ -1,0 +1,25 @@
+meeting,input1,input2,role1,role2,interaction,limit
+1388516,1386473,1388515,apply,bundle,Use the CM record as the fourth group of hypotheses of the literal automorphy window.,"The local, automorphic and cohomological data remain separate."
+1388517,1001990,1388516,relay,apply,"Pass baseChangeN into the window construction, using the row both to build the open condition and as the Galois input.",The row supplies no proof of candidate finiteness.
+1045946,1033051,1045945,bundle,bundle,"Place automorphy and the five-input result in the aut and join fields beside local data, cohomology and the functional equation.",No automorphy estimate is applied to a CM period here.
+1045955,1025925,1045946,relay,bundle,Place the convergent unitary theorem in the second Siegel–Weil slot and the nonendoscopic record in litN.,The two fields are separate. The first convergence slot has a different supplier.
+1045945,1045108,1045630,apply,relay,Feed the joint ray theorem to the period assembly and the three preparatory lattice arguments.,The joint theorem alone does not give conjugation or integrality.
+1480551,1396968,1480550,apply,relay,Apply the strong local-global implication to the established weight-one geometry and the assumed theta lift.,The lift remains a premise.
+1045945,1045108,1045178,apply,relay,Specialize the elliptic CM theorem in the three lattice arguments and in the main period assembly.,The class-field statement and functional equations remain additional inputs.
+1045108,1044129,1045107,apply,apply,Supply conjugation as the last hypothesis after jet integrality and algebraicity. The receiving theorem derives the two ramification cases separately.,The conjugation argument alone supplies neither case.
+1045945,1045178,1045630,relay,relay,Elliptic CM and the ray package feed the same three lattice suppliers before the period conclusion.,Only the latter package supplies the partial zeta denominator input there.
+1045955,1001992,1025925,relay,relay,Definite base change fills line 672 and the second convergent unitary field fills line 708.,No deduction between these fields occurs here.
+1388515,1388509,1388512,relay,relay,The two theorems become the cm and dri components of the CM record on lines 66 and 68.,Their open-condition wrappers do not use the argument.
+1396967,1391804,1395683,apply,apply,Use the odd seed with congruence and the theta lift to construct CoreAll. Then rest uses spherical support and Iwahori compatibility.,The seed is one premise of CoreAll.
+1045630,1045543,1045629,relay,relay,Pair rational ray values and the translated integrality assertion in the joint theorem.,The open literature argument does no work in the Deligne–Ribet proof.
+1045955,1025925,1032603,relay,relay,The convergence field on line 708 and Weber ray field on line 714 are distinct entries of the eigen record.,There is no use of Weber reciprocity to construct the Hermitian density here.
+1065962,1062184,1064209,apply,apply,The zero-rank case gives the base proportionality. The local B comparison feeds keyB in the positive q branch.,They enter distinct cases of the induction.
+1065962,1062184,1065886,apply,projection,Store the zero-rank result and the two projected end results. Positive rank uses an end theorem after descent.,No end theorem is used in the zero-zero case.
+1065962,1062184,1065961,apply,apply,Pass polynomial proportionality at zero through Leaves to the constant part of agreement.,The separate matching output takes the real and finite maps.
+1065962,1064209,1065886,apply,projection,At positive q the local B comparison gives keyB. The second end theorem converts its split identity to equality.,The scalar denominator must be nonzero and the smaller triple matched.
+1065962,1064209,1065961,apply,apply,Pass the local B comparison in Leaves for the constant induction and beta recurrence.,Local multiplicity one does not supply global matching.
+1065962,1065886,1065961,projection,apply,Convert both end projections into the two clauses of Leaves. Agreement uses them through the rank descent.,The final matching clause uses separate fields.
+1388512,1045543,1388511,relay,relay,The open-condition version pairs the same Siegel–Klingen and Deligne–Ribet results as the literature version.,A repeated wrapper gives no second independent derivation.
+1395683,1388579,1395635,type,relay,The geometry premise supplies a base representation after moving places. Divisibility transfers the local tests to one seed.,The geometric predicate permits different witnesses at different places.
+1396967,1388579,1391804,type,apply,"Pass the geometry premise to the seed theorem, then apply rest to the assembled core.",The geometry proposition does not itself supply the local compatibility argument.
+1480550,1477572,1480549,apply,relay,Apply the weight-one construction with holomorphic Lefschetz supplied by the finite étale correspondence theorem.,The Kodaira–Spencer step still needs the remaining geometric inputs.
