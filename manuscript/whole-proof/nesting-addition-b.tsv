@@ -1,0 +1,9 @@
+1247196	A	closed trait centre	108	108	The centre equation for t₀ transports closedness of the image of cPt to the singleton {z₁}, yielding hcl.
+1247196	B	context	121	121	The trait-side φ.evalZ t.T.be implicitly needs Module.Finite over 𝓞 E for the PEL module. No explicit proof step invokes finite_pelUnif.
+1247196	C	approximation on Φ	114	115	approx_of_fpre combines the support, level, abelian₂ and Fourier hypotheses into hA, the approximation statement on Φ.
+1247196	D	approximation on Φ	114	114	The CM component .2 E H supplies BddAct H.bar directly in the application producing hA.
+1247196	E	uniform support multiplier	98	98	The fan hypothesis gives d₀ ≥ 1 and support tuples at this common multiplier before p or t₀ is chosen.
+1247196	F	matching theta system	109	109	At the closed point, obtain Φ, trait matching hM, the abelian₂ property hL and the reverse realization hR.
+1247196	G	Fourier terms at all levels	110	110	Use hR to prove Φ.Four for the one-entry weight [1] and base level X₁.S.r * X₁.S.N.
+1247196	H	approximation on Φ	115	115	posW_one supplies the PosW proof for [1] directly in the application producing hA.
+1247196	I	scaled evaluation transfer	123	125	The scaled form identity gives equality of scaled fan evaluations. Moving d through the products gives key.

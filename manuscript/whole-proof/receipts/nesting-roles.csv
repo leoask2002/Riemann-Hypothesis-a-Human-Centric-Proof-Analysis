@@ -1,0 +1,598 @@
+c,p,group,label,role,lo,hi,reason
+129336,129319,alpha,A,integral_coordinate,563,563,Recover an integral representative for the chosen coordinate.
+129336,129320,alpha,B,single_vector,574,574,Put the cleared single-coordinate vector in the standard lattice.
+129336,129335,alpha,C,clear_denominator,562,562,Extract a denominator outside the prime from localized membership.
+139744,139596,alpha,A,gram_volume,159,160,Express the source covolume using its Gram determinant.
+139744,139653,alpha,B,positive_volume,181,181,Obtain strict positivity of the source covolume for logarithms.
+139744,139740,alpha,C,determinant_bound,171,172,Compare the two Gram determinants using the real norm bound.
+139744,139743,alpha,D,real_coefficients,169,170,Extend the norm bound on integer sums to real coefficients.
+139745,139683,alpha,A,zero_lattice,90,90,Evaluate the covolume of the bottom lattice in the zero case.
+139745,139686,alpha,B,maximal_slope,93,93,Pass from boundedness to comparison with the maximal slope.
+139745,139692,alpha,C,bounded_slopes,93,93,Use the Gram determinant estimate to prove boundedness of slopes.
+139745,139740,alpha,D,bounded_slopes,93,93,Use the Gram determinant estimate to prove boundedness of slopes.
+139745,139744,alpha,E,contraction_slope,93,94,Apply the slope inequality to the contraction with constant one.
+143000,142997,alpha,A,epsilon,75,75,Choose a positive epsilon small enough for the exponent margin.
+143000,142998,alpha,B,window_transfer,79,79,Convert the family window statement and weaken it to the bound required by Form B.
+143000,142999,alpha,C,window_transfer,79,79,Convert the family window statement and weaken it to the bound required by Form B.
+143001,142996,alpha,A,reduce_to_levels,86,86,Reduce zero freeness of the class to a witness level for each character.
+143001,143000,alpha,B,level_witness,88,88,Prove the selected level is zero free using its tied windows.
+143006,143001,alpha,A,cyclic_level,93,93,Apply the tied-window criterion with the character's own cyclic level as witness.
+143006,143005,alpha,B,cyclic_level,93,93,Apply the tied-window criterion with the character's own cyclic level as witness.
+143628,143548,alpha,A,denominator,298,298,Establish the nonzero Phi cardinality needed for cancellation.
+143628,143580,alpha,B,subgroup_size,277,277,Express the subgroup size as the cardinality of a filtered sum domain.
+143628,143616,alpha,C,character_orthogonality,295,295,Replace the character sum by the indicator of a single coset equation.
+143628,143627,alpha,D,group_size,300,300,Rewrite the group cardinality in the coset membership branch.
+143629,143579,alpha,A,primitive_value,313,314,Express the ramified prime power value as the inertia coset mean.
+143629,143628,alpha,B,evaluate_coset,316,316,Evaluate the weighted coset mean by character orthogonality.
+143650,143560,alpha,A,prime_powers,146,146,Rewrite the von Mangoldt sum as a sum over prime powers.
+143650,143565,alpha,B,cutoff,151,151,Prove the positive part vanishes when the prime power exceeds N.
+143650,143633,alpha,C,ramified,161,161,Evaluate the contribution at the distinguished prime d.
+143650,143636,alpha,D,noninert_zero,180,180,Exclude indices of the filtered sum by closure of Phi under multiples.
+143650,143638,alpha,E,split,164,164,Evaluate the split prime contribution for primes in S0.
+143650,143646,alpha,F,unramified,170,170,Rewrite the remaining unramified contribution in terms of askP.
+143650,143649,alpha,G,missing_prime,196,196,Remove the ramified term when d exceeds the summation range.
+143669,143548,alpha,A,denominator,204,204,Establish nonzero Phi cardinality for the normalization.
+143669,143564,alpha,B,partner_weight,214,214,Place the partner in Phi to obtain positivity of its weight.
+143669,143625,alpha,C,reindex_log,253,253,Reindex the weighted logarithm sum by partners in Phi.
+143669,143626,alpha,D,constant_count,252,252,Count the complement of Phi for the constant terms.
+143669,143650,alpha,E,expand_ask,206,206,Expand ASK into the weighted character sum.
+143669,143653,alpha,F,truncate,215,215,Replace the positive part by a sum ending at the floor of a divided by the weight.
+143669,143659,alpha,G,evaluate_inner,215,215,Express the truncated sum as the GPsi term plus the character correction.
+143669,143667,alpha,H,retain_character,243,243,Show the distinguished character survives removal of the zero character.
+143669,143668,alpha,I,colour_sum,241,241,Evaluate the sum of character values on the complement of Phi.
+143678,143675,alpha,A,subgroup_sum,66,66,Select characters in PsiA by summing over the subgroup.
+143678,143677,alpha,B,normalization,69,69,Rewrite the cardinality of Phi in the overall factor.
+143679,143530,alpha,A,pointwise_bound,307,308,Apply the Lipschitz weight estimate in the bound for each Th term.
+143679,143545,alpha,B,pointwise_bound,307,308,Apply the Lipschitz weight estimate in the bound for each Th term.
+143679,143669,alpha,C,balance,309,310,Take real parts of the identity relating ASK minus MAIN to De.
+143679,143678,alpha,D,subgroup_average,332,332,Rewrite the sum over the subgroup as a sum over PsiA.
+143689,143370,alpha,A,derivative_constant,352,352,Obtain a uniform derivative integral bound and its constant.
+143689,143377,alpha,B,size_conditions,367,370,Assemble the SizeWindows hypotheses from the split criterion.
+143689,143384,alpha,C,individual_character,419,425,Prove the individual character estimate using the derivative and size bounds.
+143689,143387,alpha,D,sum_main,432,433,Combine the character main terms into the difference GmA minus SigA.
+143689,143679,alpha,E,average_gap,440,440,Apply the averaged gap estimate to the lower bound hY.
+143689,143688,alpha,F,final_size,441,441,Use the window size estimate to bound G from the gap inequality.
+144607,144422,alpha,A,bound_primitive,50,50,Supply character eligibility and primitivity to bound the individual term via bdG.
+144607,144503,alpha,B,count_characters,58,58,Rewrite the size of PsiA to obtain the final factor.
+144607,144549,alpha,C,primitive_formula,49,49,Express GPsi using the associated primitive character.
+144607,144606,alpha,D,bound_primitive,50,50,Supply character eligibility and primitivity to bound the individual term via bdG.
+144659,144650,alpha,A,positive_weights,44,44,Supply positivity of the weights in the character family.
+144659,144652,alpha,B,admissibility,44,44,Supply admissibility of each member of the family.
+144659,144657,alpha,C,identify_sum,45,45,Rewrite the level sum to identify the family Gm function.
+145190,145188,alpha,A,local_log_derivative,65,65,Extract the multiplicity and local regular part of the logarithmic derivative.
+145190,145189,alpha,B,analytic_slope,69,69,Establish analyticity of the auxiliary divided difference in the remainder.
+145251,145199,alpha,A,log_integrability,166,166,Check integrability of the logarithmic correction.
+145251,145222,alpha,B,norm_integrals,173,173,Use the real-part specialization of the term formula to prove norm summability.
+145251,145224,alpha,C,exchange_integral,186,187,Apply the integral and series interchange using integrability of each ramp term.
+145251,145226,alpha,D,exchange_integral,186,187,Apply the integral and series interchange using integrability of each ramp term.
+145251,145229,alpha,E,log_integral,190,190,Evaluate the integral of the logarithmic correction.
+145262,145221,alpha,A,mellin_term,109,110,Evaluate the individual Mellin integral as the corresponding L-series term.
+145262,145256,alpha,B,term_integrability,78,78,Prove integrability of each positive-index ramp term.
+145262,145258,alpha,C,absolute_convergence,85,86,Identify each norm integral with the scaled norm of an L-series term.
+145262,145261,alpha,D,pointwise_sum,91,92,Identify the pointwise sum of the positive-index terms using the ramp expansion.
+145264,145253,alpha,A,denominator,120,120,Exclude zero and one as parameters for denominator cancellation.
+145264,145262,alpha,B,ramp_transform,123,125,Apply the ramp transform to the character with its correction term.
+145265,145190,alpha,A,abstract_poles,204,204,Obtain pole data for the regularized zeta function.
+145265,145192,alpha,B,change_variable,217,217,Change the integral to the Mellin variable.
+145265,145251,alpha,C,zeta_transform,217,217,Evaluate the modulus-one Mellin transform.
+145265,145264,alpha,D,character_transform,239,239,Evaluate the nontrivial character Mellin transform.
+145266,144717,alpha,A,inverse_zeros,259,260,Relate conjugate zeros to zeros of the inverse character.
+145266,144737,alpha,B,measurability,267,268,Prove measurability of the summands defining gm.
+145266,144745,alpha,C,real_part,296,296,Express the real part using the character and its inverse.
+145266,144751,alpha,D,growth,253,253,Choose the growth constants for the individual Gchi functions.
+145266,144752,alpha,E,split_integral,301,301,Justify splitting the integral of the two character terms.
+145266,145148,alpha,F,exclude_one,342,342,Exclude one as a zero of the chosen character.
+145266,145265,alpha,G,character_poles,251,251,Choose pole functions and their properties for the original characters.
+145270,145268,alpha,A,kernel_formula,28,29,Write the reciprocal powers as integrals of the two shifted kernels.
+145270,145269,alpha,B,shifted_integrability,24,24,Check integrability of the first exponentially shifted kernel.
+145272,145270,alpha,A,chernoff,104,104,Bound the integral outside the window by two exponential tail terms.
+145272,145271,alpha,B,power_decay,105,105,Bound the first tail term by a decaying reciprocal power.
+145282,145276,alpha,A,kernel_maximum,89,89,Bound the rescaled kernel pointwise on the window.
+145282,145277,alpha,B,integrable_majorant,37,37,Verify integrability of the kernel majorizing the growth error.
+145291,145272,alpha,A,tail_parameters,46,46,Obtain sigma and a uniform tail bound with a selectable derivative order.
+145291,145282,alpha,B,integral_inequality,57,57,Compare the shifted transform integral with the real one and the window errors.
+145291,145290,alpha,C,coefficient_formula,58,59,Express the normalized derivatives at the two centers as integrals.
+145300,145297,alpha,A,finite_candidates,29,30,Restrict the search to finitely many poles in the closed ball about sigma.
+145300,145299,alpha,B,real_boundary,53,54,Identify a point attaining the distance equality as the real point sigma minus d.
+145309,145297,alpha,A,finite_candidates,50,51,Obtain a finite set of poles in the enlarged ball about the initial center.
+145309,145308,alpha,B,exclude_tie,87,88,Use the choice of height to exclude distinct equidistant nearest poles.
+145323,145312,alpha,A,remainder_bound,52,52,Apply the Cauchy bound to the function with the principal part removed.
+145323,145322,alpha,B,pole_derivative,68,68,Evaluate the iterated derivative of the simple pole term.
+145326,145291,alpha,A,window_bound,88,88,Obtain the coefficient bound from the window hypothesis.
+145326,145296,alpha,B,pole_location,89,89,Put all poles strictly to the left of sigma.
+145326,145300,alpha,C,dichotomy,90,91,Separate the pole-free ball case from the isolated real pole case.
+145326,145309,alpha,D,shifted_center,92,92,Choose a vertical shift that isolates a unique pole.
+145326,145311,alpha,E,domain,108,108,Check positive real part on the punctured ball about the shifted center.
+145326,145312,alpha,F,regular_bound,114,114,Apply Cauchy at the unshifted center in its pole-free ball.
+145326,145323,alpha,G,pole_asymptotic,113,113,Bound the error after subtracting the leading pole contribution at the shifted center.
+145326,145325,alpha,H,contradiction,115,116,Compare the leading pole growth with the window and remainder bounds.
+145329,145327,alpha,A,interval_image,34,35,Identify the exponential image of the logarithmic interval.
+145329,145328,alpha,B,transformed_integrability,45,45,Rewrite the transformed integrand in the integrability proof.
+145330,145148,alpha,A,right_half_plane,19,19,Exclude a character zero with real part at least one.
+145330,145266,alpha,B,family_poles,16,16,Obtain pole data for the family transform.
+145330,145326,alpha,C,landau_bound,17,17,Apply the Landau bound using the window hypothesis converted to logarithmic variables.
+145330,145329,alpha,D,landau_bound,17,17,Apply the Landau bound using the window hypothesis converted to logarithmic variables.
+145333,145330,alpha,A,zero_free,14,14,Apply lemmaL with the integral window hypothesis obtained from the power bound.
+145333,145332,alpha,B,zero_free,14,14,Apply lemmaL with the integral window hypothesis obtained from the power bound.
+145334,144659,alpha,A,family_model,11,11,Choose a character family representing both the level sum and its zero-free condition.
+145334,145333,alpha,B,power_criterion,13,13,Reduce family zero freeness to the power bound on windows.
+145339,143006,alpha,A,cyclic_criterion,27,28,Apply the cyclic tied-window criterion to all characters.
+145339,144636,alpha,B,family_scale_bound,29,29,Supply the level estimate on family scales.
+145339,145334,alpha,C,form_b,29,29,Supply Form B for each cyclic level.
+145339,145335,alpha,D,top_hypothesis,30,30,Obtain the TopG window parameters using the class hypothesis.
+145339,145338,alpha,E,family_condition,33,33,Convert the selected class witness into the required family condition.
+150999,150990,alpha,A,sphere_coordinates,93,93,Extract the coordinate bounds and common squared norm of the first sphere vector.
+150999,150995,alpha,B,expand_encoding,96,96,Expand the three encoded numbers as integer sums in the assumed relation.
+150999,150997,alpha,C,zero_coefficients,133,134,Deduce vanishing of each digit coefficient from the bounded relation.
+150999,150998,alpha,D,sphere_rigidity,138,142,Use the equal squared norms and coordinate relation to identify two vectors.
+151003,150990,alpha,A,digit_bounds,308,308,Extract coordinate bounds for a preimage vector.
+151003,150992,alpha,B,encoding_bound,310,310,Bound the encoded integer by the base raised to the dimension.
+151003,150999,alpha,C,relation_free,303,304,Certify that the chosen sphere image has no forbidden relation.
+151003,151002,alpha,D,size,320,320,Rewrite the image cardinality as that of the sphere.
+203033,183501,alpha,A,lift_expansion,180,183,Expand the four lifted variables in the polynomial minor.
+203033,183813,alpha,B,frobenius_congruence,188,188,Obtain the Frobenius congruence for an inverse matrix entry.
+203033,203023,alpha,C,periodicity,192,192,Reduce both Frobenius exponents modulo the period.
+203033,203024,alpha,D,segment_index,195,195,Identify the segment position with the required residue.
+203033,203032,alpha,E,minor_divisibility,215,215,Deduce divisibility of the minor from the entry congruences and vector bounds.
+217728,111145,alpha,A,context,7,71,The NeZero instance is implicit in the lower bound for nP at line 50.
+217728,216907,alpha,B,complement,29,30,Identify the BC places with the complement of the A places.
+237846,145388,alpha,A,single_map,38,39,Restrict to the underlying class and establish the closed single-map condition.
+237846,145462,alpha,B,closed_implication,44,45,Pass from the conjunction of closed hypotheses to the kernel bound.
+237846,171681,alpha,C,conjoin_conditions,44,44,Collect the closed hypotheses for the division argument.
+237846,172052,alpha,D,single_map,38,39,Restrict to the underlying class and establish the closed single-map condition.
+237846,177772,alpha,E,global_links,35,35,Obtain both the rank conditions and the global link.
+237846,177815,alpha,F,size_nonnegative,37,37,Supply the zero lower bound for Csz.
+237846,211025,alpha,G,division_bounds,36,36,Obtain the remaining division bounds for the selected family.
+237846,217932,alpha,H,twist_admissibility,40,40,Obtain the closed admissibility condition for the twist.
+237846,223682,alpha,I,complement_count,41,41,Derive the selection condition for complement counts from decay.
+237846,223835,alpha,J,cut,44,44,Convert stability into the cut condition.
+237846,223881,alpha,K,kernel_rows,46,46,Build division kernel constant bounds from the remaining bounds and row data.
+237846,224625,alpha,L,selection_package,46,46,Supply the selected kernel package required by the row construction.
+237846,224647,alpha,M,second_complement,46,46,Derive the second complement condition from its input items.
+237846,225332,alpha,N,division_link,47,47,Obtain the closed division link from the kernel bounds.
+237846,225344,alpha,O,restrict_class,51,51,Restrict the two closed size hypotheses to the narrower family class.
+237846,227137,alpha,P,design_existence,50,51,Construct the required design using the size and thinness hypotheses.
+237846,227154,alpha,Q,assemble_window,52,55,Combine design existence and the individual links in topDesWin.
+237846,227600,alpha,R,eta_link,53,53,Supply the eta link from the duty hypothesis.
+237846,232868,alpha,S,irreducibility_link,54,54,Derive the IRR link from Green and the join counts.
+237846,232883,alpha,T,small_level_rank,54,54,Supply the small-level rank equality.
+237846,232885,alpha,U,g_link,54,54,Obtain the G link from duty.
+237846,237845,alpha,V,s_link,55,55,Provide the S link for families satisfying the size condition.
+238732,238000,alpha,A,conductor_divisibility,38,39,Show the conductor divides the specified least common multiple.
+238732,238042,alpha,B,order_growth,28,28,Obtain the eventual formula for the order of the frame.
+238732,238206,alpha,C,divisor_bounds,40,40,Bound the odd prime divisors and the size of the conductor.
+238732,238207,alpha,D,order_lower_bound,41,42,Bound the power of two by the order of the frame.
+238732,238215,alpha,E,frame_cardinality,47,47,Express the frame parameter o as a subgroup cardinality for the power bound.
+238732,238660,alpha,F,psq,57,57,Supply the PsQ field condition.
+238732,238664,alpha,G,square_root,57,57,Provide a square root of negative q with the prescribed Galois action.
+238732,238681,alpha,H,exactness,57,57,Supply the Exact condition for the host.
+238732,238682,alpha,I,conductor_square,58,58,Bound the conductor by the square of the frame order.
+238732,238706,alpha,J,kept_characters,55,55,Place the retained characters in Xp.
+238732,238708,alpha,K,exceptional_character,55,55,Verify the exceptional character condition.
+238732,238718,alpha,L,kernel,56,56,Verify the character kernel condition.
+238732,238731,alpha,M,twist,56,56,Supply the twist formula for the chosen character.
+240280,240224,alpha,A,pair_parameters,115,116,Obtain the pair existence constant and specialize its threshold.
+240280,240261,alpha,B,kappa_threshold,117,117,Obtain the large-scale threshold for the kappa estimate.
+240280,240275,alpha,C,character_box,153,155,Apply the first box estimate using compatibility with the character lifted to level 8M.
+240280,240276,alpha,D,character_box,153,155,Apply the first box estimate using compatibility with the character lifted to level 8M.
+240280,240278,alpha,E,character_formula,159,159,Rewrite the nontrivial character term for the first bound.
+240280,240279,alpha,F,product_bounds,161,161,Obtain the two logarithmic size conditions for the kappa estimate.
+240473,240327,alpha,A,three_primes,44,44,Obtain the exponent for the three primes in the required residue classes.
+240473,240457,alpha,B,norm_primes,46,46,Obtain the threshold for the two norm-one primes.
+240473,240469,alpha,C,rank_bounds,47,47,Obtain the threshold for the rank inequalities used to choose the prime pair.
+240473,240470,alpha,D,modulus_bound,48,48,Obtain the scale threshold ensuring the modulus power is below the prime range.
+245419,243349,beta,A,small_one,7,7,Apply smallOne_of to the relative error estimate for primes in progressions.
+245419,245418,beta,B,small_one,7,7,Apply smallOne_of to the relative error estimate for primes in progressions.
+245420,242365,beta,A,build_host,15,15,Apply hostOfFieldOf with shortNorm and smallOne to produce a host from field data.
+245420,243283,beta,B,build_host,15,15,Apply hostOfFieldOf with shortNorm and smallOne to produce a host from field data.
+245420,245419,beta,C,build_host,15,15,Apply hostOfFieldOf with shortNorm and smallOne to produce a host from field data.
+329968,319693,beta,A,identify_translates,119,120,Identify the translated data on both sides by theta injectivity.
+329968,324557,beta,B,datum_linearity,95,96,Obtain linearity of the two datum relations for the graph construction.
+329968,324570,beta,C,match_linearity,97,97,Obtain linearity of the polarization matching relation used in the graph.
+329968,324659,beta,D,finite_stability,122,123,Preserve polarization matching under the finite group action.
+329968,325058,beta,E,lie_stability,131,132,Preserve polarization matching under the Lie algebra action.
+329968,329555,beta,F,opposite_kernel,138,138,Turn vanishing of the second image into a match with zero.
+329968,329938,beta,G,parabolic_kernel,141,141,Deduce vanishing of the first image from the match left after subtraction.
+329968,329939,beta,H,graph_domain,155,155,Find a partner for the first datum to show the graph projects onto the first copy.
+329968,329945,beta,I,graph_scalar,158,158,Obtain a nonzero scalar from the stable graph and irreducibility.
+329968,329965,beta,J,rank_bound,158,158,Supply the countable rank bound needed by the stable graph argument.
+329968,329967,beta,K,final_match,175,175,Turn the scaled polarization match into the required match.
+330040,324555,beta,A,seesaw_triple,20,21,Choose the placewise seesaw triple over the Hermitian data.
+330040,329969,beta,B,kernel_scalar,25,26,Obtain the nonzero scalar relating matched theta kernels.
+330040,329980,beta,C,coinvariants,28,29,Choose a related representative with a datum in the required subspace.
+330040,330024,beta,D,second_integral,40,40,Use the B kernel identity for the second model integral.
+330040,330028,beta,E,moderate_growth,31,32,Deduce moderate growth from convergence and the kernel bound.
+330040,330035,beta,F,first_integral,38,38,Rewrite the first theta integral as the model integral using the A kernel identity.
+330040,330038,beta,G,first_integral,38,38,Rewrite the first theta integral as the model integral using the A kernel identity.
+330040,330039,beta,H,scalar_action,41,41,Pull the scalar out of the model integral to combine the two constants.
+395952,280207,beta,A,quotient_unramified,75,75,Combine inversion and multiplication to prove the quotient is unramified.
+395952,286951,beta,B,quotient_unramified,75,75,Combine inversion and multiplication to prove the quotient is unramified.
+395952,392764,beta,C,constant_factor,47,47,Extract constancy of the lower-stage factor.
+395952,394350,beta,D,stage_factor,45,45,Use hf to choose the factor c on the lower stage.
+395952,395285,beta,E,joint_grid,42,42,Assemble the three large-grid hypotheses on a common grid.
+395952,395374,beta,F,lower_stage,44,44,Use the induction hypothesis hy to pass from stage q plus one to stage q.
+395952,395912,beta,G,successor_coefficients,48,49,Apply hd to obtain compatible coefficient and matching data on both stages.
+395952,395914,beta,H,hecke_properties,69,69,Prove the characters are Hecke and unramified at almost all places.
+395952,395916,beta,I,quotient_power,72,72,Find a power controlling the values of the character quotient.
+395952,395951,beta,J,factor_twist,73,75,Choose the twisted ideal and the two step factor identities.
+396315,392764,beta,A,constant_factor,116,116,Extract constancy of the reduced factor from hc.
+396315,394350,beta,B,stage_factor,114,114,Apply qf to choose a factor for the reduced stage.
+396315,395073,beta,C,away_quotient,156,156,Combine inversion and multiplication to show the quotient is a unit away from the specified primes.
+396315,395375,beta,D,joint_grid,89,90,Combine the two paired grid hypotheses and factor existence on one grid.
+396315,395406,beta,E,smaller_fit,119,119,Transport the fit condition to the smaller left rank.
+396315,395409,beta,F,shared_base,93,94,Use qb to obtain common embeddings and a base at the reference parameter.
+396315,395776,beta,G,fitted_stage,95,95,Use qd to choose the fitted geometry and rank data at the reference parameter.
+396315,395899,beta,H,identify_hermitian,126,126,Use equality over the Hermitian model to identify the rebased V spaces.
+396315,395900,beta,I,identify_hermitian,126,126,Use equality over the Hermitian model to identify the rebased V spaces.
+396315,395901,beta,J,good_geometry,132,133,Assemble goodness of the rebased upper geometry.
+396315,395908,beta,K,upper_real_pair,140,141,Obtain the real-part pair and coefficient relations for the upper stage.
+396315,396078,beta,L,pair_grid,89,89,Pair the shared-base and fitted-stage grid assertions before combining the hypotheses.
+396315,396097,beta,M,lower_stage,112,113,Apply qs to build the reduced tower stage from the complementary models.
+396315,396117,beta,N,ratio_value,149,149,Use qx to lift the character ratio at k to an element satisfying the away-unit condition.
+396315,396183,beta,O,hermitian_plane,104,105,Split a hyperbolic plane from the Hermitian lattice.
+396315,396243,beta,P,skew_plane,106,107,Split a hyperbolic plane from the skew-Hermitian lattice.
+396315,396276,beta,Q,hermitian_model,108,108,Choose an oriented self-dual model for the Hermitian complement.
+396315,396288,beta,R,skew_model,109,109,Choose an oriented self-dual model for the skew-Hermitian complement.
+396315,396301,beta,S,rebasis_plane,122,123,Rescale and change basis for the adapted Hermitian hyperbolic plane.
+396315,396305,beta,T,identify_skew,127,127,Use equality over the skew-Hermitian model to identify the rebased W spaces.
+396315,396306,beta,U,rebase_hermitian,132,132,Verify its Hermitian condition after the change of base.
+396315,396307,beta,V,rebase_skew,133,133,Verify its skew-Hermitian condition after the change of base.
+396315,396313,beta,W,step_alpha,144,146,Apply the rank-adjusted step identity to both adapted planes.
+396315,396314,beta,X,away_quotient,156,156,Combine inversion and multiplication to show the quotient is a unit away from the specified primes.
+571321,566309,beta,A,sum_bound,18,18,Reduce the valuation bound for the whole sum to bounds for its terms.
+571321,566328,beta,B,common_bound,18,18,Weaken each term's individual bound to the common lower bound.
+630364,88516,beta,A,reverse_product,53,54,Reverse the product under conjugate transpose to isolate the central factor.
+630364,88518,beta,B,fixed_scalar,41,41,Show conjugate transpose fixes the scalar matrix using the identity and scalar rules.
+630364,630360,beta,C,fixed_scalar,41,41,Show conjugate transpose fixes the scalar matrix using the identity and scalar rules.
+630364,630361,beta,D,expand_signs,45,45,Expand the conjugate transposes of the sum and difference in the key identity.
+630364,630362,beta,E,expand_signs,45,45,Expand the conjugate transposes of the sum and difference in the key identity.
+630369,630359,beta,A,choose_shift,154,154,Choose a nonzero natural shift making the denominator matrix invertible.
+630369,630364,beta,B,unitary_transform,160,160,Show the Cayley transform preserves the Hermitian form.
+630369,630366,beta,C,commute_skew,169,169,Deduce commutation with the skew matrix from commutation with its Cayley transform.
+630369,630368,beta,D,commute_units,170,171,Extend commutation to matrix units so the scalar criterion applies.
+899760,891247,beta,A,galois_condition,17,18,Apply the third Galois condition criterion with the host Burnside input.
+899760,899759,beta,B,galois_condition,17,18,Apply the third Galois condition criterion with the host Burnside input.
+967954,144632,beta,A,recover_set,31,31,Recover equality of the TT sets by injectivity of the value map.
+967954,967437,beta,B,field_equality,28,28,Extract the field equality from the From hypothesis.
+968294,245509,beta,A,every_character,72,72,"Apply the criterion combining Green, VWin and the definite-side hypotheses."
+968294,245577,beta,B,green,72,72,Derive the Green hypothesis from regular characters.
+968294,968290,beta,C,definite_side,73,73,Build the definite-side hypotheses from the closed bound and analytic inputs.
+968294,968293,beta,D,linked_bound,73,73,Derive the linked bound at two and three from the local correspondence parameters.
+1043712,354599,beta,A,lattice_sum,57,59,Use Hecke L existence from the infinity type to construct each lattice sum.
+1043712,409282,beta,B,base_units,54,55,Obtain triviality of the finite character on the initial order units.
+1043712,409629,beta,C,lattice_sum,57,59,Use Hecke L existence from the infinity type to construct each lattice sum.
+1043712,409638,beta,D,smaller_units,56,56,Restrict that triviality to the units at the modified conductor.
+1043712,619584,beta,E,twisted_infinity,83,83,Preserve the infinity type when twisting by a character trivial at infinity.
+1043712,1043645,beta,F,twelfth_power,61,61,Express beta as the twelfth power of the normalized term.
+1043712,1043693,beta,G,class_representative,76,76,Choose a class representative with an integral multiplier and controlled lattice value.
+1043712,1043710,beta,H,singleton_bound,80,80,Apply the twelfth-power valuation bound to the singleton sum.
+1044064,354632,beta,A,nonvanishing,26,26,Use boundedness in strips with the functional equation and field data to deduce nonvanishing.
+1044064,354715,beta,B,absolute_equation,25,25,Pass to the absolute form of the Hecke–Tate functional equation.
+1044064,355007,beta,C,nonvanishing,26,26,Use boundedness in strips with the functional equation and field data to deduce nonvanishing.
+1044064,355064,beta,D,field_data,24,24,Fix the field data needed for nonvanishing and reflection.
+1044064,1043644,beta,E,zeta_denominators,23,23,Obtain zeta denominators from the Siegel–Klingen–Deligne–Ribet input.
+1044064,1043712,beta,F,toric_denominator,27,27,Combine zeta denominators and both local integrality cases.
+1044064,1043918,beta,G,transport,28,28,Construct untwisted transport from class field and lattice data.
+1044064,1043940,beta,H,twisted_transport,29,29,Supply periods from the CM theorem to the twisted transport argument.
+1044064,1043986,beta,I,twisted_transport,29,29,Supply periods from the CM theorem to the twisted transport argument.
+1044064,1044063,beta,J,reflection,30,30,"Deduce reflection from the functional equation, field data and nonvanishing."
+1065959,1061587,beta,A,matched_membership,207,207,Prove the matched datum belongs to the domain of the splitting theorem.
+1065959,1064699,beta,B,scale_split,209,209,Scale the split of the matched integral by c.
+1065959,1065937,beta,C,beta_key,201,201,Choose the signs and the key beta identity.
+1065959,1065952,beta,D,lower_input,205,205,Supply the Below hypothesis for the beta test datum.
+1065959,1065954,beta,E,integral_equality,208,208,Use polarization constancy to identify the integrals up to scalar.
+1065960,1064699,beta,A,scale_split,229,229,Scale the split and transport it along the integral equality.
+1065960,1065922,beta,B,alpha_key,221,221,Choose the signs and the key alpha identity.
+1065960,1065952,beta,C,lower_input,226,226,Supply the Below hypothesis for the alpha test data.
+1065960,1065954,beta,D,lower_constancy,226,226,Supply polarization constancy for the lower matched pair.
+1067113,1066901,beta,A,theta_conclusions,27,27,Apply the modular criterion with modSt2 to obtain theta integral agreement and local matching.
+1067113,1067112,beta,B,theta_conclusions,27,27,Apply the modular criterion with modSt2 to obtain theta integral agreement and local matching.
+1067368,365313,beta,A,multiplier_good,104,104,Establish goodness for the constant multiplier from standard sections and the two dictionaries.
+1067368,365323,beta,B,multiplier_good,104,104,Establish goodness for the constant multiplier from standard sections and the two dictionaries.
+1067368,365350,beta,C,multiplier_good,104,104,Establish goodness for the constant multiplier from standard sections and the two dictionaries.
+1067368,365379,beta,D,multiplier_good,104,104,Establish goodness for the constant multiplier from standard sections and the two dictionaries.
+1067368,365390,beta,E,parabolic_law,103,103,"Derive the parabolic law using the block determinant, extension and group topology results."
+1067368,365412,beta,F,parabolic_law,103,103,"Derive the parabolic law using the block determinant, extension and group topology results."
+1067368,365420,beta,G,parabolic_law,103,103,"Derive the parabolic law using the block determinant, extension and group topology results."
+1067368,365437,beta,H,parabolic_law,103,103,"Derive the parabolic law using the block determinant, extension and group topology results."
+1067368,365476,beta,I,wall_law,102,102,Derive the wall law from the section law.
+1067368,365487,beta,J,wall_law,102,102,Derive the wall law from the section law.
+1067368,365939,beta,K,mirabolic,105,105,Combine Epstein convergence and the test function inputs in the general mirabolic result.
+1067368,366065,beta,L,mirabolic,105,105,Combine Epstein convergence and the test function inputs in the general mirabolic result.
+1067368,366590,beta,M,epstein_main,105,105,Derive the Epstein main result from convergence inside the mirabolic proof.
+1067368,366871,beta,N,mirabolic,105,105,Combine Epstein convergence and the test function inputs in the general mirabolic result.
+1067368,366904,beta,O,mirabolic,105,105,Combine Epstein convergence and the test function inputs in the general mirabolic result.
+1067368,366912,beta,P,siegel_induction,108,108,"Combine the constant multiplier case, rank-one case and induction step."
+1067368,366943,beta,Q,mirabolic_multiplier,108,108,Deduce the constant multiplier version of the mirabolic result.
+1067368,367289,beta,R,rank_one,109,109,Apply the scaling law in the base case of Siegel induction.
+1067368,367297,beta,S,rank_one,109,109,Apply the scaling law in the base case of Siegel induction.
+1067368,367326,beta,T,induction_step,110,110,"Combine the gallery, transfer, twist, Levi and convergence results for the induction step."
+1067368,367471,beta,U,gallery,110,110,Use the identity tube and tube chain with the crossing result to construct the gallery.
+1067368,367476,beta,V,gallery,110,110,Use the identity tube and tube chain with the crossing result to construct the gallery.
+1067368,367576,beta,W,gallery,110,110,Use the identity tube and tube chain with the crossing result to construct the gallery.
+1067368,367595,beta,X,crossing,110,110,"Establish crossing from the height estimate, staged localization and wall law."
+1067368,367598,beta,Y,crossing,110,110,"Establish crossing from the height estimate, staged localization and wall law."
+1067368,367620,beta,Z,crossing,110,110,"Establish crossing from the height estimate, staged localization and wall law."
+1067368,367718,beta,a,transfer,110,110,Derive transfer from the section and wall laws.
+1067368,367720,beta,b,twist,111,111,Derive the twist law from the section law.
+1067368,367794,beta,c,levi_decomposition,111,111,Establish the Levi decomposition.
+1067368,367911,beta,d,levi_quotient,111,111,Establish the Levi quotient result.
+1067368,367957,beta,e,group_convergence,112,112,Derive group convergence from the determinant and extension laws.
+1067368,367965,beta,f,unipotent_convergence,112,112,Derive unipotent convergence from the parabolic law.
+1067368,1067124,beta,g,eis_bound,106,106,"Apply eisBL_of with half-plane, multiplicativity and local factorisation inputs."
+1067368,1067304,beta,h,half_plane,106,106,Supply the Eisenstein half-plane theorem.
+1067368,1067366,beta,i,multiplicativity,107,107,Use the section laws and the Siegel induction result to establish multiplicativity.
+1067368,1067367,beta,j,local_factorisation,113,113,Supply the one-variable local factorisation theorem.
+1075224,1068001,beta,A,constant_term,8,8,Apply ctSplit_of to the auxiliary prime function and coefficient existence proofs.
+1075224,1071163,beta,B,constant_term,8,8,Apply ctSplit_of to the auxiliary prime function and coefficient existence proofs.
+1075224,1074351,beta,C,siegel_weil,8,8,Deduce the standard Siegel–Weil assertion from the constant term splitting.
+1075224,1075223,beta,D,constant_term,8,8,Apply ctSplit_of to the auxiliary prime function and coefficient existence proofs.
+1119506,1076139,beta,A,local_frame,115,115,Produce a local eigenframe using the preimage inclusion for the affine chart.
+1119506,1115531,beta,B,frame_unit,117,117,Apply the frame determinant unit theorem on the selected model chart.
+1119506,1115643,beta,C,evaluate_determinant,118,118,Rewrite the frame determinant as the restriction of allDet using evaluation at tau.
+1119506,1119488,beta,D,local_frame,115,115,Produce a local eigenframe using the preimage inclusion for the affine chart.
+1119506,1119501,beta,E,frame_unit,117,117,Apply the frame determinant unit theorem on the selected model chart.
+1119506,1119505,beta,F,evaluate_determinant,118,118,Rewrite the frame determinant as the restriction of allDet using evaluation at tau.
+1119511,1112532,beta,A,frame_expansion,138,138,Expand a vector in the second frame using coefficients in the first frame.
+1119511,1112916,beta,B,compare_coefficients,140,140,Use linear independence to identify the coefficients of the two expansions.
+1119511,1115531,beta,C,model_overlap,132,132,Combine the two model chart inclusions into membership in their intersection.
+1119511,1115641,beta,D,restrict_sections,155,155,Evaluate restrictions of the two cochain sections on the overlap.
+1119511,1115644,beta,E,localize,127,127,Reduce the overlap identity to evaluation on local test points.
+1119511,1115646,beta,F,chart_inclusions,130,131,Project the overlap inclusion to the two chart inclusions.
+1119511,1115873,beta,G,model_overlap,132,132,Combine the two model chart inclusions into membership in their intersection.
+1119511,1115905,beta,H,inverse_pullback,153,153,Evaluate the inverse of the pulled-back determinant transition.
+1119511,1115963,beta,I,triangular_product,146,146,Express each triangular transition determinant as the product of its diagonal entries.
+1119511,1115966,beta,J,transition_expansion,139,139,Rewrite the same vector using the evaluated transition matrix.
+1119511,1116232,beta,K,evaluate_weight,148,148,Evaluate the weight line bundle transition as a product.
+1119511,1119460,beta,L,weight,125,125,Rewrite the signature weight as its exponent vector.
+1119511,1119473,beta,M,coboundary,126,126,Apply the coboundary criterion with the line bundle property of detOm.
+1119511,1119478,beta,N,coboundary,126,126,Apply the coboundary criterion with the line bundle property of detOm.
+1119511,1119488,beta,O,common_frame,133,133,Choose an eigenframe over the common affine neighborhood.
+1119511,1119505,beta,P,evaluate_determinants,154,154,Replace both frame determinants by evaluated allDet sections.
+1119511,1119506,beta,Q,unit_cochain,126,126,Choose the allDet units as the cochain.
+1119511,1119507,beta,R,determinant_change,141,142,Compose change of chart with change of eigenframe for determinants.
+1119511,1119509,beta,S,determinant_change,141,142,Compose change of chart with change of eigenframe for determinants.
+1119511,1119510,beta,T,inverse_pullback,153,153,Evaluate the inverse of the pulled-back determinant transition.
+1138300,1138217,beta,A,height_comparison,12,12,Apply the Weil height inequality with the Chow form height bound.
+1138300,1138299,beta,B,height_comparison,12,12,Apply the Weil height inequality with the Chow form height bound.
+1138392,113962,beta,A,context,19,74,The CM field instance is implicit in the host data.
+1138392,423720,beta,B,choose_chart,42,42,Choose a chart containing the generic point.
+1138392,1078727,beta,C,chart_domain,20,20,Establish generic point membership from complex chart membership in the bound hypothesis.
+1138392,1078775,beta,D,chart_domain,20,20,Establish generic point membership from complex chart membership in the bound hypothesis.
+1138392,1079878,beta,E,nonzero_value,52,52,Use the nonzero local section function in the ratio contradiction.
+1138392,1138304,beta,F,degree_contradiction,35,35,Use zero image degree to contradict positivity when all generic values vanish.
+1138392,1138306,beta,G,rational_map,54,54,Choose an injective rational function representation of the powered sections.
+1138392,1138375,beta,H,all_points,58,58,Extend regularity from the generic fiber to all chart points.
+1138392,1138390,beta,I,generic_fiber,59,59,Prove regularity on the generic fiber for the normalized rational function.
+1138392,1138391,beta,J,injectivity,72,72,Deduce equality of sections from the vanishing generic value of their difference.
+1138666,1138392,beta,A,injection,14,14,Derive the section count inequality from the pointwise bound.
+1138666,1138434,beta,B,pointwise_bound,14,14,Convert the degree comparison input to the required pointwise metric estimate.
+1138666,1138665,beta,C,archimedean,14,14,Deduce the Archimedean estimate from nonvanishing.
+1200125,245577,beta,A,green,18,18,Convert regular character theory into the Green input of HypothesesX.
+1200125,849053,beta,B,green,18,18,Convert regular character theory into the Green input of HypothesesX.
+1200125,1086210,beta,C,chow_height,18,18,Supply the Fubini–Study Chow height formula in HypothesesX.
+1200125,1086214,beta,D,fan_charts,19,19,Construct the toroidal charts for a fan.
+1200125,1087580,beta,E,toroidal_charts,20,20,Deduce toroidal charts from the Siegel and fan hypotheses.
+1200125,1138088,beta,F,covolume,21,21,Apply the covolume theorem to the assembled inputs.
+1200125,1138300,beta,G,height_comparison,21,21,Supply the Chow form height comparison in the first pair.
+1200125,1138666,beta,H,small_sections,21,21,Supply the small section injection in the first pair.
+1200125,1138675,beta,I,nonvanishing,21,21,Derive the nonvanishing needed for injection from the toroidal inputs.
+1200125,1138681,beta,J,integral_chow,21,21,Supply existence of integral Chow forms.
+1200125,1138695,beta,K,hyperplane,21,21,Supply compatibility of Chow forms with hyperplane sections.
+1200125,1138698,beta,L,proper_intersection,21,21,Extract the proper intersection length theorem from the Hodge bundle hypotheses.
+1200125,1200124,beta,M,deep_estimate,22,22,Combine the geometric hypotheses for the final deep_slim_use input.
+1268819,82851,beta,A,context,20,66,The local field property has no explicit application in the proof.
+1268819,87104,beta,B,context,20,66,Smoothness of the local Artin character has no explicit application in the proof.
+1268819,607001,beta,C,inflated_cusp,64,64,Convert cuspidality under inflation to the IsCusp fact needed for agreement.
+1268819,609696,beta,D,segment,51,51,Use cuspidality of a segment's first term to rewrite the parameter sum.
+1268819,612222,beta,E,characters,34,34,Use cuspidality of characters for agreement in dimension one.
+1268819,612624,beta,F,extension,25,26,Use exhaustion and multisegments to extend the cuspidal correspondence.
+1268819,612896,beta,G,extension,25,26,Use exhaustion and multisegments to extend the cuspidal correspondence.
+1268819,848687,beta,H,artin,23,23,Choose the local Artin map and its proof.
+1268819,849284,beta,I,type_equivalence,58,58,Reduce the type condition to its local formulation.
+1268819,1268537,beta,J,cuspidal_data,24,24,Construct the cuspidal correspondence for that Artin map.
+1268819,1268542,beta,K,extension,25,26,Use exhaustion and multisegments to extend the cuspidal correspondence.
+1268819,1268555,beta,L,dimension,29,29,Obtain dimension and central character properties of the extension.
+1268819,1268581,beta,M,twists,30,30,Obtain compatibility with the norm character and twists.
+1268819,1268710,beta,N,duality,41,41,Supply compatibility with duality.
+1268819,1268793,beta,O,injectivity,42,42,Supply injectivity of the extended correspondence.
+1268819,1268800,beta,P,depth,43,43,Supply the depth property of the extended correspondence.
+1268819,1268817,beta,Q,inflated_cusp,64,64,Convert cuspidality under inflation to the IsCusp fact needed for agreement.
+1288099,1287576,gamma,A,embedding,107,107,"Choose the conductor, degree bound and embedding family."
+1288099,1288096,gamma,B,cyclotomic_bound,108,108,Obtain the eventual index bound for the cyclotomic fields.
+1288099,1288098,gamma,C,descent,113,113,Descend the class group index bound from L to K'.
+1324228,82851,gamma,A,context,54,125,The local field structure is implicit in the local representation argument.
+1324228,280687,gamma,B,smooth_product,69,70,Supply smoothness of the induced product for local uniqueness.
+1324228,592815,gamma,C,speh_decomposition,71,73,Extract the factor multisets and their shifted sum from the local product.
+1324228,595799,gamma,D,infinite_character,125,125,Identify the remaining infinitesimal character at infinity.
+1324228,599034,gamma,E,choose_parameter,79,79,Use positive cardinality to pick an element of the factor multiset.
+1324228,612045,gamma,F,factor_satake,74,74,Interpret each factor multiset as Satake data for its cuspidal representation.
+1324228,614025,gamma,G,transfer_satake,72,73,Transport the Satake data of the local component across the intertwiner.
+1324228,614043,gamma,H,unitary_factors,92,93,Supply unitarity of the conjugate self-dual factors for split rigidity.
+1324228,808509,gamma,I,transport_component,120,121,Transfer the split component property along the composite equivalence.
+1324228,814373,gamma,J,component_uniqueness,119,119,Identify the chosen local component with the competing one.
+1324228,1324226,gamma,K,length_one,84,84,Apply the length criterion to the shifts of this parameter.
+1324463,1324229,gamma,A,speh,24,24,Apply the Speh comparison implication to the base change theorem.
+1324463,1324462,gamma,B,speh,24,24,Apply the Speh comparison implication to the base change theorem.
+1338114,1336997,gamma,A,cotangent_rank,37,37,Obtain finiteness and rank of the cotangent lattice.
+1338114,1337003,gamma,B,change_generators,40,41,Choose replacement equations with the same span and a length formula.
+1338114,1337008,gamma,C,ideal_span,48,48,Identify the generated ideals before and after replacement.
+1338114,1337009,gamma,D,cotangent_span,53,54,Carry the cotangent spanning property to the replacement equations.
+1338114,1337032,gamma,E,chart,56,56,Construct a weighted chart and count its variables.
+1338114,1337039,gamma,F,nonzero_representative,57,58,Replace a modulo the ideal by an element with nonzero chart image.
+1338114,1337090,gamma,G,finite_cover,66,66,Apply the finite cover theorem using homogeneity of the equation ideal.
+1338114,1337094,gamma,H,finite_cover,66,66,Apply the finite cover theorem using homogeneity of the equation ideal.
+1338114,1338113,gamma,I,length_estimate,67,68,Apply the core estimate to the new equations and representative.
+1338359,995516,gamma,A,context,256,424,The coefficient ring as its own complete local algebra is implicit.
+1338359,1290393,gamma,B,residue,276,277,Show the first generator difference lies in the maximal ideal by comparing residues.
+1338359,1290394,gamma,C,residue,276,277,Show the first generator difference lies in the maximal ideal by comparing residues.
+1338359,1290441,gamma,D,context,256,424,The graded monoid instance for presentation parts is implicit.
+1338359,1290456,gamma,E,quotient,322,322,Give the quotient by N its complete local algebra structure.
+1338359,1290465,gamma,F,power_series,294,294,Give the ambient power series ring its complete local algebra structure.
+1338359,1290598,gamma,G,variable_weight,303,303,Check that each renamed variable has the prescribed weight.
+1338359,1290632,gamma,H,kernel_generators,308,308,Choose homogeneous generators of the base presentation kernel.
+1338359,1336383,gamma,I,rename_parts,301,304,Transport homogeneous parts through the renaming map.
+1338359,1338151,gamma,J,framed_ring,265,265,Obtain the universal framed object and its structure maps.
+1338359,1338174,gamma,K,grading,266,266,Choose a grading compatible with the framed representation.
+1338359,1338243,gamma,L,tangent,267,267,Obtain weighted tangent generators and their independence data.
+1338359,1338247,gamma,M,presentation,291,291,Produce the relative presentation with weighted variables and relations.
+1338359,1338248,gamma,N,variable_radical,296,297,Show each power series variable lies in the maximal ideal.
+1338359,1338249,gamma,O,homogeneous_sum,310,310,Reduce homogeneity of N to its two summands.
+1338359,1338251,gamma,P,mapped_kernel,311,312,Prove the mapped kernel summand homogeneous using its span and the unit ideal.
+1338359,1338252,gamma,Q,maximal_ideal,314,314,Supply homogeneity of the maximal ideal for the other product.
+1338359,1338253,gamma,R,annihilation,341,341,Pull maximal ideal membership back along the quotient to kill the kernel product.
+1338359,1338256,gamma,S,kernel_bound,365,366,Bound the kernel by the base maximal ideal image plus the square.
+1338359,1338352,gamma,T,obstruction_classes,371,372,Construct the family of obstruction classes indexed by relations.
+1338359,1338354,gamma,U,independence,385,386,Detect coefficients of a relation among obstruction classes using lifts.
+1338359,1338357,gamma,V,pad_relations,404,406,Enlarge the relation index set to meet each target dimension.
+1338359,1338358,gamma,W,support,406,406,Prove obstruction dimension vanishes outside the weight differences.
+1344260,612169,gamma,A,untwist_dual,137,137,Cancel the quadratic twist and identify the remaining duality.
+1344260,1288745,gamma,B,untwist_dual,137,137,Cancel the quadratic twist and identify the remaining duality.
+1344260,1324228,gamma,C,matching,139,139,Turn the weak local data into the required match.
+1344260,1344259,gamma,D,split_places,133,133,Prove unramifiedness at the split places in the field hypothesis.
+1344448,1324510,gamma,A,weak_descent,26,26,"Combine split rigidity, unitarity and the trace theorem with the norm input in weakAll_of."
+1344448,1324526,gamma,B,weak_descent,26,26,"Combine split rigidity, unitarity and the trace theorem with the norm input in weakAll_of."
+1344448,1325070,gamma,C,partial_norm,26,26,Apply partNorm to absInf for the trace comparison input.
+1344448,1325071,gamma,D,partial_norm,26,26,Apply partNorm to absInf for the trace comparison input.
+1344448,1344262,gamma,E,weak_descent,26,26,"Combine split rigidity, unitarity and the trace theorem with the norm input in weakAll_of."
+1344448,1344447,gamma,F,weak_descent,26,26,"Combine split rigidity, unitarity and the trace theorem with the norm input in weakAll_of."
+1344449,604639,gamma,A,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1018903,gamma,B,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1301953,gamma,C,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1324463,gamma,D,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1324465,gamma,E,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1324510,gamma,F,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1324522,gamma,G,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1324526,gamma,H,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1344260,gamma,I,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344449,1344448,gamma,J,descent,29,29,"Instantiate desc_of directly with the local comparison, global rigidity and weak descent results."
+1344450,1344252,gamma,A,descent_off_set,31,31,Deduce descent away from the set by applying the restriction theorem to descent.
+1344450,1344449,gamma,B,descent_off_set,31,31,Deduce descent away from the set by applying the restriction theorem to descent.
+1347445,1272148,gamma,A,first_branch,38,38,Use Poitou–Tate duality in soBar to prove the cocycle is a coboundary.
+1347445,1275422,gamma,B,context,33,39,Rational torsion freeness is supplied implicitly.
+1347445,1336972,gamma,C,count_assembly,36,36,Apply sp4Main_alt with the two length lemmas and the presentation theorem.
+1347445,1336977,gamma,D,cohomology,36,36,Project the cohomology hypothesis from the lifting input.
+1347445,1338114,gamma,E,count_assembly,36,36,Apply sp4Main_alt with the two length lemmas and the presentation theorem.
+1347445,1338121,gamma,F,count_assembly,36,36,Apply sp4Main_alt with the two length lemmas and the presentation theorem.
+1347445,1338359,gamma,G,count_assembly,36,36,Apply sp4Main_alt with the two length lemmas and the presentation theorem.
+1347445,1344805,gamma,H,representation_count,36,36,Specialize the symplectic representation count to the classical hypotheses.
+1347445,1347068,gamma,I,rigidity,37,37,Build symplectic rigidity using unramified data and the adjoint lifting theorem.
+1347445,1347135,gamma,J,rigidity,37,37,Build symplectic rigidity using unramified data and the adjoint lifting theorem.
+1347445,1347174,gamma,K,corollary,37,37,Combine Lemma X with residual Bernoulli nonvanishing to obtain CorX.
+1347445,1347267,gamma,L,corollary,37,37,Combine Lemma X with residual Bernoulli nonvanishing to obtain CorX.
+1347445,1347308,gamma,M,corollary,37,37,Combine Lemma X with residual Bernoulli nonvanishing to obtain CorX.
+1347445,1347438,gamma,N,finite_branch,39,39,Use soFin to show the length with coefficients in c.O is finite.
+1347445,1347444,gamma,O,first_branch,38,38,Use Poitou–Tate duality in soBar to prove the cocycle is a coboundary.
+1359347,1271802,gamma,A,root_exponent,42,42,Bound the root exponent via the field degree.
+1359347,1359307,gamma,B,discriminant,32,33,Choose constants for the layer discriminant bound.
+1359347,1359324,gamma,C,logarithm,56,56,Transfer the logarithmic size hypothesis from X to x.
+1359347,1359325,gamma,D,pointwise,34,35,Obtain the uniform constant for the pointwise estimate.
+1359347,1359326,gamma,E,threshold,36,36,Choose the threshold where the scaled pointwise bound fits the exponential.
+1359347,1359335,gamma,F,exceptional_sets,40,40,Obtain the root exponent and a family of exceptional sets.
+1359347,1359344,gamma,G,layer,45,45,Construct the auxiliary layer over the base field.
+1359347,1359345,gamma,H,sum_bound,69,69,Reduce the total bound to pointwise estimates on the invariants.
+1359347,1359346,gamma,I,finite_transfer,74,74,Transfer finiteness and the natural number inequality across the comparison.
+1359839,1334146,gamma,A,modulus_bound,118,118,Bound q by the host level using divisibility.
+1359839,1334147,gamma,B,first_prime_bound,117,117,Bound q1 by the host level using divisibility.
+1359839,1334169,gamma,C,nonzero_level,103,103,Use positivity to install a nonzero level instance.
+1359839,1334170,gamma,D,context,86,263,The named instance for nonzero host level does not occur explicitly.
+1359839,1334678,gamma,E,character,163,163,Extract the character condition from membership in the summation set.
+1359839,1334705,gamma,F,host_index,115,115,Obtain the index and divisibility estimates for the host.
+1359839,1334900,gamma,G,prime_bounds,112,114,Bound the chosen prime by both host primes.
+1359839,1334904,gamma,H,odd_conductor,180,180,Prove that each such character has conductor dividing q.
+1359839,1336863,gamma,I,coefficients,105,105,Choose coefficients for the prime and the totient of the host level.
+1359839,1359148,gamma,J,context,86,263,The prime instance is implicit even though the proof also introduces a local prime fact.
+1359839,1359584,gamma,K,odd_prime,108,108,Use membership in Bchi to exclude the prime two.
+1359839,1359615,gamma,L,level,204,204,Identify the field level required by the reduction theorem.
+1359839,1359669,gamma,M,cases,164,164,Split the character into cases for the pointwise estimates.
+1359839,1359671,gamma,N,odd_cardinality,175,176,Bound the size of the odd character set by q.
+1359839,1359817,gamma,O,reduction,204,204,Reduce each length to the character terms with their loss.
+1359839,1359820,gamma,P,sum_back,209,212,Pass from the character estimates to the sum of the original lengths.
+1359839,1359828,gamma,Q,loss,221,221,Bound the individual loss by a sixth power.
+1359839,1359830,gamma,R,split_sum,238,241,Split the character sum between the odd and remaining terms.
+1359839,1359832,gamma,S,nonnegativity,239,239,Supply nonnegativity of each normalized length for the split.
+1359839,1359837,gamma,T,final_bound,255,256,Combine the numerical bounds into the claimed exponent.
+1361385,1361378,gamma,A,factor_estimate,340,340,"Prove separation, integrality and the logarithmic bound for each scaled difference."
+1361385,1361382,gamma,B,integer_product,345,345,Obtain an integer from the product of factors permuted by Galois.
+1361385,1361383,gamma,C,adic_product,388,388,Bound the adic norm by the product over injectively classified representations.
+1361385,1361384,gamma,D,unit_norm,389,389,"Show q has unit norm at the chosen prime, allowing the scale factor to cancel."
+1361397,1275688,gamma,A,context,25,78,Torsion freeness over the field is implicit.
+1361397,1276249,gamma,B,automorphy,78,78,Supply the conjugate self-dual automorphy component of the first case.
+1361397,1338442,gamma,C,place_norm,37,37,Express the place norm as a prime power with bounded exponent.
+1361397,1344462,gamma,D,rational_bound,32,32,Convert the rational eigensystem count to the second trace count.
+1361397,1361306,gamma,E,cm_bound,31,31,Convert the CM eigensystem count to a trace count.
+1361397,1361336,gamma,F,cm_bound,31,31,Convert the CM eigensystem count to a trace count.
+1361397,1361363,gamma,G,rational_bound,32,32,Convert the rational eigensystem count to the second trace count.
+1361397,1361385,gamma,H,trace_product,45,45,Choose the nonzero integer and its logarithmic and adic bounds for the combined data.
+1361397,1361386,gamma,I,cardinality,49,50,Rewrite the size of the combined trace set as a sum.
+1361397,1361389,gamma,J,classification,77,77,Combine the two classification witnesses for the disjunction of admissibility conditions.
+1361397,1361395,gamma,K,oddness,78,78,Derive oddness from the unlinked condition in the first case.
+1361407,1344699,gamma,A,level_p,80,80,Produce the P level comparison from the printed hypotheses.
+1361407,1344798,gamma,B,restriction,80,80,Establish the level condition under admissible restriction.
+1361407,1361397,gamma,C,assemble,80,80,Apply the unitary count reduction to the specialized inputs.
+1361407,1361400,gamma,D,level_k,80,80,Produce the K level comparison from the printed hypotheses.
+1361407,1361405,gamma,E,newform,80,80,Specialize the newform admissibility theorem.
+1361407,1361406,gamma,F,admissibility,80,80,Supply the identity implication on the matching admissibility condition.
+1362908,88007,gamma,A,context,149,164,Normality of the subgroup defining the Galois quotient is implicit.
+1362908,995516,gamma,B,context,149,164,The coefficient ring as its own complete local algebra is implicit.
+1362908,1275923,gamma,C,coefficient_ring,154,154,"Get completeness, residue finiteness and maximal ideal membership of the prime."
+1362908,1276119,gamma,D,character_data,160,160,"Obtain the character, kernel and unit conditions from the datum."
+1362908,1362710,gamma,E,local_injection,161,161,Obtain the injectivity property of the local map.
+1362908,1362713,gamma,F,finite_places,162,162,Choose a finite place set and factor the characters through the quotient.
+1362908,1362905,gamma,G,box,163,164,Apply the presentation construction to the assembled local and global data.
+1362908,1362907,gamma,H,galois_element,164,164,Obtain an element with cyclotomic value minus one and trivial residual characters.
+1362909,995516,gamma,A,context,156,178,The coefficient ring as its own complete local algebra is implicit.
+1362909,1275925,gamma,B,completion,163,163,Install adic completeness of the coefficient ring.
+1362909,1276119,gamma,C,character_data,161,161,Extract local constancy and triviality on the designated kernel.
+1362909,1361473,gamma,D,universal_object,175,175,Obtain the universal deformation input.
+1362909,1361515,gamma,E,auxiliary_ring,176,176,Construct the auxiliary ring from the marked element and universal input.
+1362909,1362554,gamma,F,local_condition,172,172,Establish the good local condition for the chosen quotient.
+1362909,1362573,gamma,G,quotient_finiteness,175,175,Verify the Phi condition on the quotient by the closed normal subgroup.
+1362909,1362596,gamma,H,local_presentation,177,177,Obtain the local presentation and its certificate.
+1362909,1362707,gamma,I,model,178,178,Build the model from the ring and presentations.
+1362909,1362908,gamma,J,box_presentation,178,178,Extend the local presentation to a box presentation.
+1363240,1275676,gamma,A,torus_conjugation,182,182,Rewrite matrix entries under torus conjugation.
+1363240,1275925,gamma,B,coefficient_ring,123,123,Extract completeness and ramification bounds for the coefficient ring.
+1363240,1286432,gamma,C,base_matrix,143,145,Identify the base matrix by specializing the universal matrix.
+1363240,1361453,gamma,D,right_component,166,167,Identify the unchanged right component of a pushed representation.
+1363240,1363126,gamma,E,ideal_finiteness,117,117,Derive the M2 ideal finiteness condition from the weight zero algebra.
+1363240,1363201,gamma,F,cotangent,118,118,Use rigid weights and M2 to obtain cotangent spanning.
+1363240,1363213,gamma,G,signs,121,121,Obtain the comparison of sign conditions for model points.
+1363240,1363218,gamma,H,point_condition,119,119,Prove the M3 point condition.
+1363240,1363229,gamma,I,derivations,120,120,Prove the M4 derivation condition.
+1363240,1363230,gamma,J,valuation,122,122,Verify the normalized valuation hypothesis of Lemma M.
+1363240,1363231,gamma,K,invariant_trace,154,154,Evaluate the action on the weight zero trace difference.
+1363240,1363233,gamma,L,preserve_signs,158,158,Preserve both signs under the action in the M5 argument.
+1363240,1363234,gamma,M,transitivity,199,199,Compose conjugations to prove the relation transitive.
+1363240,1363236,gamma,N,inverse_action,211,211,Compose the inverse actions and cancel the identity action.
+1363240,1363237,gamma,O,inverse_action,211,211,Compose the inverse actions and cancel the identity action.
+1363240,1363238,gamma,P,representatives,216,216,Extract a covering set with no two distinct related representatives.
+1380729,1275419,gamma,A,lemma_k,26,26,Obtain the bound of Lemma K from the literature hypothesis.
+1380729,1334068,gamma,B,end_inputs,27,27,Obtain the two endpoint hypotheses for Counts I and V.
+1380729,1347445,gamma,C,counts_two_three,28,28,Derive Counts II and III from the symplectic image input.
+1380729,1359147,gamma,D,counts_two_three,28,28,Derive Counts II and III from the symplectic image input.
+1380729,1360973,gamma,E,window,29,29,"Assemble Counts I, II, III and V into the window result."
+1380729,1363699,gamma,F,count_one,29,29,Derive Count I from the Kato and automorphy inputs.
+1380729,1379304,gamma,G,kato,29,29,Supply the Kato theorem from the printed hypotheses.
+1380729,1379362,gamma,H,automorphy,29,29,Deduce unramified automorphy from the first endpoint hypothesis.
+1380729,1380728,gamma,I,count_five,29,29,Prove Count V with the second endpoint hypothesis.
+1388517,1001990,gamma,A,window,5,5,Apply the automorphic window theorem with base change and the given row.
+1388517,1388516,gamma,B,window,5,5,Apply the automorphic window theorem with base change and the given row.
+1396967,1391804,gamma,A,local_global,28,28,Convert the core conclusion into the local-global row.
+1396967,1394667,gamma,B,combine_core,28,28,Combine the seed and congruence theorems with lifting to obtain CoreAll.
+1396967,1395683,gamma,C,seed,28,28,Derive the odd finite seed from the geometric hypothesis.
+1396967,1396695,gamma,D,congruence,28,28,Apply the congruence theorem to the weight existence result.
+1396967,1396966,gamma,E,congruence,28,28,Apply the congruence theorem to the weight existence result.
+1484106,264092,gamma,A,translated_height,53,53,Bound the height of the translated element by the product of heights.
+1484106,277129,gamma,B,topology,19,19,Install the topological ring structure on the tensor product.
+1484106,1059887,gamma,C,scale_positive,22,22,Show the determinant scale is positive.
+1484106,1059892,gamma,D,decomposition,30,30,Multiply the parabolic factors in the transported Iwasawa decomposition.
+1484106,1059895,gamma,E,inverse,31,31,Use the parabolic inverse for the transformed height formula.
+1484106,1060054,gamma,F,product,52,52,Transport regularity under multiplication by the analytic factor and translation.
+1484106,1060056,gamma,G,lower_bound,52,52,Supply the uniform lower bound of one for the height.
+1484106,1060063,gamma,H,continuation,44,45,"Reduce continuation to the series identity, differentiability and local regularity."
+1484106,1060069,gamma,I,regularity,52,52,Upgrade the weak estimate to regularity.
+1484703,55490,gamma,A,riemann,9,9,Apply the criterion for all characters to the universal character theorem.
+1484703,1484702,gamma,B,riemann,9,9,Apply the criterion for all characters to the universal character theorem.
+1484719,1484716,gamma,A,primitive,67,67,Pass the zero to the primitive character.
+1484719,1484718,gamma,B,reflection,68,68,Transfer the primitive zero to the inverse character at 1 − s.

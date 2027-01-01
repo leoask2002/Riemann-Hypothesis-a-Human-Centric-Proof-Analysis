@@ -1,0 +1,9 @@
+1247196	A	theta	108	109	Transfer closedness to the center required by the theta construction.
+1247196	B	context	94	131	The finiteness instance is not named at this site.
+1247196	C	approximation	114	115	Obtain the approximation at the fixed positive weight.
+1247196	D	approximation	114	114	Supply the bounded CM action argument of approx_of_fpre.
+1247196	E	support	98	98	Choose a supporting integer before fixing the trait.
+1247196	F	theta	109	109	Construct one theta system at the closed center.
+1247196	G	fourier	110	110	Establish the Fourier property for that same system at all levels.
+1247196	H	approximation	115	115	Discharge positivity of the weight in approx_of_fpre.
+1247196	I	transport	123	125	Transfer the scaled evaluation across the chosen equivalence.
