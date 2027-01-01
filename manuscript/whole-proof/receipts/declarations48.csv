@@ -1,0 +1,66 @@
+file,declaration,bodies,rows,keys,blind44_overlap,prior_target_contains,prior_W_contains
+FPropGKU.lean,isCM,1361219,1,F01,0,1,1
+FPropGKU.lean,exists_w,1361220,2,F02 F03,0,2,2
+FPropGKU.lean,cop_norm,1361221,1,F04,0,1,1
+FPropGKU.lean,frob_val,1361228,4,F05 F06 F07 F08,0,0,0
+FPropGKU.lean,vl_bound,1361233,3,F09 F10 F11,0,3,3
+FPropGKU.lean,ker_comp,1361224,1,F12,0,1,1
+FPropGKU.lean,card_orb,1361225,2,F13 F14,0,2,2
+FPropGKU.lean,t_eq,1361231,2,F15 F16,0,0,0
+FPropGKU.lean,comp_inj,1361226,1,F17,0,0,0
+FPropGKU.lean,orb_equiv,1361227,2,F18 F19,0,0,0
+FPropGKU.lean,UpperTheory.V.Z.J.propGK_of_numberU3U_of_oneCharU,1361234,20,F20 F21 F22 F23 F24 F25 F26 F27 F28 F29 F30 F31 F32 F33 F34 F35 F36 F37 F38 F39,0,20,0
+SChain.lean,SizeData₂,142798,1,S01,1,1,0
+SChain.lean,Ident,142761,2,S02 S03,2,0,0
+SChain.lean,BNBounds,142808,1,S04,1,0,0
+SChain.lean,GrowthInequalitySizes,142813,2,S05 S06,2,0,0
+SChain.lean,GrowthInequalityRemainingHyps,142825,1,S07,1,0,0
+SChain.lean,CostWindows,142827,1,S08,1,0,0
+SChain.lean,RestSize,142830,1,S09,1,0,0
+SChain.lean,ChainCore,,3,S10 S11 S12,3,0,0
+SChain.lean,XLarge,,1,S13,1,0,0
+SChain.lean,XLargeEv,,1,S14,1,0,0
+SChain.lean,ChainInputs,,1,S15,1,0,0
+SChain.lean,ChainTop,,1,S16,0,0,0
+SChain.lean,ChainAt,,1,S17,0,0,0
+SChain.lean,ChainGivesRiemannHypothesis,,1,S18,0,0,0
+SChain.lean,ChainEventualGivesRiemannHypothesis,,1,S19,0,0,0
+SChain.lean,GrowthHypothesesSplit,,1,S20,0,0,0
+SChain.lean,SmallCostsSplit,,1,S21,0,0,0
+SChain.lean,SizeWindowsSplit,143376,1,S22,0,0,0
+SChain.lean,SameVisible,,1,S23,0,0,0
+SChain.lean,DataCompletion,,3,S24 S25 S26,3,0,0
+SChain.lean,ChainCoreOfTop,,2,S27 S28,0,0,0
+SChain.lean,SizesModelAt,,2,S29 S30,0,0,0
+SChain.lean,ChainSizesModel,,1,S31,0,0,0
+SChain.lean,CoreTopEach,,1,S32,1,0,0
+SChain.lean,CoreTopEachSized,,1,S33,0,0,0
+SChain.lean,ChainCoreNoAnalytic,,1,S34,1,0,0
+SChain.lean,ChainSizesModelEv,,1,S35,0,0,0
+SChain.lean,SizesTextAt,,5,S36 S37 S38 S39 S40,0,0,0
+SChain.lean,ChainSizesTextEv,,1,S41,0,0,0
+SChain.lean,ChainEpsG,,1,S42,0,0,0
+SChain.lean,ChainEpsHalfPlane,,1,S43,0,0,0
+SChain.lean,ChainCoreWeakL,,1,S44,0,0,0
+SChain.lean,ChainWeakLogDerivGivesRiemannHyp,,1,S45,0,0,0
+TieGlobal.lean,instance Nonempty D.what₂.Word,142799,1,T01,0,0,0
+TieGlobal.lean,hval,142677,1,T02,0,0,0
+TieGlobal.lean,sgnZ,142717,1,T03,0,0,0
+TieGlobal.lean,gcode,142718,1,T04,0,0,0
+TieGlobal.lean,mcode,142719,1,T05,0,0,0
+TieGlobal.lean,recOf,142738,2,T06 T07,0,0,0
+TieGlobal.lean,arithOf,142739,1,T08,0,0,0
+TieGlobal.lean,TiePts,142678,2,T09 T10,2,0,0
+TieGlobal.lean,TieGlobal,142693,3,T11 T12 T13,3,0,0
+TieGlobal.lean,TieLocal,142712,4,T14 T15 T16 T17,4,0,0
+TieGlobal.lean,TieArith,142726,3,T18 T19 T20,3,0,0
+TieGlobal.lean,ChainTied,142831,3,T21 T22 T23,3,0,0
+TieGlobal.lean,ChainTied.core_of,,1,T24,1,0,0
+KeyMinorDvd.lean,key_pow_dvd,203027,7,K01 K02 K03 K04 K05 K06 K07,0,0,0
+KeyMinorDvd.lean,sigPow_mod',203023,1,K08,1,1,1
+KeyMinorDvd.lean,segPos_val,203024,1,K09,1,1,1
+KeyMinorDvd.lean,kS_ord,203028,13,K10 K11 K12 K13 K14 K15 K16 K17 K18 K19 K20 K21 K22,13,0,0
+KeyMinorDvd.lean,key_minor_dvd,203032,4,K23 K24 K25 K26,4,4,0
+KeyMinorDvd.lean,kW_ord,203033,11,K27 K28 K29 K30 K31 K32 K33 K34 K35 K36 K37,11,0,0
+KeyMinorDvd.lean,key3Ord,203034,1,K38,1,0,0
+KeyMinorDvd.lean,key3At,,1,K39,1,0,0
