@@ -1,0 +1,7 @@
+scope,dates,denominator,records,need_first,one,two_or_more,need_second
+method,register,197,129,84,98,15,182
+method,dated,197,36,172,14,11,186
+method,including leads,197,118,93,91,13,184
+hold both map uses,register,197,127,84,99,14,183
+hold both map uses,dated,197,34,173,14,10,187
+hold both map uses,including leads,197,116,93,92,12,185
