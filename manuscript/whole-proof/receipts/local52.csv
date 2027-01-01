@@ -1,0 +1,11 @@
+id,inference,whole,need_first,need_second,collapse_shared_second,exact_gap,independent_gap,records
+621623,Eliminate the first dependent equality before using the second as an ordinary equality.,2,0,0,1,1,1,auxiliary52-uses.csv#L2 auxiliary52-uses.csv#L3
+849755,Reverse the specific level equivalence in the generated series proof.,0,1,1,1,1,1,auxiliary52-uses.csv#L4
+968290,Evaluate both eventual assertions at one parameter above two thresholds.,2,0,0,0,1,1,boundary52-uses.csv#L2 boundary52-uses.csv#L3 boundary52-uses.csv#L4
+1195404,Force nonzero from restriction of all prime divisors to a finite set.,1,0,1,1,1,1,end52-uses.csv#L2 end52-uses.csv#L3
+1197366,Expand the logarithm of a positive natural number over prime exponents.,2,0,0,1,1,1,end52-uses.csv#L4 end52-uses.csv#L5
+1174365,Bound every tower constant by a single sum of absolute values.,2,0,0,1,1,1,front52-uses.csv#L2 front52-uses.csv#L3
+1180017,Bound all metric changes by a single sum of absolute values.,2,0,0,1,1,1,front52-uses.csv#L4 front52-uses.csv#L5
+1187125,Identify a limit using eventual equality and Hausdorff uniqueness.,2,0,0,1,1,1,middle52-uses.csv#L2 middle52-uses.csv#L3
+1349213,Keep one coefficient isomorphism across the comparisons.,2,0,0,0,1,1,rank52-uses.csv#L2 rank52-uses.csv#L3
+800206,Descend a fibre-constant map and recover the composite.,2,0,0,0,1,1,transfer52-uses.csv#L2 transfer52-uses.csv#L3

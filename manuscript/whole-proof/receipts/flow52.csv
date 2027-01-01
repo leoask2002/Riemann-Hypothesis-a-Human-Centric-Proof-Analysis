@@ -1,0 +1,9 @@
+before,after,status,count
+contained,contained,open,1817
+contained,first,joint,12
+covered,covered,joint,432
+covered,first,joint,17
+equal,contained,joint,171
+equal,equal,open,8974
+equal,first,joint,2
+first,first,joint,330
