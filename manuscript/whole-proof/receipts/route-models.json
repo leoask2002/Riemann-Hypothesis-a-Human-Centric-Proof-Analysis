@@ -1,0 +1,66 @@
+{
+  "typed_candidate": [
+    638608,
+    3832737,
+    3726309
+  ],
+  "typed_archived": [
+    629782,
+    4063022,
+    3504841
+  ],
+  "missing_nearest": 20,
+  "forbidden": 3,
+  "wrong_explicit": 25,
+  "body_before": 801877,
+  "body_missing": [
+    11901,
+    23260,
+    42824,
+    76580,
+    286073,
+    287829,
+    303544,
+    315061,
+    315062,
+    315063,
+    315064,
+    315065,
+    530522,
+    530529,
+    651008,
+    757127,
+    759817,
+    822238,
+    836542,
+    928188,
+    928191,
+    950899,
+    950901,
+    951181
+  ],
+  "type_promotions": 16,
+  "removal_pool": 1483,
+  "switch_pool": 631125,
+  "both_pool": 3726245,
+  "different_pairs": 52,
+  "different_flags_or_pairs": 460506,
+  "models": [
+    {
+      "removed": 26,
+      "relabeled": 230243,
+      "sha256_c_p_flag": "84e3d79c46907bfdcaada572c1529cb57e46fa2926c2f0bccd3c099e1aaae663"
+    },
+    {
+      "removed": 26,
+      "relabeled": 230243,
+      "sha256_c_p_flag": "cc2fbd05bf474a6e1b809b573042583d0f7ffc831f050c1e0b32c96add89b6ef"
+    }
+  ],
+  "switches": {
+    "candidates": 510855,
+    "independent": 1851,
+    "symmetric_difference": 7404,
+    "active_sha256": "e16596c393a48724a9e7a1e386d80005f4184f39b4e6d2352cc111f526bf2513"
+  }
+}

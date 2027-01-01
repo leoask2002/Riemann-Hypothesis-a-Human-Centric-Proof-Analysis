@@ -2,7 +2,11 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
-## What remains after reviewing every recorded pair?
+## Which inputs survive a change of argument?
+
+[Review 17](verified-inputs.md) recovers 70 more directed pairs, leaving **7,389,905** without individual records here. The [five-path test](route-method.md) preserves generated and redundant branches for comparison. The [original-window argument](cases-seventeen.md), [served period estimate](period-seventeen.md) and [Selmer count](classes-seventeen.md) are conditional. Nine earlier applications supply constituents. The [34 compatibility checks](receipts/route-junctions.csv) still have 32 whole-use gaps at the stated tests.
+
+## What did the two original registers establish?
 
 [Review and replay](source-evidence.md) accounts for all 803,528 previously unassigned declarations and 807,670 individually recorded pairs at structural scope. The [61 new exclusions](receipts/source-exclusions.csv) explain why a recorded name need not supply a proof step. **7,389,975 pairs** are still outside the two registers. [The character transfer](transfers-sixteen.md) gives J24 a whole application at its stated scope. Together with J26 that leaves **32 of 34** tests without a comparable whole placement. The [G31](g31-sixteen.md) and [Case V](odd-sixteen.md) results are conditional. [Five generated proofs](copy-sixteen.md) and [a search over the 197 wider methods](wider-sixteen.md) show where further checking has practical consequences.
 

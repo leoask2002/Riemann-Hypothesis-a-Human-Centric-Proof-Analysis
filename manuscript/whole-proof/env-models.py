@@ -7,7 +7,7 @@ import duckdb,sys,hashlib,json
 HERE=Path(__file__).resolve().parent
 N=1063440
 ROOTS=np.arange(1022210,1022215,dtype='i4')
-def run(base,out):
+def run(base,out,route=None,stress=None):
     if not __debug__:raise ValueError("Enable assertions")
     db=duckdb.connect()
     db.sql("set threads=4;set memory_limit='3GB'")
@@ -25,6 +25,14 @@ def run(base,out):
     key=lambda c,p:c.astype('i8')*N+p
     ac,ap=cols("select distinct consumer_id::int,prerequisite_id::int from cards")
     ec,ep,ef=cols("select consumer::int,producer::int,kind_mask::int from explicit_table")
+    if route is not None:
+        db.read_csv(str(route/"route-typed.csv"),header=True).create_view("hops")
+        out=route
+        ec,ep,ef=cols("""select consumer::int,producer::int,kind_mask::int from explicit_table
+             union select consumer::int,producer::int,flag::int from hops""")
+        assert len(ec)==2983
+        endpoint={(int(a.producer),int(a.consumer)) for a in pd.read_csv(
+            HERE.parent/"v2/checks/endpoint-edges.tsv",sep="\t").itertuples()}
     c,p,f,added=cols("""with g as (select consumer c,producer p,coalesce(explicit,f) flags,false added from t
          where not (bad_mask or bad_distance or bad_tie or bad_cut)
          union all select nearest_next_consumer,declaration_id,
@@ -43,6 +51,12 @@ def run(base,out):
         return where
     explicit=locate(ec,ep)
     needed[explicit]=True
+    extra=0
+    if route is not None:
+        wrong=f[explicit]!=ef
+        extra=int(wrong.sum())
+        assert extra==21 and np.all(f[explicit[wrong]]==3) and np.all(ef[wrong]==2)
+        f[explicit]=ef
     assert np.array_equal(f[explicit],ef)
     intact=np.ones(len(pairs),bool)
     intact[locate(ac,ap)]=False
@@ -54,7 +68,7 @@ def run(base,out):
         # Caller has sorted by consumer then prerequisite.
         offsets=np.r_[0,np.cumsum(np.bincount(c,minlength=n),dtype='i4')]
         return csr_matrix((np.ones(len(c),'u1'),p,offsets),shape=(n,n))
-    def check(ff,record,initial=False):
+    def check(ff,record,initial=False,sorted_again=False):
         active=ff>0
         ag=matrix(c[active],p[active],True)
         def visit(g,root):
@@ -69,7 +83,35 @@ def run(base,out):
         for j,r in enumerate(ROOTS):
             seq,_=visit(ag,r)
             got[seq]|=1<<j
-        assert np.array_equal(got,inflate(mask)) and np.array_equal(ff[explicit],ef)
+        assert np.array_equal(got,inflate(mask))
+        if sorted_again:
+            live=key(c[active],p[active])
+            which=np.searchsorted(live,key(ec,ep))
+            assert np.array_equal(live[which],key(ec,ep)) and np.array_equal(ff[active][which],ef)
+        else:
+            assert np.array_equal(ff[explicit],ef)
+        if route is not None:
+            boundary=(c==1063436)
+            assert set(zip(p[boundary & active].tolist(),ff[boundary & active].tolist()))=={(514599,1),(514633,2)}
+            keep=active & ~(boundary & (p==514633))
+            for value,sizes,total in [(False,[6,7,5,15,8],41),(True,[6,6,2,12,6],31)]:
+                index=keep & ((ff&2!=0) if value else True)
+                reduced=matrix(c[index],p[index])
+                reached=set()
+                for r,size in zip(ROOTS,sizes):
+                    q=[int(r)]
+                    seen={int(r)}
+                    for h in q:
+                        for u in reduced.indices[reduced.indptr[h]:reduced.indptr[h+1]]:
+                            reached.add((int(u),h))
+                            if u not in seen:
+                                seen.add(int(u))
+                                q.append(int(u))
+                    assert len(seen)==size
+                assert len(reached)==total
+                if not value:
+                    assert reached==endpoint
+                del reduced
         assert np.array_equal(pr[ids[parent>=0]],parent[parent>=0])
         assert np.array_equal(pr[ROOTS],np.full(5,N))
         assert np.all(inflate(dist)[pr[order[5:]]]+1==inflate(dist)[order[5:]])
@@ -86,7 +128,7 @@ def run(base,out):
                 assert len(delta)==0
     missing=[]
     check(f,True,True)
-    assert np.array_equal(np.bincount(f),[0,638608,3832758,3726305])
+    assert np.array_equal(np.bincount(f),[0,638608,3832758+extra,3726305-extra])
     assert np.all(needed[added])
     # Only new body edges with a producer already in the archived body cone.
     eligible=(f==1)&(inflate(body)[p]==1)
@@ -113,7 +155,7 @@ def run(base,out):
         ff[use]=2
         ff[remove[::side][:26]]=0
         ff[swaps[::side][:8800-use.sum()]]=2
-        ff[untag[::side][:221464]]=2
+        ff[untag[::side][:221464-extra]]=2
         assert np.array_equal(np.bincount(ff),[26,629782,4063022,3504841])
         check(ff,False)
         models.append(ff)
@@ -125,9 +167,11 @@ def run(base,out):
     pd.DataFrame(dict(producer=p[changed],consumer=c[changed],proposed=f[changed],first=models[0][changed],
        second=models[1][changed])).to_csv(out/"synthetic-pair-differences.csv",index=False)
     data=dict(typed_candidate=[638608,3832737,3726309],typed_archived=[629782,4063022,3504841],
-        missing_nearest=int(added.sum()),forbidden=3,wrong_explicit=4,body_before=801877,body_missing=missing,
+        missing_nearest=int(added.sum()),forbidden=3,wrong_explicit=4+extra,body_before=801877,body_missing=missing,
         type_promotions=int(use.sum()),removal_pool=len(remove),switch_pool=len(swaps),both_pool=len(untag),
         different_pairs=int(changed.sum()),different_flags_or_pairs=int(diff.sum()),models=totals)
+    if stress is not None:
+        data["switches"]=stress(db,out,c,p,models[0],needed,intact,inflate(dist),check)
     (out/"synthetic-checks.json").write_text(json.dumps(data,indent=2)+"\n")
     print(data)
 
