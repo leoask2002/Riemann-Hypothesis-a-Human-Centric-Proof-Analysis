@@ -1,0 +1,30 @@
+population,scope,denominator,need_first,one,two_or_more,need_second
+operation,method,65,31,19,15,50
+junction,method,34,32,1,1,33
+wider,method,197,82,100,15,182
+local,method,35,18,4,13,22
+local,hold repeated coefficient,35,19,3,13,22
+local,hold both valuation equalities,35,19,4,12,23
+local,hold all three specializations,35,20,3,12,23
+local,narrow,35,33,1,1,34
+direct meetings,selected subset,12,12,0,0,12
+additional,method,64,57,3,4,60
+additional,hold new theta,64,58,2,4,60
+additional,hold mixed,64,58,2,4,60
+additional,hold both,64,59,1,4,60
+additional,hold both and one tensor,64,59,2,3,61
+additional,hold both and both tensors,64,60,1,3,61
+additional,entire statement,64,64,0,0,64
+new target spans,local operation,21,15,2,4,17
+new target spans,hold signed regrouping,21,16,1,4,17
+new target spans,hold regrouping and residue,21,17,0,4,17
+new target spans,also hold support,21,18,0,3,18
+new target spans,one owner only credited,21,18,0,3,18
+new target spans,exact target,21,21,0,0,21
+four-file reading,25 comparison candidates,25,8,5,12,13
+four-file reading,collapse common proof,25,8,10,7,18
+four-file reading,one per repository or article,25,8,14,3,22
+four-file reading,hold routine construction,25,11,4,10,15
+four-file reading,hold four specializations,25,12,2,11,14
+four-file reading,also hold partial place data and selector support,25,14,1,10,15
+four-file reading,hold all nine,25,17,0,8,17
