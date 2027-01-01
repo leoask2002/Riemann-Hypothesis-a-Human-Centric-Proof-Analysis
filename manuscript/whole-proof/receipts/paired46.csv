@@ -1,0 +1,3146 @@
+meeting,input1,input2,reason,role1,role2,shared_outputs
+1209854,1075306,1075334,equal,bundle,bundle,outside test
+1209854,1075306,1075341,equal,bundle,bundle,outside test
+1209854,1075306,1138710,equal,bundle,relay,outside test
+1209854,1075306,1139093,equal,bundle,bundle,outside test
+1209854,1075306,1139164,equal,bundle,type,outside test
+1209854,1075306,1139510,equal,bundle,unused,outside test
+1209854,1075306,1139512,equal,bundle,projection,outside test
+1209854,1075306,1143047,equal,bundle,type,outside test
+1209854,1075306,1143058,equal,bundle,type,outside test
+1209854,1075306,1143075,equal,bundle,apply,outside test
+1209854,1075306,1143084,equal,bundle,apply,outside test
+1209854,1075306,1143525,equal,bundle,apply,outside test
+1209854,1075306,1156112,equal,bundle,type,outside test
+1209854,1075306,1187674,equal,bundle,type,outside test
+1209854,1075306,1199438,equal,bundle,apply,outside test
+1209854,1075306,1204224,equal,bundle,relay,outside test
+1209854,1075306,1204225,equal,bundle,bundle,outside test
+1209854,1075306,1204660,equal,bundle,type,outside test
+1209854,1075306,1204666,equal,bundle,relay,outside test
+1209854,1075306,1204667,equal,bundle,type,outside test
+1209854,1075306,1204674,equal,bundle,apply,outside test
+1209854,1075306,1205382,equal,bundle,type,outside test
+1209854,1075306,1205401,equal,bundle,apply,outside test
+1209854,1075306,1205522,equal,bundle,type,outside test
+1209854,1075306,1205543,equal,bundle,apply,outside test
+1209854,1075306,1208475,contained,bundle,apply,outside test
+1209854,1075306,1208476,equal,bundle,type,outside test
+1209854,1075306,1208478,equal,bundle,apply,outside test
+1209854,1075306,1208479,equal,bundle,type,outside test
+1209854,1075306,1208495,equal,bundle,apply,outside test
+1209854,1075306,1208496,equal,bundle,type,outside test
+1209854,1075306,1208501,equal,bundle,apply,outside test
+1209854,1075306,1208585,equal,bundle,relay,outside test
+1209854,1075306,1208611,equal,bundle,apply,outside test
+1209854,1075306,1208895,equal,bundle,apply,outside test
+1209854,1075306,1208896,equal,bundle,type,outside test
+1209854,1075306,1208900,equal,bundle,relay,outside test
+1209854,1075306,1208905,equal,bundle,type,outside test
+1209854,1075306,1208913,equal,bundle,apply,outside test
+1209854,1075306,1208915,equal,bundle,apply,outside test
+1209854,1075306,1208918,equal,bundle,type,outside test
+1209854,1075306,1208932,equal,bundle,relay,outside test
+1209854,1075306,1209205,equal,bundle,type,outside test
+1209854,1075306,1209209,equal,bundle,apply,outside test
+1209854,1075306,1209211,equal,bundle,apply,outside test
+1209854,1075306,1209219,equal,bundle,type,outside test
+1209854,1075306,1209226,equal,bundle,apply,outside test
+1209854,1075306,1209238,equal,bundle,relay,outside test
+1209854,1075306,1209239,equal,bundle,relay,outside test
+1209854,1075306,1209240,equal,bundle,type,outside test
+1209854,1075306,1209242,equal,bundle,apply,outside test
+1209854,1075306,1209243,equal,bundle,type,outside test
+1209854,1075306,1209245,equal,bundle,apply,outside test
+1209854,1075306,1209246,equal,bundle,type,outside test
+1209854,1075306,1209248,equal,bundle,apply,outside test
+1209854,1075306,1209249,equal,bundle,type,outside test
+1209854,1075306,1209250,equal,bundle,apply,outside test
+1209854,1075306,1209252,equal,bundle,type,outside test
+1209854,1075306,1209276,equal,bundle,apply,outside test
+1209854,1075306,1209277,equal,bundle,type,outside test
+1209854,1075306,1209284,equal,bundle,apply,outside test
+1209854,1075306,1209285,equal,bundle,type,outside test
+1209854,1075306,1209299,equal,bundle,apply,outside test
+1209854,1075306,1209315,equal,bundle,type,outside test
+1209854,1075306,1209317,equal,bundle,apply,outside test
+1209854,1075306,1209318,equal,bundle,type,outside test
+1209854,1075306,1209323,equal,bundle,apply,outside test
+1209854,1075306,1209327,equal,bundle,apply,outside test
+1209854,1075306,1209701,equal,bundle,type,outside test
+1209854,1075306,1209702,equal,bundle,apply,outside test
+1209854,1075306,1209705,equal,bundle,type,outside test
+1209854,1075306,1209706,equal,bundle,apply,outside test
+1209854,1075306,1209753,equal,bundle,type,outside test
+1209854,1075306,1209758,equal,bundle,apply,outside test
+1209854,1075306,1209797,equal,bundle,apply,outside test
+1209854,1075306,1209828,equal,bundle,type,outside test
+1209854,1075306,1209836,equal,bundle,apply,outside test
+1209854,1075306,1209853,equal,bundle,apply,outside test
+1209854,1075334,1075341,equal,bundle,bundle,outside test
+1209854,1075334,1138710,equal,bundle,relay,outside test
+1209854,1075334,1139093,equal,bundle,bundle,outside test
+1209854,1075334,1139164,equal,bundle,type,outside test
+1209854,1075334,1139510,equal,bundle,unused,outside test
+1209854,1075334,1139512,equal,bundle,projection,outside test
+1209854,1075334,1143047,equal,bundle,type,outside test
+1209854,1075334,1143058,equal,bundle,type,outside test
+1209854,1075334,1143075,equal,bundle,apply,outside test
+1209854,1075334,1143084,equal,bundle,apply,outside test
+1209854,1075334,1143525,equal,bundle,apply,outside test
+1209854,1075334,1156112,equal,bundle,type,outside test
+1209854,1075334,1187674,equal,bundle,type,outside test
+1209854,1075334,1199438,equal,bundle,apply,outside test
+1209854,1075334,1204224,equal,bundle,relay,outside test
+1209854,1075334,1204225,equal,bundle,bundle,outside test
+1209854,1075334,1204660,equal,bundle,type,outside test
+1209854,1075334,1204666,equal,bundle,relay,outside test
+1209854,1075334,1204667,equal,bundle,type,outside test
+1209854,1075334,1204674,equal,bundle,apply,outside test
+1209854,1075334,1205382,equal,bundle,type,outside test
+1209854,1075334,1205401,equal,bundle,apply,outside test
+1209854,1075334,1205522,equal,bundle,type,outside test
+1209854,1075334,1205543,equal,bundle,apply,outside test
+1209854,1075334,1208475,contained,bundle,apply,outside test
+1209854,1075334,1208476,equal,bundle,type,outside test
+1209854,1075334,1208478,equal,bundle,apply,outside test
+1209854,1075334,1208479,equal,bundle,type,outside test
+1209854,1075334,1208495,equal,bundle,apply,outside test
+1209854,1075334,1208496,equal,bundle,type,outside test
+1209854,1075334,1208501,equal,bundle,apply,outside test
+1209854,1075334,1208585,equal,bundle,relay,outside test
+1209854,1075334,1208611,equal,bundle,apply,outside test
+1209854,1075334,1208895,equal,bundle,apply,outside test
+1209854,1075334,1208896,equal,bundle,type,outside test
+1209854,1075334,1208900,equal,bundle,relay,outside test
+1209854,1075334,1208905,equal,bundle,type,outside test
+1209854,1075334,1208913,equal,bundle,apply,outside test
+1209854,1075334,1208915,equal,bundle,apply,outside test
+1209854,1075334,1208918,equal,bundle,type,outside test
+1209854,1075334,1208932,equal,bundle,relay,outside test
+1209854,1075334,1209205,equal,bundle,type,outside test
+1209854,1075334,1209209,equal,bundle,apply,outside test
+1209854,1075334,1209211,equal,bundle,apply,outside test
+1209854,1075334,1209219,equal,bundle,type,outside test
+1209854,1075334,1209226,equal,bundle,apply,outside test
+1209854,1075334,1209238,equal,bundle,relay,outside test
+1209854,1075334,1209239,equal,bundle,relay,outside test
+1209854,1075334,1209240,equal,bundle,type,outside test
+1209854,1075334,1209242,equal,bundle,apply,outside test
+1209854,1075334,1209243,equal,bundle,type,outside test
+1209854,1075334,1209245,equal,bundle,apply,outside test
+1209854,1075334,1209246,equal,bundle,type,outside test
+1209854,1075334,1209248,equal,bundle,apply,outside test
+1209854,1075334,1209249,equal,bundle,type,outside test
+1209854,1075334,1209250,equal,bundle,apply,outside test
+1209854,1075334,1209252,equal,bundle,type,outside test
+1209854,1075334,1209276,equal,bundle,apply,outside test
+1209854,1075334,1209277,equal,bundle,type,outside test
+1209854,1075334,1209284,equal,bundle,apply,outside test
+1209854,1075334,1209285,equal,bundle,type,outside test
+1209854,1075334,1209299,equal,bundle,apply,outside test
+1209854,1075334,1209315,equal,bundle,type,outside test
+1209854,1075334,1209317,equal,bundle,apply,outside test
+1209854,1075334,1209318,equal,bundle,type,outside test
+1209854,1075334,1209323,equal,bundle,apply,outside test
+1209854,1075334,1209327,equal,bundle,apply,outside test
+1209854,1075334,1209701,equal,bundle,type,outside test
+1209854,1075334,1209702,equal,bundle,apply,outside test
+1209854,1075334,1209705,equal,bundle,type,outside test
+1209854,1075334,1209706,equal,bundle,apply,outside test
+1209854,1075334,1209753,equal,bundle,type,outside test
+1209854,1075334,1209758,equal,bundle,apply,outside test
+1209854,1075334,1209797,equal,bundle,apply,outside test
+1209854,1075334,1209828,equal,bundle,type,outside test
+1209854,1075334,1209836,equal,bundle,apply,outside test
+1209854,1075334,1209853,equal,bundle,apply,outside test
+1209854,1075341,1138710,equal,bundle,relay,outside test
+1209854,1075341,1139093,equal,bundle,bundle,outside test
+1209854,1075341,1139164,equal,bundle,type,outside test
+1209854,1075341,1139510,equal,bundle,unused,outside test
+1209854,1075341,1139512,equal,bundle,projection,outside test
+1209854,1075341,1143047,equal,bundle,type,outside test
+1209854,1075341,1143058,equal,bundle,type,outside test
+1209854,1075341,1143075,equal,bundle,apply,outside test
+1209854,1075341,1143084,equal,bundle,apply,outside test
+1209854,1075341,1143525,equal,bundle,apply,outside test
+1209854,1075341,1156112,equal,bundle,type,outside test
+1209854,1075341,1187674,equal,bundle,type,outside test
+1209854,1075341,1199438,equal,bundle,apply,outside test
+1209854,1075341,1204224,equal,bundle,relay,outside test
+1209854,1075341,1204225,equal,bundle,bundle,outside test
+1209854,1075341,1204660,equal,bundle,type,outside test
+1209854,1075341,1204666,equal,bundle,relay,outside test
+1209854,1075341,1204667,equal,bundle,type,outside test
+1209854,1075341,1204674,equal,bundle,apply,outside test
+1209854,1075341,1205382,equal,bundle,type,outside test
+1209854,1075341,1205401,equal,bundle,apply,outside test
+1209854,1075341,1205522,equal,bundle,type,outside test
+1209854,1075341,1205543,equal,bundle,apply,outside test
+1209854,1075341,1208475,contained,bundle,apply,outside test
+1209854,1075341,1208476,equal,bundle,type,outside test
+1209854,1075341,1208478,equal,bundle,apply,outside test
+1209854,1075341,1208479,equal,bundle,type,outside test
+1209854,1075341,1208495,equal,bundle,apply,outside test
+1209854,1075341,1208496,equal,bundle,type,outside test
+1209854,1075341,1208501,equal,bundle,apply,outside test
+1209854,1075341,1208585,equal,bundle,relay,outside test
+1209854,1075341,1208611,equal,bundle,apply,outside test
+1209854,1075341,1208895,equal,bundle,apply,outside test
+1209854,1075341,1208896,equal,bundle,type,outside test
+1209854,1075341,1208900,equal,bundle,relay,outside test
+1209854,1075341,1208905,equal,bundle,type,outside test
+1209854,1075341,1208913,equal,bundle,apply,outside test
+1209854,1075341,1208915,equal,bundle,apply,outside test
+1209854,1075341,1208918,equal,bundle,type,outside test
+1209854,1075341,1208932,equal,bundle,relay,outside test
+1209854,1075341,1209205,equal,bundle,type,outside test
+1209854,1075341,1209209,equal,bundle,apply,outside test
+1209854,1075341,1209211,equal,bundle,apply,outside test
+1209854,1075341,1209219,equal,bundle,type,outside test
+1209854,1075341,1209226,equal,bundle,apply,outside test
+1209854,1075341,1209238,equal,bundle,relay,outside test
+1209854,1075341,1209239,equal,bundle,relay,outside test
+1209854,1075341,1209240,equal,bundle,type,outside test
+1209854,1075341,1209242,equal,bundle,apply,outside test
+1209854,1075341,1209243,equal,bundle,type,outside test
+1209854,1075341,1209245,equal,bundle,apply,outside test
+1209854,1075341,1209246,equal,bundle,type,outside test
+1209854,1075341,1209248,equal,bundle,apply,outside test
+1209854,1075341,1209249,equal,bundle,type,outside test
+1209854,1075341,1209250,equal,bundle,apply,outside test
+1209854,1075341,1209252,equal,bundle,type,outside test
+1209854,1075341,1209276,equal,bundle,apply,outside test
+1209854,1075341,1209277,equal,bundle,type,outside test
+1209854,1075341,1209284,equal,bundle,apply,outside test
+1209854,1075341,1209285,equal,bundle,type,outside test
+1209854,1075341,1209299,equal,bundle,apply,outside test
+1209854,1075341,1209315,equal,bundle,type,outside test
+1209854,1075341,1209317,equal,bundle,apply,outside test
+1209854,1075341,1209318,equal,bundle,type,outside test
+1209854,1075341,1209323,equal,bundle,apply,outside test
+1209854,1075341,1209327,equal,bundle,apply,outside test
+1209854,1075341,1209701,equal,bundle,type,outside test
+1209854,1075341,1209702,equal,bundle,apply,outside test
+1209854,1075341,1209705,equal,bundle,type,outside test
+1209854,1075341,1209706,equal,bundle,apply,outside test
+1209854,1075341,1209753,equal,bundle,type,outside test
+1209854,1075341,1209758,equal,bundle,apply,outside test
+1209854,1075341,1209797,equal,bundle,apply,outside test
+1209854,1075341,1209828,equal,bundle,type,outside test
+1209854,1075341,1209836,equal,bundle,apply,outside test
+1209854,1075341,1209853,equal,bundle,apply,outside test
+1209854,1138710,1139093,equal,relay,bundle,outside test
+1209854,1138710,1139164,equal,relay,type,outside test
+1209854,1138710,1139510,equal,relay,unused,outside test
+1209854,1138710,1139512,equal,relay,projection,outside test
+1209854,1138710,1143047,equal,relay,type,outside test
+1209854,1138710,1143058,equal,relay,type,outside test
+1209854,1138710,1143075,equal,relay,apply,outside test
+1209854,1138710,1143084,equal,relay,apply,outside test
+1209854,1138710,1143525,equal,relay,apply,outside test
+1209854,1138710,1156112,equal,relay,type,outside test
+1209854,1138710,1187674,equal,relay,type,outside test
+1209854,1138710,1199438,equal,relay,apply,outside test
+1209854,1138710,1204224,equal,relay,relay,outside test
+1209854,1138710,1204225,equal,relay,bundle,outside test
+1209854,1138710,1204660,equal,relay,type,outside test
+1209854,1138710,1204666,equal,relay,relay,outside test
+1209854,1138710,1204667,equal,relay,type,outside test
+1209854,1138710,1204674,equal,relay,apply,outside test
+1209854,1138710,1205382,equal,relay,type,outside test
+1209854,1138710,1205401,equal,relay,apply,outside test
+1209854,1138710,1205522,equal,relay,type,outside test
+1209854,1138710,1205543,equal,relay,apply,outside test
+1209854,1138710,1208475,contained,relay,apply,outside test
+1209854,1138710,1208476,equal,relay,type,outside test
+1209854,1138710,1208478,equal,relay,apply,outside test
+1209854,1138710,1208479,equal,relay,type,outside test
+1209854,1138710,1208495,equal,relay,apply,outside test
+1209854,1138710,1208496,equal,relay,type,outside test
+1209854,1138710,1208501,equal,relay,apply,outside test
+1209854,1138710,1208585,equal,relay,relay,outside test
+1209854,1138710,1208611,equal,relay,apply,outside test
+1209854,1138710,1208895,equal,relay,apply,outside test
+1209854,1138710,1208896,equal,relay,type,outside test
+1209854,1138710,1208900,equal,relay,relay,outside test
+1209854,1138710,1208905,equal,relay,type,outside test
+1209854,1138710,1208913,equal,relay,apply,outside test
+1209854,1138710,1208915,equal,relay,apply,outside test
+1209854,1138710,1208918,equal,relay,type,outside test
+1209854,1138710,1208932,equal,relay,relay,outside test
+1209854,1138710,1209205,equal,relay,type,outside test
+1209854,1138710,1209209,equal,relay,apply,outside test
+1209854,1138710,1209211,equal,relay,apply,outside test
+1209854,1138710,1209219,equal,relay,type,outside test
+1209854,1138710,1209226,equal,relay,apply,outside test
+1209854,1138710,1209238,equal,relay,relay,outside test
+1209854,1138710,1209239,equal,relay,relay,outside test
+1209854,1138710,1209240,equal,relay,type,outside test
+1209854,1138710,1209242,equal,relay,apply,outside test
+1209854,1138710,1209243,equal,relay,type,outside test
+1209854,1138710,1209245,equal,relay,apply,outside test
+1209854,1138710,1209246,equal,relay,type,outside test
+1209854,1138710,1209248,equal,relay,apply,outside test
+1209854,1138710,1209249,equal,relay,type,outside test
+1209854,1138710,1209250,equal,relay,apply,outside test
+1209854,1138710,1209252,equal,relay,type,outside test
+1209854,1138710,1209276,equal,relay,apply,outside test
+1209854,1138710,1209277,equal,relay,type,outside test
+1209854,1138710,1209284,equal,relay,apply,outside test
+1209854,1138710,1209285,equal,relay,type,outside test
+1209854,1138710,1209299,equal,relay,apply,outside test
+1209854,1138710,1209315,equal,relay,type,outside test
+1209854,1138710,1209317,equal,relay,apply,outside test
+1209854,1138710,1209318,equal,relay,type,outside test
+1209854,1138710,1209323,equal,relay,apply,outside test
+1209854,1138710,1209327,equal,relay,apply,outside test
+1209854,1138710,1209701,equal,relay,type,outside test
+1209854,1138710,1209702,equal,relay,apply,outside test
+1209854,1138710,1209705,equal,relay,type,outside test
+1209854,1138710,1209706,equal,relay,apply,outside test
+1209854,1138710,1209753,equal,relay,type,outside test
+1209854,1138710,1209758,equal,relay,apply,outside test
+1209854,1138710,1209797,equal,relay,apply,outside test
+1209854,1138710,1209828,equal,relay,type,outside test
+1209854,1138710,1209836,equal,relay,apply,outside test
+1209854,1138710,1209853,equal,relay,apply,outside test
+1209854,1139093,1139164,equal,bundle,type,outside test
+1209854,1139093,1139510,equal,bundle,unused,outside test
+1209854,1139093,1139512,equal,bundle,projection,outside test
+1209854,1139093,1143047,equal,bundle,type,outside test
+1209854,1139093,1143058,equal,bundle,type,outside test
+1209854,1139093,1143075,equal,bundle,apply,outside test
+1209854,1139093,1143084,equal,bundle,apply,outside test
+1209854,1139093,1143525,equal,bundle,apply,outside test
+1209854,1139093,1156112,equal,bundle,type,outside test
+1209854,1139093,1187674,equal,bundle,type,outside test
+1209854,1139093,1199438,equal,bundle,apply,outside test
+1209854,1139093,1204224,equal,bundle,relay,outside test
+1209854,1139093,1204225,equal,bundle,bundle,outside test
+1209854,1139093,1204660,equal,bundle,type,outside test
+1209854,1139093,1204666,equal,bundle,relay,outside test
+1209854,1139093,1204667,equal,bundle,type,outside test
+1209854,1139093,1204674,equal,bundle,apply,outside test
+1209854,1139093,1205382,equal,bundle,type,outside test
+1209854,1139093,1205401,equal,bundle,apply,outside test
+1209854,1139093,1205522,equal,bundle,type,outside test
+1209854,1139093,1205543,equal,bundle,apply,outside test
+1209854,1139093,1208475,contained,bundle,apply,outside test
+1209854,1139093,1208476,equal,bundle,type,outside test
+1209854,1139093,1208478,equal,bundle,apply,outside test
+1209854,1139093,1208479,equal,bundle,type,outside test
+1209854,1139093,1208495,equal,bundle,apply,outside test
+1209854,1139093,1208496,equal,bundle,type,outside test
+1209854,1139093,1208501,equal,bundle,apply,outside test
+1209854,1139093,1208585,equal,bundle,relay,outside test
+1209854,1139093,1208611,equal,bundle,apply,outside test
+1209854,1139093,1208895,equal,bundle,apply,outside test
+1209854,1139093,1208896,equal,bundle,type,outside test
+1209854,1139093,1208900,equal,bundle,relay,outside test
+1209854,1139093,1208905,equal,bundle,type,outside test
+1209854,1139093,1208913,equal,bundle,apply,outside test
+1209854,1139093,1208915,equal,bundle,apply,outside test
+1209854,1139093,1208918,equal,bundle,type,outside test
+1209854,1139093,1208932,equal,bundle,relay,outside test
+1209854,1139093,1209205,equal,bundle,type,outside test
+1209854,1139093,1209209,equal,bundle,apply,outside test
+1209854,1139093,1209211,equal,bundle,apply,outside test
+1209854,1139093,1209219,equal,bundle,type,outside test
+1209854,1139093,1209226,equal,bundle,apply,outside test
+1209854,1139093,1209238,equal,bundle,relay,outside test
+1209854,1139093,1209239,equal,bundle,relay,outside test
+1209854,1139093,1209240,equal,bundle,type,outside test
+1209854,1139093,1209242,equal,bundle,apply,outside test
+1209854,1139093,1209243,equal,bundle,type,outside test
+1209854,1139093,1209245,equal,bundle,apply,outside test
+1209854,1139093,1209246,equal,bundle,type,outside test
+1209854,1139093,1209248,equal,bundle,apply,outside test
+1209854,1139093,1209249,equal,bundle,type,outside test
+1209854,1139093,1209250,equal,bundle,apply,outside test
+1209854,1139093,1209252,equal,bundle,type,outside test
+1209854,1139093,1209276,equal,bundle,apply,outside test
+1209854,1139093,1209277,equal,bundle,type,outside test
+1209854,1139093,1209284,equal,bundle,apply,outside test
+1209854,1139093,1209285,equal,bundle,type,outside test
+1209854,1139093,1209299,equal,bundle,apply,outside test
+1209854,1139093,1209315,equal,bundle,type,outside test
+1209854,1139093,1209317,equal,bundle,apply,outside test
+1209854,1139093,1209318,equal,bundle,type,outside test
+1209854,1139093,1209323,equal,bundle,apply,outside test
+1209854,1139093,1209327,equal,bundle,apply,outside test
+1209854,1139093,1209701,equal,bundle,type,outside test
+1209854,1139093,1209702,equal,bundle,apply,outside test
+1209854,1139093,1209705,equal,bundle,type,outside test
+1209854,1139093,1209706,equal,bundle,apply,outside test
+1209854,1139093,1209753,equal,bundle,type,outside test
+1209854,1139093,1209758,equal,bundle,apply,outside test
+1209854,1139093,1209797,equal,bundle,apply,outside test
+1209854,1139093,1209828,equal,bundle,type,outside test
+1209854,1139093,1209836,equal,bundle,apply,outside test
+1209854,1139093,1209853,equal,bundle,apply,outside test
+1209854,1139164,1139510,equal,type,unused,outside test
+1209854,1139164,1139512,equal,type,projection,outside test
+1209854,1139164,1143047,equal,type,type,outside test
+1209854,1139164,1143058,equal,type,type,outside test
+1209854,1139164,1143075,equal,type,apply,outside test
+1209854,1139164,1143084,equal,type,apply,outside test
+1209854,1139164,1143525,equal,type,apply,outside test
+1209854,1139164,1156112,equal,type,type,outside test
+1209854,1139164,1187674,equal,type,type,outside test
+1209854,1139164,1199438,equal,type,apply,outside test
+1209854,1139164,1204224,equal,type,relay,outside test
+1209854,1139164,1204225,equal,type,bundle,outside test
+1209854,1139164,1204660,equal,type,type,outside test
+1209854,1139164,1204666,equal,type,relay,outside test
+1209854,1139164,1204667,equal,type,type,outside test
+1209854,1139164,1204674,equal,type,apply,outside test
+1209854,1139164,1205382,equal,type,type,outside test
+1209854,1139164,1205401,equal,type,apply,outside test
+1209854,1139164,1205522,equal,type,type,outside test
+1209854,1139164,1205543,equal,type,apply,outside test
+1209854,1139164,1208475,contained,type,apply,outside test
+1209854,1139164,1208476,equal,type,type,outside test
+1209854,1139164,1208478,equal,type,apply,outside test
+1209854,1139164,1208479,equal,type,type,outside test
+1209854,1139164,1208495,equal,type,apply,outside test
+1209854,1139164,1208496,equal,type,type,outside test
+1209854,1139164,1208501,equal,type,apply,outside test
+1209854,1139164,1208585,equal,type,relay,outside test
+1209854,1139164,1208611,equal,type,apply,outside test
+1209854,1139164,1208895,equal,type,apply,outside test
+1209854,1139164,1208896,equal,type,type,outside test
+1209854,1139164,1208900,equal,type,relay,outside test
+1209854,1139164,1208905,equal,type,type,outside test
+1209854,1139164,1208913,equal,type,apply,outside test
+1209854,1139164,1208915,equal,type,apply,outside test
+1209854,1139164,1208918,equal,type,type,outside test
+1209854,1139164,1208932,equal,type,relay,outside test
+1209854,1139164,1209205,equal,type,type,outside test
+1209854,1139164,1209209,equal,type,apply,outside test
+1209854,1139164,1209211,equal,type,apply,outside test
+1209854,1139164,1209219,equal,type,type,outside test
+1209854,1139164,1209226,equal,type,apply,outside test
+1209854,1139164,1209238,equal,type,relay,outside test
+1209854,1139164,1209239,equal,type,relay,outside test
+1209854,1139164,1209240,equal,type,type,outside test
+1209854,1139164,1209242,equal,type,apply,outside test
+1209854,1139164,1209243,equal,type,type,outside test
+1209854,1139164,1209245,equal,type,apply,outside test
+1209854,1139164,1209246,equal,type,type,outside test
+1209854,1139164,1209248,equal,type,apply,outside test
+1209854,1139164,1209249,equal,type,type,outside test
+1209854,1139164,1209250,equal,type,apply,outside test
+1209854,1139164,1209252,equal,type,type,outside test
+1209854,1139164,1209276,equal,type,apply,outside test
+1209854,1139164,1209277,equal,type,type,outside test
+1209854,1139164,1209284,equal,type,apply,outside test
+1209854,1139164,1209285,equal,type,type,outside test
+1209854,1139164,1209299,equal,type,apply,outside test
+1209854,1139164,1209315,equal,type,type,outside test
+1209854,1139164,1209317,equal,type,apply,outside test
+1209854,1139164,1209318,equal,type,type,outside test
+1209854,1139164,1209323,equal,type,apply,outside test
+1209854,1139164,1209327,equal,type,apply,outside test
+1209854,1139164,1209701,equal,type,type,outside test
+1209854,1139164,1209702,equal,type,apply,outside test
+1209854,1139164,1209705,equal,type,type,outside test
+1209854,1139164,1209706,equal,type,apply,outside test
+1209854,1139164,1209753,equal,type,type,outside test
+1209854,1139164,1209758,equal,type,apply,outside test
+1209854,1139164,1209797,equal,type,apply,outside test
+1209854,1139164,1209828,equal,type,type,outside test
+1209854,1139164,1209836,equal,type,apply,outside test
+1209854,1139164,1209853,equal,type,apply,outside test
+1209854,1139510,1139512,equal,unused,projection,outside test
+1209854,1139510,1143047,equal,unused,type,outside test
+1209854,1139510,1143058,equal,unused,type,outside test
+1209854,1139510,1143075,equal,unused,apply,outside test
+1209854,1139510,1143084,equal,unused,apply,outside test
+1209854,1139510,1143525,equal,unused,apply,outside test
+1209854,1139510,1156112,equal,unused,type,outside test
+1209854,1139510,1187674,equal,unused,type,outside test
+1209854,1139510,1199438,equal,unused,apply,outside test
+1209854,1139510,1204224,equal,unused,relay,outside test
+1209854,1139510,1204225,equal,unused,bundle,outside test
+1209854,1139510,1204660,equal,unused,type,outside test
+1209854,1139510,1204666,equal,unused,relay,outside test
+1209854,1139510,1204667,equal,unused,type,outside test
+1209854,1139510,1204674,equal,unused,apply,outside test
+1209854,1139510,1205382,equal,unused,type,outside test
+1209854,1139510,1205401,equal,unused,apply,outside test
+1209854,1139510,1205522,equal,unused,type,outside test
+1209854,1139510,1205543,equal,unused,apply,outside test
+1209854,1139510,1208475,contained,unused,apply,outside test
+1209854,1139510,1208476,equal,unused,type,outside test
+1209854,1139510,1208478,equal,unused,apply,outside test
+1209854,1139510,1208479,equal,unused,type,outside test
+1209854,1139510,1208495,equal,unused,apply,outside test
+1209854,1139510,1208496,equal,unused,type,outside test
+1209854,1139510,1208501,equal,unused,apply,outside test
+1209854,1139510,1208585,equal,unused,relay,outside test
+1209854,1139510,1208611,equal,unused,apply,outside test
+1209854,1139510,1208895,equal,unused,apply,outside test
+1209854,1139510,1208896,equal,unused,type,outside test
+1209854,1139510,1208900,equal,unused,relay,outside test
+1209854,1139510,1208905,equal,unused,type,outside test
+1209854,1139510,1208913,equal,unused,apply,outside test
+1209854,1139510,1208915,equal,unused,apply,outside test
+1209854,1139510,1208918,equal,unused,type,outside test
+1209854,1139510,1208932,equal,unused,relay,outside test
+1209854,1139510,1209205,equal,unused,type,outside test
+1209854,1139510,1209209,equal,unused,apply,outside test
+1209854,1139510,1209211,equal,unused,apply,outside test
+1209854,1139510,1209219,equal,unused,type,outside test
+1209854,1139510,1209226,equal,unused,apply,outside test
+1209854,1139510,1209238,equal,unused,relay,outside test
+1209854,1139510,1209239,equal,unused,relay,outside test
+1209854,1139510,1209240,equal,unused,type,outside test
+1209854,1139510,1209242,equal,unused,apply,outside test
+1209854,1139510,1209243,equal,unused,type,outside test
+1209854,1139510,1209245,equal,unused,apply,outside test
+1209854,1139510,1209246,equal,unused,type,outside test
+1209854,1139510,1209248,equal,unused,apply,outside test
+1209854,1139510,1209249,equal,unused,type,outside test
+1209854,1139510,1209250,equal,unused,apply,outside test
+1209854,1139510,1209252,equal,unused,type,outside test
+1209854,1139510,1209276,equal,unused,apply,outside test
+1209854,1139510,1209277,equal,unused,type,outside test
+1209854,1139510,1209284,equal,unused,apply,outside test
+1209854,1139510,1209285,equal,unused,type,outside test
+1209854,1139510,1209299,equal,unused,apply,outside test
+1209854,1139510,1209315,equal,unused,type,outside test
+1209854,1139510,1209317,equal,unused,apply,outside test
+1209854,1139510,1209318,equal,unused,type,outside test
+1209854,1139510,1209323,equal,unused,apply,outside test
+1209854,1139510,1209327,equal,unused,apply,outside test
+1209854,1139510,1209701,equal,unused,type,outside test
+1209854,1139510,1209702,equal,unused,apply,outside test
+1209854,1139510,1209705,equal,unused,type,outside test
+1209854,1139510,1209706,equal,unused,apply,outside test
+1209854,1139510,1209753,equal,unused,type,outside test
+1209854,1139510,1209758,equal,unused,apply,outside test
+1209854,1139510,1209797,equal,unused,apply,outside test
+1209854,1139510,1209828,equal,unused,type,outside test
+1209854,1139510,1209836,equal,unused,apply,outside test
+1209854,1139510,1209853,equal,unused,apply,outside test
+1209854,1139512,1143047,equal,projection,type,outside test
+1209854,1139512,1143058,equal,projection,type,outside test
+1209854,1139512,1143075,equal,projection,apply,outside test
+1209854,1139512,1143084,equal,projection,apply,outside test
+1209854,1139512,1143525,equal,projection,apply,outside test
+1209854,1139512,1156112,equal,projection,type,outside test
+1209854,1139512,1187674,equal,projection,type,outside test
+1209854,1139512,1199438,equal,projection,apply,outside test
+1209854,1139512,1204224,equal,projection,relay,outside test
+1209854,1139512,1204225,equal,projection,bundle,outside test
+1209854,1139512,1204660,equal,projection,type,outside test
+1209854,1139512,1204666,equal,projection,relay,outside test
+1209854,1139512,1204667,equal,projection,type,outside test
+1209854,1139512,1204674,equal,projection,apply,outside test
+1209854,1139512,1205382,equal,projection,type,outside test
+1209854,1139512,1205401,equal,projection,apply,outside test
+1209854,1139512,1205522,equal,projection,type,outside test
+1209854,1139512,1205543,equal,projection,apply,outside test
+1209854,1139512,1208475,contained,projection,apply,outside test
+1209854,1139512,1208476,equal,projection,type,outside test
+1209854,1139512,1208478,equal,projection,apply,outside test
+1209854,1139512,1208479,equal,projection,type,outside test
+1209854,1139512,1208495,equal,projection,apply,outside test
+1209854,1139512,1208496,equal,projection,type,outside test
+1209854,1139512,1208501,equal,projection,apply,outside test
+1209854,1139512,1208585,equal,projection,relay,outside test
+1209854,1139512,1208611,equal,projection,apply,outside test
+1209854,1139512,1208895,equal,projection,apply,outside test
+1209854,1139512,1208896,equal,projection,type,outside test
+1209854,1139512,1208900,equal,projection,relay,outside test
+1209854,1139512,1208905,equal,projection,type,outside test
+1209854,1139512,1208913,equal,projection,apply,outside test
+1209854,1139512,1208915,equal,projection,apply,outside test
+1209854,1139512,1208918,equal,projection,type,outside test
+1209854,1139512,1208932,equal,projection,relay,outside test
+1209854,1139512,1209205,equal,projection,type,outside test
+1209854,1139512,1209209,equal,projection,apply,outside test
+1209854,1139512,1209211,equal,projection,apply,outside test
+1209854,1139512,1209219,equal,projection,type,outside test
+1209854,1139512,1209226,equal,projection,apply,outside test
+1209854,1139512,1209238,equal,projection,relay,outside test
+1209854,1139512,1209239,equal,projection,relay,outside test
+1209854,1139512,1209240,equal,projection,type,outside test
+1209854,1139512,1209242,equal,projection,apply,outside test
+1209854,1139512,1209243,equal,projection,type,outside test
+1209854,1139512,1209245,equal,projection,apply,outside test
+1209854,1139512,1209246,equal,projection,type,outside test
+1209854,1139512,1209248,equal,projection,apply,outside test
+1209854,1139512,1209249,equal,projection,type,outside test
+1209854,1139512,1209250,equal,projection,apply,outside test
+1209854,1139512,1209252,equal,projection,type,outside test
+1209854,1139512,1209276,equal,projection,apply,outside test
+1209854,1139512,1209277,equal,projection,type,outside test
+1209854,1139512,1209284,equal,projection,apply,outside test
+1209854,1139512,1209285,equal,projection,type,outside test
+1209854,1139512,1209299,equal,projection,apply,outside test
+1209854,1139512,1209315,equal,projection,type,outside test
+1209854,1139512,1209317,equal,projection,apply,outside test
+1209854,1139512,1209318,equal,projection,type,outside test
+1209854,1139512,1209323,equal,projection,apply,outside test
+1209854,1139512,1209327,equal,projection,apply,outside test
+1209854,1139512,1209701,equal,projection,type,outside test
+1209854,1139512,1209702,equal,projection,apply,outside test
+1209854,1139512,1209705,equal,projection,type,outside test
+1209854,1139512,1209706,equal,projection,apply,outside test
+1209854,1139512,1209753,equal,projection,type,outside test
+1209854,1139512,1209758,equal,projection,apply,outside test
+1209854,1139512,1209797,equal,projection,apply,outside test
+1209854,1139512,1209828,equal,projection,type,outside test
+1209854,1139512,1209836,equal,projection,apply,outside test
+1209854,1139512,1209853,equal,projection,apply,outside test
+1209854,1143047,1143058,equal,type,type,outside test
+1209854,1143047,1143075,equal,type,apply,outside test
+1209854,1143047,1143084,equal,type,apply,outside test
+1209854,1143047,1143525,equal,type,apply,outside test
+1209854,1143047,1156112,equal,type,type,outside test
+1209854,1143047,1187674,equal,type,type,outside test
+1209854,1143047,1199438,equal,type,apply,outside test
+1209854,1143047,1204224,equal,type,relay,outside test
+1209854,1143047,1204225,equal,type,bundle,outside test
+1209854,1143047,1204660,equal,type,type,outside test
+1209854,1143047,1204666,equal,type,relay,outside test
+1209854,1143047,1204667,equal,type,type,outside test
+1209854,1143047,1204674,equal,type,apply,outside test
+1209854,1143047,1205382,equal,type,type,outside test
+1209854,1143047,1205401,equal,type,apply,outside test
+1209854,1143047,1205522,equal,type,type,outside test
+1209854,1143047,1205543,equal,type,apply,outside test
+1209854,1143047,1208475,contained,type,apply,outside test
+1209854,1143047,1208476,equal,type,type,outside test
+1209854,1143047,1208478,equal,type,apply,outside test
+1209854,1143047,1208479,equal,type,type,outside test
+1209854,1143047,1208495,equal,type,apply,outside test
+1209854,1143047,1208496,equal,type,type,outside test
+1209854,1143047,1208501,equal,type,apply,outside test
+1209854,1143047,1208585,equal,type,relay,outside test
+1209854,1143047,1208611,equal,type,apply,outside test
+1209854,1143047,1208895,equal,type,apply,outside test
+1209854,1143047,1208896,equal,type,type,outside test
+1209854,1143047,1208900,equal,type,relay,outside test
+1209854,1143047,1208905,equal,type,type,outside test
+1209854,1143047,1208913,equal,type,apply,outside test
+1209854,1143047,1208915,equal,type,apply,outside test
+1209854,1143047,1208918,equal,type,type,outside test
+1209854,1143047,1208932,equal,type,relay,outside test
+1209854,1143047,1209205,equal,type,type,outside test
+1209854,1143047,1209209,equal,type,apply,outside test
+1209854,1143047,1209211,equal,type,apply,outside test
+1209854,1143047,1209219,equal,type,type,outside test
+1209854,1143047,1209226,equal,type,apply,outside test
+1209854,1143047,1209238,equal,type,relay,outside test
+1209854,1143047,1209239,equal,type,relay,outside test
+1209854,1143047,1209240,equal,type,type,outside test
+1209854,1143047,1209242,equal,type,apply,outside test
+1209854,1143047,1209243,equal,type,type,outside test
+1209854,1143047,1209245,equal,type,apply,outside test
+1209854,1143047,1209246,equal,type,type,outside test
+1209854,1143047,1209248,equal,type,apply,outside test
+1209854,1143047,1209249,equal,type,type,outside test
+1209854,1143047,1209250,equal,type,apply,outside test
+1209854,1143047,1209252,equal,type,type,outside test
+1209854,1143047,1209276,equal,type,apply,outside test
+1209854,1143047,1209277,equal,type,type,outside test
+1209854,1143047,1209284,equal,type,apply,outside test
+1209854,1143047,1209285,equal,type,type,outside test
+1209854,1143047,1209299,equal,type,apply,outside test
+1209854,1143047,1209315,equal,type,type,outside test
+1209854,1143047,1209317,equal,type,apply,outside test
+1209854,1143047,1209318,equal,type,type,outside test
+1209854,1143047,1209323,equal,type,apply,outside test
+1209854,1143047,1209327,equal,type,apply,outside test
+1209854,1143047,1209701,equal,type,type,outside test
+1209854,1143047,1209702,equal,type,apply,outside test
+1209854,1143047,1209705,equal,type,type,outside test
+1209854,1143047,1209706,equal,type,apply,outside test
+1209854,1143047,1209753,equal,type,type,outside test
+1209854,1143047,1209758,equal,type,apply,outside test
+1209854,1143047,1209797,equal,type,apply,outside test
+1209854,1143047,1209828,equal,type,type,outside test
+1209854,1143047,1209836,equal,type,apply,outside test
+1209854,1143047,1209853,equal,type,apply,outside test
+1209854,1143058,1143075,equal,type,apply,outside test
+1209854,1143058,1143084,equal,type,apply,outside test
+1209854,1143058,1143525,equal,type,apply,outside test
+1209854,1143058,1156112,equal,type,type,outside test
+1209854,1143058,1187674,equal,type,type,outside test
+1209854,1143058,1199438,equal,type,apply,outside test
+1209854,1143058,1204224,equal,type,relay,outside test
+1209854,1143058,1204225,equal,type,bundle,outside test
+1209854,1143058,1204660,equal,type,type,outside test
+1209854,1143058,1204666,equal,type,relay,outside test
+1209854,1143058,1204667,equal,type,type,outside test
+1209854,1143058,1204674,equal,type,apply,outside test
+1209854,1143058,1205382,equal,type,type,outside test
+1209854,1143058,1205401,equal,type,apply,outside test
+1209854,1143058,1205522,equal,type,type,outside test
+1209854,1143058,1205543,equal,type,apply,outside test
+1209854,1143058,1208475,contained,type,apply,outside test
+1209854,1143058,1208476,equal,type,type,outside test
+1209854,1143058,1208478,equal,type,apply,outside test
+1209854,1143058,1208479,equal,type,type,outside test
+1209854,1143058,1208495,equal,type,apply,outside test
+1209854,1143058,1208496,equal,type,type,outside test
+1209854,1143058,1208501,equal,type,apply,outside test
+1209854,1143058,1208585,equal,type,relay,outside test
+1209854,1143058,1208611,equal,type,apply,outside test
+1209854,1143058,1208895,equal,type,apply,outside test
+1209854,1143058,1208896,equal,type,type,outside test
+1209854,1143058,1208900,equal,type,relay,outside test
+1209854,1143058,1208905,equal,type,type,outside test
+1209854,1143058,1208913,equal,type,apply,outside test
+1209854,1143058,1208915,equal,type,apply,outside test
+1209854,1143058,1208918,equal,type,type,outside test
+1209854,1143058,1208932,equal,type,relay,outside test
+1209854,1143058,1209205,equal,type,type,outside test
+1209854,1143058,1209209,equal,type,apply,outside test
+1209854,1143058,1209211,equal,type,apply,outside test
+1209854,1143058,1209219,equal,type,type,outside test
+1209854,1143058,1209226,equal,type,apply,outside test
+1209854,1143058,1209238,equal,type,relay,outside test
+1209854,1143058,1209239,equal,type,relay,outside test
+1209854,1143058,1209240,equal,type,type,outside test
+1209854,1143058,1209242,equal,type,apply,outside test
+1209854,1143058,1209243,equal,type,type,outside test
+1209854,1143058,1209245,equal,type,apply,outside test
+1209854,1143058,1209246,equal,type,type,outside test
+1209854,1143058,1209248,equal,type,apply,outside test
+1209854,1143058,1209249,equal,type,type,outside test
+1209854,1143058,1209250,equal,type,apply,outside test
+1209854,1143058,1209252,equal,type,type,outside test
+1209854,1143058,1209276,equal,type,apply,outside test
+1209854,1143058,1209277,equal,type,type,outside test
+1209854,1143058,1209284,equal,type,apply,outside test
+1209854,1143058,1209285,equal,type,type,outside test
+1209854,1143058,1209299,equal,type,apply,outside test
+1209854,1143058,1209315,equal,type,type,outside test
+1209854,1143058,1209317,equal,type,apply,outside test
+1209854,1143058,1209318,equal,type,type,outside test
+1209854,1143058,1209323,equal,type,apply,outside test
+1209854,1143058,1209327,equal,type,apply,outside test
+1209854,1143058,1209701,equal,type,type,outside test
+1209854,1143058,1209702,equal,type,apply,outside test
+1209854,1143058,1209705,equal,type,type,outside test
+1209854,1143058,1209706,equal,type,apply,outside test
+1209854,1143058,1209753,equal,type,type,outside test
+1209854,1143058,1209758,equal,type,apply,outside test
+1209854,1143058,1209797,equal,type,apply,outside test
+1209854,1143058,1209828,equal,type,type,outside test
+1209854,1143058,1209836,equal,type,apply,outside test
+1209854,1143058,1209853,equal,type,apply,outside test
+1209854,1143075,1143084,equal,apply,apply,90 138 176 180
+1209854,1143075,1143525,equal,apply,apply,90 138
+1209854,1143075,1156112,equal,apply,type,outside test
+1209854,1143075,1187674,equal,apply,type,outside test
+1209854,1143075,1199438,equal,apply,apply,90 138 176 180
+1209854,1143075,1204224,equal,apply,relay,outside test
+1209854,1143075,1204225,equal,apply,bundle,outside test
+1209854,1143075,1204660,equal,apply,type,outside test
+1209854,1143075,1204666,equal,apply,relay,outside test
+1209854,1143075,1204667,equal,apply,type,outside test
+1209854,1143075,1204674,equal,apply,apply,90 138
+1209854,1143075,1205382,equal,apply,type,outside test
+1209854,1143075,1205401,equal,apply,apply,90 138 176 180
+1209854,1143075,1205522,equal,apply,type,outside test
+1209854,1143075,1205543,equal,apply,apply,90 138
+1209854,1143075,1208475,contained,apply,apply,90 138 176 180
+1209854,1143075,1208476,equal,apply,type,outside test
+1209854,1143075,1208478,equal,apply,apply,90 138
+1209854,1143075,1208479,equal,apply,type,outside test
+1209854,1143075,1208495,equal,apply,apply,90 138
+1209854,1143075,1208496,equal,apply,type,outside test
+1209854,1143075,1208501,equal,apply,apply,90 138
+1209854,1143075,1208585,equal,apply,relay,outside test
+1209854,1143075,1208611,equal,apply,apply,90 138
+1209854,1143075,1208895,equal,apply,apply,90 138
+1209854,1143075,1208896,equal,apply,type,outside test
+1209854,1143075,1208900,equal,apply,relay,outside test
+1209854,1143075,1208905,equal,apply,type,outside test
+1209854,1143075,1208913,equal,apply,apply,90 138
+1209854,1143075,1208915,equal,apply,apply,90 138
+1209854,1143075,1208918,equal,apply,type,outside test
+1209854,1143075,1208932,equal,apply,relay,outside test
+1209854,1143075,1209205,equal,apply,type,outside test
+1209854,1143075,1209209,equal,apply,apply,disjoint
+1209854,1143075,1209211,equal,apply,apply,disjoint
+1209854,1143075,1209219,equal,apply,type,outside test
+1209854,1143075,1209226,equal,apply,apply,138
+1209854,1143075,1209238,equal,apply,relay,outside test
+1209854,1143075,1209239,equal,apply,relay,outside test
+1209854,1143075,1209240,equal,apply,type,outside test
+1209854,1143075,1209242,equal,apply,apply,138
+1209854,1143075,1209243,equal,apply,type,outside test
+1209854,1143075,1209245,equal,apply,apply,138
+1209854,1143075,1209246,equal,apply,type,outside test
+1209854,1143075,1209248,equal,apply,apply,138
+1209854,1143075,1209249,equal,apply,type,outside test
+1209854,1143075,1209250,equal,apply,apply,138
+1209854,1143075,1209252,equal,apply,type,outside test
+1209854,1143075,1209276,equal,apply,apply,138
+1209854,1143075,1209277,equal,apply,type,outside test
+1209854,1143075,1209284,equal,apply,apply,138
+1209854,1143075,1209285,equal,apply,type,outside test
+1209854,1143075,1209299,equal,apply,apply,138
+1209854,1143075,1209315,equal,apply,type,outside test
+1209854,1143075,1209317,equal,apply,apply,138
+1209854,1143075,1209318,equal,apply,type,outside test
+1209854,1143075,1209323,equal,apply,apply,138
+1209854,1143075,1209327,equal,apply,apply,138
+1209854,1143075,1209701,equal,apply,type,outside test
+1209854,1143075,1209702,equal,apply,apply,176 180
+1209854,1143075,1209705,equal,apply,type,outside test
+1209854,1143075,1209706,equal,apply,apply,176 180
+1209854,1143075,1209753,equal,apply,type,outside test
+1209854,1143075,1209758,equal,apply,apply,176 180
+1209854,1143075,1209797,equal,apply,apply,176 180
+1209854,1143075,1209828,equal,apply,type,outside test
+1209854,1143075,1209836,equal,apply,apply,180
+1209854,1143075,1209853,equal,apply,apply,180
+1209854,1143084,1143525,equal,apply,apply,90 138
+1209854,1143084,1156112,equal,apply,type,outside test
+1209854,1143084,1187674,equal,apply,type,outside test
+1209854,1143084,1199438,equal,apply,apply,90 138 176 180
+1209854,1143084,1204224,equal,apply,relay,outside test
+1209854,1143084,1204225,equal,apply,bundle,outside test
+1209854,1143084,1204660,equal,apply,type,outside test
+1209854,1143084,1204666,equal,apply,relay,outside test
+1209854,1143084,1204667,equal,apply,type,outside test
+1209854,1143084,1204674,equal,apply,apply,90 138
+1209854,1143084,1205382,equal,apply,type,outside test
+1209854,1143084,1205401,equal,apply,apply,90 138 176 180
+1209854,1143084,1205522,equal,apply,type,outside test
+1209854,1143084,1205543,equal,apply,apply,90 138
+1209854,1143084,1208475,contained,apply,apply,90 138 176 180
+1209854,1143084,1208476,equal,apply,type,outside test
+1209854,1143084,1208478,equal,apply,apply,90 138
+1209854,1143084,1208479,equal,apply,type,outside test
+1209854,1143084,1208495,equal,apply,apply,90 138
+1209854,1143084,1208496,equal,apply,type,outside test
+1209854,1143084,1208501,equal,apply,apply,90 138
+1209854,1143084,1208585,equal,apply,relay,outside test
+1209854,1143084,1208611,equal,apply,apply,90 138
+1209854,1143084,1208895,equal,apply,apply,90 138
+1209854,1143084,1208896,equal,apply,type,outside test
+1209854,1143084,1208900,equal,apply,relay,outside test
+1209854,1143084,1208905,equal,apply,type,outside test
+1209854,1143084,1208913,equal,apply,apply,90 138
+1209854,1143084,1208915,equal,apply,apply,90 138
+1209854,1143084,1208918,equal,apply,type,outside test
+1209854,1143084,1208932,equal,apply,relay,outside test
+1209854,1143084,1209205,equal,apply,type,outside test
+1209854,1143084,1209209,equal,apply,apply,disjoint
+1209854,1143084,1209211,equal,apply,apply,disjoint
+1209854,1143084,1209219,equal,apply,type,outside test
+1209854,1143084,1209226,equal,apply,apply,138
+1209854,1143084,1209238,equal,apply,relay,outside test
+1209854,1143084,1209239,equal,apply,relay,outside test
+1209854,1143084,1209240,equal,apply,type,outside test
+1209854,1143084,1209242,equal,apply,apply,138
+1209854,1143084,1209243,equal,apply,type,outside test
+1209854,1143084,1209245,equal,apply,apply,138
+1209854,1143084,1209246,equal,apply,type,outside test
+1209854,1143084,1209248,equal,apply,apply,138
+1209854,1143084,1209249,equal,apply,type,outside test
+1209854,1143084,1209250,equal,apply,apply,138
+1209854,1143084,1209252,equal,apply,type,outside test
+1209854,1143084,1209276,equal,apply,apply,138
+1209854,1143084,1209277,equal,apply,type,outside test
+1209854,1143084,1209284,equal,apply,apply,138
+1209854,1143084,1209285,equal,apply,type,outside test
+1209854,1143084,1209299,equal,apply,apply,138
+1209854,1143084,1209315,equal,apply,type,outside test
+1209854,1143084,1209317,equal,apply,apply,138
+1209854,1143084,1209318,equal,apply,type,outside test
+1209854,1143084,1209323,equal,apply,apply,138
+1209854,1143084,1209327,equal,apply,apply,138
+1209854,1143084,1209701,equal,apply,type,outside test
+1209854,1143084,1209702,equal,apply,apply,176 180
+1209854,1143084,1209705,equal,apply,type,outside test
+1209854,1143084,1209706,equal,apply,apply,176 180
+1209854,1143084,1209753,equal,apply,type,outside test
+1209854,1143084,1209758,equal,apply,apply,176 180
+1209854,1143084,1209797,equal,apply,apply,176 180
+1209854,1143084,1209828,equal,apply,type,outside test
+1209854,1143084,1209836,equal,apply,apply,180
+1209854,1143084,1209853,equal,apply,apply,180
+1209854,1143525,1156112,equal,apply,type,outside test
+1209854,1143525,1187674,equal,apply,type,outside test
+1209854,1143525,1199438,equal,apply,apply,90 138
+1209854,1143525,1204224,equal,apply,relay,outside test
+1209854,1143525,1204225,equal,apply,bundle,outside test
+1209854,1143525,1204660,equal,apply,type,outside test
+1209854,1143525,1204666,equal,apply,relay,outside test
+1209854,1143525,1204667,equal,apply,type,outside test
+1209854,1143525,1204674,equal,apply,apply,90 138
+1209854,1143525,1205382,equal,apply,type,outside test
+1209854,1143525,1205401,equal,apply,apply,90 138
+1209854,1143525,1205522,equal,apply,type,outside test
+1209854,1143525,1205543,equal,apply,apply,90 138
+1209854,1143525,1208475,contained,apply,apply,90 138
+1209854,1143525,1208476,equal,apply,type,outside test
+1209854,1143525,1208478,equal,apply,apply,90 138
+1209854,1143525,1208479,equal,apply,type,outside test
+1209854,1143525,1208495,equal,apply,apply,90 138
+1209854,1143525,1208496,equal,apply,type,outside test
+1209854,1143525,1208501,equal,apply,apply,90 138
+1209854,1143525,1208585,equal,apply,relay,outside test
+1209854,1143525,1208611,equal,apply,apply,90 138
+1209854,1143525,1208895,equal,apply,apply,90 138
+1209854,1143525,1208896,equal,apply,type,outside test
+1209854,1143525,1208900,equal,apply,relay,outside test
+1209854,1143525,1208905,equal,apply,type,outside test
+1209854,1143525,1208913,equal,apply,apply,90 138
+1209854,1143525,1208915,equal,apply,apply,90 138
+1209854,1143525,1208918,equal,apply,type,outside test
+1209854,1143525,1208932,equal,apply,relay,outside test
+1209854,1143525,1209205,equal,apply,type,outside test
+1209854,1143525,1209209,equal,apply,apply,disjoint
+1209854,1143525,1209211,equal,apply,apply,disjoint
+1209854,1143525,1209219,equal,apply,type,outside test
+1209854,1143525,1209226,equal,apply,apply,138
+1209854,1143525,1209238,equal,apply,relay,outside test
+1209854,1143525,1209239,equal,apply,relay,outside test
+1209854,1143525,1209240,equal,apply,type,outside test
+1209854,1143525,1209242,equal,apply,apply,138
+1209854,1143525,1209243,equal,apply,type,outside test
+1209854,1143525,1209245,equal,apply,apply,138
+1209854,1143525,1209246,equal,apply,type,outside test
+1209854,1143525,1209248,equal,apply,apply,138
+1209854,1143525,1209249,equal,apply,type,outside test
+1209854,1143525,1209250,equal,apply,apply,138
+1209854,1143525,1209252,equal,apply,type,outside test
+1209854,1143525,1209276,equal,apply,apply,138
+1209854,1143525,1209277,equal,apply,type,outside test
+1209854,1143525,1209284,equal,apply,apply,138
+1209854,1143525,1209285,equal,apply,type,outside test
+1209854,1143525,1209299,equal,apply,apply,138
+1209854,1143525,1209315,equal,apply,type,outside test
+1209854,1143525,1209317,equal,apply,apply,138
+1209854,1143525,1209318,equal,apply,type,outside test
+1209854,1143525,1209323,equal,apply,apply,138
+1209854,1143525,1209327,equal,apply,apply,138
+1209854,1143525,1209701,equal,apply,type,outside test
+1209854,1143525,1209702,equal,apply,apply,disjoint
+1209854,1143525,1209705,equal,apply,type,outside test
+1209854,1143525,1209706,equal,apply,apply,disjoint
+1209854,1143525,1209753,equal,apply,type,outside test
+1209854,1143525,1209758,equal,apply,apply,disjoint
+1209854,1143525,1209797,equal,apply,apply,disjoint
+1209854,1143525,1209828,equal,apply,type,outside test
+1209854,1143525,1209836,equal,apply,apply,disjoint
+1209854,1143525,1209853,equal,apply,apply,disjoint
+1209854,1156112,1187674,equal,type,type,outside test
+1209854,1156112,1199438,equal,type,apply,outside test
+1209854,1156112,1204224,equal,type,relay,outside test
+1209854,1156112,1204225,equal,type,bundle,outside test
+1209854,1156112,1204660,equal,type,type,outside test
+1209854,1156112,1204666,equal,type,relay,outside test
+1209854,1156112,1204667,equal,type,type,outside test
+1209854,1156112,1204674,equal,type,apply,outside test
+1209854,1156112,1205382,equal,type,type,outside test
+1209854,1156112,1205401,equal,type,apply,outside test
+1209854,1156112,1205522,equal,type,type,outside test
+1209854,1156112,1205543,equal,type,apply,outside test
+1209854,1156112,1208475,contained,type,apply,outside test
+1209854,1156112,1208476,equal,type,type,outside test
+1209854,1156112,1208478,equal,type,apply,outside test
+1209854,1156112,1208479,equal,type,type,outside test
+1209854,1156112,1208495,equal,type,apply,outside test
+1209854,1156112,1208496,equal,type,type,outside test
+1209854,1156112,1208501,equal,type,apply,outside test
+1209854,1156112,1208585,equal,type,relay,outside test
+1209854,1156112,1208611,equal,type,apply,outside test
+1209854,1156112,1208895,equal,type,apply,outside test
+1209854,1156112,1208896,equal,type,type,outside test
+1209854,1156112,1208900,equal,type,relay,outside test
+1209854,1156112,1208905,equal,type,type,outside test
+1209854,1156112,1208913,equal,type,apply,outside test
+1209854,1156112,1208915,equal,type,apply,outside test
+1209854,1156112,1208918,equal,type,type,outside test
+1209854,1156112,1208932,equal,type,relay,outside test
+1209854,1156112,1209205,equal,type,type,outside test
+1209854,1156112,1209209,equal,type,apply,outside test
+1209854,1156112,1209211,equal,type,apply,outside test
+1209854,1156112,1209219,equal,type,type,outside test
+1209854,1156112,1209226,equal,type,apply,outside test
+1209854,1156112,1209238,equal,type,relay,outside test
+1209854,1156112,1209239,equal,type,relay,outside test
+1209854,1156112,1209240,equal,type,type,outside test
+1209854,1156112,1209242,equal,type,apply,outside test
+1209854,1156112,1209243,equal,type,type,outside test
+1209854,1156112,1209245,equal,type,apply,outside test
+1209854,1156112,1209246,equal,type,type,outside test
+1209854,1156112,1209248,equal,type,apply,outside test
+1209854,1156112,1209249,equal,type,type,outside test
+1209854,1156112,1209250,equal,type,apply,outside test
+1209854,1156112,1209252,equal,type,type,outside test
+1209854,1156112,1209276,equal,type,apply,outside test
+1209854,1156112,1209277,equal,type,type,outside test
+1209854,1156112,1209284,equal,type,apply,outside test
+1209854,1156112,1209285,equal,type,type,outside test
+1209854,1156112,1209299,equal,type,apply,outside test
+1209854,1156112,1209315,equal,type,type,outside test
+1209854,1156112,1209317,equal,type,apply,outside test
+1209854,1156112,1209318,equal,type,type,outside test
+1209854,1156112,1209323,equal,type,apply,outside test
+1209854,1156112,1209327,equal,type,apply,outside test
+1209854,1156112,1209701,equal,type,type,outside test
+1209854,1156112,1209702,equal,type,apply,outside test
+1209854,1156112,1209705,equal,type,type,outside test
+1209854,1156112,1209706,equal,type,apply,outside test
+1209854,1156112,1209753,equal,type,type,outside test
+1209854,1156112,1209758,equal,type,apply,outside test
+1209854,1156112,1209797,equal,type,apply,outside test
+1209854,1156112,1209828,equal,type,type,outside test
+1209854,1156112,1209836,equal,type,apply,outside test
+1209854,1156112,1209853,equal,type,apply,outside test
+1209854,1187674,1199438,equal,type,apply,outside test
+1209854,1187674,1204224,equal,type,relay,outside test
+1209854,1187674,1204225,equal,type,bundle,outside test
+1209854,1187674,1204660,equal,type,type,outside test
+1209854,1187674,1204666,equal,type,relay,outside test
+1209854,1187674,1204667,equal,type,type,outside test
+1209854,1187674,1204674,equal,type,apply,outside test
+1209854,1187674,1205382,equal,type,type,outside test
+1209854,1187674,1205401,equal,type,apply,outside test
+1209854,1187674,1205522,equal,type,type,outside test
+1209854,1187674,1205543,equal,type,apply,outside test
+1209854,1187674,1208475,contained,type,apply,outside test
+1209854,1187674,1208476,equal,type,type,outside test
+1209854,1187674,1208478,equal,type,apply,outside test
+1209854,1187674,1208479,equal,type,type,outside test
+1209854,1187674,1208495,equal,type,apply,outside test
+1209854,1187674,1208496,equal,type,type,outside test
+1209854,1187674,1208501,equal,type,apply,outside test
+1209854,1187674,1208585,equal,type,relay,outside test
+1209854,1187674,1208611,equal,type,apply,outside test
+1209854,1187674,1208895,equal,type,apply,outside test
+1209854,1187674,1208896,equal,type,type,outside test
+1209854,1187674,1208900,equal,type,relay,outside test
+1209854,1187674,1208905,equal,type,type,outside test
+1209854,1187674,1208913,equal,type,apply,outside test
+1209854,1187674,1208915,equal,type,apply,outside test
+1209854,1187674,1208918,equal,type,type,outside test
+1209854,1187674,1208932,equal,type,relay,outside test
+1209854,1187674,1209205,equal,type,type,outside test
+1209854,1187674,1209209,equal,type,apply,outside test
+1209854,1187674,1209211,equal,type,apply,outside test
+1209854,1187674,1209219,equal,type,type,outside test
+1209854,1187674,1209226,equal,type,apply,outside test
+1209854,1187674,1209238,equal,type,relay,outside test
+1209854,1187674,1209239,equal,type,relay,outside test
+1209854,1187674,1209240,equal,type,type,outside test
+1209854,1187674,1209242,equal,type,apply,outside test
+1209854,1187674,1209243,equal,type,type,outside test
+1209854,1187674,1209245,equal,type,apply,outside test
+1209854,1187674,1209246,equal,type,type,outside test
+1209854,1187674,1209248,equal,type,apply,outside test
+1209854,1187674,1209249,equal,type,type,outside test
+1209854,1187674,1209250,equal,type,apply,outside test
+1209854,1187674,1209252,equal,type,type,outside test
+1209854,1187674,1209276,equal,type,apply,outside test
+1209854,1187674,1209277,equal,type,type,outside test
+1209854,1187674,1209284,equal,type,apply,outside test
+1209854,1187674,1209285,equal,type,type,outside test
+1209854,1187674,1209299,equal,type,apply,outside test
+1209854,1187674,1209315,equal,type,type,outside test
+1209854,1187674,1209317,equal,type,apply,outside test
+1209854,1187674,1209318,equal,type,type,outside test
+1209854,1187674,1209323,equal,type,apply,outside test
+1209854,1187674,1209327,equal,type,apply,outside test
+1209854,1187674,1209701,equal,type,type,outside test
+1209854,1187674,1209702,equal,type,apply,outside test
+1209854,1187674,1209705,equal,type,type,outside test
+1209854,1187674,1209706,equal,type,apply,outside test
+1209854,1187674,1209753,equal,type,type,outside test
+1209854,1187674,1209758,equal,type,apply,outside test
+1209854,1187674,1209797,equal,type,apply,outside test
+1209854,1187674,1209828,equal,type,type,outside test
+1209854,1187674,1209836,equal,type,apply,outside test
+1209854,1187674,1209853,equal,type,apply,outside test
+1209854,1199438,1204224,equal,apply,relay,outside test
+1209854,1199438,1204225,equal,apply,bundle,outside test
+1209854,1199438,1204660,equal,apply,type,outside test
+1209854,1199438,1204666,equal,apply,relay,outside test
+1209854,1199438,1204667,equal,apply,type,outside test
+1209854,1199438,1204674,equal,apply,apply,90 138
+1209854,1199438,1205382,equal,apply,type,outside test
+1209854,1199438,1205401,equal,apply,apply,90 138 176 180
+1209854,1199438,1205522,equal,apply,type,outside test
+1209854,1199438,1205543,equal,apply,apply,90 138
+1209854,1199438,1208475,contained,apply,apply,90 138 176 180
+1209854,1199438,1208476,equal,apply,type,outside test
+1209854,1199438,1208478,equal,apply,apply,90 138
+1209854,1199438,1208479,equal,apply,type,outside test
+1209854,1199438,1208495,equal,apply,apply,90 138
+1209854,1199438,1208496,equal,apply,type,outside test
+1209854,1199438,1208501,equal,apply,apply,90 138
+1209854,1199438,1208585,equal,apply,relay,outside test
+1209854,1199438,1208611,equal,apply,apply,90 138
+1209854,1199438,1208895,equal,apply,apply,90 138
+1209854,1199438,1208896,equal,apply,type,outside test
+1209854,1199438,1208900,equal,apply,relay,outside test
+1209854,1199438,1208905,equal,apply,type,outside test
+1209854,1199438,1208913,equal,apply,apply,90 138
+1209854,1199438,1208915,equal,apply,apply,90 138
+1209854,1199438,1208918,equal,apply,type,outside test
+1209854,1199438,1208932,equal,apply,relay,outside test
+1209854,1199438,1209205,equal,apply,type,outside test
+1209854,1199438,1209209,equal,apply,apply,disjoint
+1209854,1199438,1209211,equal,apply,apply,disjoint
+1209854,1199438,1209219,equal,apply,type,outside test
+1209854,1199438,1209226,equal,apply,apply,138
+1209854,1199438,1209238,equal,apply,relay,outside test
+1209854,1199438,1209239,equal,apply,relay,outside test
+1209854,1199438,1209240,equal,apply,type,outside test
+1209854,1199438,1209242,equal,apply,apply,138
+1209854,1199438,1209243,equal,apply,type,outside test
+1209854,1199438,1209245,equal,apply,apply,138
+1209854,1199438,1209246,equal,apply,type,outside test
+1209854,1199438,1209248,equal,apply,apply,138
+1209854,1199438,1209249,equal,apply,type,outside test
+1209854,1199438,1209250,equal,apply,apply,138
+1209854,1199438,1209252,equal,apply,type,outside test
+1209854,1199438,1209276,equal,apply,apply,138
+1209854,1199438,1209277,equal,apply,type,outside test
+1209854,1199438,1209284,equal,apply,apply,138
+1209854,1199438,1209285,equal,apply,type,outside test
+1209854,1199438,1209299,equal,apply,apply,138
+1209854,1199438,1209315,equal,apply,type,outside test
+1209854,1199438,1209317,equal,apply,apply,138
+1209854,1199438,1209318,equal,apply,type,outside test
+1209854,1199438,1209323,equal,apply,apply,138
+1209854,1199438,1209327,equal,apply,apply,138
+1209854,1199438,1209701,equal,apply,type,outside test
+1209854,1199438,1209702,equal,apply,apply,176 180
+1209854,1199438,1209705,equal,apply,type,outside test
+1209854,1199438,1209706,equal,apply,apply,176 180
+1209854,1199438,1209753,equal,apply,type,outside test
+1209854,1199438,1209758,equal,apply,apply,176 180
+1209854,1199438,1209797,equal,apply,apply,176 180
+1209854,1199438,1209828,equal,apply,type,outside test
+1209854,1199438,1209836,equal,apply,apply,180
+1209854,1199438,1209853,equal,apply,apply,180
+1209854,1204224,1204225,equal,relay,bundle,outside test
+1209854,1204224,1204660,equal,relay,type,outside test
+1209854,1204224,1204666,equal,relay,relay,outside test
+1209854,1204224,1204667,equal,relay,type,outside test
+1209854,1204224,1204674,equal,relay,apply,outside test
+1209854,1204224,1205382,equal,relay,type,outside test
+1209854,1204224,1205401,equal,relay,apply,outside test
+1209854,1204224,1205522,equal,relay,type,outside test
+1209854,1204224,1205543,equal,relay,apply,outside test
+1209854,1204224,1208475,contained,relay,apply,outside test
+1209854,1204224,1208476,equal,relay,type,outside test
+1209854,1204224,1208478,equal,relay,apply,outside test
+1209854,1204224,1208479,equal,relay,type,outside test
+1209854,1204224,1208495,equal,relay,apply,outside test
+1209854,1204224,1208496,equal,relay,type,outside test
+1209854,1204224,1208501,equal,relay,apply,outside test
+1209854,1204224,1208585,equal,relay,relay,outside test
+1209854,1204224,1208611,equal,relay,apply,outside test
+1209854,1204224,1208895,equal,relay,apply,outside test
+1209854,1204224,1208896,equal,relay,type,outside test
+1209854,1204224,1208900,equal,relay,relay,outside test
+1209854,1204224,1208905,equal,relay,type,outside test
+1209854,1204224,1208913,equal,relay,apply,outside test
+1209854,1204224,1208915,equal,relay,apply,outside test
+1209854,1204224,1208918,equal,relay,type,outside test
+1209854,1204224,1208932,equal,relay,relay,outside test
+1209854,1204224,1209205,equal,relay,type,outside test
+1209854,1204224,1209209,equal,relay,apply,outside test
+1209854,1204224,1209211,equal,relay,apply,outside test
+1209854,1204224,1209219,equal,relay,type,outside test
+1209854,1204224,1209226,equal,relay,apply,outside test
+1209854,1204224,1209238,equal,relay,relay,outside test
+1209854,1204224,1209239,equal,relay,relay,outside test
+1209854,1204224,1209240,equal,relay,type,outside test
+1209854,1204224,1209242,equal,relay,apply,outside test
+1209854,1204224,1209243,equal,relay,type,outside test
+1209854,1204224,1209245,equal,relay,apply,outside test
+1209854,1204224,1209246,equal,relay,type,outside test
+1209854,1204224,1209248,equal,relay,apply,outside test
+1209854,1204224,1209249,equal,relay,type,outside test
+1209854,1204224,1209250,equal,relay,apply,outside test
+1209854,1204224,1209252,equal,relay,type,outside test
+1209854,1204224,1209276,equal,relay,apply,outside test
+1209854,1204224,1209277,equal,relay,type,outside test
+1209854,1204224,1209284,equal,relay,apply,outside test
+1209854,1204224,1209285,equal,relay,type,outside test
+1209854,1204224,1209299,equal,relay,apply,outside test
+1209854,1204224,1209315,equal,relay,type,outside test
+1209854,1204224,1209317,equal,relay,apply,outside test
+1209854,1204224,1209318,equal,relay,type,outside test
+1209854,1204224,1209323,equal,relay,apply,outside test
+1209854,1204224,1209327,equal,relay,apply,outside test
+1209854,1204224,1209701,equal,relay,type,outside test
+1209854,1204224,1209702,equal,relay,apply,outside test
+1209854,1204224,1209705,equal,relay,type,outside test
+1209854,1204224,1209706,equal,relay,apply,outside test
+1209854,1204224,1209753,equal,relay,type,outside test
+1209854,1204224,1209758,equal,relay,apply,outside test
+1209854,1204224,1209797,equal,relay,apply,outside test
+1209854,1204224,1209828,equal,relay,type,outside test
+1209854,1204224,1209836,equal,relay,apply,outside test
+1209854,1204224,1209853,equal,relay,apply,outside test
+1209854,1204225,1204660,equal,bundle,type,outside test
+1209854,1204225,1204666,equal,bundle,relay,outside test
+1209854,1204225,1204667,equal,bundle,type,outside test
+1209854,1204225,1204674,equal,bundle,apply,outside test
+1209854,1204225,1205382,equal,bundle,type,outside test
+1209854,1204225,1205401,equal,bundle,apply,outside test
+1209854,1204225,1205522,equal,bundle,type,outside test
+1209854,1204225,1205543,equal,bundle,apply,outside test
+1209854,1204225,1208475,contained,bundle,apply,outside test
+1209854,1204225,1208476,equal,bundle,type,outside test
+1209854,1204225,1208478,equal,bundle,apply,outside test
+1209854,1204225,1208479,equal,bundle,type,outside test
+1209854,1204225,1208495,equal,bundle,apply,outside test
+1209854,1204225,1208496,equal,bundle,type,outside test
+1209854,1204225,1208501,equal,bundle,apply,outside test
+1209854,1204225,1208585,equal,bundle,relay,outside test
+1209854,1204225,1208611,equal,bundle,apply,outside test
+1209854,1204225,1208895,equal,bundle,apply,outside test
+1209854,1204225,1208896,equal,bundle,type,outside test
+1209854,1204225,1208900,equal,bundle,relay,outside test
+1209854,1204225,1208905,equal,bundle,type,outside test
+1209854,1204225,1208913,equal,bundle,apply,outside test
+1209854,1204225,1208915,equal,bundle,apply,outside test
+1209854,1204225,1208918,equal,bundle,type,outside test
+1209854,1204225,1208932,equal,bundle,relay,outside test
+1209854,1204225,1209205,equal,bundle,type,outside test
+1209854,1204225,1209209,equal,bundle,apply,outside test
+1209854,1204225,1209211,equal,bundle,apply,outside test
+1209854,1204225,1209219,equal,bundle,type,outside test
+1209854,1204225,1209226,equal,bundle,apply,outside test
+1209854,1204225,1209238,equal,bundle,relay,outside test
+1209854,1204225,1209239,equal,bundle,relay,outside test
+1209854,1204225,1209240,equal,bundle,type,outside test
+1209854,1204225,1209242,equal,bundle,apply,outside test
+1209854,1204225,1209243,equal,bundle,type,outside test
+1209854,1204225,1209245,equal,bundle,apply,outside test
+1209854,1204225,1209246,equal,bundle,type,outside test
+1209854,1204225,1209248,equal,bundle,apply,outside test
+1209854,1204225,1209249,equal,bundle,type,outside test
+1209854,1204225,1209250,equal,bundle,apply,outside test
+1209854,1204225,1209252,equal,bundle,type,outside test
+1209854,1204225,1209276,equal,bundle,apply,outside test
+1209854,1204225,1209277,equal,bundle,type,outside test
+1209854,1204225,1209284,equal,bundle,apply,outside test
+1209854,1204225,1209285,equal,bundle,type,outside test
+1209854,1204225,1209299,equal,bundle,apply,outside test
+1209854,1204225,1209315,equal,bundle,type,outside test
+1209854,1204225,1209317,equal,bundle,apply,outside test
+1209854,1204225,1209318,equal,bundle,type,outside test
+1209854,1204225,1209323,equal,bundle,apply,outside test
+1209854,1204225,1209327,equal,bundle,apply,outside test
+1209854,1204225,1209701,equal,bundle,type,outside test
+1209854,1204225,1209702,equal,bundle,apply,outside test
+1209854,1204225,1209705,equal,bundle,type,outside test
+1209854,1204225,1209706,equal,bundle,apply,outside test
+1209854,1204225,1209753,equal,bundle,type,outside test
+1209854,1204225,1209758,equal,bundle,apply,outside test
+1209854,1204225,1209797,equal,bundle,apply,outside test
+1209854,1204225,1209828,equal,bundle,type,outside test
+1209854,1204225,1209836,equal,bundle,apply,outside test
+1209854,1204225,1209853,equal,bundle,apply,outside test
+1209854,1204660,1204666,equal,type,relay,outside test
+1209854,1204660,1204667,equal,type,type,outside test
+1209854,1204660,1204674,equal,type,apply,outside test
+1209854,1204660,1205382,equal,type,type,outside test
+1209854,1204660,1205401,equal,type,apply,outside test
+1209854,1204660,1205522,equal,type,type,outside test
+1209854,1204660,1205543,equal,type,apply,outside test
+1209854,1204660,1208475,contained,type,apply,outside test
+1209854,1204660,1208476,equal,type,type,outside test
+1209854,1204660,1208478,equal,type,apply,outside test
+1209854,1204660,1208479,equal,type,type,outside test
+1209854,1204660,1208495,equal,type,apply,outside test
+1209854,1204660,1208496,equal,type,type,outside test
+1209854,1204660,1208501,equal,type,apply,outside test
+1209854,1204660,1208585,equal,type,relay,outside test
+1209854,1204660,1208611,equal,type,apply,outside test
+1209854,1204660,1208895,equal,type,apply,outside test
+1209854,1204660,1208896,equal,type,type,outside test
+1209854,1204660,1208900,equal,type,relay,outside test
+1209854,1204660,1208905,equal,type,type,outside test
+1209854,1204660,1208913,equal,type,apply,outside test
+1209854,1204660,1208915,equal,type,apply,outside test
+1209854,1204660,1208918,equal,type,type,outside test
+1209854,1204660,1208932,equal,type,relay,outside test
+1209854,1204660,1209205,equal,type,type,outside test
+1209854,1204660,1209209,equal,type,apply,outside test
+1209854,1204660,1209211,equal,type,apply,outside test
+1209854,1204660,1209219,equal,type,type,outside test
+1209854,1204660,1209226,equal,type,apply,outside test
+1209854,1204660,1209238,equal,type,relay,outside test
+1209854,1204660,1209239,equal,type,relay,outside test
+1209854,1204660,1209240,equal,type,type,outside test
+1209854,1204660,1209242,equal,type,apply,outside test
+1209854,1204660,1209243,equal,type,type,outside test
+1209854,1204660,1209245,equal,type,apply,outside test
+1209854,1204660,1209246,equal,type,type,outside test
+1209854,1204660,1209248,equal,type,apply,outside test
+1209854,1204660,1209249,equal,type,type,outside test
+1209854,1204660,1209250,equal,type,apply,outside test
+1209854,1204660,1209252,equal,type,type,outside test
+1209854,1204660,1209276,equal,type,apply,outside test
+1209854,1204660,1209277,equal,type,type,outside test
+1209854,1204660,1209284,equal,type,apply,outside test
+1209854,1204660,1209285,equal,type,type,outside test
+1209854,1204660,1209299,equal,type,apply,outside test
+1209854,1204660,1209315,equal,type,type,outside test
+1209854,1204660,1209317,equal,type,apply,outside test
+1209854,1204660,1209318,equal,type,type,outside test
+1209854,1204660,1209323,equal,type,apply,outside test
+1209854,1204660,1209327,equal,type,apply,outside test
+1209854,1204660,1209701,equal,type,type,outside test
+1209854,1204660,1209702,equal,type,apply,outside test
+1209854,1204660,1209705,equal,type,type,outside test
+1209854,1204660,1209706,equal,type,apply,outside test
+1209854,1204660,1209753,equal,type,type,outside test
+1209854,1204660,1209758,equal,type,apply,outside test
+1209854,1204660,1209797,equal,type,apply,outside test
+1209854,1204660,1209828,equal,type,type,outside test
+1209854,1204660,1209836,equal,type,apply,outside test
+1209854,1204660,1209853,equal,type,apply,outside test
+1209854,1204666,1204667,equal,relay,type,outside test
+1209854,1204666,1204674,equal,relay,apply,outside test
+1209854,1204666,1205382,equal,relay,type,outside test
+1209854,1204666,1205401,equal,relay,apply,outside test
+1209854,1204666,1205522,equal,relay,type,outside test
+1209854,1204666,1205543,equal,relay,apply,outside test
+1209854,1204666,1208475,contained,relay,apply,outside test
+1209854,1204666,1208476,equal,relay,type,outside test
+1209854,1204666,1208478,equal,relay,apply,outside test
+1209854,1204666,1208479,equal,relay,type,outside test
+1209854,1204666,1208495,equal,relay,apply,outside test
+1209854,1204666,1208496,equal,relay,type,outside test
+1209854,1204666,1208501,equal,relay,apply,outside test
+1209854,1204666,1208585,equal,relay,relay,outside test
+1209854,1204666,1208611,equal,relay,apply,outside test
+1209854,1204666,1208895,equal,relay,apply,outside test
+1209854,1204666,1208896,equal,relay,type,outside test
+1209854,1204666,1208900,equal,relay,relay,outside test
+1209854,1204666,1208905,equal,relay,type,outside test
+1209854,1204666,1208913,equal,relay,apply,outside test
+1209854,1204666,1208915,equal,relay,apply,outside test
+1209854,1204666,1208918,equal,relay,type,outside test
+1209854,1204666,1208932,equal,relay,relay,outside test
+1209854,1204666,1209205,equal,relay,type,outside test
+1209854,1204666,1209209,equal,relay,apply,outside test
+1209854,1204666,1209211,equal,relay,apply,outside test
+1209854,1204666,1209219,equal,relay,type,outside test
+1209854,1204666,1209226,equal,relay,apply,outside test
+1209854,1204666,1209238,equal,relay,relay,outside test
+1209854,1204666,1209239,equal,relay,relay,outside test
+1209854,1204666,1209240,equal,relay,type,outside test
+1209854,1204666,1209242,equal,relay,apply,outside test
+1209854,1204666,1209243,equal,relay,type,outside test
+1209854,1204666,1209245,equal,relay,apply,outside test
+1209854,1204666,1209246,equal,relay,type,outside test
+1209854,1204666,1209248,equal,relay,apply,outside test
+1209854,1204666,1209249,equal,relay,type,outside test
+1209854,1204666,1209250,equal,relay,apply,outside test
+1209854,1204666,1209252,equal,relay,type,outside test
+1209854,1204666,1209276,equal,relay,apply,outside test
+1209854,1204666,1209277,equal,relay,type,outside test
+1209854,1204666,1209284,equal,relay,apply,outside test
+1209854,1204666,1209285,equal,relay,type,outside test
+1209854,1204666,1209299,equal,relay,apply,outside test
+1209854,1204666,1209315,equal,relay,type,outside test
+1209854,1204666,1209317,equal,relay,apply,outside test
+1209854,1204666,1209318,equal,relay,type,outside test
+1209854,1204666,1209323,equal,relay,apply,outside test
+1209854,1204666,1209327,equal,relay,apply,outside test
+1209854,1204666,1209701,equal,relay,type,outside test
+1209854,1204666,1209702,equal,relay,apply,outside test
+1209854,1204666,1209705,equal,relay,type,outside test
+1209854,1204666,1209706,equal,relay,apply,outside test
+1209854,1204666,1209753,equal,relay,type,outside test
+1209854,1204666,1209758,equal,relay,apply,outside test
+1209854,1204666,1209797,equal,relay,apply,outside test
+1209854,1204666,1209828,equal,relay,type,outside test
+1209854,1204666,1209836,equal,relay,apply,outside test
+1209854,1204666,1209853,equal,relay,apply,outside test
+1209854,1204667,1204674,equal,type,apply,outside test
+1209854,1204667,1205382,equal,type,type,outside test
+1209854,1204667,1205401,equal,type,apply,outside test
+1209854,1204667,1205522,equal,type,type,outside test
+1209854,1204667,1205543,equal,type,apply,outside test
+1209854,1204667,1208475,contained,type,apply,outside test
+1209854,1204667,1208476,equal,type,type,outside test
+1209854,1204667,1208478,equal,type,apply,outside test
+1209854,1204667,1208479,equal,type,type,outside test
+1209854,1204667,1208495,equal,type,apply,outside test
+1209854,1204667,1208496,equal,type,type,outside test
+1209854,1204667,1208501,equal,type,apply,outside test
+1209854,1204667,1208585,equal,type,relay,outside test
+1209854,1204667,1208611,equal,type,apply,outside test
+1209854,1204667,1208895,equal,type,apply,outside test
+1209854,1204667,1208896,equal,type,type,outside test
+1209854,1204667,1208900,equal,type,relay,outside test
+1209854,1204667,1208905,equal,type,type,outside test
+1209854,1204667,1208913,equal,type,apply,outside test
+1209854,1204667,1208915,equal,type,apply,outside test
+1209854,1204667,1208918,equal,type,type,outside test
+1209854,1204667,1208932,equal,type,relay,outside test
+1209854,1204667,1209205,equal,type,type,outside test
+1209854,1204667,1209209,equal,type,apply,outside test
+1209854,1204667,1209211,equal,type,apply,outside test
+1209854,1204667,1209219,equal,type,type,outside test
+1209854,1204667,1209226,equal,type,apply,outside test
+1209854,1204667,1209238,equal,type,relay,outside test
+1209854,1204667,1209239,equal,type,relay,outside test
+1209854,1204667,1209240,equal,type,type,outside test
+1209854,1204667,1209242,equal,type,apply,outside test
+1209854,1204667,1209243,equal,type,type,outside test
+1209854,1204667,1209245,equal,type,apply,outside test
+1209854,1204667,1209246,equal,type,type,outside test
+1209854,1204667,1209248,equal,type,apply,outside test
+1209854,1204667,1209249,equal,type,type,outside test
+1209854,1204667,1209250,equal,type,apply,outside test
+1209854,1204667,1209252,equal,type,type,outside test
+1209854,1204667,1209276,equal,type,apply,outside test
+1209854,1204667,1209277,equal,type,type,outside test
+1209854,1204667,1209284,equal,type,apply,outside test
+1209854,1204667,1209285,equal,type,type,outside test
+1209854,1204667,1209299,equal,type,apply,outside test
+1209854,1204667,1209315,equal,type,type,outside test
+1209854,1204667,1209317,equal,type,apply,outside test
+1209854,1204667,1209318,equal,type,type,outside test
+1209854,1204667,1209323,equal,type,apply,outside test
+1209854,1204667,1209327,equal,type,apply,outside test
+1209854,1204667,1209701,equal,type,type,outside test
+1209854,1204667,1209702,equal,type,apply,outside test
+1209854,1204667,1209705,equal,type,type,outside test
+1209854,1204667,1209706,equal,type,apply,outside test
+1209854,1204667,1209753,equal,type,type,outside test
+1209854,1204667,1209758,equal,type,apply,outside test
+1209854,1204667,1209797,equal,type,apply,outside test
+1209854,1204667,1209828,equal,type,type,outside test
+1209854,1204667,1209836,equal,type,apply,outside test
+1209854,1204667,1209853,equal,type,apply,outside test
+1209854,1204674,1205382,equal,apply,type,outside test
+1209854,1204674,1205401,equal,apply,apply,90 138
+1209854,1204674,1205522,equal,apply,type,outside test
+1209854,1204674,1205543,equal,apply,apply,90 138
+1209854,1204674,1208475,contained,apply,apply,90 138
+1209854,1204674,1208476,equal,apply,type,outside test
+1209854,1204674,1208478,equal,apply,apply,90 138
+1209854,1204674,1208479,equal,apply,type,outside test
+1209854,1204674,1208495,equal,apply,apply,90 138
+1209854,1204674,1208496,equal,apply,type,outside test
+1209854,1204674,1208501,equal,apply,apply,90 138
+1209854,1204674,1208585,equal,apply,relay,outside test
+1209854,1204674,1208611,equal,apply,apply,90 138
+1209854,1204674,1208895,equal,apply,apply,90 138
+1209854,1204674,1208896,equal,apply,type,outside test
+1209854,1204674,1208900,equal,apply,relay,outside test
+1209854,1204674,1208905,equal,apply,type,outside test
+1209854,1204674,1208913,equal,apply,apply,90 138
+1209854,1204674,1208915,equal,apply,apply,90 138
+1209854,1204674,1208918,equal,apply,type,outside test
+1209854,1204674,1208932,equal,apply,relay,outside test
+1209854,1204674,1209205,equal,apply,type,outside test
+1209854,1204674,1209209,equal,apply,apply,disjoint
+1209854,1204674,1209211,equal,apply,apply,disjoint
+1209854,1204674,1209219,equal,apply,type,outside test
+1209854,1204674,1209226,equal,apply,apply,138
+1209854,1204674,1209238,equal,apply,relay,outside test
+1209854,1204674,1209239,equal,apply,relay,outside test
+1209854,1204674,1209240,equal,apply,type,outside test
+1209854,1204674,1209242,equal,apply,apply,138
+1209854,1204674,1209243,equal,apply,type,outside test
+1209854,1204674,1209245,equal,apply,apply,138
+1209854,1204674,1209246,equal,apply,type,outside test
+1209854,1204674,1209248,equal,apply,apply,138
+1209854,1204674,1209249,equal,apply,type,outside test
+1209854,1204674,1209250,equal,apply,apply,138
+1209854,1204674,1209252,equal,apply,type,outside test
+1209854,1204674,1209276,equal,apply,apply,138
+1209854,1204674,1209277,equal,apply,type,outside test
+1209854,1204674,1209284,equal,apply,apply,138
+1209854,1204674,1209285,equal,apply,type,outside test
+1209854,1204674,1209299,equal,apply,apply,138
+1209854,1204674,1209315,equal,apply,type,outside test
+1209854,1204674,1209317,equal,apply,apply,138
+1209854,1204674,1209318,equal,apply,type,outside test
+1209854,1204674,1209323,equal,apply,apply,138
+1209854,1204674,1209327,equal,apply,apply,138
+1209854,1204674,1209701,equal,apply,type,outside test
+1209854,1204674,1209702,equal,apply,apply,disjoint
+1209854,1204674,1209705,equal,apply,type,outside test
+1209854,1204674,1209706,equal,apply,apply,disjoint
+1209854,1204674,1209753,equal,apply,type,outside test
+1209854,1204674,1209758,equal,apply,apply,disjoint
+1209854,1204674,1209797,equal,apply,apply,disjoint
+1209854,1204674,1209828,equal,apply,type,outside test
+1209854,1204674,1209836,equal,apply,apply,disjoint
+1209854,1204674,1209853,equal,apply,apply,disjoint
+1209854,1205382,1205401,equal,type,apply,outside test
+1209854,1205382,1205522,equal,type,type,outside test
+1209854,1205382,1205543,equal,type,apply,outside test
+1209854,1205382,1208475,contained,type,apply,outside test
+1209854,1205382,1208476,equal,type,type,outside test
+1209854,1205382,1208478,equal,type,apply,outside test
+1209854,1205382,1208479,equal,type,type,outside test
+1209854,1205382,1208495,equal,type,apply,outside test
+1209854,1205382,1208496,equal,type,type,outside test
+1209854,1205382,1208501,equal,type,apply,outside test
+1209854,1205382,1208585,equal,type,relay,outside test
+1209854,1205382,1208611,equal,type,apply,outside test
+1209854,1205382,1208895,equal,type,apply,outside test
+1209854,1205382,1208896,equal,type,type,outside test
+1209854,1205382,1208900,equal,type,relay,outside test
+1209854,1205382,1208905,equal,type,type,outside test
+1209854,1205382,1208913,equal,type,apply,outside test
+1209854,1205382,1208915,equal,type,apply,outside test
+1209854,1205382,1208918,equal,type,type,outside test
+1209854,1205382,1208932,equal,type,relay,outside test
+1209854,1205382,1209205,equal,type,type,outside test
+1209854,1205382,1209209,equal,type,apply,outside test
+1209854,1205382,1209211,equal,type,apply,outside test
+1209854,1205382,1209219,equal,type,type,outside test
+1209854,1205382,1209226,equal,type,apply,outside test
+1209854,1205382,1209238,equal,type,relay,outside test
+1209854,1205382,1209239,equal,type,relay,outside test
+1209854,1205382,1209240,equal,type,type,outside test
+1209854,1205382,1209242,equal,type,apply,outside test
+1209854,1205382,1209243,equal,type,type,outside test
+1209854,1205382,1209245,equal,type,apply,outside test
+1209854,1205382,1209246,equal,type,type,outside test
+1209854,1205382,1209248,equal,type,apply,outside test
+1209854,1205382,1209249,equal,type,type,outside test
+1209854,1205382,1209250,equal,type,apply,outside test
+1209854,1205382,1209252,equal,type,type,outside test
+1209854,1205382,1209276,equal,type,apply,outside test
+1209854,1205382,1209277,equal,type,type,outside test
+1209854,1205382,1209284,equal,type,apply,outside test
+1209854,1205382,1209285,equal,type,type,outside test
+1209854,1205382,1209299,equal,type,apply,outside test
+1209854,1205382,1209315,equal,type,type,outside test
+1209854,1205382,1209317,equal,type,apply,outside test
+1209854,1205382,1209318,equal,type,type,outside test
+1209854,1205382,1209323,equal,type,apply,outside test
+1209854,1205382,1209327,equal,type,apply,outside test
+1209854,1205382,1209701,equal,type,type,outside test
+1209854,1205382,1209702,equal,type,apply,outside test
+1209854,1205382,1209705,equal,type,type,outside test
+1209854,1205382,1209706,equal,type,apply,outside test
+1209854,1205382,1209753,equal,type,type,outside test
+1209854,1205382,1209758,equal,type,apply,outside test
+1209854,1205382,1209797,equal,type,apply,outside test
+1209854,1205382,1209828,equal,type,type,outside test
+1209854,1205382,1209836,equal,type,apply,outside test
+1209854,1205382,1209853,equal,type,apply,outside test
+1209854,1205401,1205522,equal,apply,type,outside test
+1209854,1205401,1205543,equal,apply,apply,90 138
+1209854,1205401,1208475,contained,apply,apply,90 138 176 180
+1209854,1205401,1208476,equal,apply,type,outside test
+1209854,1205401,1208478,equal,apply,apply,90 138
+1209854,1205401,1208479,equal,apply,type,outside test
+1209854,1205401,1208495,equal,apply,apply,90 138
+1209854,1205401,1208496,equal,apply,type,outside test
+1209854,1205401,1208501,equal,apply,apply,90 138
+1209854,1205401,1208585,equal,apply,relay,outside test
+1209854,1205401,1208611,equal,apply,apply,90 138
+1209854,1205401,1208895,equal,apply,apply,90 138
+1209854,1205401,1208896,equal,apply,type,outside test
+1209854,1205401,1208900,equal,apply,relay,outside test
+1209854,1205401,1208905,equal,apply,type,outside test
+1209854,1205401,1208913,equal,apply,apply,90 138
+1209854,1205401,1208915,equal,apply,apply,90 138
+1209854,1205401,1208918,equal,apply,type,outside test
+1209854,1205401,1208932,equal,apply,relay,outside test
+1209854,1205401,1209205,equal,apply,type,outside test
+1209854,1205401,1209209,equal,apply,apply,disjoint
+1209854,1205401,1209211,equal,apply,apply,disjoint
+1209854,1205401,1209219,equal,apply,type,outside test
+1209854,1205401,1209226,equal,apply,apply,138
+1209854,1205401,1209238,equal,apply,relay,outside test
+1209854,1205401,1209239,equal,apply,relay,outside test
+1209854,1205401,1209240,equal,apply,type,outside test
+1209854,1205401,1209242,equal,apply,apply,138
+1209854,1205401,1209243,equal,apply,type,outside test
+1209854,1205401,1209245,equal,apply,apply,138
+1209854,1205401,1209246,equal,apply,type,outside test
+1209854,1205401,1209248,equal,apply,apply,138
+1209854,1205401,1209249,equal,apply,type,outside test
+1209854,1205401,1209250,equal,apply,apply,138
+1209854,1205401,1209252,equal,apply,type,outside test
+1209854,1205401,1209276,equal,apply,apply,138
+1209854,1205401,1209277,equal,apply,type,outside test
+1209854,1205401,1209284,equal,apply,apply,138
+1209854,1205401,1209285,equal,apply,type,outside test
+1209854,1205401,1209299,equal,apply,apply,138
+1209854,1205401,1209315,equal,apply,type,outside test
+1209854,1205401,1209317,equal,apply,apply,138
+1209854,1205401,1209318,equal,apply,type,outside test
+1209854,1205401,1209323,equal,apply,apply,138
+1209854,1205401,1209327,equal,apply,apply,138
+1209854,1205401,1209701,equal,apply,type,outside test
+1209854,1205401,1209702,equal,apply,apply,176 180
+1209854,1205401,1209705,equal,apply,type,outside test
+1209854,1205401,1209706,equal,apply,apply,176 180
+1209854,1205401,1209753,equal,apply,type,outside test
+1209854,1205401,1209758,equal,apply,apply,176 180
+1209854,1205401,1209797,equal,apply,apply,176 180
+1209854,1205401,1209828,equal,apply,type,outside test
+1209854,1205401,1209836,equal,apply,apply,180
+1209854,1205401,1209853,equal,apply,apply,180
+1209854,1205522,1205543,equal,type,apply,outside test
+1209854,1205522,1208475,contained,type,apply,outside test
+1209854,1205522,1208476,equal,type,type,outside test
+1209854,1205522,1208478,equal,type,apply,outside test
+1209854,1205522,1208479,equal,type,type,outside test
+1209854,1205522,1208495,equal,type,apply,outside test
+1209854,1205522,1208496,equal,type,type,outside test
+1209854,1205522,1208501,equal,type,apply,outside test
+1209854,1205522,1208585,equal,type,relay,outside test
+1209854,1205522,1208611,equal,type,apply,outside test
+1209854,1205522,1208895,equal,type,apply,outside test
+1209854,1205522,1208896,equal,type,type,outside test
+1209854,1205522,1208900,equal,type,relay,outside test
+1209854,1205522,1208905,equal,type,type,outside test
+1209854,1205522,1208913,equal,type,apply,outside test
+1209854,1205522,1208915,equal,type,apply,outside test
+1209854,1205522,1208918,equal,type,type,outside test
+1209854,1205522,1208932,equal,type,relay,outside test
+1209854,1205522,1209205,equal,type,type,outside test
+1209854,1205522,1209209,equal,type,apply,outside test
+1209854,1205522,1209211,equal,type,apply,outside test
+1209854,1205522,1209219,equal,type,type,outside test
+1209854,1205522,1209226,equal,type,apply,outside test
+1209854,1205522,1209238,equal,type,relay,outside test
+1209854,1205522,1209239,equal,type,relay,outside test
+1209854,1205522,1209240,equal,type,type,outside test
+1209854,1205522,1209242,equal,type,apply,outside test
+1209854,1205522,1209243,equal,type,type,outside test
+1209854,1205522,1209245,equal,type,apply,outside test
+1209854,1205522,1209246,equal,type,type,outside test
+1209854,1205522,1209248,equal,type,apply,outside test
+1209854,1205522,1209249,equal,type,type,outside test
+1209854,1205522,1209250,equal,type,apply,outside test
+1209854,1205522,1209252,equal,type,type,outside test
+1209854,1205522,1209276,equal,type,apply,outside test
+1209854,1205522,1209277,equal,type,type,outside test
+1209854,1205522,1209284,equal,type,apply,outside test
+1209854,1205522,1209285,equal,type,type,outside test
+1209854,1205522,1209299,equal,type,apply,outside test
+1209854,1205522,1209315,equal,type,type,outside test
+1209854,1205522,1209317,equal,type,apply,outside test
+1209854,1205522,1209318,equal,type,type,outside test
+1209854,1205522,1209323,equal,type,apply,outside test
+1209854,1205522,1209327,equal,type,apply,outside test
+1209854,1205522,1209701,equal,type,type,outside test
+1209854,1205522,1209702,equal,type,apply,outside test
+1209854,1205522,1209705,equal,type,type,outside test
+1209854,1205522,1209706,equal,type,apply,outside test
+1209854,1205522,1209753,equal,type,type,outside test
+1209854,1205522,1209758,equal,type,apply,outside test
+1209854,1205522,1209797,equal,type,apply,outside test
+1209854,1205522,1209828,equal,type,type,outside test
+1209854,1205522,1209836,equal,type,apply,outside test
+1209854,1205522,1209853,equal,type,apply,outside test
+1209854,1205543,1208475,contained,apply,apply,90 138
+1209854,1205543,1208476,equal,apply,type,outside test
+1209854,1205543,1208478,equal,apply,apply,90 138
+1209854,1205543,1208479,equal,apply,type,outside test
+1209854,1205543,1208495,equal,apply,apply,90 138
+1209854,1205543,1208496,equal,apply,type,outside test
+1209854,1205543,1208501,equal,apply,apply,90 138
+1209854,1205543,1208585,equal,apply,relay,outside test
+1209854,1205543,1208611,equal,apply,apply,90 138
+1209854,1205543,1208895,equal,apply,apply,90 138
+1209854,1205543,1208896,equal,apply,type,outside test
+1209854,1205543,1208900,equal,apply,relay,outside test
+1209854,1205543,1208905,equal,apply,type,outside test
+1209854,1205543,1208913,equal,apply,apply,90 138
+1209854,1205543,1208915,equal,apply,apply,90 138
+1209854,1205543,1208918,equal,apply,type,outside test
+1209854,1205543,1208932,equal,apply,relay,outside test
+1209854,1205543,1209205,equal,apply,type,outside test
+1209854,1205543,1209209,equal,apply,apply,disjoint
+1209854,1205543,1209211,equal,apply,apply,disjoint
+1209854,1205543,1209219,equal,apply,type,outside test
+1209854,1205543,1209226,equal,apply,apply,138
+1209854,1205543,1209238,equal,apply,relay,outside test
+1209854,1205543,1209239,equal,apply,relay,outside test
+1209854,1205543,1209240,equal,apply,type,outside test
+1209854,1205543,1209242,equal,apply,apply,138
+1209854,1205543,1209243,equal,apply,type,outside test
+1209854,1205543,1209245,equal,apply,apply,138
+1209854,1205543,1209246,equal,apply,type,outside test
+1209854,1205543,1209248,equal,apply,apply,138
+1209854,1205543,1209249,equal,apply,type,outside test
+1209854,1205543,1209250,equal,apply,apply,138
+1209854,1205543,1209252,equal,apply,type,outside test
+1209854,1205543,1209276,equal,apply,apply,138
+1209854,1205543,1209277,equal,apply,type,outside test
+1209854,1205543,1209284,equal,apply,apply,138
+1209854,1205543,1209285,equal,apply,type,outside test
+1209854,1205543,1209299,equal,apply,apply,138
+1209854,1205543,1209315,equal,apply,type,outside test
+1209854,1205543,1209317,equal,apply,apply,138
+1209854,1205543,1209318,equal,apply,type,outside test
+1209854,1205543,1209323,equal,apply,apply,138
+1209854,1205543,1209327,equal,apply,apply,138
+1209854,1205543,1209701,equal,apply,type,outside test
+1209854,1205543,1209702,equal,apply,apply,disjoint
+1209854,1205543,1209705,equal,apply,type,outside test
+1209854,1205543,1209706,equal,apply,apply,disjoint
+1209854,1205543,1209753,equal,apply,type,outside test
+1209854,1205543,1209758,equal,apply,apply,disjoint
+1209854,1205543,1209797,equal,apply,apply,disjoint
+1209854,1205543,1209828,equal,apply,type,outside test
+1209854,1205543,1209836,equal,apply,apply,disjoint
+1209854,1205543,1209853,equal,apply,apply,disjoint
+1209854,1208475,1208476,contained,apply,type,outside test
+1209854,1208475,1208478,contained,apply,apply,90 138
+1209854,1208475,1208479,contained,apply,type,outside test
+1209854,1208475,1208495,contained,apply,apply,90 138
+1209854,1208475,1208496,contained,apply,type,outside test
+1209854,1208475,1208501,contained,apply,apply,90 138
+1209854,1208475,1208585,contained,apply,relay,outside test
+1209854,1208475,1208611,contained,apply,apply,90 138
+1209854,1208475,1208895,contained,apply,apply,90 138
+1209854,1208475,1208896,contained,apply,type,outside test
+1209854,1208475,1208900,contained,apply,relay,outside test
+1209854,1208475,1208905,contained,apply,type,outside test
+1209854,1208475,1208913,contained,apply,apply,90 138
+1209854,1208475,1208915,contained,apply,apply,90 138
+1209854,1208475,1208918,contained,apply,type,outside test
+1209854,1208475,1208932,contained,apply,relay,outside test
+1209854,1208475,1209205,contained,apply,type,outside test
+1209854,1208475,1209209,contained,apply,apply,disjoint
+1209854,1208475,1209211,contained,apply,apply,disjoint
+1209854,1208475,1209219,contained,apply,type,outside test
+1209854,1208475,1209226,contained,apply,apply,138
+1209854,1208475,1209238,contained,apply,relay,outside test
+1209854,1208475,1209239,contained,apply,relay,outside test
+1209854,1208475,1209240,contained,apply,type,outside test
+1209854,1208475,1209242,contained,apply,apply,138
+1209854,1208475,1209243,contained,apply,type,outside test
+1209854,1208475,1209245,contained,apply,apply,138
+1209854,1208475,1209246,contained,apply,type,outside test
+1209854,1208475,1209248,contained,apply,apply,138
+1209854,1208475,1209249,contained,apply,type,outside test
+1209854,1208475,1209250,contained,apply,apply,138
+1209854,1208475,1209252,contained,apply,type,outside test
+1209854,1208475,1209276,contained,apply,apply,138
+1209854,1208475,1209277,contained,apply,type,outside test
+1209854,1208475,1209284,contained,apply,apply,138
+1209854,1208475,1209285,contained,apply,type,outside test
+1209854,1208475,1209299,contained,apply,apply,138
+1209854,1208475,1209315,contained,apply,type,outside test
+1209854,1208475,1209317,contained,apply,apply,138
+1209854,1208475,1209318,contained,apply,type,outside test
+1209854,1208475,1209323,contained,apply,apply,138
+1209854,1208475,1209327,contained,apply,apply,138
+1209854,1208475,1209701,contained,apply,type,outside test
+1209854,1208475,1209702,contained,apply,apply,176 180
+1209854,1208475,1209705,contained,apply,type,outside test
+1209854,1208475,1209706,contained,apply,apply,176 180
+1209854,1208475,1209753,contained,apply,type,outside test
+1209854,1208475,1209758,contained,apply,apply,176 180
+1209854,1208475,1209797,contained,apply,apply,176 180
+1209854,1208475,1209828,contained,apply,type,outside test
+1209854,1208475,1209836,contained,apply,apply,180
+1209854,1208475,1209853,contained,apply,apply,180
+1209854,1208476,1208478,equal,type,apply,outside test
+1209854,1208476,1208479,equal,type,type,outside test
+1209854,1208476,1208495,equal,type,apply,outside test
+1209854,1208476,1208496,equal,type,type,outside test
+1209854,1208476,1208501,equal,type,apply,outside test
+1209854,1208476,1208585,equal,type,relay,outside test
+1209854,1208476,1208611,equal,type,apply,outside test
+1209854,1208476,1208895,equal,type,apply,outside test
+1209854,1208476,1208896,equal,type,type,outside test
+1209854,1208476,1208900,equal,type,relay,outside test
+1209854,1208476,1208905,equal,type,type,outside test
+1209854,1208476,1208913,equal,type,apply,outside test
+1209854,1208476,1208915,equal,type,apply,outside test
+1209854,1208476,1208918,equal,type,type,outside test
+1209854,1208476,1208932,equal,type,relay,outside test
+1209854,1208476,1209205,equal,type,type,outside test
+1209854,1208476,1209209,equal,type,apply,outside test
+1209854,1208476,1209211,equal,type,apply,outside test
+1209854,1208476,1209219,equal,type,type,outside test
+1209854,1208476,1209226,equal,type,apply,outside test
+1209854,1208476,1209238,equal,type,relay,outside test
+1209854,1208476,1209239,equal,type,relay,outside test
+1209854,1208476,1209240,equal,type,type,outside test
+1209854,1208476,1209242,equal,type,apply,outside test
+1209854,1208476,1209243,equal,type,type,outside test
+1209854,1208476,1209245,equal,type,apply,outside test
+1209854,1208476,1209246,equal,type,type,outside test
+1209854,1208476,1209248,equal,type,apply,outside test
+1209854,1208476,1209249,equal,type,type,outside test
+1209854,1208476,1209250,equal,type,apply,outside test
+1209854,1208476,1209252,equal,type,type,outside test
+1209854,1208476,1209276,equal,type,apply,outside test
+1209854,1208476,1209277,equal,type,type,outside test
+1209854,1208476,1209284,equal,type,apply,outside test
+1209854,1208476,1209285,equal,type,type,outside test
+1209854,1208476,1209299,equal,type,apply,outside test
+1209854,1208476,1209315,equal,type,type,outside test
+1209854,1208476,1209317,equal,type,apply,outside test
+1209854,1208476,1209318,equal,type,type,outside test
+1209854,1208476,1209323,equal,type,apply,outside test
+1209854,1208476,1209327,equal,type,apply,outside test
+1209854,1208476,1209701,equal,type,type,outside test
+1209854,1208476,1209702,equal,type,apply,outside test
+1209854,1208476,1209705,equal,type,type,outside test
+1209854,1208476,1209706,equal,type,apply,outside test
+1209854,1208476,1209753,equal,type,type,outside test
+1209854,1208476,1209758,equal,type,apply,outside test
+1209854,1208476,1209797,equal,type,apply,outside test
+1209854,1208476,1209828,equal,type,type,outside test
+1209854,1208476,1209836,equal,type,apply,outside test
+1209854,1208476,1209853,equal,type,apply,outside test
+1209854,1208478,1208479,equal,apply,type,outside test
+1209854,1208478,1208495,equal,apply,apply,90 138
+1209854,1208478,1208496,equal,apply,type,outside test
+1209854,1208478,1208501,equal,apply,apply,90 138
+1209854,1208478,1208585,equal,apply,relay,outside test
+1209854,1208478,1208611,equal,apply,apply,90 138
+1209854,1208478,1208895,equal,apply,apply,90 138
+1209854,1208478,1208896,equal,apply,type,outside test
+1209854,1208478,1208900,equal,apply,relay,outside test
+1209854,1208478,1208905,equal,apply,type,outside test
+1209854,1208478,1208913,equal,apply,apply,90 138
+1209854,1208478,1208915,equal,apply,apply,90 138
+1209854,1208478,1208918,equal,apply,type,outside test
+1209854,1208478,1208932,equal,apply,relay,outside test
+1209854,1208478,1209205,equal,apply,type,outside test
+1209854,1208478,1209209,equal,apply,apply,disjoint
+1209854,1208478,1209211,equal,apply,apply,disjoint
+1209854,1208478,1209219,equal,apply,type,outside test
+1209854,1208478,1209226,equal,apply,apply,138
+1209854,1208478,1209238,equal,apply,relay,outside test
+1209854,1208478,1209239,equal,apply,relay,outside test
+1209854,1208478,1209240,equal,apply,type,outside test
+1209854,1208478,1209242,equal,apply,apply,138
+1209854,1208478,1209243,equal,apply,type,outside test
+1209854,1208478,1209245,equal,apply,apply,138
+1209854,1208478,1209246,equal,apply,type,outside test
+1209854,1208478,1209248,equal,apply,apply,138
+1209854,1208478,1209249,equal,apply,type,outside test
+1209854,1208478,1209250,equal,apply,apply,138
+1209854,1208478,1209252,equal,apply,type,outside test
+1209854,1208478,1209276,equal,apply,apply,138
+1209854,1208478,1209277,equal,apply,type,outside test
+1209854,1208478,1209284,equal,apply,apply,138
+1209854,1208478,1209285,equal,apply,type,outside test
+1209854,1208478,1209299,equal,apply,apply,138
+1209854,1208478,1209315,equal,apply,type,outside test
+1209854,1208478,1209317,equal,apply,apply,138
+1209854,1208478,1209318,equal,apply,type,outside test
+1209854,1208478,1209323,equal,apply,apply,138
+1209854,1208478,1209327,equal,apply,apply,138
+1209854,1208478,1209701,equal,apply,type,outside test
+1209854,1208478,1209702,equal,apply,apply,disjoint
+1209854,1208478,1209705,equal,apply,type,outside test
+1209854,1208478,1209706,equal,apply,apply,disjoint
+1209854,1208478,1209753,equal,apply,type,outside test
+1209854,1208478,1209758,equal,apply,apply,disjoint
+1209854,1208478,1209797,equal,apply,apply,disjoint
+1209854,1208478,1209828,equal,apply,type,outside test
+1209854,1208478,1209836,equal,apply,apply,disjoint
+1209854,1208478,1209853,equal,apply,apply,disjoint
+1209854,1208479,1208495,equal,type,apply,outside test
+1209854,1208479,1208496,equal,type,type,outside test
+1209854,1208479,1208501,equal,type,apply,outside test
+1209854,1208479,1208585,equal,type,relay,outside test
+1209854,1208479,1208611,equal,type,apply,outside test
+1209854,1208479,1208895,equal,type,apply,outside test
+1209854,1208479,1208896,equal,type,type,outside test
+1209854,1208479,1208900,equal,type,relay,outside test
+1209854,1208479,1208905,equal,type,type,outside test
+1209854,1208479,1208913,equal,type,apply,outside test
+1209854,1208479,1208915,equal,type,apply,outside test
+1209854,1208479,1208918,equal,type,type,outside test
+1209854,1208479,1208932,equal,type,relay,outside test
+1209854,1208479,1209205,equal,type,type,outside test
+1209854,1208479,1209209,equal,type,apply,outside test
+1209854,1208479,1209211,equal,type,apply,outside test
+1209854,1208479,1209219,equal,type,type,outside test
+1209854,1208479,1209226,equal,type,apply,outside test
+1209854,1208479,1209238,equal,type,relay,outside test
+1209854,1208479,1209239,equal,type,relay,outside test
+1209854,1208479,1209240,equal,type,type,outside test
+1209854,1208479,1209242,equal,type,apply,outside test
+1209854,1208479,1209243,equal,type,type,outside test
+1209854,1208479,1209245,equal,type,apply,outside test
+1209854,1208479,1209246,equal,type,type,outside test
+1209854,1208479,1209248,equal,type,apply,outside test
+1209854,1208479,1209249,equal,type,type,outside test
+1209854,1208479,1209250,equal,type,apply,outside test
+1209854,1208479,1209252,equal,type,type,outside test
+1209854,1208479,1209276,equal,type,apply,outside test
+1209854,1208479,1209277,equal,type,type,outside test
+1209854,1208479,1209284,equal,type,apply,outside test
+1209854,1208479,1209285,equal,type,type,outside test
+1209854,1208479,1209299,equal,type,apply,outside test
+1209854,1208479,1209315,equal,type,type,outside test
+1209854,1208479,1209317,equal,type,apply,outside test
+1209854,1208479,1209318,equal,type,type,outside test
+1209854,1208479,1209323,equal,type,apply,outside test
+1209854,1208479,1209327,equal,type,apply,outside test
+1209854,1208479,1209701,equal,type,type,outside test
+1209854,1208479,1209702,equal,type,apply,outside test
+1209854,1208479,1209705,equal,type,type,outside test
+1209854,1208479,1209706,equal,type,apply,outside test
+1209854,1208479,1209753,equal,type,type,outside test
+1209854,1208479,1209758,equal,type,apply,outside test
+1209854,1208479,1209797,equal,type,apply,outside test
+1209854,1208479,1209828,equal,type,type,outside test
+1209854,1208479,1209836,equal,type,apply,outside test
+1209854,1208479,1209853,equal,type,apply,outside test
+1209854,1208495,1208496,equal,apply,type,outside test
+1209854,1208495,1208501,equal,apply,apply,90 138
+1209854,1208495,1208585,equal,apply,relay,outside test
+1209854,1208495,1208611,equal,apply,apply,90 138
+1209854,1208495,1208895,equal,apply,apply,90 138
+1209854,1208495,1208896,equal,apply,type,outside test
+1209854,1208495,1208900,equal,apply,relay,outside test
+1209854,1208495,1208905,equal,apply,type,outside test
+1209854,1208495,1208913,equal,apply,apply,90 138
+1209854,1208495,1208915,equal,apply,apply,90 138
+1209854,1208495,1208918,equal,apply,type,outside test
+1209854,1208495,1208932,equal,apply,relay,outside test
+1209854,1208495,1209205,equal,apply,type,outside test
+1209854,1208495,1209209,equal,apply,apply,disjoint
+1209854,1208495,1209211,equal,apply,apply,disjoint
+1209854,1208495,1209219,equal,apply,type,outside test
+1209854,1208495,1209226,equal,apply,apply,138
+1209854,1208495,1209238,equal,apply,relay,outside test
+1209854,1208495,1209239,equal,apply,relay,outside test
+1209854,1208495,1209240,equal,apply,type,outside test
+1209854,1208495,1209242,equal,apply,apply,138
+1209854,1208495,1209243,equal,apply,type,outside test
+1209854,1208495,1209245,equal,apply,apply,138
+1209854,1208495,1209246,equal,apply,type,outside test
+1209854,1208495,1209248,equal,apply,apply,138
+1209854,1208495,1209249,equal,apply,type,outside test
+1209854,1208495,1209250,equal,apply,apply,138
+1209854,1208495,1209252,equal,apply,type,outside test
+1209854,1208495,1209276,equal,apply,apply,138
+1209854,1208495,1209277,equal,apply,type,outside test
+1209854,1208495,1209284,equal,apply,apply,138
+1209854,1208495,1209285,equal,apply,type,outside test
+1209854,1208495,1209299,equal,apply,apply,138
+1209854,1208495,1209315,equal,apply,type,outside test
+1209854,1208495,1209317,equal,apply,apply,138
+1209854,1208495,1209318,equal,apply,type,outside test
+1209854,1208495,1209323,equal,apply,apply,138
+1209854,1208495,1209327,equal,apply,apply,138
+1209854,1208495,1209701,equal,apply,type,outside test
+1209854,1208495,1209702,equal,apply,apply,disjoint
+1209854,1208495,1209705,equal,apply,type,outside test
+1209854,1208495,1209706,equal,apply,apply,disjoint
+1209854,1208495,1209753,equal,apply,type,outside test
+1209854,1208495,1209758,equal,apply,apply,disjoint
+1209854,1208495,1209797,equal,apply,apply,disjoint
+1209854,1208495,1209828,equal,apply,type,outside test
+1209854,1208495,1209836,equal,apply,apply,disjoint
+1209854,1208495,1209853,equal,apply,apply,disjoint
+1209854,1208496,1208501,equal,type,apply,outside test
+1209854,1208496,1208585,equal,type,relay,outside test
+1209854,1208496,1208611,equal,type,apply,outside test
+1209854,1208496,1208895,equal,type,apply,outside test
+1209854,1208496,1208896,equal,type,type,outside test
+1209854,1208496,1208900,equal,type,relay,outside test
+1209854,1208496,1208905,equal,type,type,outside test
+1209854,1208496,1208913,equal,type,apply,outside test
+1209854,1208496,1208915,equal,type,apply,outside test
+1209854,1208496,1208918,equal,type,type,outside test
+1209854,1208496,1208932,equal,type,relay,outside test
+1209854,1208496,1209205,equal,type,type,outside test
+1209854,1208496,1209209,equal,type,apply,outside test
+1209854,1208496,1209211,equal,type,apply,outside test
+1209854,1208496,1209219,equal,type,type,outside test
+1209854,1208496,1209226,equal,type,apply,outside test
+1209854,1208496,1209238,equal,type,relay,outside test
+1209854,1208496,1209239,equal,type,relay,outside test
+1209854,1208496,1209240,equal,type,type,outside test
+1209854,1208496,1209242,equal,type,apply,outside test
+1209854,1208496,1209243,equal,type,type,outside test
+1209854,1208496,1209245,equal,type,apply,outside test
+1209854,1208496,1209246,equal,type,type,outside test
+1209854,1208496,1209248,equal,type,apply,outside test
+1209854,1208496,1209249,equal,type,type,outside test
+1209854,1208496,1209250,equal,type,apply,outside test
+1209854,1208496,1209252,equal,type,type,outside test
+1209854,1208496,1209276,equal,type,apply,outside test
+1209854,1208496,1209277,equal,type,type,outside test
+1209854,1208496,1209284,equal,type,apply,outside test
+1209854,1208496,1209285,equal,type,type,outside test
+1209854,1208496,1209299,equal,type,apply,outside test
+1209854,1208496,1209315,equal,type,type,outside test
+1209854,1208496,1209317,equal,type,apply,outside test
+1209854,1208496,1209318,equal,type,type,outside test
+1209854,1208496,1209323,equal,type,apply,outside test
+1209854,1208496,1209327,equal,type,apply,outside test
+1209854,1208496,1209701,equal,type,type,outside test
+1209854,1208496,1209702,equal,type,apply,outside test
+1209854,1208496,1209705,equal,type,type,outside test
+1209854,1208496,1209706,equal,type,apply,outside test
+1209854,1208496,1209753,equal,type,type,outside test
+1209854,1208496,1209758,equal,type,apply,outside test
+1209854,1208496,1209797,equal,type,apply,outside test
+1209854,1208496,1209828,equal,type,type,outside test
+1209854,1208496,1209836,equal,type,apply,outside test
+1209854,1208496,1209853,equal,type,apply,outside test
+1209854,1208501,1208585,equal,apply,relay,outside test
+1209854,1208501,1208611,equal,apply,apply,90 138
+1209854,1208501,1208895,equal,apply,apply,90 138
+1209854,1208501,1208896,equal,apply,type,outside test
+1209854,1208501,1208900,equal,apply,relay,outside test
+1209854,1208501,1208905,equal,apply,type,outside test
+1209854,1208501,1208913,equal,apply,apply,90 138
+1209854,1208501,1208915,equal,apply,apply,90 138
+1209854,1208501,1208918,equal,apply,type,outside test
+1209854,1208501,1208932,equal,apply,relay,outside test
+1209854,1208501,1209205,equal,apply,type,outside test
+1209854,1208501,1209209,equal,apply,apply,disjoint
+1209854,1208501,1209211,equal,apply,apply,disjoint
+1209854,1208501,1209219,equal,apply,type,outside test
+1209854,1208501,1209226,equal,apply,apply,138
+1209854,1208501,1209238,equal,apply,relay,outside test
+1209854,1208501,1209239,equal,apply,relay,outside test
+1209854,1208501,1209240,equal,apply,type,outside test
+1209854,1208501,1209242,equal,apply,apply,138
+1209854,1208501,1209243,equal,apply,type,outside test
+1209854,1208501,1209245,equal,apply,apply,138
+1209854,1208501,1209246,equal,apply,type,outside test
+1209854,1208501,1209248,equal,apply,apply,138
+1209854,1208501,1209249,equal,apply,type,outside test
+1209854,1208501,1209250,equal,apply,apply,138
+1209854,1208501,1209252,equal,apply,type,outside test
+1209854,1208501,1209276,equal,apply,apply,138
+1209854,1208501,1209277,equal,apply,type,outside test
+1209854,1208501,1209284,equal,apply,apply,138
+1209854,1208501,1209285,equal,apply,type,outside test
+1209854,1208501,1209299,equal,apply,apply,138
+1209854,1208501,1209315,equal,apply,type,outside test
+1209854,1208501,1209317,equal,apply,apply,138
+1209854,1208501,1209318,equal,apply,type,outside test
+1209854,1208501,1209323,equal,apply,apply,138
+1209854,1208501,1209327,equal,apply,apply,138
+1209854,1208501,1209701,equal,apply,type,outside test
+1209854,1208501,1209702,equal,apply,apply,disjoint
+1209854,1208501,1209705,equal,apply,type,outside test
+1209854,1208501,1209706,equal,apply,apply,disjoint
+1209854,1208501,1209753,equal,apply,type,outside test
+1209854,1208501,1209758,equal,apply,apply,disjoint
+1209854,1208501,1209797,equal,apply,apply,disjoint
+1209854,1208501,1209828,equal,apply,type,outside test
+1209854,1208501,1209836,equal,apply,apply,disjoint
+1209854,1208501,1209853,equal,apply,apply,disjoint
+1209854,1208585,1208611,equal,relay,apply,outside test
+1209854,1208585,1208895,equal,relay,apply,outside test
+1209854,1208585,1208896,equal,relay,type,outside test
+1209854,1208585,1208900,equal,relay,relay,outside test
+1209854,1208585,1208905,equal,relay,type,outside test
+1209854,1208585,1208913,equal,relay,apply,outside test
+1209854,1208585,1208915,equal,relay,apply,outside test
+1209854,1208585,1208918,equal,relay,type,outside test
+1209854,1208585,1208932,equal,relay,relay,outside test
+1209854,1208585,1209205,equal,relay,type,outside test
+1209854,1208585,1209209,equal,relay,apply,outside test
+1209854,1208585,1209211,equal,relay,apply,outside test
+1209854,1208585,1209219,equal,relay,type,outside test
+1209854,1208585,1209226,equal,relay,apply,outside test
+1209854,1208585,1209238,equal,relay,relay,outside test
+1209854,1208585,1209239,equal,relay,relay,outside test
+1209854,1208585,1209240,equal,relay,type,outside test
+1209854,1208585,1209242,equal,relay,apply,outside test
+1209854,1208585,1209243,equal,relay,type,outside test
+1209854,1208585,1209245,equal,relay,apply,outside test
+1209854,1208585,1209246,equal,relay,type,outside test
+1209854,1208585,1209248,equal,relay,apply,outside test
+1209854,1208585,1209249,equal,relay,type,outside test
+1209854,1208585,1209250,equal,relay,apply,outside test
+1209854,1208585,1209252,equal,relay,type,outside test
+1209854,1208585,1209276,equal,relay,apply,outside test
+1209854,1208585,1209277,equal,relay,type,outside test
+1209854,1208585,1209284,equal,relay,apply,outside test
+1209854,1208585,1209285,equal,relay,type,outside test
+1209854,1208585,1209299,equal,relay,apply,outside test
+1209854,1208585,1209315,equal,relay,type,outside test
+1209854,1208585,1209317,equal,relay,apply,outside test
+1209854,1208585,1209318,equal,relay,type,outside test
+1209854,1208585,1209323,equal,relay,apply,outside test
+1209854,1208585,1209327,equal,relay,apply,outside test
+1209854,1208585,1209701,equal,relay,type,outside test
+1209854,1208585,1209702,equal,relay,apply,outside test
+1209854,1208585,1209705,equal,relay,type,outside test
+1209854,1208585,1209706,equal,relay,apply,outside test
+1209854,1208585,1209753,equal,relay,type,outside test
+1209854,1208585,1209758,equal,relay,apply,outside test
+1209854,1208585,1209797,equal,relay,apply,outside test
+1209854,1208585,1209828,equal,relay,type,outside test
+1209854,1208585,1209836,equal,relay,apply,outside test
+1209854,1208585,1209853,equal,relay,apply,outside test
+1209854,1208611,1208895,equal,apply,apply,90 138
+1209854,1208611,1208896,equal,apply,type,outside test
+1209854,1208611,1208900,equal,apply,relay,outside test
+1209854,1208611,1208905,equal,apply,type,outside test
+1209854,1208611,1208913,equal,apply,apply,90 138
+1209854,1208611,1208915,equal,apply,apply,90 138
+1209854,1208611,1208918,equal,apply,type,outside test
+1209854,1208611,1208932,equal,apply,relay,outside test
+1209854,1208611,1209205,equal,apply,type,outside test
+1209854,1208611,1209209,equal,apply,apply,disjoint
+1209854,1208611,1209211,equal,apply,apply,disjoint
+1209854,1208611,1209219,equal,apply,type,outside test
+1209854,1208611,1209226,equal,apply,apply,138
+1209854,1208611,1209238,equal,apply,relay,outside test
+1209854,1208611,1209239,equal,apply,relay,outside test
+1209854,1208611,1209240,equal,apply,type,outside test
+1209854,1208611,1209242,equal,apply,apply,138
+1209854,1208611,1209243,equal,apply,type,outside test
+1209854,1208611,1209245,equal,apply,apply,138
+1209854,1208611,1209246,equal,apply,type,outside test
+1209854,1208611,1209248,equal,apply,apply,138
+1209854,1208611,1209249,equal,apply,type,outside test
+1209854,1208611,1209250,equal,apply,apply,138
+1209854,1208611,1209252,equal,apply,type,outside test
+1209854,1208611,1209276,equal,apply,apply,138
+1209854,1208611,1209277,equal,apply,type,outside test
+1209854,1208611,1209284,equal,apply,apply,138
+1209854,1208611,1209285,equal,apply,type,outside test
+1209854,1208611,1209299,equal,apply,apply,138
+1209854,1208611,1209315,equal,apply,type,outside test
+1209854,1208611,1209317,equal,apply,apply,138
+1209854,1208611,1209318,equal,apply,type,outside test
+1209854,1208611,1209323,equal,apply,apply,138
+1209854,1208611,1209327,equal,apply,apply,138
+1209854,1208611,1209701,equal,apply,type,outside test
+1209854,1208611,1209702,equal,apply,apply,disjoint
+1209854,1208611,1209705,equal,apply,type,outside test
+1209854,1208611,1209706,equal,apply,apply,disjoint
+1209854,1208611,1209753,equal,apply,type,outside test
+1209854,1208611,1209758,equal,apply,apply,disjoint
+1209854,1208611,1209797,equal,apply,apply,disjoint
+1209854,1208611,1209828,equal,apply,type,outside test
+1209854,1208611,1209836,equal,apply,apply,disjoint
+1209854,1208611,1209853,equal,apply,apply,disjoint
+1209854,1208895,1208896,equal,apply,type,outside test
+1209854,1208895,1208900,equal,apply,relay,outside test
+1209854,1208895,1208905,equal,apply,type,outside test
+1209854,1208895,1208913,equal,apply,apply,90 138
+1209854,1208895,1208915,equal,apply,apply,90 138
+1209854,1208895,1208918,equal,apply,type,outside test
+1209854,1208895,1208932,equal,apply,relay,outside test
+1209854,1208895,1209205,equal,apply,type,outside test
+1209854,1208895,1209209,equal,apply,apply,disjoint
+1209854,1208895,1209211,equal,apply,apply,disjoint
+1209854,1208895,1209219,equal,apply,type,outside test
+1209854,1208895,1209226,equal,apply,apply,138
+1209854,1208895,1209238,equal,apply,relay,outside test
+1209854,1208895,1209239,equal,apply,relay,outside test
+1209854,1208895,1209240,equal,apply,type,outside test
+1209854,1208895,1209242,equal,apply,apply,138
+1209854,1208895,1209243,equal,apply,type,outside test
+1209854,1208895,1209245,equal,apply,apply,138
+1209854,1208895,1209246,equal,apply,type,outside test
+1209854,1208895,1209248,equal,apply,apply,138
+1209854,1208895,1209249,equal,apply,type,outside test
+1209854,1208895,1209250,equal,apply,apply,138
+1209854,1208895,1209252,equal,apply,type,outside test
+1209854,1208895,1209276,equal,apply,apply,138
+1209854,1208895,1209277,equal,apply,type,outside test
+1209854,1208895,1209284,equal,apply,apply,138
+1209854,1208895,1209285,equal,apply,type,outside test
+1209854,1208895,1209299,equal,apply,apply,138
+1209854,1208895,1209315,equal,apply,type,outside test
+1209854,1208895,1209317,equal,apply,apply,138
+1209854,1208895,1209318,equal,apply,type,outside test
+1209854,1208895,1209323,equal,apply,apply,138
+1209854,1208895,1209327,equal,apply,apply,138
+1209854,1208895,1209701,equal,apply,type,outside test
+1209854,1208895,1209702,equal,apply,apply,disjoint
+1209854,1208895,1209705,equal,apply,type,outside test
+1209854,1208895,1209706,equal,apply,apply,disjoint
+1209854,1208895,1209753,equal,apply,type,outside test
+1209854,1208895,1209758,equal,apply,apply,disjoint
+1209854,1208895,1209797,equal,apply,apply,disjoint
+1209854,1208895,1209828,equal,apply,type,outside test
+1209854,1208895,1209836,equal,apply,apply,disjoint
+1209854,1208895,1209853,equal,apply,apply,disjoint
+1209854,1208896,1208900,equal,type,relay,outside test
+1209854,1208896,1208905,equal,type,type,outside test
+1209854,1208896,1208913,equal,type,apply,outside test
+1209854,1208896,1208915,equal,type,apply,outside test
+1209854,1208896,1208918,equal,type,type,outside test
+1209854,1208896,1208932,equal,type,relay,outside test
+1209854,1208896,1209205,equal,type,type,outside test
+1209854,1208896,1209209,equal,type,apply,outside test
+1209854,1208896,1209211,equal,type,apply,outside test
+1209854,1208896,1209219,equal,type,type,outside test
+1209854,1208896,1209226,equal,type,apply,outside test
+1209854,1208896,1209238,equal,type,relay,outside test
+1209854,1208896,1209239,equal,type,relay,outside test
+1209854,1208896,1209240,equal,type,type,outside test
+1209854,1208896,1209242,equal,type,apply,outside test
+1209854,1208896,1209243,equal,type,type,outside test
+1209854,1208896,1209245,equal,type,apply,outside test
+1209854,1208896,1209246,equal,type,type,outside test
+1209854,1208896,1209248,equal,type,apply,outside test
+1209854,1208896,1209249,equal,type,type,outside test
+1209854,1208896,1209250,equal,type,apply,outside test
+1209854,1208896,1209252,equal,type,type,outside test
+1209854,1208896,1209276,equal,type,apply,outside test
+1209854,1208896,1209277,equal,type,type,outside test
+1209854,1208896,1209284,equal,type,apply,outside test
+1209854,1208896,1209285,equal,type,type,outside test
+1209854,1208896,1209299,equal,type,apply,outside test
+1209854,1208896,1209315,equal,type,type,outside test
+1209854,1208896,1209317,equal,type,apply,outside test
+1209854,1208896,1209318,equal,type,type,outside test
+1209854,1208896,1209323,equal,type,apply,outside test
+1209854,1208896,1209327,equal,type,apply,outside test
+1209854,1208896,1209701,equal,type,type,outside test
+1209854,1208896,1209702,equal,type,apply,outside test
+1209854,1208896,1209705,equal,type,type,outside test
+1209854,1208896,1209706,equal,type,apply,outside test
+1209854,1208896,1209753,equal,type,type,outside test
+1209854,1208896,1209758,equal,type,apply,outside test
+1209854,1208896,1209797,equal,type,apply,outside test
+1209854,1208896,1209828,equal,type,type,outside test
+1209854,1208896,1209836,equal,type,apply,outside test
+1209854,1208896,1209853,equal,type,apply,outside test
+1209854,1208900,1208905,equal,relay,type,outside test
+1209854,1208900,1208913,equal,relay,apply,outside test
+1209854,1208900,1208915,equal,relay,apply,outside test
+1209854,1208900,1208918,equal,relay,type,outside test
+1209854,1208900,1208932,equal,relay,relay,outside test
+1209854,1208900,1209205,equal,relay,type,outside test
+1209854,1208900,1209209,equal,relay,apply,outside test
+1209854,1208900,1209211,equal,relay,apply,outside test
+1209854,1208900,1209219,equal,relay,type,outside test
+1209854,1208900,1209226,equal,relay,apply,outside test
+1209854,1208900,1209238,equal,relay,relay,outside test
+1209854,1208900,1209239,equal,relay,relay,outside test
+1209854,1208900,1209240,equal,relay,type,outside test
+1209854,1208900,1209242,equal,relay,apply,outside test
+1209854,1208900,1209243,equal,relay,type,outside test
+1209854,1208900,1209245,equal,relay,apply,outside test
+1209854,1208900,1209246,equal,relay,type,outside test
+1209854,1208900,1209248,equal,relay,apply,outside test
+1209854,1208900,1209249,equal,relay,type,outside test
+1209854,1208900,1209250,equal,relay,apply,outside test
+1209854,1208900,1209252,equal,relay,type,outside test
+1209854,1208900,1209276,equal,relay,apply,outside test
+1209854,1208900,1209277,equal,relay,type,outside test
+1209854,1208900,1209284,equal,relay,apply,outside test
+1209854,1208900,1209285,equal,relay,type,outside test
+1209854,1208900,1209299,equal,relay,apply,outside test
+1209854,1208900,1209315,equal,relay,type,outside test
+1209854,1208900,1209317,equal,relay,apply,outside test
+1209854,1208900,1209318,equal,relay,type,outside test
+1209854,1208900,1209323,equal,relay,apply,outside test
+1209854,1208900,1209327,equal,relay,apply,outside test
+1209854,1208900,1209701,equal,relay,type,outside test
+1209854,1208900,1209702,equal,relay,apply,outside test
+1209854,1208900,1209705,equal,relay,type,outside test
+1209854,1208900,1209706,equal,relay,apply,outside test
+1209854,1208900,1209753,equal,relay,type,outside test
+1209854,1208900,1209758,equal,relay,apply,outside test
+1209854,1208900,1209797,equal,relay,apply,outside test
+1209854,1208900,1209828,equal,relay,type,outside test
+1209854,1208900,1209836,equal,relay,apply,outside test
+1209854,1208900,1209853,equal,relay,apply,outside test
+1209854,1208905,1208913,equal,type,apply,outside test
+1209854,1208905,1208915,equal,type,apply,outside test
+1209854,1208905,1208918,equal,type,type,outside test
+1209854,1208905,1208932,equal,type,relay,outside test
+1209854,1208905,1209205,equal,type,type,outside test
+1209854,1208905,1209209,equal,type,apply,outside test
+1209854,1208905,1209211,equal,type,apply,outside test
+1209854,1208905,1209219,equal,type,type,outside test
+1209854,1208905,1209226,equal,type,apply,outside test
+1209854,1208905,1209238,equal,type,relay,outside test
+1209854,1208905,1209239,equal,type,relay,outside test
+1209854,1208905,1209240,equal,type,type,outside test
+1209854,1208905,1209242,equal,type,apply,outside test
+1209854,1208905,1209243,equal,type,type,outside test
+1209854,1208905,1209245,equal,type,apply,outside test
+1209854,1208905,1209246,equal,type,type,outside test
+1209854,1208905,1209248,equal,type,apply,outside test
+1209854,1208905,1209249,equal,type,type,outside test
+1209854,1208905,1209250,equal,type,apply,outside test
+1209854,1208905,1209252,equal,type,type,outside test
+1209854,1208905,1209276,equal,type,apply,outside test
+1209854,1208905,1209277,equal,type,type,outside test
+1209854,1208905,1209284,equal,type,apply,outside test
+1209854,1208905,1209285,equal,type,type,outside test
+1209854,1208905,1209299,equal,type,apply,outside test
+1209854,1208905,1209315,equal,type,type,outside test
+1209854,1208905,1209317,equal,type,apply,outside test
+1209854,1208905,1209318,equal,type,type,outside test
+1209854,1208905,1209323,equal,type,apply,outside test
+1209854,1208905,1209327,equal,type,apply,outside test
+1209854,1208905,1209701,equal,type,type,outside test
+1209854,1208905,1209702,equal,type,apply,outside test
+1209854,1208905,1209705,equal,type,type,outside test
+1209854,1208905,1209706,equal,type,apply,outside test
+1209854,1208905,1209753,equal,type,type,outside test
+1209854,1208905,1209758,equal,type,apply,outside test
+1209854,1208905,1209797,equal,type,apply,outside test
+1209854,1208905,1209828,equal,type,type,outside test
+1209854,1208905,1209836,equal,type,apply,outside test
+1209854,1208905,1209853,equal,type,apply,outside test
+1209854,1208913,1208915,equal,apply,apply,90 138
+1209854,1208913,1208918,equal,apply,type,outside test
+1209854,1208913,1208932,equal,apply,relay,outside test
+1209854,1208913,1209205,equal,apply,type,outside test
+1209854,1208913,1209209,equal,apply,apply,disjoint
+1209854,1208913,1209211,equal,apply,apply,disjoint
+1209854,1208913,1209219,equal,apply,type,outside test
+1209854,1208913,1209226,equal,apply,apply,138
+1209854,1208913,1209238,equal,apply,relay,outside test
+1209854,1208913,1209239,equal,apply,relay,outside test
+1209854,1208913,1209240,equal,apply,type,outside test
+1209854,1208913,1209242,equal,apply,apply,138
+1209854,1208913,1209243,equal,apply,type,outside test
+1209854,1208913,1209245,equal,apply,apply,138
+1209854,1208913,1209246,equal,apply,type,outside test
+1209854,1208913,1209248,equal,apply,apply,138
+1209854,1208913,1209249,equal,apply,type,outside test
+1209854,1208913,1209250,equal,apply,apply,138
+1209854,1208913,1209252,equal,apply,type,outside test
+1209854,1208913,1209276,equal,apply,apply,138
+1209854,1208913,1209277,equal,apply,type,outside test
+1209854,1208913,1209284,equal,apply,apply,138
+1209854,1208913,1209285,equal,apply,type,outside test
+1209854,1208913,1209299,equal,apply,apply,138
+1209854,1208913,1209315,equal,apply,type,outside test
+1209854,1208913,1209317,equal,apply,apply,138
+1209854,1208913,1209318,equal,apply,type,outside test
+1209854,1208913,1209323,equal,apply,apply,138
+1209854,1208913,1209327,equal,apply,apply,138
+1209854,1208913,1209701,equal,apply,type,outside test
+1209854,1208913,1209702,equal,apply,apply,disjoint
+1209854,1208913,1209705,equal,apply,type,outside test
+1209854,1208913,1209706,equal,apply,apply,disjoint
+1209854,1208913,1209753,equal,apply,type,outside test
+1209854,1208913,1209758,equal,apply,apply,disjoint
+1209854,1208913,1209797,equal,apply,apply,disjoint
+1209854,1208913,1209828,equal,apply,type,outside test
+1209854,1208913,1209836,equal,apply,apply,disjoint
+1209854,1208913,1209853,equal,apply,apply,disjoint
+1209854,1208915,1208918,equal,apply,type,outside test
+1209854,1208915,1208932,equal,apply,relay,outside test
+1209854,1208915,1209205,equal,apply,type,outside test
+1209854,1208915,1209209,equal,apply,apply,disjoint
+1209854,1208915,1209211,equal,apply,apply,disjoint
+1209854,1208915,1209219,equal,apply,type,outside test
+1209854,1208915,1209226,equal,apply,apply,138
+1209854,1208915,1209238,equal,apply,relay,outside test
+1209854,1208915,1209239,equal,apply,relay,outside test
+1209854,1208915,1209240,equal,apply,type,outside test
+1209854,1208915,1209242,equal,apply,apply,138
+1209854,1208915,1209243,equal,apply,type,outside test
+1209854,1208915,1209245,equal,apply,apply,138
+1209854,1208915,1209246,equal,apply,type,outside test
+1209854,1208915,1209248,equal,apply,apply,138
+1209854,1208915,1209249,equal,apply,type,outside test
+1209854,1208915,1209250,equal,apply,apply,138
+1209854,1208915,1209252,equal,apply,type,outside test
+1209854,1208915,1209276,equal,apply,apply,138
+1209854,1208915,1209277,equal,apply,type,outside test
+1209854,1208915,1209284,equal,apply,apply,138
+1209854,1208915,1209285,equal,apply,type,outside test
+1209854,1208915,1209299,equal,apply,apply,138
+1209854,1208915,1209315,equal,apply,type,outside test
+1209854,1208915,1209317,equal,apply,apply,138
+1209854,1208915,1209318,equal,apply,type,outside test
+1209854,1208915,1209323,equal,apply,apply,138
+1209854,1208915,1209327,equal,apply,apply,138
+1209854,1208915,1209701,equal,apply,type,outside test
+1209854,1208915,1209702,equal,apply,apply,disjoint
+1209854,1208915,1209705,equal,apply,type,outside test
+1209854,1208915,1209706,equal,apply,apply,disjoint
+1209854,1208915,1209753,equal,apply,type,outside test
+1209854,1208915,1209758,equal,apply,apply,disjoint
+1209854,1208915,1209797,equal,apply,apply,disjoint
+1209854,1208915,1209828,equal,apply,type,outside test
+1209854,1208915,1209836,equal,apply,apply,disjoint
+1209854,1208915,1209853,equal,apply,apply,disjoint
+1209854,1208918,1208932,equal,type,relay,outside test
+1209854,1208918,1209205,equal,type,type,outside test
+1209854,1208918,1209209,equal,type,apply,outside test
+1209854,1208918,1209211,equal,type,apply,outside test
+1209854,1208918,1209219,equal,type,type,outside test
+1209854,1208918,1209226,equal,type,apply,outside test
+1209854,1208918,1209238,equal,type,relay,outside test
+1209854,1208918,1209239,equal,type,relay,outside test
+1209854,1208918,1209240,equal,type,type,outside test
+1209854,1208918,1209242,equal,type,apply,outside test
+1209854,1208918,1209243,equal,type,type,outside test
+1209854,1208918,1209245,equal,type,apply,outside test
+1209854,1208918,1209246,equal,type,type,outside test
+1209854,1208918,1209248,equal,type,apply,outside test
+1209854,1208918,1209249,equal,type,type,outside test
+1209854,1208918,1209250,equal,type,apply,outside test
+1209854,1208918,1209252,equal,type,type,outside test
+1209854,1208918,1209276,equal,type,apply,outside test
+1209854,1208918,1209277,equal,type,type,outside test
+1209854,1208918,1209284,equal,type,apply,outside test
+1209854,1208918,1209285,equal,type,type,outside test
+1209854,1208918,1209299,equal,type,apply,outside test
+1209854,1208918,1209315,equal,type,type,outside test
+1209854,1208918,1209317,equal,type,apply,outside test
+1209854,1208918,1209318,equal,type,type,outside test
+1209854,1208918,1209323,equal,type,apply,outside test
+1209854,1208918,1209327,equal,type,apply,outside test
+1209854,1208918,1209701,equal,type,type,outside test
+1209854,1208918,1209702,equal,type,apply,outside test
+1209854,1208918,1209705,equal,type,type,outside test
+1209854,1208918,1209706,equal,type,apply,outside test
+1209854,1208918,1209753,equal,type,type,outside test
+1209854,1208918,1209758,equal,type,apply,outside test
+1209854,1208918,1209797,equal,type,apply,outside test
+1209854,1208918,1209828,equal,type,type,outside test
+1209854,1208918,1209836,equal,type,apply,outside test
+1209854,1208918,1209853,equal,type,apply,outside test
+1209854,1208932,1209205,equal,relay,type,outside test
+1209854,1208932,1209209,equal,relay,apply,outside test
+1209854,1208932,1209211,equal,relay,apply,outside test
+1209854,1208932,1209219,equal,relay,type,outside test
+1209854,1208932,1209226,equal,relay,apply,outside test
+1209854,1208932,1209238,equal,relay,relay,outside test
+1209854,1208932,1209239,equal,relay,relay,outside test
+1209854,1208932,1209240,equal,relay,type,outside test
+1209854,1208932,1209242,equal,relay,apply,outside test
+1209854,1208932,1209243,equal,relay,type,outside test
+1209854,1208932,1209245,equal,relay,apply,outside test
+1209854,1208932,1209246,equal,relay,type,outside test
+1209854,1208932,1209248,equal,relay,apply,outside test
+1209854,1208932,1209249,equal,relay,type,outside test
+1209854,1208932,1209250,equal,relay,apply,outside test
+1209854,1208932,1209252,equal,relay,type,outside test
+1209854,1208932,1209276,equal,relay,apply,outside test
+1209854,1208932,1209277,equal,relay,type,outside test
+1209854,1208932,1209284,equal,relay,apply,outside test
+1209854,1208932,1209285,equal,relay,type,outside test
+1209854,1208932,1209299,equal,relay,apply,outside test
+1209854,1208932,1209315,equal,relay,type,outside test
+1209854,1208932,1209317,equal,relay,apply,outside test
+1209854,1208932,1209318,equal,relay,type,outside test
+1209854,1208932,1209323,equal,relay,apply,outside test
+1209854,1208932,1209327,equal,relay,apply,outside test
+1209854,1208932,1209701,equal,relay,type,outside test
+1209854,1208932,1209702,equal,relay,apply,outside test
+1209854,1208932,1209705,equal,relay,type,outside test
+1209854,1208932,1209706,equal,relay,apply,outside test
+1209854,1208932,1209753,equal,relay,type,outside test
+1209854,1208932,1209758,equal,relay,apply,outside test
+1209854,1208932,1209797,equal,relay,apply,outside test
+1209854,1208932,1209828,equal,relay,type,outside test
+1209854,1208932,1209836,equal,relay,apply,outside test
+1209854,1208932,1209853,equal,relay,apply,outside test
+1209854,1209205,1209209,equal,type,apply,outside test
+1209854,1209205,1209211,equal,type,apply,outside test
+1209854,1209205,1209219,equal,type,type,outside test
+1209854,1209205,1209226,equal,type,apply,outside test
+1209854,1209205,1209238,equal,type,relay,outside test
+1209854,1209205,1209239,equal,type,relay,outside test
+1209854,1209205,1209240,equal,type,type,outside test
+1209854,1209205,1209242,equal,type,apply,outside test
+1209854,1209205,1209243,equal,type,type,outside test
+1209854,1209205,1209245,equal,type,apply,outside test
+1209854,1209205,1209246,equal,type,type,outside test
+1209854,1209205,1209248,equal,type,apply,outside test
+1209854,1209205,1209249,equal,type,type,outside test
+1209854,1209205,1209250,equal,type,apply,outside test
+1209854,1209205,1209252,equal,type,type,outside test
+1209854,1209205,1209276,equal,type,apply,outside test
+1209854,1209205,1209277,equal,type,type,outside test
+1209854,1209205,1209284,equal,type,apply,outside test
+1209854,1209205,1209285,equal,type,type,outside test
+1209854,1209205,1209299,equal,type,apply,outside test
+1209854,1209205,1209315,equal,type,type,outside test
+1209854,1209205,1209317,equal,type,apply,outside test
+1209854,1209205,1209318,equal,type,type,outside test
+1209854,1209205,1209323,equal,type,apply,outside test
+1209854,1209205,1209327,equal,type,apply,outside test
+1209854,1209205,1209701,equal,type,type,outside test
+1209854,1209205,1209702,equal,type,apply,outside test
+1209854,1209205,1209705,equal,type,type,outside test
+1209854,1209205,1209706,equal,type,apply,outside test
+1209854,1209205,1209753,equal,type,type,outside test
+1209854,1209205,1209758,equal,type,apply,outside test
+1209854,1209205,1209797,equal,type,apply,outside test
+1209854,1209205,1209828,equal,type,type,outside test
+1209854,1209205,1209836,equal,type,apply,outside test
+1209854,1209205,1209853,equal,type,apply,outside test
+1209854,1209209,1209211,equal,apply,apply,119
+1209854,1209209,1209219,equal,apply,type,outside test
+1209854,1209209,1209226,equal,apply,apply,disjoint
+1209854,1209209,1209238,equal,apply,relay,outside test
+1209854,1209209,1209239,equal,apply,relay,outside test
+1209854,1209209,1209240,equal,apply,type,outside test
+1209854,1209209,1209242,equal,apply,apply,disjoint
+1209854,1209209,1209243,equal,apply,type,outside test
+1209854,1209209,1209245,equal,apply,apply,disjoint
+1209854,1209209,1209246,equal,apply,type,outside test
+1209854,1209209,1209248,equal,apply,apply,disjoint
+1209854,1209209,1209249,equal,apply,type,outside test
+1209854,1209209,1209250,equal,apply,apply,disjoint
+1209854,1209209,1209252,equal,apply,type,outside test
+1209854,1209209,1209276,equal,apply,apply,disjoint
+1209854,1209209,1209277,equal,apply,type,outside test
+1209854,1209209,1209284,equal,apply,apply,disjoint
+1209854,1209209,1209285,equal,apply,type,outside test
+1209854,1209209,1209299,equal,apply,apply,disjoint
+1209854,1209209,1209315,equal,apply,type,outside test
+1209854,1209209,1209317,equal,apply,apply,disjoint
+1209854,1209209,1209318,equal,apply,type,outside test
+1209854,1209209,1209323,equal,apply,apply,disjoint
+1209854,1209209,1209327,equal,apply,apply,disjoint
+1209854,1209209,1209701,equal,apply,type,outside test
+1209854,1209209,1209702,equal,apply,apply,disjoint
+1209854,1209209,1209705,equal,apply,type,outside test
+1209854,1209209,1209706,equal,apply,apply,disjoint
+1209854,1209209,1209753,equal,apply,type,outside test
+1209854,1209209,1209758,equal,apply,apply,disjoint
+1209854,1209209,1209797,equal,apply,apply,disjoint
+1209854,1209209,1209828,equal,apply,type,outside test
+1209854,1209209,1209836,equal,apply,apply,disjoint
+1209854,1209209,1209853,equal,apply,apply,disjoint
+1209854,1209211,1209219,equal,apply,type,outside test
+1209854,1209211,1209226,equal,apply,apply,disjoint
+1209854,1209211,1209238,equal,apply,relay,outside test
+1209854,1209211,1209239,equal,apply,relay,outside test
+1209854,1209211,1209240,equal,apply,type,outside test
+1209854,1209211,1209242,equal,apply,apply,disjoint
+1209854,1209211,1209243,equal,apply,type,outside test
+1209854,1209211,1209245,equal,apply,apply,disjoint
+1209854,1209211,1209246,equal,apply,type,outside test
+1209854,1209211,1209248,equal,apply,apply,disjoint
+1209854,1209211,1209249,equal,apply,type,outside test
+1209854,1209211,1209250,equal,apply,apply,disjoint
+1209854,1209211,1209252,equal,apply,type,outside test
+1209854,1209211,1209276,equal,apply,apply,disjoint
+1209854,1209211,1209277,equal,apply,type,outside test
+1209854,1209211,1209284,equal,apply,apply,disjoint
+1209854,1209211,1209285,equal,apply,type,outside test
+1209854,1209211,1209299,equal,apply,apply,disjoint
+1209854,1209211,1209315,equal,apply,type,outside test
+1209854,1209211,1209317,equal,apply,apply,disjoint
+1209854,1209211,1209318,equal,apply,type,outside test
+1209854,1209211,1209323,equal,apply,apply,disjoint
+1209854,1209211,1209327,equal,apply,apply,disjoint
+1209854,1209211,1209701,equal,apply,type,outside test
+1209854,1209211,1209702,equal,apply,apply,disjoint
+1209854,1209211,1209705,equal,apply,type,outside test
+1209854,1209211,1209706,equal,apply,apply,disjoint
+1209854,1209211,1209753,equal,apply,type,outside test
+1209854,1209211,1209758,equal,apply,apply,disjoint
+1209854,1209211,1209797,equal,apply,apply,disjoint
+1209854,1209211,1209828,equal,apply,type,outside test
+1209854,1209211,1209836,equal,apply,apply,disjoint
+1209854,1209211,1209853,equal,apply,apply,disjoint
+1209854,1209219,1209226,equal,type,apply,outside test
+1209854,1209219,1209238,equal,type,relay,outside test
+1209854,1209219,1209239,equal,type,relay,outside test
+1209854,1209219,1209240,equal,type,type,outside test
+1209854,1209219,1209242,equal,type,apply,outside test
+1209854,1209219,1209243,equal,type,type,outside test
+1209854,1209219,1209245,equal,type,apply,outside test
+1209854,1209219,1209246,equal,type,type,outside test
+1209854,1209219,1209248,equal,type,apply,outside test
+1209854,1209219,1209249,equal,type,type,outside test
+1209854,1209219,1209250,equal,type,apply,outside test
+1209854,1209219,1209252,equal,type,type,outside test
+1209854,1209219,1209276,equal,type,apply,outside test
+1209854,1209219,1209277,equal,type,type,outside test
+1209854,1209219,1209284,equal,type,apply,outside test
+1209854,1209219,1209285,equal,type,type,outside test
+1209854,1209219,1209299,equal,type,apply,outside test
+1209854,1209219,1209315,equal,type,type,outside test
+1209854,1209219,1209317,equal,type,apply,outside test
+1209854,1209219,1209318,equal,type,type,outside test
+1209854,1209219,1209323,equal,type,apply,outside test
+1209854,1209219,1209327,equal,type,apply,outside test
+1209854,1209219,1209701,equal,type,type,outside test
+1209854,1209219,1209702,equal,type,apply,outside test
+1209854,1209219,1209705,equal,type,type,outside test
+1209854,1209219,1209706,equal,type,apply,outside test
+1209854,1209219,1209753,equal,type,type,outside test
+1209854,1209219,1209758,equal,type,apply,outside test
+1209854,1209219,1209797,equal,type,apply,outside test
+1209854,1209219,1209828,equal,type,type,outside test
+1209854,1209219,1209836,equal,type,apply,outside test
+1209854,1209219,1209853,equal,type,apply,outside test
+1209854,1209226,1209238,equal,apply,relay,outside test
+1209854,1209226,1209239,equal,apply,relay,outside test
+1209854,1209226,1209240,equal,apply,type,outside test
+1209854,1209226,1209242,equal,apply,apply,138
+1209854,1209226,1209243,equal,apply,type,outside test
+1209854,1209226,1209245,equal,apply,apply,138
+1209854,1209226,1209246,equal,apply,type,outside test
+1209854,1209226,1209248,equal,apply,apply,138
+1209854,1209226,1209249,equal,apply,type,outside test
+1209854,1209226,1209250,equal,apply,apply,138
+1209854,1209226,1209252,equal,apply,type,outside test
+1209854,1209226,1209276,equal,apply,apply,138
+1209854,1209226,1209277,equal,apply,type,outside test
+1209854,1209226,1209284,equal,apply,apply,138
+1209854,1209226,1209285,equal,apply,type,outside test
+1209854,1209226,1209299,equal,apply,apply,138
+1209854,1209226,1209315,equal,apply,type,outside test
+1209854,1209226,1209317,equal,apply,apply,138
+1209854,1209226,1209318,equal,apply,type,outside test
+1209854,1209226,1209323,equal,apply,apply,138
+1209854,1209226,1209327,equal,apply,apply,138
+1209854,1209226,1209701,equal,apply,type,outside test
+1209854,1209226,1209702,equal,apply,apply,disjoint
+1209854,1209226,1209705,equal,apply,type,outside test
+1209854,1209226,1209706,equal,apply,apply,disjoint
+1209854,1209226,1209753,equal,apply,type,outside test
+1209854,1209226,1209758,equal,apply,apply,disjoint
+1209854,1209226,1209797,equal,apply,apply,disjoint
+1209854,1209226,1209828,equal,apply,type,outside test
+1209854,1209226,1209836,equal,apply,apply,disjoint
+1209854,1209226,1209853,equal,apply,apply,disjoint
+1209854,1209238,1209239,equal,relay,relay,outside test
+1209854,1209238,1209240,equal,relay,type,outside test
+1209854,1209238,1209242,equal,relay,apply,outside test
+1209854,1209238,1209243,equal,relay,type,outside test
+1209854,1209238,1209245,equal,relay,apply,outside test
+1209854,1209238,1209246,equal,relay,type,outside test
+1209854,1209238,1209248,equal,relay,apply,outside test
+1209854,1209238,1209249,equal,relay,type,outside test
+1209854,1209238,1209250,equal,relay,apply,outside test
+1209854,1209238,1209252,equal,relay,type,outside test
+1209854,1209238,1209276,equal,relay,apply,outside test
+1209854,1209238,1209277,equal,relay,type,outside test
+1209854,1209238,1209284,equal,relay,apply,outside test
+1209854,1209238,1209285,equal,relay,type,outside test
+1209854,1209238,1209299,equal,relay,apply,outside test
+1209854,1209238,1209315,equal,relay,type,outside test
+1209854,1209238,1209317,equal,relay,apply,outside test
+1209854,1209238,1209318,equal,relay,type,outside test
+1209854,1209238,1209323,equal,relay,apply,outside test
+1209854,1209238,1209327,equal,relay,apply,outside test
+1209854,1209238,1209701,equal,relay,type,outside test
+1209854,1209238,1209702,equal,relay,apply,outside test
+1209854,1209238,1209705,equal,relay,type,outside test
+1209854,1209238,1209706,equal,relay,apply,outside test
+1209854,1209238,1209753,equal,relay,type,outside test
+1209854,1209238,1209758,equal,relay,apply,outside test
+1209854,1209238,1209797,equal,relay,apply,outside test
+1209854,1209238,1209828,equal,relay,type,outside test
+1209854,1209238,1209836,equal,relay,apply,outside test
+1209854,1209238,1209853,equal,relay,apply,outside test
+1209854,1209239,1209240,equal,relay,type,outside test
+1209854,1209239,1209242,equal,relay,apply,outside test
+1209854,1209239,1209243,equal,relay,type,outside test
+1209854,1209239,1209245,equal,relay,apply,outside test
+1209854,1209239,1209246,equal,relay,type,outside test
+1209854,1209239,1209248,equal,relay,apply,outside test
+1209854,1209239,1209249,equal,relay,type,outside test
+1209854,1209239,1209250,equal,relay,apply,outside test
+1209854,1209239,1209252,equal,relay,type,outside test
+1209854,1209239,1209276,equal,relay,apply,outside test
+1209854,1209239,1209277,equal,relay,type,outside test
+1209854,1209239,1209284,equal,relay,apply,outside test
+1209854,1209239,1209285,equal,relay,type,outside test
+1209854,1209239,1209299,equal,relay,apply,outside test
+1209854,1209239,1209315,equal,relay,type,outside test
+1209854,1209239,1209317,equal,relay,apply,outside test
+1209854,1209239,1209318,equal,relay,type,outside test
+1209854,1209239,1209323,equal,relay,apply,outside test
+1209854,1209239,1209327,equal,relay,apply,outside test
+1209854,1209239,1209701,equal,relay,type,outside test
+1209854,1209239,1209702,equal,relay,apply,outside test
+1209854,1209239,1209705,equal,relay,type,outside test
+1209854,1209239,1209706,equal,relay,apply,outside test
+1209854,1209239,1209753,equal,relay,type,outside test
+1209854,1209239,1209758,equal,relay,apply,outside test
+1209854,1209239,1209797,equal,relay,apply,outside test
+1209854,1209239,1209828,equal,relay,type,outside test
+1209854,1209239,1209836,equal,relay,apply,outside test
+1209854,1209239,1209853,equal,relay,apply,outside test
+1209854,1209240,1209242,equal,type,apply,outside test
+1209854,1209240,1209243,equal,type,type,outside test
+1209854,1209240,1209245,equal,type,apply,outside test
+1209854,1209240,1209246,equal,type,type,outside test
+1209854,1209240,1209248,equal,type,apply,outside test
+1209854,1209240,1209249,equal,type,type,outside test
+1209854,1209240,1209250,equal,type,apply,outside test
+1209854,1209240,1209252,equal,type,type,outside test
+1209854,1209240,1209276,equal,type,apply,outside test
+1209854,1209240,1209277,equal,type,type,outside test
+1209854,1209240,1209284,equal,type,apply,outside test
+1209854,1209240,1209285,equal,type,type,outside test
+1209854,1209240,1209299,equal,type,apply,outside test
+1209854,1209240,1209315,equal,type,type,outside test
+1209854,1209240,1209317,equal,type,apply,outside test
+1209854,1209240,1209318,equal,type,type,outside test
+1209854,1209240,1209323,equal,type,apply,outside test
+1209854,1209240,1209327,equal,type,apply,outside test
+1209854,1209240,1209701,equal,type,type,outside test
+1209854,1209240,1209702,equal,type,apply,outside test
+1209854,1209240,1209705,equal,type,type,outside test
+1209854,1209240,1209706,equal,type,apply,outside test
+1209854,1209240,1209753,equal,type,type,outside test
+1209854,1209240,1209758,equal,type,apply,outside test
+1209854,1209240,1209797,equal,type,apply,outside test
+1209854,1209240,1209828,equal,type,type,outside test
+1209854,1209240,1209836,equal,type,apply,outside test
+1209854,1209240,1209853,equal,type,apply,outside test
+1209854,1209242,1209243,equal,apply,type,outside test
+1209854,1209242,1209245,equal,apply,apply,138
+1209854,1209242,1209246,equal,apply,type,outside test
+1209854,1209242,1209248,equal,apply,apply,138
+1209854,1209242,1209249,equal,apply,type,outside test
+1209854,1209242,1209250,equal,apply,apply,138
+1209854,1209242,1209252,equal,apply,type,outside test
+1209854,1209242,1209276,equal,apply,apply,138
+1209854,1209242,1209277,equal,apply,type,outside test
+1209854,1209242,1209284,equal,apply,apply,138
+1209854,1209242,1209285,equal,apply,type,outside test
+1209854,1209242,1209299,equal,apply,apply,138
+1209854,1209242,1209315,equal,apply,type,outside test
+1209854,1209242,1209317,equal,apply,apply,138
+1209854,1209242,1209318,equal,apply,type,outside test
+1209854,1209242,1209323,equal,apply,apply,138
+1209854,1209242,1209327,equal,apply,apply,138
+1209854,1209242,1209701,equal,apply,type,outside test
+1209854,1209242,1209702,equal,apply,apply,disjoint
+1209854,1209242,1209705,equal,apply,type,outside test
+1209854,1209242,1209706,equal,apply,apply,disjoint
+1209854,1209242,1209753,equal,apply,type,outside test
+1209854,1209242,1209758,equal,apply,apply,disjoint
+1209854,1209242,1209797,equal,apply,apply,disjoint
+1209854,1209242,1209828,equal,apply,type,outside test
+1209854,1209242,1209836,equal,apply,apply,disjoint
+1209854,1209242,1209853,equal,apply,apply,disjoint
+1209854,1209243,1209245,equal,type,apply,outside test
+1209854,1209243,1209246,equal,type,type,outside test
+1209854,1209243,1209248,equal,type,apply,outside test
+1209854,1209243,1209249,equal,type,type,outside test
+1209854,1209243,1209250,equal,type,apply,outside test
+1209854,1209243,1209252,equal,type,type,outside test
+1209854,1209243,1209276,equal,type,apply,outside test
+1209854,1209243,1209277,equal,type,type,outside test
+1209854,1209243,1209284,equal,type,apply,outside test
+1209854,1209243,1209285,equal,type,type,outside test
+1209854,1209243,1209299,equal,type,apply,outside test
+1209854,1209243,1209315,equal,type,type,outside test
+1209854,1209243,1209317,equal,type,apply,outside test
+1209854,1209243,1209318,equal,type,type,outside test
+1209854,1209243,1209323,equal,type,apply,outside test
+1209854,1209243,1209327,equal,type,apply,outside test
+1209854,1209243,1209701,equal,type,type,outside test
+1209854,1209243,1209702,equal,type,apply,outside test
+1209854,1209243,1209705,equal,type,type,outside test
+1209854,1209243,1209706,equal,type,apply,outside test
+1209854,1209243,1209753,equal,type,type,outside test
+1209854,1209243,1209758,equal,type,apply,outside test
+1209854,1209243,1209797,equal,type,apply,outside test
+1209854,1209243,1209828,equal,type,type,outside test
+1209854,1209243,1209836,equal,type,apply,outside test
+1209854,1209243,1209853,equal,type,apply,outside test
+1209854,1209245,1209246,equal,apply,type,outside test
+1209854,1209245,1209248,equal,apply,apply,138
+1209854,1209245,1209249,equal,apply,type,outside test
+1209854,1209245,1209250,equal,apply,apply,138
+1209854,1209245,1209252,equal,apply,type,outside test
+1209854,1209245,1209276,equal,apply,apply,138
+1209854,1209245,1209277,equal,apply,type,outside test
+1209854,1209245,1209284,equal,apply,apply,138
+1209854,1209245,1209285,equal,apply,type,outside test
+1209854,1209245,1209299,equal,apply,apply,138
+1209854,1209245,1209315,equal,apply,type,outside test
+1209854,1209245,1209317,equal,apply,apply,138
+1209854,1209245,1209318,equal,apply,type,outside test
+1209854,1209245,1209323,equal,apply,apply,138
+1209854,1209245,1209327,equal,apply,apply,138
+1209854,1209245,1209701,equal,apply,type,outside test
+1209854,1209245,1209702,equal,apply,apply,disjoint
+1209854,1209245,1209705,equal,apply,type,outside test
+1209854,1209245,1209706,equal,apply,apply,disjoint
+1209854,1209245,1209753,equal,apply,type,outside test
+1209854,1209245,1209758,equal,apply,apply,disjoint
+1209854,1209245,1209797,equal,apply,apply,disjoint
+1209854,1209245,1209828,equal,apply,type,outside test
+1209854,1209245,1209836,equal,apply,apply,disjoint
+1209854,1209245,1209853,equal,apply,apply,disjoint
+1209854,1209246,1209248,equal,type,apply,outside test
+1209854,1209246,1209249,equal,type,type,outside test
+1209854,1209246,1209250,equal,type,apply,outside test
+1209854,1209246,1209252,equal,type,type,outside test
+1209854,1209246,1209276,equal,type,apply,outside test
+1209854,1209246,1209277,equal,type,type,outside test
+1209854,1209246,1209284,equal,type,apply,outside test
+1209854,1209246,1209285,equal,type,type,outside test
+1209854,1209246,1209299,equal,type,apply,outside test
+1209854,1209246,1209315,equal,type,type,outside test
+1209854,1209246,1209317,equal,type,apply,outside test
+1209854,1209246,1209318,equal,type,type,outside test
+1209854,1209246,1209323,equal,type,apply,outside test
+1209854,1209246,1209327,equal,type,apply,outside test
+1209854,1209246,1209701,equal,type,type,outside test
+1209854,1209246,1209702,equal,type,apply,outside test
+1209854,1209246,1209705,equal,type,type,outside test
+1209854,1209246,1209706,equal,type,apply,outside test
+1209854,1209246,1209753,equal,type,type,outside test
+1209854,1209246,1209758,equal,type,apply,outside test
+1209854,1209246,1209797,equal,type,apply,outside test
+1209854,1209246,1209828,equal,type,type,outside test
+1209854,1209246,1209836,equal,type,apply,outside test
+1209854,1209246,1209853,equal,type,apply,outside test
+1209854,1209248,1209249,equal,apply,type,outside test
+1209854,1209248,1209250,equal,apply,apply,138
+1209854,1209248,1209252,equal,apply,type,outside test
+1209854,1209248,1209276,equal,apply,apply,138
+1209854,1209248,1209277,equal,apply,type,outside test
+1209854,1209248,1209284,equal,apply,apply,138
+1209854,1209248,1209285,equal,apply,type,outside test
+1209854,1209248,1209299,equal,apply,apply,138
+1209854,1209248,1209315,equal,apply,type,outside test
+1209854,1209248,1209317,equal,apply,apply,138
+1209854,1209248,1209318,equal,apply,type,outside test
+1209854,1209248,1209323,equal,apply,apply,138
+1209854,1209248,1209327,equal,apply,apply,138
+1209854,1209248,1209701,equal,apply,type,outside test
+1209854,1209248,1209702,equal,apply,apply,disjoint
+1209854,1209248,1209705,equal,apply,type,outside test
+1209854,1209248,1209706,equal,apply,apply,disjoint
+1209854,1209248,1209753,equal,apply,type,outside test
+1209854,1209248,1209758,equal,apply,apply,disjoint
+1209854,1209248,1209797,equal,apply,apply,disjoint
+1209854,1209248,1209828,equal,apply,type,outside test
+1209854,1209248,1209836,equal,apply,apply,disjoint
+1209854,1209248,1209853,equal,apply,apply,disjoint
+1209854,1209249,1209250,equal,type,apply,outside test
+1209854,1209249,1209252,equal,type,type,outside test
+1209854,1209249,1209276,equal,type,apply,outside test
+1209854,1209249,1209277,equal,type,type,outside test
+1209854,1209249,1209284,equal,type,apply,outside test
+1209854,1209249,1209285,equal,type,type,outside test
+1209854,1209249,1209299,equal,type,apply,outside test
+1209854,1209249,1209315,equal,type,type,outside test
+1209854,1209249,1209317,equal,type,apply,outside test
+1209854,1209249,1209318,equal,type,type,outside test
+1209854,1209249,1209323,equal,type,apply,outside test
+1209854,1209249,1209327,equal,type,apply,outside test
+1209854,1209249,1209701,equal,type,type,outside test
+1209854,1209249,1209702,equal,type,apply,outside test
+1209854,1209249,1209705,equal,type,type,outside test
+1209854,1209249,1209706,equal,type,apply,outside test
+1209854,1209249,1209753,equal,type,type,outside test
+1209854,1209249,1209758,equal,type,apply,outside test
+1209854,1209249,1209797,equal,type,apply,outside test
+1209854,1209249,1209828,equal,type,type,outside test
+1209854,1209249,1209836,equal,type,apply,outside test
+1209854,1209249,1209853,equal,type,apply,outside test
+1209854,1209250,1209252,equal,apply,type,outside test
+1209854,1209250,1209276,equal,apply,apply,138
+1209854,1209250,1209277,equal,apply,type,outside test
+1209854,1209250,1209284,equal,apply,apply,138
+1209854,1209250,1209285,equal,apply,type,outside test
+1209854,1209250,1209299,equal,apply,apply,138
+1209854,1209250,1209315,equal,apply,type,outside test
+1209854,1209250,1209317,equal,apply,apply,138
+1209854,1209250,1209318,equal,apply,type,outside test
+1209854,1209250,1209323,equal,apply,apply,138
+1209854,1209250,1209327,equal,apply,apply,138
+1209854,1209250,1209701,equal,apply,type,outside test
+1209854,1209250,1209702,equal,apply,apply,disjoint
+1209854,1209250,1209705,equal,apply,type,outside test
+1209854,1209250,1209706,equal,apply,apply,disjoint
+1209854,1209250,1209753,equal,apply,type,outside test
+1209854,1209250,1209758,equal,apply,apply,disjoint
+1209854,1209250,1209797,equal,apply,apply,disjoint
+1209854,1209250,1209828,equal,apply,type,outside test
+1209854,1209250,1209836,equal,apply,apply,disjoint
+1209854,1209250,1209853,equal,apply,apply,disjoint
+1209854,1209252,1209276,equal,type,apply,outside test
+1209854,1209252,1209277,equal,type,type,outside test
+1209854,1209252,1209284,equal,type,apply,outside test
+1209854,1209252,1209285,equal,type,type,outside test
+1209854,1209252,1209299,equal,type,apply,outside test
+1209854,1209252,1209315,equal,type,type,outside test
+1209854,1209252,1209317,equal,type,apply,outside test
+1209854,1209252,1209318,equal,type,type,outside test
+1209854,1209252,1209323,equal,type,apply,outside test
+1209854,1209252,1209327,equal,type,apply,outside test
+1209854,1209252,1209701,equal,type,type,outside test
+1209854,1209252,1209702,equal,type,apply,outside test
+1209854,1209252,1209705,equal,type,type,outside test
+1209854,1209252,1209706,equal,type,apply,outside test
+1209854,1209252,1209753,equal,type,type,outside test
+1209854,1209252,1209758,equal,type,apply,outside test
+1209854,1209252,1209797,equal,type,apply,outside test
+1209854,1209252,1209828,equal,type,type,outside test
+1209854,1209252,1209836,equal,type,apply,outside test
+1209854,1209252,1209853,equal,type,apply,outside test
+1209854,1209276,1209277,equal,apply,type,outside test
+1209854,1209276,1209284,equal,apply,apply,138
+1209854,1209276,1209285,equal,apply,type,outside test
+1209854,1209276,1209299,equal,apply,apply,138
+1209854,1209276,1209315,equal,apply,type,outside test
+1209854,1209276,1209317,equal,apply,apply,138
+1209854,1209276,1209318,equal,apply,type,outside test
+1209854,1209276,1209323,equal,apply,apply,138
+1209854,1209276,1209327,equal,apply,apply,138
+1209854,1209276,1209701,equal,apply,type,outside test
+1209854,1209276,1209702,equal,apply,apply,disjoint
+1209854,1209276,1209705,equal,apply,type,outside test
+1209854,1209276,1209706,equal,apply,apply,disjoint
+1209854,1209276,1209753,equal,apply,type,outside test
+1209854,1209276,1209758,equal,apply,apply,disjoint
+1209854,1209276,1209797,equal,apply,apply,disjoint
+1209854,1209276,1209828,equal,apply,type,outside test
+1209854,1209276,1209836,equal,apply,apply,disjoint
+1209854,1209276,1209853,equal,apply,apply,disjoint
+1209854,1209277,1209284,equal,type,apply,outside test
+1209854,1209277,1209285,equal,type,type,outside test
+1209854,1209277,1209299,equal,type,apply,outside test
+1209854,1209277,1209315,equal,type,type,outside test
+1209854,1209277,1209317,equal,type,apply,outside test
+1209854,1209277,1209318,equal,type,type,outside test
+1209854,1209277,1209323,equal,type,apply,outside test
+1209854,1209277,1209327,equal,type,apply,outside test
+1209854,1209277,1209701,equal,type,type,outside test
+1209854,1209277,1209702,equal,type,apply,outside test
+1209854,1209277,1209705,equal,type,type,outside test
+1209854,1209277,1209706,equal,type,apply,outside test
+1209854,1209277,1209753,equal,type,type,outside test
+1209854,1209277,1209758,equal,type,apply,outside test
+1209854,1209277,1209797,equal,type,apply,outside test
+1209854,1209277,1209828,equal,type,type,outside test
+1209854,1209277,1209836,equal,type,apply,outside test
+1209854,1209277,1209853,equal,type,apply,outside test
+1209854,1209284,1209285,equal,apply,type,outside test
+1209854,1209284,1209299,equal,apply,apply,138
+1209854,1209284,1209315,equal,apply,type,outside test
+1209854,1209284,1209317,equal,apply,apply,138
+1209854,1209284,1209318,equal,apply,type,outside test
+1209854,1209284,1209323,equal,apply,apply,138
+1209854,1209284,1209327,equal,apply,apply,138
+1209854,1209284,1209701,equal,apply,type,outside test
+1209854,1209284,1209702,equal,apply,apply,disjoint
+1209854,1209284,1209705,equal,apply,type,outside test
+1209854,1209284,1209706,equal,apply,apply,disjoint
+1209854,1209284,1209753,equal,apply,type,outside test
+1209854,1209284,1209758,equal,apply,apply,disjoint
+1209854,1209284,1209797,equal,apply,apply,disjoint
+1209854,1209284,1209828,equal,apply,type,outside test
+1209854,1209284,1209836,equal,apply,apply,disjoint
+1209854,1209284,1209853,equal,apply,apply,disjoint
+1209854,1209285,1209299,equal,type,apply,outside test
+1209854,1209285,1209315,equal,type,type,outside test
+1209854,1209285,1209317,equal,type,apply,outside test
+1209854,1209285,1209318,equal,type,type,outside test
+1209854,1209285,1209323,equal,type,apply,outside test
+1209854,1209285,1209327,equal,type,apply,outside test
+1209854,1209285,1209701,equal,type,type,outside test
+1209854,1209285,1209702,equal,type,apply,outside test
+1209854,1209285,1209705,equal,type,type,outside test
+1209854,1209285,1209706,equal,type,apply,outside test
+1209854,1209285,1209753,equal,type,type,outside test
+1209854,1209285,1209758,equal,type,apply,outside test
+1209854,1209285,1209797,equal,type,apply,outside test
+1209854,1209285,1209828,equal,type,type,outside test
+1209854,1209285,1209836,equal,type,apply,outside test
+1209854,1209285,1209853,equal,type,apply,outside test
+1209854,1209299,1209315,equal,apply,type,outside test
+1209854,1209299,1209317,equal,apply,apply,138
+1209854,1209299,1209318,equal,apply,type,outside test
+1209854,1209299,1209323,equal,apply,apply,138
+1209854,1209299,1209327,equal,apply,apply,138
+1209854,1209299,1209701,equal,apply,type,outside test
+1209854,1209299,1209702,equal,apply,apply,disjoint
+1209854,1209299,1209705,equal,apply,type,outside test
+1209854,1209299,1209706,equal,apply,apply,disjoint
+1209854,1209299,1209753,equal,apply,type,outside test
+1209854,1209299,1209758,equal,apply,apply,disjoint
+1209854,1209299,1209797,equal,apply,apply,disjoint
+1209854,1209299,1209828,equal,apply,type,outside test
+1209854,1209299,1209836,equal,apply,apply,disjoint
+1209854,1209299,1209853,equal,apply,apply,disjoint
+1209854,1209315,1209317,equal,type,apply,outside test
+1209854,1209315,1209318,equal,type,type,outside test
+1209854,1209315,1209323,equal,type,apply,outside test
+1209854,1209315,1209327,equal,type,apply,outside test
+1209854,1209315,1209701,equal,type,type,outside test
+1209854,1209315,1209702,equal,type,apply,outside test
+1209854,1209315,1209705,equal,type,type,outside test
+1209854,1209315,1209706,equal,type,apply,outside test
+1209854,1209315,1209753,equal,type,type,outside test
+1209854,1209315,1209758,equal,type,apply,outside test
+1209854,1209315,1209797,equal,type,apply,outside test
+1209854,1209315,1209828,equal,type,type,outside test
+1209854,1209315,1209836,equal,type,apply,outside test
+1209854,1209315,1209853,equal,type,apply,outside test
+1209854,1209317,1209318,equal,apply,type,outside test
+1209854,1209317,1209323,equal,apply,apply,138
+1209854,1209317,1209327,equal,apply,apply,138
+1209854,1209317,1209701,equal,apply,type,outside test
+1209854,1209317,1209702,equal,apply,apply,disjoint
+1209854,1209317,1209705,equal,apply,type,outside test
+1209854,1209317,1209706,equal,apply,apply,disjoint
+1209854,1209317,1209753,equal,apply,type,outside test
+1209854,1209317,1209758,equal,apply,apply,disjoint
+1209854,1209317,1209797,equal,apply,apply,disjoint
+1209854,1209317,1209828,equal,apply,type,outside test
+1209854,1209317,1209836,equal,apply,apply,disjoint
+1209854,1209317,1209853,equal,apply,apply,disjoint
+1209854,1209318,1209323,equal,type,apply,outside test
+1209854,1209318,1209327,equal,type,apply,outside test
+1209854,1209318,1209701,equal,type,type,outside test
+1209854,1209318,1209702,equal,type,apply,outside test
+1209854,1209318,1209705,equal,type,type,outside test
+1209854,1209318,1209706,equal,type,apply,outside test
+1209854,1209318,1209753,equal,type,type,outside test
+1209854,1209318,1209758,equal,type,apply,outside test
+1209854,1209318,1209797,equal,type,apply,outside test
+1209854,1209318,1209828,equal,type,type,outside test
+1209854,1209318,1209836,equal,type,apply,outside test
+1209854,1209318,1209853,equal,type,apply,outside test
+1209854,1209323,1209327,equal,apply,apply,138
+1209854,1209323,1209701,equal,apply,type,outside test
+1209854,1209323,1209702,equal,apply,apply,disjoint
+1209854,1209323,1209705,equal,apply,type,outside test
+1209854,1209323,1209706,equal,apply,apply,disjoint
+1209854,1209323,1209753,equal,apply,type,outside test
+1209854,1209323,1209758,equal,apply,apply,disjoint
+1209854,1209323,1209797,equal,apply,apply,disjoint
+1209854,1209323,1209828,equal,apply,type,outside test
+1209854,1209323,1209836,equal,apply,apply,disjoint
+1209854,1209323,1209853,equal,apply,apply,disjoint
+1209854,1209327,1209701,equal,apply,type,outside test
+1209854,1209327,1209702,equal,apply,apply,disjoint
+1209854,1209327,1209705,equal,apply,type,outside test
+1209854,1209327,1209706,equal,apply,apply,disjoint
+1209854,1209327,1209753,equal,apply,type,outside test
+1209854,1209327,1209758,equal,apply,apply,disjoint
+1209854,1209327,1209797,equal,apply,apply,disjoint
+1209854,1209327,1209828,equal,apply,type,outside test
+1209854,1209327,1209836,equal,apply,apply,disjoint
+1209854,1209327,1209853,equal,apply,apply,disjoint
+1209854,1209701,1209702,equal,type,apply,outside test
+1209854,1209701,1209705,equal,type,type,outside test
+1209854,1209701,1209706,equal,type,apply,outside test
+1209854,1209701,1209753,equal,type,type,outside test
+1209854,1209701,1209758,equal,type,apply,outside test
+1209854,1209701,1209797,equal,type,apply,outside test
+1209854,1209701,1209828,equal,type,type,outside test
+1209854,1209701,1209836,equal,type,apply,outside test
+1209854,1209701,1209853,equal,type,apply,outside test
+1209854,1209702,1209705,equal,apply,type,outside test
+1209854,1209702,1209706,equal,apply,apply,176 180
+1209854,1209702,1209753,equal,apply,type,outside test
+1209854,1209702,1209758,equal,apply,apply,176 180
+1209854,1209702,1209797,equal,apply,apply,176 180
+1209854,1209702,1209828,equal,apply,type,outside test
+1209854,1209702,1209836,equal,apply,apply,180
+1209854,1209702,1209853,equal,apply,apply,180
+1209854,1209705,1209706,equal,type,apply,outside test
+1209854,1209705,1209753,equal,type,type,outside test
+1209854,1209705,1209758,equal,type,apply,outside test
+1209854,1209705,1209797,equal,type,apply,outside test
+1209854,1209705,1209828,equal,type,type,outside test
+1209854,1209705,1209836,equal,type,apply,outside test
+1209854,1209705,1209853,equal,type,apply,outside test
+1209854,1209706,1209753,equal,apply,type,outside test
+1209854,1209706,1209758,equal,apply,apply,176 180
+1209854,1209706,1209797,equal,apply,apply,176 180
+1209854,1209706,1209828,equal,apply,type,outside test
+1209854,1209706,1209836,equal,apply,apply,180
+1209854,1209706,1209853,equal,apply,apply,180
+1209854,1209753,1209758,equal,type,apply,outside test
+1209854,1209753,1209797,equal,type,apply,outside test
+1209854,1209753,1209828,equal,type,type,outside test
+1209854,1209753,1209836,equal,type,apply,outside test
+1209854,1209753,1209853,equal,type,apply,outside test
+1209854,1209758,1209797,equal,apply,apply,176 180
+1209854,1209758,1209828,equal,apply,type,outside test
+1209854,1209758,1209836,equal,apply,apply,180
+1209854,1209758,1209853,equal,apply,apply,180
+1209854,1209797,1209828,equal,apply,type,outside test
+1209854,1209797,1209836,equal,apply,apply,180
+1209854,1209797,1209853,equal,apply,apply,180
+1209854,1209828,1209836,equal,type,apply,outside test
+1209854,1209828,1209853,equal,type,apply,outside test
+1209854,1209836,1209853,equal,apply,apply,180
+1209855,1075306,1075334,equal,projection,projection,outside test
+1209855,1075306,1075341,equal,projection,projection,outside test
+1209855,1075306,1138710,equal,projection,relay,outside test
+1209855,1075306,1139093,equal,projection,unused,outside test
+1209855,1075306,1204224,equal,projection,relay,outside test
+1209855,1075306,1204225,equal,projection,unused,outside test
+1209855,1075306,1209854,contained,projection,apply,outside test
+1209855,1075334,1075341,equal,projection,projection,outside test
+1209855,1075334,1138710,equal,projection,relay,outside test
+1209855,1075334,1139093,equal,projection,unused,outside test
+1209855,1075334,1204224,equal,projection,relay,outside test
+1209855,1075334,1204225,equal,projection,unused,outside test
+1209855,1075334,1209854,contained,projection,apply,outside test
+1209855,1075341,1138710,equal,projection,relay,outside test
+1209855,1075341,1139093,equal,projection,unused,outside test
+1209855,1075341,1204224,equal,projection,relay,outside test
+1209855,1075341,1204225,equal,projection,unused,outside test
+1209855,1075341,1209854,contained,projection,apply,outside test
+1209855,1138710,1139093,equal,relay,unused,outside test
+1209855,1138710,1204224,equal,relay,relay,outside test
+1209855,1138710,1204225,equal,relay,unused,outside test
+1209855,1138710,1209854,contained,relay,apply,outside test
+1209855,1139093,1204224,equal,unused,relay,outside test
+1209855,1139093,1204225,equal,unused,unused,outside test
+1209855,1139093,1209854,contained,unused,apply,outside test
+1209855,1204224,1204225,equal,relay,unused,outside test
+1209855,1204224,1209854,contained,relay,apply,outside test
+1209855,1204225,1209854,contained,unused,apply,outside test
+1209865,1075306,1075334,equal,unused,unused,outside test
+1209865,1075306,1075341,equal,unused,unused,outside test
+1209865,1075306,1138710,equal,unused,relay,outside test
+1209865,1075306,1139093,equal,unused,projection,outside test
+1209865,1075306,1204224,equal,unused,relay,outside test
+1209865,1075306,1204225,equal,unused,projection,outside test
+1209865,1075306,1209854,contained,unused,apply,outside test
+1209865,1075306,1209864,equal,unused,apply,outside test
+1209865,1075334,1075341,equal,unused,unused,outside test
+1209865,1075334,1138710,equal,unused,relay,outside test
+1209865,1075334,1139093,equal,unused,projection,outside test
+1209865,1075334,1204224,equal,unused,relay,outside test
+1209865,1075334,1204225,equal,unused,projection,outside test
+1209865,1075334,1209854,contained,unused,apply,outside test
+1209865,1075334,1209864,equal,unused,apply,outside test
+1209865,1075341,1138710,equal,unused,relay,outside test
+1209865,1075341,1139093,equal,unused,projection,outside test
+1209865,1075341,1204224,equal,unused,relay,outside test
+1209865,1075341,1204225,equal,unused,projection,outside test
+1209865,1075341,1209854,contained,unused,apply,outside test
+1209865,1075341,1209864,equal,unused,apply,outside test
+1209865,1138710,1139093,equal,relay,projection,outside test
+1209865,1138710,1204224,equal,relay,relay,outside test
+1209865,1138710,1204225,equal,relay,projection,outside test
+1209865,1138710,1209854,contained,relay,apply,outside test
+1209865,1138710,1209864,equal,relay,apply,outside test
+1209865,1139093,1204224,equal,projection,relay,outside test
+1209865,1139093,1204225,equal,projection,projection,outside test
+1209865,1139093,1209854,contained,projection,apply,outside test
+1209865,1139093,1209864,equal,projection,apply,outside test
+1209865,1204224,1204225,equal,relay,projection,outside test
+1209865,1204224,1209854,contained,relay,apply,outside test
+1209865,1204224,1209864,equal,relay,apply,outside test
+1209865,1204225,1209854,contained,projection,apply,outside test
+1209865,1204225,1209864,equal,projection,apply,outside test
+1209865,1209854,1209864,contained,apply,apply,outside test

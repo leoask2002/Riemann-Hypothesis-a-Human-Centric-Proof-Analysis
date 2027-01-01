@@ -1,0 +1,271 @@
+step,left,right,caller,input1,input2,relation,outputs
+4,1,2,KodairaSection.proof,NefOnGenericOfSemipos.proof,ChartDenominator.proof,first common step,90 138
+4,1,3,KodairaSection.proof,NefOnGenericOfSemipos.proof,SectionSupBound.proof,first common step,90 138
+4,2,3,KodairaSection.proof,ChartDenominator.proof,SectionSupBound.proof,first common step,90 138
+11,9,10,KHCechSES.proof,KHCechDSq.full,KHCechDDeg.full,first common step,90 138
+13,8,11,H1VanishingDevissage.proof,KHPrimeFilt.full,KHCechSES.proof,first common step,90 138
+13,8,12,H1VanishingDevissage.proof,KHPrimeFilt.full,GradedSubquot.full,first common step,90 138
+13,11,12,H1VanishingDevissage.proof,KHCechSES.proof,GradedSubquot.full,first common step,90 138
+18,11,14,ClosedPtFibreLift.proof,KHCechSES.proof,GradedSubmodules.proof,first common step,90 138
+18,11,16,ClosedPtFibreLift.proof,KHCechSES.proof,ClosedPtSkyscraper.proof,first common step,90 138
+18,11,17,ClosedPtFibreLift.proof,KHCechSES.proof,LocIdealKer.proof,first common step,90 138
+18,14,16,ClosedPtFibreLift.proof,GradedSubmodules.proof,ClosedPtSkyscraper.proof,first common step,90 138
+18,14,17,ClosedPtFibreLift.proof,GradedSubmodules.proof,LocIdealKer.proof,first common step,90 138
+18,16,17,ClosedPtFibreLift.proof,ClosedPtSkyscraper.proof,LocIdealKer.proof,first common step,90 138
+21,14,18,ClosedPtGenUniform.proof,GradedSubmodules.proof,ClosedPtFibreLift.proof,one supplies the other,90 138
+21,14,19,ClosedPtGenUniform.proof,GradedSubmodules.proof,ChartNakayamaGen.proof,first common step,90 138
+21,14,20,ClosedPtGenUniform.proof,GradedSubmodules.proof,GenNearMul.proof,first common step,90 138
+21,18,19,ClosedPtGenUniform.proof,ClosedPtFibreLift.proof,ChartNakayamaGen.proof,first common step,90 138
+21,18,20,ClosedPtGenUniform.proof,ClosedPtFibreLift.proof,GenNearMul.proof,first common step,90 138
+21,19,20,ClosedPtGenUniform.proof,ChartNakayamaGen.proof,GenNearMul.proof,first common step,90 138
+23,21,22,GenerationOfH1Vanishing.proof,ClosedPtGenUniform.proof,GenNearCover.proof,first common step,90 138
+24,13,23,KleimanVarietyH1Generation.proof,H1VanishingDevissage.proof,GenerationOfH1Vanishing.proof,first common step,90 138
+26,11,25,GenSESStep.proof,KHCechSES.proof,KHCechMapDeg.full,first common step,90 138
+27,8,11,H1GenerationDevissage.proof,KHPrimeFilt.full,KHCechSES.proof,first common step,90 138
+27,8,12,H1GenerationDevissage.proof,KHPrimeFilt.full,GradedSubquot.full,first common step,90 138
+27,8,26,H1GenerationDevissage.proof,KHPrimeFilt.full,GenSESStep.proof,first common step,90 138
+27,11,12,H1GenerationDevissage.proof,KHCechSES.proof,GradedSubquot.full,first common step,90 138
+27,11,26,H1GenerationDevissage.proof,KHCechSES.proof,GenSESStep.proof,one supplies the other,90 138
+27,12,26,H1GenerationDevissage.proof,GradedSubquot.full,GenSESStep.proof,first common step,90 138
+36,30,31,KHTheoremSFree.proof,KHFreeEmbed.full,KHFreeDecomp.full,first common step,90 138
+36,30,32,KHTheoremSFree.proof,KHFreeEmbed.full,KHFreeIndep.full,first common step,90 138
+36,30,33,KHTheoremSFree.proof,KHFreeEmbed.full,KHCombContract.full,first common step,90 138
+36,30,34,KHTheoremSFree.proof,KHFreeEmbed.full,KHCombCyclic.proof,first common step,90 138
+36,30,35,KHTheoremSFree.proof,KHFreeEmbed.full,KHFreeBadFinite.full,first common step,90 138
+36,31,32,KHTheoremSFree.proof,KHFreeDecomp.full,KHFreeIndep.full,first common step,90 138
+36,31,33,KHTheoremSFree.proof,KHFreeDecomp.full,KHCombContract.full,first common step,90 138
+36,31,34,KHTheoremSFree.proof,KHFreeDecomp.full,KHCombCyclic.proof,first common step,90 138
+36,31,35,KHTheoremSFree.proof,KHFreeDecomp.full,KHFreeBadFinite.full,first common step,90 138
+36,32,33,KHTheoremSFree.proof,KHFreeIndep.full,KHCombContract.full,first common step,90 138
+36,32,34,KHTheoremSFree.proof,KHFreeIndep.full,KHCombCyclic.proof,first common step,90 138
+36,32,35,KHTheoremSFree.proof,KHFreeIndep.full,KHFreeBadFinite.full,first common step,90 138
+36,33,34,KHTheoremSFree.proof,KHCombContract.full,KHCombCyclic.proof,one supplies the other,90 138
+36,33,35,KHTheoremSFree.proof,KHCombContract.full,KHFreeBadFinite.full,first common step,90 138
+36,34,35,KHTheoremSFree.proof,KHCombCyclic.proof,KHFreeBadFinite.full,first common step,90 138
+37,8,11,KHTheoremS.proof,KHPrimeFilt.full,KHCechSES.proof,first common step,90 138
+37,8,36,KHTheoremS.proof,KHPrimeFilt.full,KHTheoremSFree.proof,first common step,90 138
+37,11,36,KHTheoremS.proof,KHCechSES.proof,KHTheoremSFree.proof,first common step,90 138
+42,9,10,GenKoszulStep.proof,KHCechDSq.full,KHCechDDeg.full,first common step,90 138
+42,9,39,GenKoszulStep.proof,KHCechDSq.full,KoszulCechComplex.proof,first common step,90 138
+42,9,40,GenKoszulStep.proof,KHCechDSq.full,KoszulCechExact.proof,first common step,90 138
+42,9,41,GenKoszulStep.proof,KHCechDSq.full,DoubleComplexVanish.proof,first common step,90 138
+42,10,39,GenKoszulStep.proof,KHCechDDeg.full,KoszulCechComplex.proof,first common step,90 138
+42,10,40,GenKoszulStep.proof,KHCechDDeg.full,KoszulCechExact.proof,first common step,90 138
+42,10,41,GenKoszulStep.proof,KHCechDDeg.full,DoubleComplexVanish.proof,first common step,90 138
+42,39,40,GenKoszulStep.proof,KoszulCechComplex.proof,KoszulCechExact.proof,first common step,90 138
+42,39,41,GenKoszulStep.proof,KoszulCechComplex.proof,DoubleComplexVanish.proof,first common step,90 138
+42,40,41,GenKoszulStep.proof,KoszulCechExact.proof,DoubleComplexVanish.proof,first common step,90 138
+43,37,38,GenTwistVanish.proof,KHTheoremS.proof,QuotPartGraded.proof,first common step,90 138
+43,37,42,GenTwistVanish.proof,KHTheoremS.proof,GenKoszulStep.proof,first common step,90 138
+43,38,42,GenTwistVanish.proof,QuotPartGraded.proof,GenKoszulStep.proof,first common step,90 138
+44,29,43,AmpleOfGenTwist.proof,GenTwistGenerated.proof,GenTwistVanish.proof,first common step,90 138
+45,24,27,KleimanScheme.proof,KleimanVarietyH1Generation.proof,H1GenerationDevissage.proof,first common step,90 138
+45,24,28,KleimanScheme.proof,KleimanVarietyH1Generation.proof,GenerationOfH1GenAmple.full,first common step,90 138
+45,24,44,KleimanScheme.proof,KleimanVarietyH1Generation.proof,AmpleOfGenTwist.proof,first common step,90 138
+45,27,28,KleimanScheme.proof,H1GenerationDevissage.proof,GenerationOfH1GenAmple.full,first common step,90 138
+45,27,44,KleimanScheme.proof,H1GenerationDevissage.proof,AmpleOfGenTwist.proof,first common step,90 138
+45,28,44,KleimanScheme.proof,GenerationOfH1GenAmple.full,AmpleOfGenTwist.proof,first common step,90 138
+47,45,46,NefAmpleFibre.proof,KleimanScheme.proof,Targets.existsUniqueAll,first common step,90 138
+49,4,5,G2.proof,KodairaSection.proof,SectionProduct.full,first common step,90 138
+49,4,6,G2.proof,KodairaSection.proof,PerturbSemipos.proof,first common step,90 138
+49,4,7,G2.proof,KodairaSection.proof,NefAmpleGeneric.proof,first common step,90 138
+49,4,47,G2.proof,KodairaSection.proof,NefAmpleFibre.proof,first common step,90 138
+49,4,48,G2.proof,KodairaSection.proof,ZCombLimit.full,first common step,90 138
+49,5,6,G2.proof,SectionProduct.full,PerturbSemipos.proof,first common step,90 138
+49,5,7,G2.proof,SectionProduct.full,NefAmpleGeneric.proof,first common step,90 138
+49,5,47,G2.proof,SectionProduct.full,NefAmpleFibre.proof,first common step,90 138
+49,5,48,G2.proof,SectionProduct.full,ZCombLimit.full,first common step,90 138
+49,6,7,G2.proof,PerturbSemipos.proof,NefAmpleGeneric.proof,first common step,90 138
+49,6,47,G2.proof,PerturbSemipos.proof,NefAmpleFibre.proof,first common step,90 138
+49,6,48,G2.proof,PerturbSemipos.proof,ZCombLimit.full,first common step,90 138
+49,7,47,G2.proof,NefAmpleGeneric.proof,NefAmpleFibre.proof,first common step,90 138
+49,7,48,G2.proof,NefAmpleGeneric.proof,ZCombLimit.full,first common step,90 138
+49,47,48,G2.proof,NefAmpleFibre.proof,ZCombLimit.full,first common step,90 138
+55,9,10,FibreSectionLift.proof,KHCechDSq.full,KHCechDDeg.full,also via an input,90 138
+55,9,37,FibreSectionLift.proof,KHCechDSq.full,KHTheoremS.proof,one supplies the other,90 138
+55,9,38,FibreSectionLift.proof,KHCechDSq.full,QuotPartGraded.proof,first common step,90 138
+55,9,52,FibreSectionLift.proof,KHCechDSq.full,ReductionComplex.proof,first common step,90 138
+55,9,53,FibreSectionLift.proof,KHCechDSq.full,ZeroCocycleSection.proof,first common step,90 138
+55,9,54,FibreSectionLift.proof,KHCechDSq.full,SecCochReduce.proof,first common step,90 138
+55,10,37,FibreSectionLift.proof,KHCechDDeg.full,KHTheoremS.proof,one supplies the other,90 138
+55,10,38,FibreSectionLift.proof,KHCechDDeg.full,QuotPartGraded.proof,first common step,90 138
+55,10,52,FibreSectionLift.proof,KHCechDDeg.full,ReductionComplex.proof,first common step,90 138
+55,10,53,FibreSectionLift.proof,KHCechDDeg.full,ZeroCocycleSection.proof,first common step,90 138
+55,10,54,FibreSectionLift.proof,KHCechDDeg.full,SecCochReduce.proof,first common step,90 138
+55,37,38,FibreSectionLift.proof,KHTheoremS.proof,QuotPartGraded.proof,first common step,90 138
+55,37,52,FibreSectionLift.proof,KHTheoremS.proof,ReductionComplex.proof,first common step,90 138
+55,37,53,FibreSectionLift.proof,KHTheoremS.proof,ZeroCocycleSection.proof,first common step,90 138
+55,37,54,FibreSectionLift.proof,KHTheoremS.proof,SecCochReduce.proof,first common step,90 138
+55,38,52,FibreSectionLift.proof,QuotPartGraded.proof,ReductionComplex.proof,first common step,90 138
+55,38,53,FibreSectionLift.proof,QuotPartGraded.proof,ZeroCocycleSection.proof,first common step,90 138
+55,38,54,FibreSectionLift.proof,QuotPartGraded.proof,SecCochReduce.proof,first common step,90 138
+55,52,53,FibreSectionLift.proof,ReductionComplex.proof,ZeroCocycleSection.proof,first common step,90 138
+55,52,54,FibreSectionLift.proof,ReductionComplex.proof,SecCochReduce.proof,first common step,90 138
+55,53,54,FibreSectionLift.proof,ZeroCocycleSection.proof,SecCochReduce.proof,first common step,90 138
+57,51,55,LiftAtPrime.proof,GeneratedPow.proof,FibreSectionLift.proof,first common step,90 138
+57,51,56,LiftAtPrime.proof,GeneratedPow.proof,FibreRelLift.proof,first common step,90 138
+57,55,56,LiftAtPrime.proof,FibreSectionLift.proof,FibreRelLift.proof,first common step,90 138
+59,50,57,LiftModel.proof,LiftSpread.proof,LiftAtPrime.proof,first common step,90 138
+59,50,58,LiftModel.proof,LiftSpread.proof,LiftBirationalAmple.full,first common step,90 138
+59,57,58,LiftModel.proof,LiftAtPrime.proof,LiftBirationalAmple.full,first common step,90 138
+63,60,61,LiftBlockDatum.proof,ResVolume.proof,LiftGraphPoints.proof,first common step,90 138
+63,60,62,LiftBlockDatum.proof,ResVolume.proof,AutoClose.Targets_LiftGraphMetric,first common step,90 138
+63,61,62,LiftBlockDatum.proof,LiftGraphPoints.proof,AutoClose.Targets_LiftGraphMetric,first common step,90 138
+68,66,67,PowerBlockTop.proof,IsomInvariance.proof,AddBlockIsometric.proof,first common step,90 138 176 180
+70,63,68,LiftCountAlongMultiples.proof,LiftBlockDatum.proof,PowerBlockTop.proof,first common step,90 138
+70,63,69,LiftCountAlongMultiples.proof,LiftBlockDatum.proof,SupBoundCount.full,first common step,90 138
+70,68,69,LiftCountAlongMultiples.proof,PowerBlockTop.proof,SupBoundCount.full,first common step,90 138
+71,59,70,AmpleCountAlongMultiples.proofAmple,LiftModel.proof,LiftCountAlongMultiples.proof,first common step,90 138
+73,7,49,NefBigCountAlongMultiples.proof,NefAmpleGeneric.proof,G2.proof,one supplies the other,90 138
+73,7,71,NefBigCountAlongMultiples.proof,NefAmpleGeneric.proof,AmpleCountAlongMultiples.proofAmple,first common step,90 138
+73,7,72,NefBigCountAlongMultiples.proof,NefAmpleGeneric.proof,GenDegGeomDeg.proof,first common step,90 138
+73,49,71,NefBigCountAlongMultiples.proof,G2.proof,AmpleCountAlongMultiples.proofAmple,first common step,90 138
+73,49,72,NefBigCountAlongMultiples.proof,G2.proof,GenDegGeomDeg.proof,first common step,90 138
+73,71,72,NefBigCountAlongMultiples.proof,AmpleCountAlongMultiples.proofAmple,GenDegGeomDeg.proof,first common step,90 138
+78,76,77,NefPlusAmpleDegree.proof,KleimanNefF.proof,GenDegAmple.full,first common step,90 138
+86,81,85,ShiftVolumeBound.of_ais,ShiftSectionSeparation.proof,SeparatedSmallCount.proof,first common step,90 138
+89,74,79,ArithmeticVolumeDegreeZero.proof,AmpleCountAlongMultiples.statementB,ShiftNefBig.proof,first common step,90 138
+89,74,86,ArithmeticVolumeDegreeZero.proof,AmpleCountAlongMultiples.statementB,ShiftVolumeBound.of_ais,first common step,90 138
+89,74,87,ArithmeticVolumeDegreeZero.proof,AmpleCountAlongMultiples.statementB,ShiftIntersectionPolynomial.full,first common step,90 138
+89,74,88,ArithmeticVolumeDegreeZero.proof,AmpleCountAlongMultiples.statementB,ShiftDegreePolynomial.full,first common step,90 138
+89,79,86,ArithmeticVolumeDegreeZero.proof,ShiftNefBig.proof,ShiftVolumeBound.of_ais,first common step,90 138
+89,79,87,ArithmeticVolumeDegreeZero.proof,ShiftNefBig.proof,ShiftIntersectionPolynomial.full,first common step,90 138
+89,79,88,ArithmeticVolumeDegreeZero.proof,ShiftNefBig.proof,ShiftDegreePolynomial.full,first common step,90 138
+89,86,87,ArithmeticVolumeDegreeZero.proof,ShiftVolumeBound.of_ais,ShiftIntersectionPolynomial.full,first common step,90 138
+89,86,88,ArithmeticVolumeDegreeZero.proof,ShiftVolumeBound.of_ais,ShiftDegreePolynomial.full,first common step,90 138
+89,87,88,ArithmeticVolumeDegreeZero.proof,ShiftIntersectionPolynomial.full,ShiftDegreePolynomial.full,first common step,90 138
+90,74,89,ArithmeticVolumeBig.proof,AmpleCountAlongMultiples.statementB,ArithmeticVolumeDegreeZero.proof,one supplies the other,90 138
+95,93,94,CurveVertPointChart.proof,CurveRingFinite.proof,CurveClosedPointChart.proof,first common step,119 138
+97,93,94,CurveVertPointSurj.proof,CurveRingFinite.proof,CurveClosedPointChart.proof,first common step,119 138
+99,95,98,CurveVertPointMultChart.proof,CurveVertPointChart.proof,CurveVertPointNagata.proof,one supplies the other,119 138
+101,95,96,CurveVertPointLength.proof,CurveVertPointChart.proof,CurveVertPointInj.proof,one supplies the other,119 138
+101,95,97,CurveVertPointLength.proof,CurveVertPointChart.proof,CurveVertPointSurj.proof,first common step,119 138
+101,95,99,CurveVertPointLength.proof,CurveVertPointChart.proof,CurveVertPointMultChart.proof,one supplies the other,119 138
+101,95,100,CurveVertPointLength.proof,CurveVertPointChart.proof,CurveSectionQuotLocal.proof,first common step,119 138
+101,96,97,CurveVertPointLength.proof,CurveVertPointInj.proof,CurveVertPointSurj.proof,first common step,119 138
+101,96,99,CurveVertPointLength.proof,CurveVertPointInj.proof,CurveVertPointMultChart.proof,first common step,119 138
+101,96,100,CurveVertPointLength.proof,CurveVertPointInj.proof,CurveSectionQuotLocal.proof,first common step,119 138
+101,97,99,CurveVertPointLength.proof,CurveVertPointSurj.proof,CurveVertPointMultChart.proof,first common step,119 138
+101,97,100,CurveVertPointLength.proof,CurveVertPointSurj.proof,CurveSectionQuotLocal.proof,first common step,119 138
+101,99,100,CurveVertPointLength.proof,CurveVertPointMultChart.proof,CurveSectionQuotLocal.proof,first common step,119 138
+103,92,101,CurveVertIndex.proof,CurveSectionQuotFinite.proof,CurveVertPointLength.proof,first common step,119 138
+103,92,102,CurveVertIndex.proof,CurveSectionQuotFinite.proof,CurveVertPointResidue.proof,first common step,119 138
+103,101,102,CurveVertIndex.proof,CurveVertPointLength.proof,CurveVertPointResidue.proof,first common step,119 138
+108,104,105,InvertibleIndexMul.proof,LocalGenFamily.proof,LocallyPrincipalCoprimeField.proof,first common step,119 138
+108,104,106,InvertibleIndexMul.proof,LocalGenFamily.proof,InvertibleProductRep.proof,first common step,119 138
+108,104,107,InvertibleIndexMul.proof,LocalGenFamily.proof,InvertibleIndexCharP.proof,first common step,119 138
+108,105,106,InvertibleIndexMul.proof,LocallyPrincipalCoprimeField.proof,InvertibleProductRep.proof,first common step,119 138
+108,105,107,InvertibleIndexMul.proof,LocallyPrincipalCoprimeField.proof,InvertibleIndexCharP.proof,first common step,119 138
+108,106,107,InvertibleIndexMul.proof,InvertibleProductRep.proof,InvertibleIndexCharP.proof,first common step,119 138
+109,93,94,CurveIndexLinear.proof,CurveRingFinite.proof,CurveClosedPointChart.proof,first common step,119 138
+109,93,108,CurveIndexLinear.proof,CurveRingFinite.proof,InvertibleIndexMul.proof,first common step,119 138
+109,94,108,CurveIndexLinear.proof,CurveClosedPointChart.proof,InvertibleIndexMul.proof,first common step,119 138
+116,84,112,CurveBoxLattice.proof,SectionLatticeFinite.proof,CurveFieldNumber.proof,first common step,119 138
+116,84,113,CurveBoxLattice.proof,SectionLatticeFinite.proof,CurveEmbedOrbit.proof,first common step,119 138
+116,84,114,CurveBoxLattice.proof,SectionLatticeFinite.proof,ChartLatFull.proof,first common step,119 138
+116,84,115,CurveBoxLattice.proof,SectionLatticeFinite.proof,NumberFieldBoxCount.proof_closed,first common step,119 138
+116,112,113,CurveBoxLattice.proof,CurveFieldNumber.proof,CurveEmbedOrbit.proof,first common step,119 138
+116,112,114,CurveBoxLattice.proof,CurveFieldNumber.proof,ChartLatFull.proof,first common step,119 138
+116,112,115,CurveBoxLattice.proof,CurveFieldNumber.proof,NumberFieldBoxCount.proof_closed,first common step,119 138
+116,113,114,CurveBoxLattice.proof,CurveEmbedOrbit.proof,ChartLatFull.proof,first common step,119 138
+116,113,115,CurveBoxLattice.proof,CurveEmbedOrbit.proof,NumberFieldBoxCount.proof_closed,first common step,119 138
+116,114,115,CurveBoxLattice.proof,ChartLatFull.proof,NumberFieldBoxCount.proof_closed,first common step,119 138
+117,110,116,CurveBoxCount.proof,CurveBoxSmall.proof,CurveBoxLattice.proof,first common step,119 138
+118,91,103,CurveCountLower.proof,CurveDegreeVert.proof,CurveVertIndex.proof,first common step,119
+118,91,109,CurveCountLower.proof,CurveDegreeVert.proof,CurveIndexLinear.proof,first common step,119
+118,91,117,CurveCountLower.proof,CurveDegreeVert.proof,CurveBoxCount.proof,first common step,119
+118,103,109,CurveCountLower.proof,CurveVertIndex.proof,CurveIndexLinear.proof,first common step,119
+118,103,117,CurveCountLower.proof,CurveVertIndex.proof,CurveBoxCount.proof,first common step,119
+118,109,117,CurveCountLower.proof,CurveIndexLinear.proof,CurveBoxCount.proof,first common step,119
+122,120,121,MixedKleimanLow.proof,IntegralAgainstPositive.full,KleimanNef.proof,first common step,138
+126,90,125,G4.proof,ArithmeticVolumeBig.proof,ConstantShift.full,first common step,138
+127,91,103,CurveSmallCountLower.proof,CurveDegreeVert.proof,CurveVertIndex.proof,first common step,138
+127,91,109,CurveSmallCountLower.proof,CurveDegreeVert.proof,CurveIndexLinear.proof,first common step,138
+127,91,117,CurveSmallCountLower.proof,CurveDegreeVert.proof,CurveBoxCount.proof,first common step,138
+127,103,109,CurveSmallCountLower.proof,CurveVertIndex.proof,CurveIndexLinear.proof,first common step,138
+127,103,117,CurveSmallCountLower.proof,CurveVertIndex.proof,CurveBoxCount.proof,first common step,138
+127,109,117,CurveSmallCountLower.proof,CurveIndexLinear.proof,CurveBoxCount.proof,first common step,138
+130,78,126,SmallSectionMixed.proof,NefPlusAmpleDegree.proof,G4.proof,one supplies the other,138
+130,78,129,SmallSectionMixed.proof,NefPlusAmpleDegree.proof,ArithmeticVolumeDimensionOne.proof,first common step,138
+130,126,129,SmallSectionMixed.proof,G4.proof,ArithmeticVolumeDimensionOne.proof,first common step,138
+131,65,120,MixedSectionStep.proof,RatR.proof,IntegralAgainstPositive.full,first common step,138
+131,65,121,MixedSectionStep.proof,RatR.proof,KleimanNef.proof,first common step,138
+131,65,124,MixedSectionStep.proof,RatR.proof,ZCombExpand.full,first common step,138
+131,65,130,MixedSectionStep.proof,RatR.proof,SmallSectionMixed.proof,one supplies the other,138
+131,120,121,MixedSectionStep.proof,IntegralAgainstPositive.full,KleimanNef.proof,first common step,138
+131,120,124,MixedSectionStep.proof,IntegralAgainstPositive.full,ZCombExpand.full,first common step,138
+131,120,130,MixedSectionStep.proof,IntegralAgainstPositive.full,SmallSectionMixed.proof,first common step,138
+131,121,124,MixedSectionStep.proof,KleimanNef.proof,ZCombExpand.full,first common step,138
+131,121,130,MixedSectionStep.proof,KleimanNef.proof,SmallSectionMixed.proof,first common step,138
+131,124,130,MixedSectionStep.proof,ZCombExpand.full,SmallSectionMixed.proof,first common step,138
+136,123,124,MixedKleimanTop.proof,ScaledFSHProps.proof,ZCombExpand.full,first common step,138
+136,123,131,MixedKleimanTop.proof,ScaledFSHProps.proof,MixedSectionStep.proof,first common step,138
+136,123,134,MixedKleimanTop.proof,ScaledFSHProps.proof,ScaledFSTopPos.proof,first common step,138
+136,123,135,MixedKleimanTop.proof,ScaledFSHProps.proof,MixedTopAlgebra.full,first common step,138
+136,124,131,MixedKleimanTop.proof,ZCombExpand.full,MixedSectionStep.proof,one supplies the other,138
+136,124,134,MixedKleimanTop.proof,ZCombExpand.full,ScaledFSTopPos.proof,first common step,138
+136,124,135,MixedKleimanTop.proof,ZCombExpand.full,MixedTopAlgebra.full,first common step,138
+136,131,134,MixedKleimanTop.proof,MixedSectionStep.proof,ScaledFSTopPos.proof,first common step,138
+136,131,135,MixedKleimanTop.proof,MixedSectionStep.proof,MixedTopAlgebra.full,first common step,138
+136,134,135,MixedKleimanTop.proof,ScaledFSTopPos.proof,MixedTopAlgebra.full,first common step,138
+137,122,136,MixedKleiman.proof,MixedKleimanLow.proof,MixedKleimanTop.proof,first common step,138
+143,141,142,ComplexFormsOnPoints.proof,PrimeComplexRadical.proof,ComplexMinimalPrimesContract.proof,first common step,176 180
+145,143,144,RealFormsOnPoints.proof,ComplexFormsOnPoints.proof,IndependentModBaseChange.proof,first common step,176 180
+148,3,140,SectionL2Lattice.proof,SectionSupBound.proof,SectionPointValue.proof,first common step,176 180
+148,3,145,SectionL2Lattice.proof,SectionSupBound.proof,RealFormsOnPoints.proof,first common step,176 180
+148,3,146,SectionL2Lattice.proof,SectionSupBound.proof,L2GramLattice.proof,first common step,176 180
+148,3,147,SectionL2Lattice.proof,SectionSupBound.proof,NmSectionsRankBound.full,first common step,176 180
+148,140,145,SectionL2Lattice.proof,SectionPointValue.proof,RealFormsOnPoints.proof,first common step,176 180
+148,140,146,SectionL2Lattice.proof,SectionPointValue.proof,L2GramLattice.proof,first common step,176 180
+148,140,147,SectionL2Lattice.proof,SectionPointValue.proof,NmSectionsRankBound.full,first common step,176 180
+148,145,146,SectionL2Lattice.proof,RealFormsOnPoints.proof,L2GramLattice.proof,first common step,176 180
+148,145,147,SectionL2Lattice.proof,RealFormsOnPoints.proof,NmSectionsRankBound.full,first common step,176 180
+148,146,147,SectionL2Lattice.proof,L2GramLattice.proof,NmSectionsRankBound.full,first common step,176 180
+150,84,149,SectionRingFinite.proof,SectionLatticeFinite.proof,SectionSpanStep.full,first common step,176 180
+154,75,152,GeneratedNefGeneric.proof,GeneratedProductNonneg.full,GenOnFibres.full,first common step,176 180
+154,75,153,GeneratedNefGeneric.proof,GeneratedProductNonneg.full,GeneratedRestrict.full,first common step,176 180
+154,152,153,GeneratedNefGeneric.proof,GenOnFibres.full,GeneratedRestrict.full,first common step,176 180
+155,2,154,PowerHeightsirational.proof,ChartDenominator.proof,GeneratedNefGeneric.proof,first common step,176 180
+162,158,159,SectionNormSqExtension.proof,LeviLogFlat.proof,LeviHolPerturb.proof,first common step,176 180
+162,158,160,SectionNormSqExtension.proof,LeviLogFlat.proof,LeviCompHol.proof,first common step,176 180
+162,158,161,SectionNormSqExtension.proof,LeviLogFlat.proof,LeviFSInvariant.proof,first common step,176 180
+162,159,160,SectionNormSqExtension.proof,LeviHolPerturb.proof,LeviCompHol.proof,first common step,176 180
+162,159,161,SectionNormSqExtension.proof,LeviHolPerturb.proof,LeviFSInvariant.proof,first common step,176 180
+162,160,161,SectionNormSqExtension.proof,LeviCompHol.proof,LeviFSInvariant.proof,first common step,176 180
+165,140,164,PowerBlockPointNorm.proof,SectionPointValue.proof,LocalRep.full,first common step,176 180
+167,141,142,PrimeZariskiDense.proof,PrimeComplexRadical.proof,ComplexMinimalPrimesContract.proof,also via an input,176 180
+167,141,143,PrimeZariskiDense.proof,PrimeComplexRadical.proof,ComplexFormsOnPoints.proof,one supplies the other,176 180
+167,142,143,PrimeZariskiDense.proof,ComplexMinimalPrimesContract.proof,ComplexFormsOnPoints.proof,one supplies the other,176 180
+168,165,166,PowerBlockMeasure.proof,PowerBlockPointNorm.proof,PowerBlockOldPartSurj.proof,first common step,176 180
+168,165,167,PowerBlockMeasure.proof,PowerBlockPointNorm.proof,PrimeZariskiDense.proof,first common step,176 180
+168,166,167,PowerBlockMeasure.proof,PowerBlockOldPartSurj.proof,PrimeZariskiDense.proof,first common step,176 180
+169,60,151,PowerBlockDatum.proof,ResVolume.proof,PowerBlockVeronese.proof,first common step,176 180
+169,60,155,PowerBlockDatum.proof,ResVolume.proof,PowerHeightsirational.proof,first common step,176 180
+169,60,157,PowerBlockDatum.proof,ResVolume.proof,PowerBlockArith.proof,first common step,176 180
+169,60,163,PowerBlockDatum.proof,ResVolume.proof,PowerBlockMetric.proof,first common step,176 180
+169,60,168,PowerBlockDatum.proof,ResVolume.proof,PowerBlockMeasure.proof,first common step,176 180
+169,151,155,PowerBlockDatum.proof,PowerBlockVeronese.proof,PowerHeightsirational.proof,first common step,176 180
+169,151,157,PowerBlockDatum.proof,PowerBlockVeronese.proof,PowerBlockArith.proof,first common step,176 180
+169,151,163,PowerBlockDatum.proof,PowerBlockVeronese.proof,PowerBlockMetric.proof,first common step,176 180
+169,151,168,PowerBlockDatum.proof,PowerBlockVeronese.proof,PowerBlockMeasure.proof,first common step,176 180
+169,155,157,PowerBlockDatum.proof,PowerHeightsirational.proof,PowerBlockArith.proof,first common step,176 180
+169,155,163,PowerBlockDatum.proof,PowerHeightsirational.proof,PowerBlockMetric.proof,first common step,176 180
+169,155,168,PowerBlockDatum.proof,PowerHeightsirational.proof,PowerBlockMeasure.proof,first common step,176 180
+169,157,163,PowerBlockDatum.proof,PowerBlockArith.proof,PowerBlockMetric.proof,first common step,176 180
+169,157,168,PowerBlockDatum.proof,PowerBlockArith.proof,PowerBlockMeasure.proof,first common step,176 180
+169,163,168,PowerBlockDatum.proof,PowerBlockMetric.proof,PowerBlockMeasure.proof,first common step,176 180
+171,68,169,TensorPowerL2Degree.proof,PowerBlockTop.proof,PowerBlockDatum.proof,first common step,176 180
+171,68,170,TensorPowerL2Degree.proof,PowerBlockTop.proof,BlockChiCovolume.proof,first common step,176 180
+171,169,170,TensorPowerL2Degree.proof,PowerBlockDatum.proof,BlockChiCovolume.proof,first common step,176 180
+172,148,171,EuclideanSectionsPower.proof,SectionL2Lattice.proof,TensorPowerL2Degree.proof,first common step,176 180
+175,139,172,EuclideanSections.proof,SuccessiveMinimaSpan.full,EuclideanSectionsPower.proof,first common step,176 180
+175,139,173,EuclideanSections.proof,SuccessiveMinimaSpan.full,SmallSectionsNonzero.proof,first common step,176 180
+175,139,174,EuclideanSections.proof,SuccessiveMinimaSpan.full,SublatticeDegree.full,first common step,176 180
+175,172,173,EuclideanSections.proof,EuclideanSectionsPower.proof,SmallSectionsNonzero.proof,first common step,176 180
+175,172,174,EuclideanSections.proof,EuclideanSectionsPower.proof,SublatticeDegree.full,first common step,176 180
+175,173,174,EuclideanSections.proof,SmallSectionsNonzero.proof,SublatticeDegree.full,first common step,176 180
+176,139,175,G7.proof,SuccessiveMinimaSpan.full,EuclideanSections.proof,one supplies the other,176 180
+179,83,176,UpperNormalisation.proof,Conductor.proof,G7.proof,one supplies the other,180
+180,177,178,ArithmeticVolumeNef.proof,MonomialShift.proof,PerturbMonomial.full,first common step,180
+180,177,179,ArithmeticVolumeNef.proof,MonomialShift.proof,UpperNormalisation.proof,first common step,180
+180,178,179,ArithmeticVolumeNef.proof,PerturbMonomial.full,UpperNormalisation.proof,first common step,180
