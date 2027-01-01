@@ -1,0 +1,7 @@
+caller,target,bits,caller_name,target_name
+145496,145416,2,GlobalTheory.Fc.goal_of_shape_of_hyps,GlobalTheory.Fc.HypsAlt.hEx
+145496,145463,2,GlobalTheory.Fc.goal_of_shape_of_hyps,GlobalTheory.Fc.HypsAlt.rRows
+145496,142110,3,GlobalTheory.Fc.goal_of_shape_of_hyps,GlobalTheory.Fc.DefiniteSideCondition
+145497,145496,2,GlobalTheory.Fc.forall_goal_of_shape_of_hyps,GlobalTheory.Fc.goal_of_shape_of_hyps
+245508,145497,2,UpperTheory.Top.zero_free_all_of_green_v_win,GlobalTheory.Fc.forall_goal_of_shape_of_hyps
+245508,237846,2,UpperTheory.Top.zero_free_all_of_green_v_win,UpperTheory.Top.shape_closed_link_n_of_green

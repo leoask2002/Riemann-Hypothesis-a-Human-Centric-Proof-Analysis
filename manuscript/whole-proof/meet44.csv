@@ -1,0 +1,55 @@
+meeting,caller,observation
+1166363,finite_nonempty_maximal,Moduli nonemptiness supplies the nonempty model.
+1167278,exists_cover,Extract resolution before the cover argument.
+1169395,reference_geometry_holomorphic_inverse,Local inversion uses the projected geometric inputs.
+1169846,locPer,Pass the compatibility component to the period argument.
+1169944,exists_fibreLat_rank,Use the moduli input in obtaining the fibre rank.
+1169992,frameVals,Extract resolution and also transmit Given.
+1170477,baseUnifEx2_of,Take the moduli component for uniformisation.
+1170572,side,Extract resolution and send the remaining package intact.
+1170581,gap_polynomial_positive,Uniformisation and the projected inputs give the antisymmetric polynomial.
+1170601,exists_eff,Apply nefness to the resulting system.
+1170729,comp_data,Take resolution and retain the full hypothesis for the models.
+1174365,global_model_real_tower_smooth,Resolution and the sandwich inequality precede the level argument which uses nefness.
+1177752,tower_good_of_sandwich_split,Pass the slope bound to flag height and use the same intersection system for both tower conclusions.
+1178948,sq_of,Instantiate the comparison on the two tied data.
+1179989,t_c_bm_exists_period,Take the moduli component for periods.
+1180005,t_c_bm_exists_immersion,Use the same component for the immersion.
+1180017,baseMetricExists_of_given,Split off the second Part I condition and use the whole package elsewhere.
+1180306,tie_of,Construct an arithmetic boundary model and pull the cover back.
+1180307,good_tower_antisymmetry_of,Pass antisymmetry and agreement to the square argument with the same comparison.
+1181273,goodOrigin_linked,Discard the comparison premise. Convergence and the link use one system.
+1181631,propA_of_goodOrigin,Convergence enters the vector bundle argument together with pair comparison.
+1182015,exists_norms,"Take Part I, resolution and GAGA and retain Given in the period call."
+1182365,periodOf,Extract the moduli component for periods.
+1184111,exists_geo,Project resolution before the geometric existence argument.
+1184208,volEq_of,Agreement and proportionality are supplied to a further premise.
+1184289,onePiece,Project resolution from the conjunction.
+1184747,degPush_of,Only proportionality of the three positional inputs survives. Apply both test and projection identities.
+1184955,exists_isWeightAt,Take resolution and also pass the packet.
+1185161,exists_unif_of_interior,Use resolution and the full hypothesis in the interior argument.
+1187058,arLim_exists_eq,Use the local metric component twice for convergence.
+1187125,muMass,The measure limit needs the weak system. The generic degree call receives the full one.
+1187410,tie_of,Local metrics and convergence enter distinct steps. Two positional inputs are skipped.
+1187467,common,Take Hodge–Tate and retain the whole package for a later call.
+1187585,testPoly_eq_slX,Use the measure limit and the projection formula before the fibre integral identity.
+1188032,base_setting_of_good_origin,The nine geometric conditions and the relayed intersection argument enter the final estimate.
+1190302,volumeTheoremX_of_inputs,Extract two minima bounds and the two extreme Zhang components. The local metric and degree components enter PropF. Other clauses can still travel within Given.
+1190663,height_comparison_global_model,Extract and use the slope inequality. Keep Given for the integral point.
+1190685,flat_point_of_principal_sign,"Take the two early inputs, resolution and GAGA."
+1190795,integral_point_extends_compact,Use resolution and the initial components in extending the point.
+1191350,hodge_comp_cover_cm_signs,The transferred nef degree is needed for reindexing.
+1191356,intersection_degree_lower,The upper estimate enters the lower bound argument.
+1195351,goodTower_and_volume,Existence and volume are separate conjuncts. Comparison is an argument to the volume construction.
+1195353,goodTower_volume_of_reduced,Construct Given and relay it. The pair comparison is built from the comparison statement.
+1195361,good_tower_volume_theorem_bis,Unpack the output of given_of_use. The slope field is dropped and the other three are relayed.
+1195404,vs_tower,Pass full intersection to the volume assertion before selecting its conclusions.
+1195806,exists_small_basis,Coefficient limits and a nef section are distinct applications.
+1195831,nefCount,Take degree alone from the metric package. The unnamed full-system proof is ignored.
+1196256,growth_le_vol_deg,Specialise real tower nefness and compute the two geometric degrees.
+1197022,lieEig_basis_rf,Extract semiabelian extension for the eigenbasis.
+1197217,integral_frame_over_cdvr,Use the same extension input for an integral frame.
+1197376,top_meanAll,Open an arithmetic system and reuse it in the level and height calls.
+1197392,vs_laws,Take the two initial numerical inputs.
+1197420,deepStR_of_volume,Pass volume to the laws bound and obtain good parameters separately.
+1197421,deepStR_of_use,Isolate the birational formula from HS and retain Given and both outputs of the tower theorem.

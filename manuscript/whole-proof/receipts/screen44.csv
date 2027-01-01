@@ -1,0 +1,7 @@
+reason,stage,total,neither,one,both
+equal,before,9147,8955,0,192
+equal,after,9147,7394,44,1709
+contained,before,1829,1056,645,128
+contained,after,1829,269,387,1173
+covered,before,449,295,127,27
+covered,after,449,0,0,449

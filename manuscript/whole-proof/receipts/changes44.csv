@@ -1,0 +1,9 @@
+source,id,scope,grade,application
+blocks44-uses.csv#L2,G31,trace calculation,C,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/196810/source0.tex#L277-L310
+blocks44-uses.csv#L3,G31,unsuccessful theta comparison,U,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/121596/source0.tex#L580-L600
+wider44-uses.csv#L2,G28,wider denominator rule,W,https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean#L228-L276
+wider44-uses.csv#L3,G28,wider denominator rule,C,https://github.com/sagemath/sage/blob/6187d261eca3c980e575b53d1a31f580ba8cfdfd/src/sage/schemes/hyperelliptic_curves/hypellfrob/hypellfrob.cpp#L490-L566
+wider44-uses.csv#L4,C09,wider minimal type,W,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/179088/source0.tex#L707-L709
+bodies44-uses.csv#L2,1145677,additional balanced theta product,W,https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/162292/source0.tex#L2073-L2086
+minor44-uses.csv#L2,B44-143,two-degree rescaling,W,https://github.com/stacks/stacks-project/blob/71a3f612448e3144462aca60e5b8868469d1265c/resolve.tex#L3409-L3431
+minor44-uses.csv#L3,B44-143,two-degree rescaling,C,https://github.com/stacks/stacks-project/blob/71a3f612448e3144462aca60e5b8868469d1265c/more-algebra.tex#L34404-L34411
