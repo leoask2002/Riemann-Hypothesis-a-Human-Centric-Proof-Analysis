@@ -1,0 +1,121 @@
+144635	142799	context	22	22	An inferred Nonempty instance supplies a word for each chosen host in the core witness.
+144635	144632	host_index_equality	17	20	Injectivity identifies the preimage s with t in the forward direction of the finset equality hTT.
+144635	144634	cyclic_membership	25	26	After t2 exhibits s as a digit the subgroup lemma proves the last core condition.
+144636	144629	window_inequality	30	30	The Artin input theorem applies the family core implication at level Λ.
+144636	144635	window_inequality	30	30	The chain to core implication fills the family premise of the same application.
+203034	203028	first_key_order	224	224	kS_ord proves the first conjunct for the S key.
+203034	203033	successor_key_order	224	224	kW_ord at c.succ proves the indexed W key conjunct.
+245508	145339	zero_free_all	14	15	The outer theorem takes TopG and the family of character hosts at parameter 3/2.
+245508	145497	top_goal	15	15	The shape elimination theorem uses the unpacked hypotheses to derive TopG.
+245508	237846	top_goal	15	15	The Green hypothesis supplies the closed LinkN shape for this elimination.
+245508	245507	zero_free_all	14	15	The function of ψ supplies the host premise directly to the outer zero free theorem.
+245509	142662	extend_to_every_character	18	18	The imprimitive extension takes ZeroFreeAll to the every character conclusion.
+245509	245508	extend_to_every_character	18	18	The Green and window theorem supplies the sole ZeroFreeAll premise of this extension.
+967884	181034	restriction_form	602	602	The factorial unit decomposition at D is the first premise of restForm_of_oplus.
+967884	202453	paired_lifts	599	602	The Witt identity projection, raw tail and form yield RestPairLift under hA.
+967884	203004	restriction_form	602	602	This application combines the factorial decomposition and RestOPlus into RestForm.
+967884	203006	restriction_form	602	602	RestOPlus is the second premise of the form calculation.
+967884	203009	raw_tail	600	601	The two identity bounds and RestAsmRT produce RestRawTail1.
+967884	203019	coarse_bound_at_identity	600	600	The third key theorem turns the coarse order bound into a bound at the identity.
+967884	203034	coarse_bound_at_identity	600	600	key3Ord fills the coarse order premise of third_key_of_order.
+967884	203037	local_bound_at_identity	600	600	The local fourth theorem converts the local order bound to a bound at the identity.
+967884	203044	local_order	600	600	loc4Ord_of converts divisibility into LocalOrderBound.
+967884	203052	local_divisibility	600	600	loc4Div_of takes the residue bound to LocalDivisibilityBound.
+967884	203070	local_divisibility	600	600	loc4Res supplies the residue premise for the divisibility calculation.
+967884	203290	raw_tail_assumptions	601	601	The three interfaces and hA give RestAsmRT for the raw tail.
+967884	203777	raw_tail_assumptions	601	601	RestCols fills the columns premise of the three interface theorem.
+967884	204107	raw_tail_assumptions	601	601	RestPre fills the preliminary premise of the three interface theorem.
+967884	204179	t_core	601	601	The segment core yields the RestTCore interface.
+967884	204357	segment_core	601	601	The numerical core is converted into RestSegCore.
+967884	967872	tensor_closure	598	602	The outer theorem takes the conditional lift proof to ExtendedClosedForm D.
+967884	967883	segment_core	601	601	The threshold theorem supplies RestNumCore to the segment core conversion.
+967885	179279	combined_weight	635	635	The integral form gives the admissible weight premise for instanceClauseEight.
+967885	190547	dual_inclusion	622	622	The dual height inclusion theorem fills hyperDualInclusion.
+967885	190578	perfect_pairing	623	623	The perfectness theorem fills tBePerfect.
+967885	190629	lp_one	626	626	The LPOneEvery result fills tLPOneEvery.
+967885	190798	flat_top	619	619	FlatTop fills tFlatTop.
+967885	190799	lattice_basis	621	621	The dual height basis theorem fills hyperLatticeBasis.
+967885	190803	span	624	624	The spanning result fills tHLSpans.
+967885	191674	test_side	625	625	The test side theorem fills tTestSide.
+967885	191726	witt_identity	618	618	The Witt identity fills lWitt.
+967885	191849	weyl_v	617	617	The WeylV theorem fills lWeylV.
+967885	192968	signature_matching	629	629	Archimedean signature matching fills tKP1.
+967885	193070	eventual_positivity	633	633	Eventual positivity proves thresholdClauseOne.
+967885	193111	eventual_exponent_bound	634	634	The eventual exponent bound proves thresholdClauseThree.
+967885	193133	combined_weight	635	635	The nested set theorem takes the two premises to adm8 D X for instanceClauseEight.
+967885	193140	combined_weight	635	635	The saturated lower set span is the second premise of the same weight calculation.
+967885	195611	second_part	612	612	Theorem I supplies SecondPartClosed for p13B.
+967885	200469	metric_integrality	613	613	Theorem A provides integrality from the metric for p13A.
+967885	204375	branching_dimension	615	615	The GL branching dimension theorem proves windowClauseTwo.
+967885	204376	dual_weight	616	616	Dual weight admissibility proves windowClauseThree.
+967885	204377	flat_hh	620	620	FlatHH fills tFlatHH.
+967885	204379	cartan_domain	627	627	The domain theorem fills tCartanDomain.
+967885	204424	cartan_onto	628	628	Surjectivity fills tCartanOnto.
+967885	204533	saturated_restriction	630	630	Saturated restriction fills tKP2.
+967885	204657	restriction_dimension	631	631	The dimension bound for restriction fills tKP3.
+967885	204736	residue_transfer	632	632	The residue division transfer fills tRES.
+967885	967884	tensor_form	614	614	The extended closed form for the tensor fills p15.
+967886	192921	threshold_functions	640	640	The threshold theorem gives uniform functions from the projector tools and Loc8All.
+967886	967857	threshold_functions	640	640	The projector tools are the first argument of the threshold theorem.
+967886	967885	threshold_functions	640	640	The assembled Loc8All record is the second argument of the threshold theorem.
+967888	145462	window_closure	42	42	Closed.imp transfers the assembled conjunction to the weight vector conclusion.
+967888	171681	add_signs	41	41	The first Closed.and pairs the first theorem with the signs, then the operator recurs for the log bound.
+967888	191874	first_theorem_closure	41	41	The first theorem in closed form specializes the range thresholds to the universal class.
+967888	204739	add_signs	41	41	The signs supply the right side of the first Closed.and.
+967888	204748	add_log_bound	41	42	The second Closed.and appends the family window logarithmic estimate.
+967888	967886	first_theorem_closure	41	41	The absolute range result supplies the threshold functions directly to first_theorem_closed_form.
+967888	967887	window_closure	42	42	w_of is the pointwise implication transforming the three closed inputs into weight vector existence.
+967956	245417	small_prime	33	33	PrimesRel is the premise for the proof hS of SmallPrimeOne.
+967956	967405	small_prime	33	33	The conversion of PrimesRel proves hS.
+967956	967610	object_existence	34	34	LevelPrime and the recursive witness hR hM yield the object assertion hO.
+967956	967631	object_existence	34	34	The second projection provides LevelPrime in the application yielding hO.
+967956	967797	window_host	35	35	The host theorem combines the quantitative host, object condition and window closure into hW.
+967956	967855	window_host	35	35	The upgraded host from hS and hH fills the HostExQW premise for hW.
+967956	967856	window_host	35	35	The weakening of hO supplies ObjC in the construction of hW.
+967956	967889	window_host	35	35	Window closure fills the last premise of hostWW.
+967956	967924	design_choices	36	36	The design theorem applies to the kit to give the required family choices.
+967956	967955	design_choices	36	36	The kit from hW and hO directly supplies the final argument of designS.
+968118	355349	strengthen_second_condition	24	24	The eventuality conversion on r supplies the large base premise for d'.
+968118	621602	weaken_selection	18	19	Monotonicity weakens the selection predicate to True to obtain hs.
+968118	967387	extract_large_row	16	16	RowL elimination extracts R, its large base condition and the two premises for ordinary row elimination.
+968118	967399	weaken_selection	18	19	The canonical pick proof supplies the input selection for monotonicity.
+968118	967400	extract_selection_data	17	17	Ordinary row elimination extracts E, the eventual condition and hH.
+968118	967956	design_existence	22	28	recS reduces the design existence conjunct to a recursive existence proof under MinkDiv.
+968118	967957	strengthen_second_condition	24	24	The large base theorem proves d' for the strengthened slot sAnd.
+968118	968114	recursive_existence	25	28	The membership theorem gives h with a positivity guard which e removes to complete the premise of recS.
+968118	968116	duties_and_stability	20	20	Membership supplies the seven duties and stability conjunct.
+968118	968117	project_selection	21	21	Projecting hs from the strengthened slot supplies the original slot selection conjunct.
+968121	113962	context	19	101	The IsCMField instance on a host is implicit with no named use in the consumer.
+968121	123198	context	19	101	The number field instance for the coefficient field is implicit with no named use in the consumer.
+968121	225344	restrict_class_count	68	68	The first Closed.sub restricts hn4 along s1 to the required class.
+968121	621609	conjoin_rows	23	48	Repeated RowL.and combines the row conditions with the c30 row and rTu into hall.
+968121	621651	lift_genus_row	22	22	The trivial large base property fills the first premise of Row.rowL.
+968121	965833	transfer_design	59	59	The second projection transports design choices from hE into the hEx field.
+968121	967372	lift_genus_row	22	22	Row.rowL combines the large base property with the genus mass row to obtain rTu.
+968121	967384	lift_genus_row	22	22	The genus mass result supplies the cTmin row as the second premise of Row.rowL.
+968121	968118	choose_class	49	51	Applying classSel to hall yields a common class and selection with their witnesses.
+968121	968120	identify_third_class	52	52	The first use projects the forward D3 to W3 implication to prove s3.
+968289	578472	context	41	61	The NeZero instance from primality is implicit with no named use in the consumer.
+968289	620641	onto_and_lower_bound	45	45	The unitary hypotheses supply hOL with surjectivity and the lambda lower bound.
+968289	663479	hypotheses_nonempty	57	61	Wu decay is a direct analytic premise of the final nonemptiness application.
+968289	675682	hypotheses_nonempty	57	61	The TypeP result is a direct row premise of the final nonemptiness application.
+968289	762004	hypotheses_nonempty	57	61	The Siegel Weil specialization supplies RowNGP to the final application.
+968289	779817	initial_open	46	46	The unitary hypotheses yield hO for the dependence parameters before the extension changes.
+968289	780357	extension_transfer	49	50	The stronger extension comparison yields hmono for both linked rows and openness.
+968289	780435	hypotheses_nonempty	57	61	Finite dimensionality of the rows is an immediate premise of the final application.
+968289	826189	third_layer_data	44	44	The geometric Galois result supplies prN and serN for the later linked row.
+968289	862230	hypotheses_nonempty	57	61	The volume ratio at the given Siegel Weil hypothesis supplies the mass ratio premise directly.
+968289	867986	unramified_bundles	43	43	The bundle theorem supplies hP, hMem and hEx for later use.
+968289	912000	norm_link	47	48	The Galois conclusion constructs the linked norm row hNrow at the original parameters.
+968289	967365	collect_all_rows	54	56	The open statements, links and earlier bounds yield hAll for the strengthened parameters.
+968289	968121	hypotheses_nonempty	57	61	The final application combines analytic and mass hypotheses with the membership data and hAll.
+968289	968223	hypotheses_nonempty	57	61	LitThin fills the thin scale premise of the final application.
+968289	968287	hypotheses_nonempty	57	61	The Siegel Weil specialization gives RowMainEqP directly to the final application.
+968289	968288	hypotheses_nonempty	57	61	The genus mass theorem at two supplies the final genus premise.
+1484701	1388518	every_character	11	11	The row implication gives the every character statement from a reciprocity row.
+1484701	1484700	every_character	11	11	The strong local to global theorem supplies that row at the required parameter.
+1484722	1484702	half_plane	16	16	allChi supplies HalfPlane directly and is reused in the two subsequent conjuncts.
+1484722	1484719	strip	16	16	Claim.strip takes allChi to the Strip conjunct.
+1484722	1484721	zeta	16	16	Claim.zeta takes allChi to the Zeta conjunct.
+1484727	1484702	critical_line	13	13	allChi supplies the every character premise for the single critical line argument.
+1484727	1484726	critical_line	13	13	The critical line theorem applies that premise and the local hypotheses to the given primitive character.

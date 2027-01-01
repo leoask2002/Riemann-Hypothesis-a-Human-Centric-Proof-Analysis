@@ -1,0 +1,5 @@
+population,pairs,unrelated,adjacent,longer,max_distance,newly_related,shortened,domination_changed,gained_consumer,now_agree,absent,inflated,delta_rows
+original,4880686,4377527,295490,207669,35,1164,33,13349,10569,13292,60471,29326,14399
+added,6521,5854,487,180,12,0,0,0,0,0,237,29,6521
+expanded,4887207,4383381,295977,207849,35,1164,33,13349,10569,13292,60708,29355,20920
+reviewed,5806,5351,214,241,35,1,0,23,0,23,0,0,23

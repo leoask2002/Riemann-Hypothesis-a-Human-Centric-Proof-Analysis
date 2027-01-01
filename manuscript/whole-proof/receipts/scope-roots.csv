@@ -1,0 +1,13 @@
+universe,root,vertices,named_theorems,nonleaves,children,depth,largest,proper_size
+body,union,1452198,651772,367785,34946,49,1484702,1392457
+body,riemannHypothesis,1452179,651758,367778,1,50,1484703,1452178
+body,riemannZeta_eq_zero_re,1452179,651758,367778,1,50,1484703,1452178
+body,LFunction_ne_zero_of_half_lt_re,1452167,651755,367774,1,49,1484702,1452166
+body,LFunction_eq_zero_re,1452180,651762,367780,31348,50,1484722,1399742
+body,LFunction_eq_zero_re_of_isPrimitive,1452172,651758,367776,1,50,1484727,1452171
+theorem,union,632048,632048,213817,7,48,1484702,632030
+theorem,riemannHypothesis,632034,632034,213810,1,49,1484703,632033
+theorem,riemannZeta_eq_zero_re,632034,632034,213810,1,49,1484703,632033
+theorem,LFunction_ne_zero_of_half_lt_re,632031,632031,213808,1,48,1484702,632030
+theorem,LFunction_eq_zero_re,632038,632038,213812,1,49,1484722,632037
+theorem,LFunction_eq_zero_re_of_isPrimitive,632034,632034,213810,1,49,1484727,632033
