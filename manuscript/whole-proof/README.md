@@ -2,9 +2,13 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## How much does a matching inventory establish?
+
+[Review and replay](environment.md) gives [two earlier applications of the exterior zeta test](j26-second.md), a [signed cost bound on the common family](cost-fifteen.md), [one charge per arithmetic slot](budget-fifteen.md) and [a smaller analytic test family](location.md). Two synthetic graphs satisfy the same public traversal summaries while disagreeing on 52 pairs. The structural queues now contain **345 declarations and 7,390,336 pairs**. The six joint reconstructions and five local reconstructions remain open. [All 34 compatibility tests](receipts/env-junctions.csv) retain their own denominator.
+
 ## Which inputs need to be read together?
 
-[Review and replay](cover.md) isolates **293 input and consumer pairs** at the 36 priority locations. The [new historical tests](wider-audit.md) expose a trade-off between distinct addresses and graded comparisons. [Two lifts](two-lifts.md) recover the full Case I count conditionally. [The period estimate](period-next.md) and [the fixed-power interval](prime-next.md) retain their upstream hypotheses. The structural queues now have **4,527 declarations and 7,394,762 pairs pending**. All five local operations and six overlapping checks remain open.
+[Review and replay](cover.md) isolates **293 input and consumer pairs** at the 36 priority locations. The [new historical tests](wider-audit.md) expose a trade-off between distinct addresses and graded comparisons. [Two lifts](two-lifts.md) recover the full Case I count conditionally. [The period estimate](period-next.md) and [the fixed-power interval](prime-next.md) retain their upstream hypotheses. The structural queues then had **4,527 declarations and 7,394,762 pairs pending**. All five local operations and six overlapping checks remain open.
 
 ## Can the shorter proofs coexist?
 
@@ -58,7 +62,7 @@ The broader source test adds 8,435 scoped declarations and 208,192 archived pair
 | Same 65 across fixed dates | 32 whole, 31 constituent only, 2 trade-off only | 33 lack a whole use. 10 lack a second broad placement. |
 | Reconstruction on the stated inputs | 60 of 65 derived | G08, G13, G14, G17 and G31 open |
 | Other project methods | 197 candidates, provisionally 98 whole and 99 constituent | Dates, precise applications, human provenance and second lineages need source review. |
-| Compatibility | 28 of 34 derived locally. Two search leads are now assigned per check. | J09, J12, J14, J16, J18 and J20 remain open. All 34 lack a completed uniform historical audit of the combined inference. |
+| Compatibility | 28 of 34 derived locally. Two search leads are now assigned per check. | J09, J12, J14, J16, J18 and J20 remain open. The J26 exterior zero exclusion has two earlier applications. The other 33 lack whole matches at their stated tests. |
 | Independence | 47 of 65 have two broad placements by 2019 and 55 across fixed dates. | No audited numerator for independent derivation. |
 | Whole proof | All five structural closures replayed. Two source readings of 25 endpoint declarations and a bounded reading of 17 common declarations. | No defensible total of substantive units or historical coverage percentage. |
 

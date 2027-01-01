@@ -1,0 +1,60 @@
+{
+  "typed_candidate": [
+    638608,
+    3832737,
+    3726309
+  ],
+  "typed_archived": [
+    629782,
+    4063022,
+    3504841
+  ],
+  "missing_nearest": 20,
+  "forbidden": 3,
+  "wrong_explicit": 4,
+  "body_before": 801877,
+  "body_missing": [
+    11901,
+    23260,
+    42824,
+    76580,
+    286073,
+    287829,
+    303544,
+    315061,
+    315062,
+    315063,
+    315064,
+    315065,
+    530522,
+    530529,
+    651008,
+    757127,
+    759817,
+    822238,
+    836542,
+    928188,
+    928191,
+    950899,
+    950901,
+    951181
+  ],
+  "type_promotions": 16,
+  "removal_pool": 1483,
+  "switch_pool": 631142,
+  "both_pool": 3726302,
+  "different_pairs": 52,
+  "different_flags_or_pairs": 460548,
+  "models": [
+    {
+      "removed": 26,
+      "relabeled": 230264,
+      "sha256_c_p_flag": "85fedbea7a484b74bfaa7c9b04d8978b4ce5787d46eaf7187e5d52d755007d3f"
+    },
+    {
+      "removed": 26,
+      "relabeled": 230264,
+      "sha256_c_p_flag": "4ea9aec9f67036ecd48ee67469c70a5ed4c882d927cb01a81aeb5b40996cf46d"
+    }
+  ]
+}

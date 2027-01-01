@@ -1,0 +1,29 @@
+assessment,evidence,role14,n,declarations,pairs
+environment,generated,disconnected,2,1,2
+environment,generated,mutual,2,2,2
+environment,generated,named cover via helpers,1359,0,0
+environment,generated,"named cover, direct",4141,0,0
+environment,generated,order,3,2,3
+environment,generated,via one maximal input,1212,0,0
+environment,generated,via several maximal inputs,981,0,0
+environment,named,"named cover, direct",613184,0,0
+environment,named,via one maximal input,95926,0,0
+environment,named,via several maximal inputs,67776,0,0
+environment,shared_only,missing,7,7,7
+environment,unresolved,missing,1292,1269,1290
+environment,unresolved,order,1,1,1
+environment,unresolved,via one maximal input,123,0,0
+environment,unresolved,via several maximal inputs,29,0,0
+helper,shared_only,disconnected,950,859,950
+helper,shared_only,missing,827,826,827
+helper,shared_only,named cover via helpers,12285,0,0
+helper,shared_only,order,1339,1214,1339
+helper,shared_only,via one maximal input,3863,0,0
+helper,shared_only,via several maximal inputs,1321,0,0
+inferred,unresolved,disconnected,6,5,6
+inferred,unresolved,missing,247,237,247
+inferred,unresolved,order,5,2,5
+inferred,unresolved,via one maximal input,7,0,0
+inferred,unresolved,via several maximal inputs,6,0,0
+location,unresolved,missing,92,90,92
+mixed,unresolved,missing,12,12,12

@@ -1,0 +1,8 @@
+producer,consumer,f,plain,known,best,exact_files,bad_mask,bad_distance,bad_tie,bad_cut,bad_body,explicit,bad_explicit,successor,invalid
+15274,15278,3,3,3,1,true,false,false,false,false,false,2,true,true,false
+46433,15253,3,3,3,1,true,false,false,false,false,false,2,true,true,false
+147103,679976,2,2,2,1,false,false,true,false,false,false,,,false,true
+760896,554318,3,2,3,1,true,false,false,false,false,false,2,true,false,false
+761091,554318,3,2,3,1,true,false,false,false,false,false,2,true,false,false
+1036402,1036606,2,2,2,1,false,false,false,true,false,false,,,false,true
+1036406,1036606,2,2,2,1,false,false,true,false,false,false,,,false,true
