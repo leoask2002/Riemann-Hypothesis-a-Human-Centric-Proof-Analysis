@@ -1,0 +1,1681 @@
+c,left,right,mode_a,mode_b,differs,review,decision,lo,hi,span_sha256,reason
+143688,143682,143683,feed,feed,0,agreement,,,,,
+143688,143682,143684,join,join,0,agreement,,,,,
+143688,143682,143686,join,join,0,agreement,,,,,
+143688,143682,143687,join,join,0,agreement,,,,,
+143688,143683,143684,join,join,0,agreement,,,,,
+143688,143683,143686,join,join,0,agreement,,,,,
+143688,143683,143687,join,join,0,agreement,,,,,
+143688,143684,143686,join,join,0,agreement,,,,,
+143688,143684,143687,join,join,0,agreement,,,,,
+143688,143686,143687,join,join,0,agreement,,,,,
+144628,143689,143694,join,join,0,agreement,,,,,
+144628,143689,144409,join,feed,1,20,first,55,56,178766e915ce717deefb8a7f97866dd1a48364fc1bb7a8b50116956718b85153,"The threshold theorem is used as hx₁ with hostFactsS φ H as an argument. Constructing hostFactsS itself uses only φ and H, independently of the opening of CoreAtH."
+144628,143689,144553,feed,feed,0,agreement,,,,,
+144628,143689,144601,feed,feed,0,agreement,,,,,
+144628,143689,144607,feed,feed,0,agreement,,,,,
+144628,143689,144627,feed,feed,0,agreement,,,,,
+144628,143694,144409,join,feed,1,20,first,55,60,df965f8c323fe0d8a180a8e73046d65d016c71ed79b535255b19290bd7c0d712,The LargeX estimate passes through hLX′ to the covered gap bound at 59. Only the full hx₁ application needs that bound together with hostFactsS.
+144628,143694,144553,feed,feed,0,agreement,,,,,
+144628,143694,144601,feed,feed,0,agreement,,,,,
+144628,143694,144607,feed,feed,0,agreement,,,,,
+144628,143694,144627,feed,feed,0,agreement,,,,,
+144628,144409,144553,join,join,0,agreement,,,,,
+144628,144409,144601,join,join,0,agreement,,,,,
+144628,144409,144607,join,join,0,agreement,,,,,
+144628,144409,144627,feed,feed,0,agreement,,,,,
+144628,144553,144601,join,join,0,agreement,,,,,
+144628,144553,144607,join,join,0,agreement,,,,,
+144628,144553,144627,feed,feed,0,agreement,,,,,
+144628,144601,144607,join,join,0,agreement,,,,,
+144628,144601,144627,feed,feed,0,agreement,,,,,
+144628,144607,144627,join,join,0,agreement,,,,,
+227154,171681,210809,feed,feed,1,20,second,31,31,dc4c0af8c8a7ea73b5d1a618273385139397a140a8645d8c9e4bd8b57cb45566,The joint closure fixes K at 26 and the design at 27 supplies hDG for muDGam_of_fact. This conversion does not take the Tu size proof.
+227154,171681,227147,feed,feed,0,agreement,,,,,
+227154,171681,227149,feed,feed,0,agreement,,,,,
+227154,171681,227153,feed,feed,1,20,second,31,31,dc4c0af8c8a7ea73b5d1a618273385139397a140a8645d8c9e4bd8b57cb45566,The closure choice fixes the family for which hT is available. muTu_of_tuSize takes hT and positive ε independently of the DGam conversion.
+227154,210809,227147,join,join,0,agreement,,,,,
+227154,210809,227149,feed,feed,0,agreement,,,,,
+227154,210809,227153,together,join,1,20,second,31,31,dc4c0af8c8a7ea73b5d1a618273385139397a140a8645d8c9e4bd8b57cb45566,The two mass conversions supply separate arguments to linkMu_of_linkDIV alongside hD and the two rank projections. There is no intermediate conjunction of the two conversions.
+227154,227147,227149,feed,feed,0,agreement,,,,,
+227154,227147,227153,join,join,0,agreement,,,,,
+227154,227149,227153,feed,feed,0,agreement,,,,,
+238747,238738,238743,feed,feed,0,agreement,,,,,
+238747,238738,238746,feed,feed,1,20,first,74,81,27d9873775985b57bcc9fef11c9059bb6818a6c1e3f94cc666ccadff07c149ed,The page rule fixes hWV at 11 and 35 for the field at e(x′). VVle.mono weakens its cutoff and budget without the restricted PairGood proof at 68.
+238747,238743,238746,join,feed,1,20,first,65,81,6953d245a0b5ce1495fe4051920a04e7975160046ab92de6fa0b458103e8e53e,PairGood.mono restricts the analytic interval at 68 and VVle.mono changes the field cutoff and budget at 76–81. They are sibling fields of the same WinDatum.
+240310,238732,238746,feed,feed,0,agreement,,,,,
+240310,238732,238747,feed,feed,0,agreement,,,,,
+240310,238732,240280,feed,join,1,20,second,29,29,7fc1ba3f060f2e6a7c1ec08fbd806ec2ecd7c12c5117290108f9490ff1518df0,The factor c and its lower bound from fieldChi enter winPairs alongside the independent universal PairEx proof. The exponent threshold e0 is used later.
+240310,238732,240286,join,join,0,agreement,,,,,
+240310,238732,240299,feed,feed,0,agreement,,,,,
+240310,238732,240304,feed,feed,0,agreement,,,,,
+240310,238732,240307,feed,feed,0,agreement,,,,,
+240310,238732,240308,feed,feed,0,agreement,,,,,
+240310,238746,238747,feed,feed,0,agreement,,,,,
+240310,238746,240280,feed,feed,0,agreement,,,,,
+240310,238746,240286,feed,feed,0,agreement,,,,,
+240310,238746,240299,feed,feed,0,agreement,,,,,
+240310,238746,240304,feed,feed,0,agreement,,,,,
+240310,238746,240307,join,join,0,agreement,,,,,
+240310,238746,240308,feed,feed,0,agreement,,,,,
+240310,238747,240280,together,feed,1,20,both,29,29,7fc1ba3f060f2e6a7c1ec08fbd806ec2ecd7c12c5117290108f9490ff1518df0,PairEx is the last argument of winPairs at this single call. Separating that supplied theorem from the application adds no mathematical inference.
+240310,238747,240286,join,join,0,agreement,,,,,
+240310,238747,240299,feed,feed,0,agreement,,,,,
+240310,238747,240304,feed,feed,0,agreement,,,,,
+240310,238747,240307,feed,feed,0,agreement,,,,,
+240310,238747,240308,feed,feed,0,agreement,,,,,
+240310,240280,240286,join,join,0,agreement,,,,,
+240310,240280,240299,feed,feed,0,agreement,,,,,
+240310,240280,240304,feed,feed,0,agreement,,,,,
+240310,240280,240307,feed,feed,0,agreement,,,,,
+240310,240280,240308,feed,feed,0,agreement,,,,,
+240310,240286,240299,feed,feed,0,agreement,,,,,
+240310,240286,240304,feed,feed,0,agreement,,,,,
+240310,240286,240307,feed,feed,0,agreement,,,,,
+240310,240286,240308,feed,feed,0,agreement,,,,,
+240310,240299,240304,feed,feed,0,agreement,,,,,
+240310,240299,240307,feed,feed,0,agreement,,,,,
+240310,240299,240308,feed,feed,0,agreement,,,,,
+240310,240304,240307,feed,feed,0,agreement,,,,,
+240310,240304,240308,feed,feed,0,agreement,,,,,
+240310,240307,240308,join,join,0,agreement,,,,,
+242365,240473,241970,join,join,0,agreement,,,,,
+242365,240473,242145,join,join,0,agreement,,,,,
+242365,240473,242200,join,join,0,agreement,,,,,
+242365,240473,242207,join,join,0,agreement,,,,,
+242365,240473,242208,join,join,0,agreement,,,,,
+242365,240473,242212,join,join,0,agreement,,,,,
+242365,240473,242276,feed,feed,1,20,revise,194,198,6e10286ebd670ed59c072cfb19766596de8074155c9bba3b14d3688555f7c1ff,The temporary choice enables the conductor estimate hN at 190. Its relaxation from coefficient 2 to 3 supplies ModAt for hL. The level threshold alone is unused in temporary admission.
+242365,240473,242279,feed,feed,0,agreement,,,,,
+242365,240473,242284,feed,multiple,1,19,M,,,,two moduli
+242365,240473,242286,feed,feed,0,agreement,,,,,
+242365,240473,242297,feed,feed,0,agreement,,,,,
+242365,240473,242298,feed,multiple,1,19,M,,,,two projections
+242365,240473,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,240473,242309,feed,feed,0,agreement,,,,,
+242365,240473,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,240473,242319,feed,feed,0,agreement,,,,,
+242365,240473,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,"The level primes enter D at 210. Only the underlying QS of this host is carried to hof_odd after substitution, while the divisibility hQ comes from the hypotheses."
+242365,240473,242339,feed,feed,0,agreement,,,,,
+242365,240473,242340,feed,feed,0,agreement,,,,,
+242365,240473,242363,feed,feed,0,agreement,,,,,
+242365,240473,242364,feed,feed,0,agreement,,,,,
+242365,241970,242145,join,join,0,agreement,,,,,
+242365,241970,242200,join,join,0,agreement,,,,,
+242365,241970,242207,join,join,0,agreement,,,,,
+242365,241970,242208,join,join,0,agreement,,,,,
+242365,241970,242212,join,join,0,agreement,,,,,
+242365,241970,242276,feed,feed,1,20,revise,247,255,38fdda5ac9998fa4922070752162d5f09e3eafc568b75f5c188f9f2948a4c2d7,"The temporary choice leads to hN, supplied after casting condN at 250–255 to the thin estimate. The threshold xb plays no part in choosing the temporary host."
+242365,241970,242279,feed,feed,0,agreement,,,,,
+242365,241970,242284,feed,multiple,1,19,M,,,,two moduli
+242365,241970,242286,feed,feed,0,agreement,,,,,
+242365,241970,242297,feed,feed,0,agreement,,,,,
+242365,241970,242298,feed,multiple,1,19,M,,,,two projections
+242365,241970,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,241970,242309,feed,feed,0,agreement,,,,,
+242365,241970,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,241970,242319,feed,feed,0,agreement,,,,,
+242365,241970,242320,feed,feed,1,20,first,247,255,38fdda5ac9998fa4922070752162d5f09e3eafc568b75f5c188f9f2948a4c2d7,The odd-part bound is the first missing argument of hThin at 247. Its proof at 248–249 uses hQ and hMC without any thin estimate.
+242365,241970,242339,feed,feed,0,agreement,,,,,
+242365,241970,242340,feed,feed,0,agreement,,,,,
+242365,241970,242363,feed,feed,0,agreement,,,,,
+242365,241970,242364,feed,feed,0,agreement,,,,,
+242365,242145,242200,join,join,0,agreement,,,,,
+242365,242145,242207,join,join,0,agreement,,,,,
+242365,242145,242208,join,join,0,agreement,,,,,
+242365,242145,242212,join,join,0,agreement,,,,,
+242365,242145,242276,feed,feed,1,20,revise,218,218,9f1fd09b3c74075a5a30320b337c8876c9fdc821f1670c9a092a3a9c0e57b09a,"The temporary conductor bound enables level selection, hence D and its new row at 217. The top-set theorem uses that row at 218 and does not enter temporary admission."
+242365,242145,242279,feed,feed,0,agreement,,,,,
+242365,242145,242284,feed,multiple,1,19,M,,,,two moduli
+242365,242145,242286,feed,feed,0,agreement,,,,,
+242365,242145,242297,feed,feed,0,agreement,,,,,
+242365,242145,242298,feed,multiple,1,19,M,,,,two projections
+242365,242145,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,242145,242309,feed,feed,0,agreement,,,,,
+242365,242145,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242145,242319,feed,feed,0,agreement,,,,,
+242365,242145,242320,feed,feed,1,20,first,247,255,38fdda5ac9998fa4922070752162d5f09e3eafc568b75f5c188f9f2948a4c2d7,The new TT from 218 reaches hThin through the RealBox proof bR at 221. It does not enter the odd-part estimate on D.QS.
+242365,242145,242339,feed,feed,0,agreement,,,,,
+242365,242145,242340,feed,feed,0,agreement,,,,,
+242365,242145,242363,feed,feed,0,agreement,,,,,
+242365,242145,242364,feed,feed,0,agreement,,,,,
+242365,242200,242207,join,join,0,agreement,,,,,
+242365,242200,242208,join,join,0,agreement,,,,,
+242365,242200,242212,join,join,0,agreement,,,,,
+242365,242200,242276,feed,feed,1,20,first,188,188,7f2e01adf3c40005581b45f1894aea4210edce20a851801520bb6ae6a75dc580,The temporary host obtained from the auxiliary choice at 184–187 is passed to hP for its final PairRow logarithm. Neither hP nor the later log comparison is needed to obtain D0.
+242365,242200,242279,feed,feed,0,agreement,,,,,
+242365,242200,242284,feed,multiple,1,19,M,,,,two moduli
+242365,242200,242286,feed,feed,0,agreement,,,,,
+242365,242200,242297,feed,feed,0,agreement,,,,,
+242365,242200,242298,feed,multiple,1,19,M,,,,two projections
+242365,242200,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,242200,242309,feed,feed,0,agreement,,,,,
+242365,242200,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242200,242319,feed,feed,0,agreement,,,,,
+242365,242200,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,"The first use of pairRows contributes through hN and the construction of D. Its second use at 217 supplies no premise of hof_odd, which uses D.QS and the original divisibility."
+242365,242200,242339,feed,feed,0,agreement,,,,,
+242365,242200,242340,feed,feed,0,agreement,,,,,
+242365,242200,242363,feed,feed,0,agreement,,,,,
+242365,242200,242364,feed,feed,0,agreement,,,,,
+242365,242207,242208,join,join,0,agreement,,,,,
+242365,242207,242212,join,join,0,agreement,,,,,
+242365,242207,242276,feed,feed,1,20,revise,210,215,f6b075825a95d9392cb7edaaf23a8ce927321fc0f1fafdca770ca585f2f7e060,The thick set T chosen at 207 and the prime data obtained via the temporary logarithm first enter the same construction in hof_exists_host. The shared cutoff does not construct D0.
+242365,242207,242279,feed,feed,0,agreement,,,,,
+242365,242207,242284,feed,multiple,1,19,M,,,,two moduli
+242365,242207,242286,feed,feed,0,agreement,,,,,
+242365,242207,242297,feed,feed,0,agreement,,,,,
+242365,242207,242298,feed,multiple,1,19,M,,,,two projections
+242365,242207,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,242207,242309,feed,feed,0,agreement,,,,,
+242365,242207,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242207,242319,feed,feed,0,agreement,,,,,
+242365,242207,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,"T and its constraints enter the chosen D, whose underlying QS is retained. The inequalities for T and its cardinality are not premises of the odd-part calculation."
+242365,242207,242339,feed,feed,0,agreement,,,,,
+242365,242207,242340,feed,feed,0,agreement,,,,,
+242365,242207,242363,feed,feed,0,agreement,,,,,
+242365,242207,242364,feed,feed,0,agreement,,,,,
+242365,242208,242212,join,join,0,agreement,,,,,
+242365,242208,242276,feed,feed,1,20,revise,246,246,1462661a6e70808e5fbb0d1f670a42b278d76db9bed7a5b2b8bb475ccc267f13,The conductor calculation with D0 permits the eventual choice of D. Its new QDq estimate hq is combined with hlog at 246 to bound the logarithmic derivative.
+242365,242208,242279,feed,feed,0,agreement,,,,,
+242365,242208,242284,feed,multiple,1,19,M,,,,two moduli
+242365,242208,242286,feed,feed,0,agreement,,,,,
+242365,242208,242297,feed,feed,0,agreement,,,,,
+242365,242208,242298,feed,multiple,1,19,M,,,,two projections
+242365,242208,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,242208,242309,feed,feed,0,agreement,,,,,
+242365,242208,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242208,242319,feed,feed,0,agreement,,,,,
+242365,242208,242320,feed,feed,1,20,revise,223,255,0acf88b2747db173a840ae81fce254d9dc92f329fa62898d5c50c6c0a091f906,The derivative bound at 246 and ThinOK at 247–255 are distinct HostGood fields assembled at 223–227. The odd-part proof never uses 4 log x ≤ x^ε.
+242365,242208,242339,feed,feed,0,agreement,,,,,
+242365,242208,242340,feed,feed,0,agreement,,,,,
+242365,242208,242363,feed,feed,0,agreement,,,,,
+242365,242208,242364,feed,feed,0,agreement,,,,,
+242365,242212,242276,feed,feed,1,20,second,184,185,bb4ed6b8a663eca0251d587215b2c384c06b1778d1a2b0a3992ad106bb2aaaff,Temporary admission hA takes the auxiliary choice and hqd from qdBig with the field rows. The separate bound 100 ≤ d is only used later.
+242365,242212,242279,feed,feed,0,agreement,,,,,
+242365,242212,242284,feed,multiple,1,19,M,,,,two moduli
+242365,242212,242286,feed,feed,0,agreement,,,,,
+242365,242212,242297,feed,feed,0,agreement,,,,,
+242365,242212,242298,feed,multiple,1,19,M,,,,two projections
+242365,242212,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,242212,242309,feed,feed,0,agreement,,,,,
+242365,242212,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242212,242319,feed,feed,0,agreement,,,,,
+242365,242212,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,"The q and d bounds enter the final admission at 210, hence the selected host. Its QS is carried into the odd-part estimate, which uses no lower bound on q or d."
+242365,242212,242339,feed,feed,0,agreement,,,,,
+242365,242212,242340,feed,feed,0,agreement,,,,,
+242365,242212,242363,feed,feed,0,agreement,,,,,
+242365,242212,242364,feed,feed,0,agreement,,,,,
+242365,242276,242279,together,feed,1,20,second,188,190,bf108e7f9bd5b7a729c665ab48c715693b340d1fb109330fc24f12b00ff2b63b,The temporary row gives the modulus logarithm bound at Y. The independent z_log_sq_le comparison from hW joins it by linear arithmetic at 190 to bound the same logarithm at x.
+242365,242276,242284,feed,multiple,1,19,M,,,,two moduli
+242365,242276,242286,feed,feed,0,agreement,,,,,
+242365,242276,242297,feed,feed,0,agreement,,,,,
+242365,242276,242298,feed,multiple,1,19,M,,,,two projections
+242365,242276,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,242276,242309,feed,feed,0,agreement,,,,,
+242365,242276,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242276,242319,feed,feed,0,agreement,,,,,
+242365,242276,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,The temporary choices yield hN for the construction of D. Only D.QS is retained here. The separate reuse of hN for the conductor is at 250–255.
+242365,242276,242339,feed,feed,0,agreement,,,,,
+242365,242276,242340,feed,feed,0,agreement,,,,,
+242365,242276,242363,feed,feed,0,agreement,,,,,
+242365,242276,242364,feed,feed,0,agreement,,,,,
+242365,242279,242284,feed,multiple,1,19,M,,,,two moduli
+242365,242279,242286,feed,feed,0,agreement,,,,,
+242365,242279,242297,feed,feed,0,agreement,,,,,
+242365,242279,242298,feed,multiple,1,19,M,,,,two projections
+242365,242279,242301,feed,multiple,1,19,M,,,,five coprimality checks
+242365,242279,242309,feed,feed,0,agreement,,,,,
+242365,242279,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242279,242319,feed,feed,0,agreement,,,,,
+242365,242279,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,"The scale comparison is carried through hN, level selection and D. It supplies no inequality on the odd part itself and the direct conductor estimate is a different thinness premise."
+242365,242279,242339,feed,feed,0,agreement,,,,,
+242365,242279,242340,feed,feed,0,agreement,,,,,
+242365,242279,242363,feed,feed,0,agreement,,,,,
+242365,242279,242364,feed,feed,0,agreement,,,,,
+242365,242284,242286,join,join,0,agreement,,,,,
+242365,242284,242297,feed,feed,0,agreement,,,,,
+242365,242284,242298,feed,multiple,1,19,M,,,,two projections
+242365,242284,242301,feed,feed,1,20,second,214,215,c1d8ed0a73dd9327ce7936744b98e148c944384e3da838c7e2466cabbfdb5ed2,For p and p′ the product-to-lcm conversion at 205–206 enables the mod-N projections passed to hof_coprime. The two norm primes and q₀ follow other routes.
+242365,242284,242309,feed,feed,0,agreement,,,,,
+242365,242284,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242284,242319,feed,feed,0,agreement,,,,,
+242365,242284,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,The two lcm conversions permit the residue tests used to construct D. They are carried by that host and do not establish the independent power-of-two lcm divisibility hQ.
+242365,242284,242339,feed,feed,0,agreement,,,,,
+242365,242284,242340,feed,feed,0,agreement,,,,,
+242365,242284,242363,feed,feed,0,agreement,,,,,
+242365,242284,242364,feed,feed,0,agreement,,,,,
+242365,242286,242297,feed,feed,0,agreement,,,,,
+242365,242286,242298,feed,join,1,20,second,212,215,b3880c167dd9740e5c50387dfd99918c7dc8ac2e3ef5dd71e4b79918608c77c5,The norm residues for the two gᵢ and the mod-N projections for p and p′ cover different branches of the same coprimality proof. The mod-15 projections at 211 serve another premise.
+242365,242286,242301,feed,feed,1,20,second,214,214,5a3859a225cecc1ca70b0418bebbd9bfb28c32cc2cdbcf45a6044de137277450,The first two applications of hof_coprime use hgm 0 and hgm 1 from NormOne. They require neither the p and p′ residue projections nor the completed host.
+242365,242286,242309,feed,feed,0,agreement,,,,,
+242365,242286,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242286,242319,feed,feed,0,agreement,,,,,
+242365,242286,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,The norm congruences enter the coprimality cases used to obtain D. The odd-part proof depends on its underlying QS and does not reuse any norm congruence.
+242365,242286,242339,feed,feed,0,agreement,,,,,
+242365,242286,242340,feed,feed,0,agreement,,,,,
+242365,242286,242363,feed,feed,0,agreement,,,,,
+242365,242286,242364,feed,feed,0,agreement,,,,,
+242365,242297,242298,together,feed,1,20,both,210,215,f6b075825a95d9392cb7edaaf23a8ce927321fc0f1fafdca770ca585f2f7e060,The host constructor takes the mod-15 projections at 211 and uses the mod-N projections for coprimality at 214–215. Splitting these supplied arguments preserves the same application.
+242365,242297,242301,together,feed,1,20,both,210,215,f6b075825a95d9392cb7edaaf23a8ce927321fc0f1fafdca770ca585f2f7e060,The five applications of hof_coprime prove the final premise of hof_exists_host. Inlining the cases or naming their intermediate results gives the same host.
+242365,242297,242309,feed,feed,0,agreement,,,,,
+242365,242297,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242297,242319,feed,feed,0,agreement,,,,,
+242365,242297,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,The substitution at 216 identifies H0 with the host underlying D. The proof uses D.QS_pos and hQ to bound the odd part before thinness is assembled.
+242365,242297,242339,feed,feed,0,agreement,,,,,
+242365,242297,242340,feed,feed,0,agreement,,,,,
+242365,242297,242363,feed,feed,0,agreement,,,,,
+242365,242297,242364,feed,feed,0,agreement,,,,,
+242365,242298,242301,together,together,1,20,second,214,215,c1d8ed0a73dd9327ce7936744b98e148c944384e3da838c7e2466cabbfdb5ed2,Only the mod-N components of the two lcm projections feed hof_coprime for p and p′. The mod-15 components and the other three cases are separate.
+242365,242298,242309,feed,feed,0,agreement,,,,,
+242365,242298,242316,together,multiple,1,19,M,,,,counts and classification
+242365,242298,242319,feed,feed,0,agreement,,,,,
+242365,242298,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,The mod-15 and mod-N projections contribute to the choice of D. Only its QS is carried onward and no projection from those congruences proves hQ.
+242365,242298,242339,feed,feed,0,agreement,,,,,
+242365,242298,242340,feed,feed,0,agreement,,,,,
+242365,242298,242363,feed,feed,0,agreement,,,,,
+242365,242298,242364,feed,feed,0,agreement,,,,,
+242365,242301,242309,feed,feed,0,agreement,,,,,
+242365,242301,242316,feed,multiple,1,19,M,,,,counts and classification
+242365,242301,242319,feed,feed,0,agreement,,,,,
+242365,242301,242320,feed,feed,1,20,second,248,249,b1f0f9761b9197b0f5ade8574b344b1f0c1ecc7fbe359c7f5bae5ca2fe3f9683,The five coprimality cases permit the choice of D. Their conclusions are not arithmetic premises of hof_odd on its underlying QS.
+242365,242301,242339,feed,feed,0,agreement,,,,,
+242365,242301,242340,feed,feed,0,agreement,,,,,
+242365,242301,242363,feed,feed,0,agreement,,,,,
+242365,242301,242364,feed,feed,0,agreement,,,,,
+242365,242309,242316,join,join,0,agreement,,,,,
+242365,242309,242319,join,join,0,agreement,,,,,
+242365,242309,242320,join,join,0,agreement,,,,,
+242365,242309,242339,join,join,0,agreement,,,,,
+242365,242309,242340,join,join,0,agreement,,,,,
+242365,242309,242363,join,join,0,agreement,,,,,
+242365,242309,242364,join,join,0,agreement,,,,,
+242365,242316,242319,feed,multiple,1,19,M,,,,counts and classification
+242365,242316,242320,join,join,0,agreement,,,,,
+242365,242316,242339,join,join,0,agreement,,,,,
+242365,242316,242340,join,join,0,agreement,,,,,
+242365,242316,242363,join,join,0,agreement,,,,,
+242365,242316,242364,join,join,0,agreement,,,,,
+242365,242319,242320,join,join,0,agreement,,,,,
+242365,242319,242339,join,join,0,agreement,,,,,
+242365,242319,242340,join,join,0,agreement,,,,,
+242365,242319,242363,join,join,0,agreement,,,,,
+242365,242319,242364,join,join,0,agreement,,,,,
+242365,242320,242339,feed,join,1,20,second,247,255,38fdda5ac9998fa4922070752162d5f09e3eafc568b75f5c188f9f2948a4c2d7,"The odd-part bound and bR from hof_box supply separate arguments to hThin. Neither proves the other, and only the real-character box projection is used here."
+242365,242320,242340,join,join,0,agreement,,,,,
+242365,242320,242363,join,join,0,agreement,,,,,
+242365,242320,242364,together,feed,1,20,both,247,255,38fdda5ac9998fa4922070752162d5f09e3eafc568b75f5c188f9f2948a4c2d7,The odd-part bound feeds hThin and its result is converted by the reverse implication of thinScales_iff_hostBound. Both readings retain that enclosing application.
+242365,242339,242340,join,join,0,agreement,,,,,
+242365,242339,242363,join,join,0,agreement,,,,,
+242365,242339,242364,feed,feed,0,agreement,,,,,
+242365,242340,242363,join,join,0,agreement,,,,,
+242365,242340,242364,join,join,0,agreement,,,,,
+242365,242363,242364,join,join,0,agreement,,,,,
+245421,240310,245420,together,feed,1,20,both,23,23,fa3d0bc411e1cabdd7d34b298f78aa22de1792cf429664d32fbe8699c56f4170,hostOfField fills the first argument of supplyOfAdmOf directly. The window and admissibility conditions remain hypotheses of the resulting theorem.
+867985,113962,123198,context,context,0,context,,,,,
+867985,113962,772777,context,context,0,context,,,,,
+867985,113962,780438,context,context,0,context,,,,,
+867985,113962,781240,context,context,0,context,,,,,
+867985,113962,802635,context,context,0,context,,,,,
+867985,113962,802645,context,context,0,context,,,,,
+867985,113962,826189,context,context,0,context,,,,,
+867985,113962,826217,context,context,0,context,,,,,
+867985,113962,867963,context,context,0,context,,,,,
+867985,113962,867965,context,context,0,context,,,,,
+867985,113962,867984,context,context,0,context,,,,,
+867985,123198,772777,context,context,0,context,,,,,
+867985,123198,780438,context,context,0,context,,,,,
+867985,123198,781240,context,context,0,context,,,,,
+867985,123198,802635,context,context,0,context,,,,,
+867985,123198,802645,context,context,0,context,,,,,
+867985,123198,826189,context,context,0,context,,,,,
+867985,123198,826217,context,context,0,context,,,,,
+867985,123198,867963,context,context,0,context,,,,,
+867985,123198,867965,context,context,0,context,,,,,
+867985,123198,867984,context,context,0,context,,,,,
+867985,772777,780438,multiple,multiple,1,19,M,,,,membership and bundle
+867985,772777,781240,feed,feed,1,20,both,50,53,e71fbc2aca302b148d279dea375b8304a81111b8d702601a102a8edf7a4f1b9b,"The geometric lemma enters hPM at 49, which is the first argument of the rational weights theorem together with row rationality and the listed local hypotheses."
+867985,772777,802635,feed,feed,1,20,both,54,54,53cdc7654656a3d9c2d8265f0cd5feb1f3467178522595b9b169972166668244,"The geometric lemma reaches saturation through hPM and hH, while the repeated call in the later multiplicity proof at 57 plays no part here."
+867985,772777,802645,together,together,0,agreement,,,,,
+867985,772777,826189,join,join,0,agreement,,,,,
+867985,772777,826217,feed,feed,0,agreement,,,,,
+867985,772777,867963,feed,join,1,20,second,62,63,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3,The geometric lemma is carried in hPM and hence hH. PositionMv is separately obtained from the origin parameters and meets them in the Weil block application.
+867985,772777,867965,feed,feed,0,agreement,,,,,
+867985,772777,867984,feed,feed,1,20,both,62,63,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3,"The Weil block application uses hPM explicitly as well as hH derived from it. The geometric lemma is carried in hPM, independently of the multiplicative closure proof."
+867985,780438,781240,multiple,multiple,1,19,M,,,,membership and bundle
+867985,780438,802635,feed,feed,1,20,both,54,54,53cdc7654656a3d9c2d8265f0cd5feb1f3467178522595b9b169972166668244,The saturation theorem consumes the independently obtained hA and hH directly. Its conclusion is the weight-one saturated state hW.
+867985,780438,802645,join,join,0,agreement,,,,,
+867985,780438,826189,join,join,0,agreement,,,,,
+867985,780438,826217,feed,feed,0,agreement,,,,,
+867985,780438,867963,feed,join,1,20,second,62,63,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3,"The origin slot theorem takes hL, cDep and anyGeometry alone. Its result joins hA and hH as a separate premise of the Weil block theorem."
+867985,780438,867965,feed,feed,0,agreement,,,,,
+867985,780438,867984,feed,feed,1,20,both,62,63,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3,"The Weil block theorem directly takes hA and hH to establish ExBL on the strengthened extension, independently of the MemberE projection at 61."
+867985,781240,802635,feed,feed,1,20,both,54,54,53cdc7654656a3d9c2d8265f0cd5feb1f3467178522595b9b169972166668244,The saturation theorem consumes the independently obtained hA and hH directly. Its conclusion is the weight-one saturated state hW.
+867985,781240,802645,join,join,0,agreement,,,,,
+867985,781240,826189,join,join,0,agreement,,,,,
+867985,781240,826217,feed,feed,0,agreement,,,,,
+867985,781240,867963,feed,join,1,20,second,62,63,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3,"The origin slot theorem takes hL, cDep and anyGeometry alone. Its result joins hA and hH as a separate premise of the Weil block theorem."
+867985,781240,867965,feed,feed,0,agreement,,,,,
+867985,781240,867984,feed,feed,1,20,both,62,63,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3,"The Weil block theorem directly takes hA and hH to establish ExBL on the strengthened extension, independently of the MemberE projection at 61."
+867985,802635,802645,join,join,0,agreement,,,,,
+867985,802635,826189,join,join,0,agreement,,,,,
+867985,802635,826217,feed,feed,0,agreement,,,,,
+867985,802635,867963,join,join,0,agreement,,,,,
+867985,802635,867965,feed,feed,0,agreement,,,,,
+867985,802635,867984,join,join,0,agreement,,,,,
+867985,802645,826189,join,join,0,agreement,,,,,
+867985,802645,826217,feed,feed,0,agreement,,,,,
+867985,802645,867963,join,join,0,agreement,,,,,
+867985,802645,867965,feed,feed,0,agreement,,,,,
+867985,802645,867984,join,join,0,agreement,,,,,
+867985,826189,826217,feed,feed,0,agreement,,,,,
+867985,826189,867963,join,join,0,agreement,,,,,
+867985,826189,867965,feed,feed,0,agreement,,,,,
+867985,826189,867984,join,join,0,agreement,,,,,
+867985,826217,867963,join,join,0,agreement,,,,,
+867985,826217,867965,feed,feed,0,agreement,,,,,
+867985,826217,867984,join,join,0,agreement,,,,,
+867985,867963,867965,join,join,0,agreement,,,,,
+867985,867963,867984,together,feed,1,20,both,62,63,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3,The slot theorem at 63 supplies the final PositionMv argument of the Weil block application begun at 62. The law witness is the separate projection x.1.1.
+867985,867965,867984,join,join,0,agreement,,,,,
+968290,113962,123198,context,context,0,context,,,,,
+968290,113962,315104,context,context,0,context,,,,,
+968290,113962,315681,context,context,0,context,,,,,
+968290,113962,315764,context,context,0,context,,,,,
+968290,113962,315923,context,context,0,context,,,,,
+968290,113962,358835,context,context,0,context,,,,,
+968290,113962,358836,context,context,0,context,,,,,
+968290,113962,411761,context,context,0,context,,,,,
+968290,113962,454905,context,context,0,context,,,,,
+968290,113962,620641,context,context,0,context,,,,,
+968290,113962,620732,context,context,0,context,,,,,
+968290,113962,622505,context,context,0,context,,,,,
+968290,113962,779817,context,context,0,context,,,,,
+968290,113962,780357,context,context,0,context,,,,,
+968290,113962,780363,context,context,0,context,,,,,
+968290,113962,968289,context,context,0,context,,,,,
+968290,123198,315104,context,context,0,context,,,,,
+968290,123198,315681,context,context,0,context,,,,,
+968290,123198,315764,context,context,0,context,,,,,
+968290,123198,315923,context,context,0,context,,,,,
+968290,123198,358835,context,context,0,context,,,,,
+968290,123198,358836,context,context,0,context,,,,,
+968290,123198,411761,context,context,0,context,,,,,
+968290,123198,454905,context,context,0,context,,,,,
+968290,123198,620641,context,context,0,context,,,,,
+968290,123198,620732,context,context,0,context,,,,,
+968290,123198,622505,context,context,0,context,,,,,
+968290,123198,779817,context,context,0,context,,,,,
+968290,123198,780357,context,context,0,context,,,,,
+968290,123198,780363,context,context,0,context,,,,,
+968290,123198,968289,context,context,0,context,,,,,
+968290,315104,315681,together,feed,1,20,both,48,48,6c785c2680a532fb32a75235205de7a6e09f332ca8755f1d5dffb95f7e9335a9,The proved unramified Howe assertion is an argument of the separation theorem alongside F and the convergent Siegel–Weil hypothesis.
+968290,315104,315764,feed,feed,1,20,both,49,50,d1a2922e640b21c734547ec2034b53a02bf4d522a2099b0dbc4bf99253e8ff2d,Separation hS reaches row rationality through the assembled row test. The conversion to RowRat takes that test as its only explicit premise.
+968290,315104,315923,feed,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The grid theorem combines twisted Weil convergence with hS, which carries the Howe input. The proof of twisted Weil convergence at 53–54 is independent of hS."
+968290,315104,358835,feed,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The grid theorem combines twisted local matching with hS, which carries the Howe input. The proof of twisted local matching at 53–54 is independent of hS."
+968290,315104,358836,feed,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The grid theorem combines twisted theta integral agreement with hS, which carries the Howe input. The proof of twisted theta integral agreement at 53–54 is independent of hS."
+968290,315104,411761,feed,feed,1,20,second,49,50,d1a2922e640b21c734547ec2034b53a02bf4d522a2099b0dbc4bf99253e8ff2d,The separation assertion is the last argument of the test vector assembly. The outer conversion from the resulting test to row rationality follows that application.
+968290,315104,454905,feed,feed,1,20,both,51,51,1f1f2bcd98b475c7d9a109cba1fc5d1d7fd32a2632e68bda69a890b4f6691963,"The Fourier coefficient fit takes hS explicitly. The Howe assertion reaches this call via separation at 48, independently of the lower lambda projection."
+968290,315104,620641,feed,join,1,20,second,51,51,1f1f2bcd98b475c7d9a109cba1fc5d1d7fd32a2632e68bda69a890b4f6691963,"The separation proof, carrying unramified Howe, and the lambda lower bound meet as parallel arguments of the fit. The paired surjectivity and lambda theorem itself takes P alone."
+968290,315104,620732,feed,feed,1,20,both,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The evaluation grid takes hS as its last argument. The Howe result is passed through separation, with all twisted inputs supplied separately."
+968290,315104,622505,feed,feed,1,20,both,55,56,8a73aee2d5cd2673d0fc5512de7fccf0344dd088a7a13ab6f6ea35a7924711cf,"The row functional theorem takes hFit at 56, carrying separation and its unramified Howe premise through the Fourier coefficient fit."
+968290,315104,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using separation via both threshold choices. The grid assertion hEv plays no part in proving openness.
+968290,315104,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries separation via both threshold choices into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,315104,780363,feed,feed,0,agreement,,,,,
+968290,315104,968289,feed,feed,0,agreement,,,,,
+968290,315681,315764,feed,feed,1,20,both,49,50,d1a2922e640b21c734547ec2034b53a02bf4d522a2099b0dbc4bf99253e8ff2d,"The unramified Howe result reaches RowRat through hS and then the test vector assembly, with the completed row test passed to the conversion theorem."
+968290,315681,315923,feed,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The grid theorem combines twisted Weil convergence with hS, which carries the Howe input. The proof of twisted Weil convergence at 53–54 is independent of hS."
+968290,315681,358835,feed,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The grid theorem combines twisted local matching with hS, which carries the Howe input. The proof of twisted local matching at 53–54 is independent of hS."
+968290,315681,358836,feed,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The grid theorem combines twisted theta integral agreement with hS, which carries the Howe input. The proof of twisted theta integral agreement at 53–54 is independent of hS."
+968290,315681,411761,feed,feed,1,20,second,49,50,d1a2922e640b21c734547ec2034b53a02bf4d522a2099b0dbc4bf99253e8ff2d,The unramified Howe assertion is carried by hS into the test vector assembly. Row rationality is a downstream output of the enclosing conversion.
+968290,315681,454905,feed,feed,1,20,both,51,51,1f1f2bcd98b475c7d9a109cba1fc5d1d7fd32a2632e68bda69a890b4f6691963,"The Fourier coefficient fit takes hS explicitly. The Howe assertion reaches this call via separation at 48, independently of the lower lambda projection."
+968290,315681,620641,feed,join,1,20,second,51,51,1f1f2bcd98b475c7d9a109cba1fc5d1d7fd32a2632e68bda69a890b4f6691963,"The separation proof, carrying unramified Howe, and the lambda lower bound meet as parallel arguments of the fit. The paired surjectivity and lambda theorem itself takes P alone."
+968290,315681,620732,feed,feed,1,20,both,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,"The evaluation grid takes hS as its last argument. The Howe result is passed through separation, with all twisted inputs supplied separately."
+968290,315681,622505,feed,feed,1,20,both,55,56,8a73aee2d5cd2673d0fc5512de7fccf0344dd088a7a13ab6f6ea35a7924711cf,"The row functional theorem takes hFit at 56, carrying separation and its unramified Howe premise through the Fourier coefficient fit."
+968290,315681,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using unramified Howe via hS in both threshold choices. The grid assertion hEv plays no part in proving openness.
+968290,315681,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries unramified Howe via hS in both threshold choices into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,315681,780363,feed,feed,0,agreement,,,,,
+968290,315681,968289,feed,feed,0,agreement,,,,,
+968290,315764,315923,join,join,0,agreement,,,,,
+968290,315764,358835,join,join,0,agreement,,,,,
+968290,315764,358836,join,join,0,agreement,,,,,
+968290,315764,411761,together,feed,1,20,both,49,50,d1a2922e640b21c734547ec2034b53a02bf4d522a2099b0dbc4bf99253e8ff2d,"The row test assembled with hS at 49–50 is the sole explicit input of rowRatW_of_rowTest, yielding hRat."
+968290,315764,454905,join,join,0,agreement,,,,,
+968290,315764,620641,join,join,0,agreement,,,,,
+968290,315764,620732,join,join,0,agreement,,,,,
+968290,315764,622505,join,join,0,agreement,,,,,
+968290,315764,779817,join,join,0,agreement,,,,,
+968290,315764,780357,join,join,0,agreement,,,,,
+968290,315764,780363,join,join,0,agreement,,,,,
+968290,315764,968289,feed,feed,0,agreement,,,,,
+968290,315923,358835,together,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,The grid application takes twisted Weil convergence and twisted local matching as parallel arguments. Both are proved separately from the original theta data.
+968290,315923,358836,together,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,The grid application takes twisted Weil convergence and twisted theta integral agreement as parallel arguments. Both are proved separately from the original theta data.
+968290,315923,411761,join,join,0,agreement,,,,,
+968290,315923,454905,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted convergence via CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,315923,620641,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted convergence via CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,315923,620732,together,feed,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,The evaluation grid theorem explicitly consumes twisted Weil convergence as one of three separate twisted inputs to obtain CF1 and its eventual condition.
+968290,315923,622505,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted convergence via CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,315923,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using twisted convergence via CF1. The grid assertion hEv plays no part in proving openness.
+968290,315923,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries twisted convergence via CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,315923,780363,feed,feed,0,agreement,,,,,
+968290,315923,968289,feed,feed,0,agreement,,,,,
+968290,358835,358836,together,join,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,The grid application takes twisted local matching and twisted theta integral agreement as parallel arguments. Both are proved separately from the original theta data.
+968290,358835,411761,join,join,0,agreement,,,,,
+968290,358835,454905,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted matching via CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358835,620641,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted matching via CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358835,620732,together,feed,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,The evaluation grid theorem explicitly consumes twisted local matching as one of three separate twisted inputs to obtain CF1 and its eventual condition.
+968290,358835,622505,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted matching via CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358835,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using twisted matching via CF1. The grid assertion hEv plays no part in proving openness.
+968290,358835,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries twisted matching via CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,358835,780363,feed,feed,0,agreement,,,,,
+968290,358835,968289,feed,feed,0,agreement,,,,,
+968290,358836,411761,join,join,0,agreement,,,,,
+968290,358836,454905,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted theta agreement via CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358836,620641,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted theta agreement via CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358836,620732,together,feed,1,20,second,52,54,4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752,The evaluation grid theorem explicitly consumes twisted theta integral agreement as one of three separate twisted inputs to obtain CF1 and its eventual condition.
+968290,358836,622505,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines twisted theta agreement via CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,358836,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using twisted theta agreement via CF1. The grid assertion hEv plays no part in proving openness.
+968290,358836,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries twisted theta agreement via CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,358836,780363,feed,feed,0,agreement,,,,,
+968290,358836,968289,feed,feed,0,agreement,,,,,
+968290,411761,454905,join,join,0,agreement,,,,,
+968290,411761,620641,join,join,0,agreement,,,,,
+968290,411761,620732,join,join,0,agreement,,,,,
+968290,411761,622505,join,join,0,agreement,,,,,
+968290,411761,779817,join,join,0,agreement,,,,,
+968290,411761,780357,join,join,0,agreement,,,,,
+968290,411761,780363,join,join,0,agreement,,,,,
+968290,411761,968289,feed,feed,0,agreement,,,,,
+968290,454905,620641,together,feed,1,20,both,51,51,1f1f2bcd98b475c7d9a109cba1fc5d1d7fd32a2632e68bda69a890b4f6691963,Only the second projection of the paired theorem supplies the lambda lower bound required by the Fourier coefficient fit. The surjectivity assertion is unused at this call.
+968290,454905,620732,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines the evaluation threshold CF1 and the fit via CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,454905,622505,feed,feed,1,20,both,55,56,8a73aee2d5cd2673d0fc5512de7fccf0344dd088a7a13ab6f6ea35a7924711cf,The row functional theorem takes the constant function fit hFit as its last premise to produce CF0 with a uniform functional statement.
+968290,454905,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using the fit via CF0. The grid assertion hEv plays no part in proving openness.
+968290,454905,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries the fit via CF0 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,454905,780363,feed,feed,0,agreement,,,,,
+968290,454905,968289,feed,feed,0,agreement,,,,,
+968290,620641,620732,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines the evaluation threshold CF1 and the lambda lower bound via hFit and CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,620641,622505,feed,feed,1,20,both,55,56,8a73aee2d5cd2673d0fc5512de7fccf0344dd088a7a13ab6f6ea35a7924711cf,The lambda lower bound reaches the row functional theorem through hFit at 51. The surjectivity projection is unused in this derivation of CF0.
+968290,620641,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using the lambda lower bound via hFit and CF0. The grid assertion hEv plays no part in proving openness.
+968290,620641,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries the lambda lower bound via hFit and CF0 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,620641,780363,feed,feed,0,agreement,,,,,
+968290,620641,968289,feed,feed,0,agreement,,,,,
+968290,620732,622505,join,join,1,20,both,57,57,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29,The common maximum combines the evaluation threshold CF1 and the functional threshold CF0. Only the grid assertion is specialized here by CF1 ≤ max CF0 CF1. The functional assertion waits until 63–64.
+968290,620732,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using the evaluation threshold CF1. The grid assertion hEv plays no part in proving openness.
+968290,620732,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries the evaluation threshold CF1 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,620732,780363,feed,feed,0,agreement,,,,,
+968290,620732,968289,feed,feed,0,agreement,,,,,
+968290,622505,779817,feed,feed,1,20,both,58,58,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4,The open parameter theorem takes P and hL at the maximum selected using the functional threshold CF0. The grid assertion hEv plays no part in proving openness.
+968290,622505,780357,feed,feed,1,20,second,59,61,c8f4ddcbb525e9030dcb1dd0548a4cffb450141ee4f369a0b7e57568e60ddbee,The maximum carries the functional threshold CF0 into the list and grid extensions. Their comparison uses x.1.1 alone as the forgetful map. The initial openness proof is applied later at 62.
+968290,622505,780363,feed,feed,0,agreement,,,,,
+968290,622505,968289,feed,feed,0,agreement,,,,,
+968290,779817,780357,feed,join,1,20,second,62,62,6e9abaf4887fdf0eedb68f2f3c48900f9a45f1243328629c0fe1b0c79670355e,"The second projection of hMono is applied to hOpen1 at 62. The comparison at 59–61 was established without the openness proof, and its linked-row projection is unused here."
+968290,779817,780363,feed,feed,0,agreement,,,,,
+968290,779817,968289,feed,feed,0,agreement,,,,,
+968290,780357,780363,feed,feed,0,agreement,,,,,
+968290,780357,968289,feed,feed,0,agreement,,,,,
+968290,780363,968289,feed,feed,0,agreement,,,,,
+1038944,88007,88152,context,context,0,context,,,,,
+1038944,88007,105158,context,context,0,context,,,,,
+1038944,88007,1038800,context,context,0,context,,,,,
+1038944,88007,1038943,context,context,0,context,,,,,
+1038944,88152,105158,context,context,0,context,,,,,
+1038944,88152,1038800,context,context,0,context,,,,,
+1038944,88152,1038943,context,context,0,context,,,,,
+1038944,105158,1038800,context,context,0,context,,,,,
+1038944,105158,1038943,context,context,0,context,,,,,
+1038944,1038800,1038943,feed,feed,0,agreement,,,,,
+1038945,1038776,1038795,feed,feed,0,agreement,,,,,
+1038945,1038776,1038944,feed,feed,0,agreement,,,,,
+1038945,1038795,1038944,together,feed,1,20,both,19,19,e5b0dc80f852ec4d6dc01c0e2b76b60019d4feac2912425e1d4315cf47173e0d,nineCmpFS_of_nineAddFS takes nineAddFS_V directly to transfer the additive comparisons up to sign to the module formulation before normalization. Only the separate forwarding step differs.
+1132084,1088967,1127384,feed,feed,0,agreement,,,,,
+1132084,1088967,1129080,join,join,0,agreement,,,,,
+1132084,1088967,1129105,join,join,0,agreement,,,,,
+1132084,1088967,1129135,join,join,0,agreement,,,,,
+1132084,1088967,1131578,join,join,0,agreement,,,,,
+1132084,1088967,1132009,join,join,0,agreement,,,,,
+1132084,1088967,1132082,together,feed,1,20,both,22,22,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d,The lift weight numerator is the second argument of the budget theorem with the universal host bound and the size hypothesis. Both readings locate the same inner application.
+1132084,1088967,1132083,together,join,1,20,both,22,22,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d,The host estimate for every real M and the lift weight numerator are separate premises combined with size in the budget. No choice of M is made in this wrapper.
+1132084,1127384,1129080,feed,feed,0,agreement,,,,,
+1132084,1127384,1129105,feed,feed,0,agreement,,,,,
+1132084,1127384,1129135,feed,feed,0,agreement,,,,,
+1132084,1127384,1131578,feed,feed,0,agreement,,,,,
+1132084,1127384,1132009,feed,feed,0,agreement,,,,,
+1132084,1127384,1132082,feed,feed,0,agreement,,,,,
+1132084,1127384,1132083,feed,feed,0,agreement,,,,,
+1132084,1129080,1129105,join,join,0,agreement,,,,,
+1132084,1129080,1129135,join,join,0,agreement,,,,,
+1132084,1129080,1131578,join,join,0,agreement,,,,,
+1132084,1129080,1132009,join,join,0,agreement,,,,,
+1132084,1129080,1132082,join,join,0,agreement,,,,,
+1132084,1129080,1132083,join,join,0,agreement,,,,,
+1132084,1129105,1129135,join,join,0,agreement,,,,,
+1132084,1129105,1131578,join,join,0,agreement,,,,,
+1132084,1129105,1132009,join,join,0,agreement,,,,,
+1132084,1129105,1132082,join,join,0,agreement,,,,,
+1132084,1129105,1132083,join,join,0,agreement,,,,,
+1132084,1129135,1131578,together,feed,1,20,both,22,22,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d,The reference weight is the first argument of the carrying section theorem. Its multiplicity estimate is passed to the outer height theorem.
+1132084,1129135,1132009,together,feed,1,20,both,22,22,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d,"The carrying section theorem directly uses the Bergman section assertion, which fixes a nonnegative cost with lenT·cc ≤ C·unitE before the component is chosen."
+1132084,1129135,1132082,join,join,0,agreement,,,,,
+1132084,1129135,1132083,join,join,0,agreement,,,,,
+1132084,1131578,1132009,together,join,1,20,both,22,22,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d,"The separate reference weight and bounded section results meet inside the carrying section theorem, which produces a common multiplicity cost. Both readings give that same composition."
+1132084,1131578,1132082,join,join,0,agreement,,,,,
+1132084,1131578,1132083,join,join,0,agreement,,,,,
+1132084,1132009,1132082,join,join,0,agreement,,,,,
+1132084,1132009,1132083,join,join,0,agreement,,,,,
+1132084,1132082,1132083,together,feed,1,20,both,22,22,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d,"The budget theorem receives hostN_forall unchanged as its first premise, retaining the universal quantifier. The resulting budget then enters the mean bound."
+1133333,1126226,1126408,context,context,0,context,,,,,
+1133333,1126226,1132431,context,context,0,context,,,,,
+1133333,1126226,1132570,context,context,0,context,,,,,
+1133333,1126226,1133316,context,context,0,context,,,,,
+1133333,1126226,1133322,context,context,0,context,,,,,
+1133333,1126226,1133326,context,context,0,context,,,,,
+1133333,1126226,1133329,context,context,0,context,,,,,
+1133333,1126408,1132431,join,join,0,agreement,,,,,
+1133333,1126408,1132570,join,join,0,agreement,,,,,
+1133333,1126408,1133316,join,join,0,agreement,,,,,
+1133333,1126408,1133322,join,join,0,agreement,,,,,
+1133333,1126408,1133326,feed,feed,0,agreement,,,,,
+1133333,1126408,1133329,feed,join,1,20,second,42,44,1cde506ce12ab52730b9e4ede6ef180cb24d0e981742d2ae1a5c6193b70b8bc8,The rank equality from 31–32 rewrites hcl at 39. It meets the independent cast of 1 ≤ X.n only in the numerical conversion receiving hcl at 44.
+1133333,1132431,1132570,join,join,1,20,both,30,30,36de460be58d14a6e815ba6eb1865a58fbcde316756d628b807dbabe1235a279,The slope estimate takes the system hypotheses and irreducibility of f separately. The latter descends from hf.irred. The implicit scalar tower changes no named premise here.
+1133333,1132431,1133316,join,join,1,20,both,30,30,36de460be58d14a6e815ba6eb1865a58fbcde316756d628b807dbabe1235a279,Irreducibility and flatness away from the zero locus of Q meet as separate inputs hirr and hFlat to the slope estimate. Only the filtration argument uses the Bertini section criterion.
+1133333,1132431,1133322,join,join,0,agreement,,,,,
+1133333,1132431,1133326,feed,feed,0,agreement,,,,,
+1133333,1132431,1133329,feed,join,1,20,second,42,44,1cde506ce12ab52730b9e4ede6ef180cb24d0e981742d2ae1a5c6193b70b8bc8,Irreducibility and filtration reach the numerical conversion through the rewritten slope claim hcl. The unit lower bound on X.n is independently cast at 43.
+1133333,1132570,1133316,join,join,1,20,both,30,30,36de460be58d14a6e815ba6eb1865a58fbcde316756d628b807dbabe1235a279,"The slope estimate uses hHyp and hFlat separately on sysOf X Λ₀. The filtration at 28 uses the original GeoHyp and the Bertini criterion, independently of hHyp."
+1133333,1132570,1133322,join,join,0,agreement,,,,,
+1133333,1132570,1133326,feed,feed,0,agreement,,,,,
+1133333,1132570,1133329,feed,feed,1,20,first,42,44,1cde506ce12ab52730b9e4ede6ef180cb24d0e981742d2ae1a5c6193b70b8bc8,"The conversion receives the D, T, Λ and β checks from hHyp alongside the independent cast of 1 ≤ X.n. The grouped checks at 43 do not produce the geometric inequality from hHyp."
+1133333,1133316,1133322,join,join,0,agreement,,,,,
+1133333,1133316,1133326,feed,feed,0,agreement,,,,,
+1133333,1133316,1133329,feed,join,1,20,second,42,44,1cde506ce12ab52730b9e4ede6ef180cb24d0e981742d2ae1a5c6193b70b8bc8,Irreducibility and filtration reach the numerical conversion through the rewritten slope claim hcl. The unit lower bound on X.n is independently cast at 43.
+1133333,1133322,1133326,feed,feed,0,agreement,,,,,
+1133333,1133322,1133329,feed,join,1,20,second,42,44,1cde506ce12ab52730b9e4ede6ef180cb24d0e981742d2ae1a5c6193b70b8bc8,Degree invariance rewrites hcl at 39. The geometric bound 1 ≤ X.n is an independent size check for the conversion using hcl at 44.
+1133333,1133326,1133329,together,feed,1,20,both,42,43,d1721409c93d2709aec422c32ffd4672b15f26cd69ac319a54f72929fcc2bd5a,The cast of X.one_le_n is the explicit unit lower bound on n supplied to the numerical conversion. The height comparison fills a different premise at 45–47.
+1133880,1133334,1133522,feed,feed,0,agreement,,,,,
+1133880,1133334,1133530,feed,feed,0,agreement,,,,,
+1133880,1133334,1133535,feed,feed,0,agreement,,,,,
+1133880,1133334,1133879,together,feed,1,20,both,20,20,5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539,"The top lattice slope estimate is the final explicit premise of the arithmetic Hilbert–Samuel theorem, after the quoted input, Bertini and height comparison."
+1133880,1133522,1133530,join,join,0,agreement,,,,,
+1133880,1133522,1133535,join,join,0,agreement,,,,,
+1133880,1133522,1133879,feed,join,1,20,second,20,20,5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539,BertiniNF is obtained from hQ and the top slope estimate is supplied independently. They meet as parallel arguments of the outer arithmetic bound.
+1133880,1133530,1133535,together,feed,1,20,both,20,20,5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539,HeightTieProof.heightTie takes htMul as its argument. Both readings give the same height comparison from the product and scalar laws.
+1133880,1133530,1133879,feed,join,1,20,second,20,20,5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539,The height comparison and off-hypersurface slope estimate are independent premises of the outer arithmetic bound. Neither theorem consumes the other.
+1133880,1133535,1133879,feed,join,1,20,second,20,20,5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539,The product law reaches the outer bound only through HeightTie. The off-hypersurface slope assertion is an independent final argument there.
+1133905,123198,1088147,context,context,0,context,,,,,
+1133905,123198,1126337,context,context,0,context,,,,,
+1133905,123198,1126398,context,context,0,context,,,,,
+1133905,123198,1126411,context,context,0,context,,,,,
+1133905,123198,1132349,context,context,0,context,,,,,
+1133905,123198,1132443,context,context,0,context,,,,,
+1133905,123198,1133881,context,context,0,context,,,,,
+1133905,123198,1133904,context,context,0,context,,,,,
+1133905,1088147,1126337,context,context,0,context,,,,,
+1133905,1088147,1126398,context,context,0,context,,,,,
+1133905,1088147,1126411,context,context,0,context,,,,,
+1133905,1088147,1132349,context,context,0,context,,,,,
+1133905,1088147,1132443,context,context,0,context,,,,,
+1133905,1088147,1133881,context,context,0,context,,,,,
+1133905,1088147,1133904,context,context,0,context,,,,,
+1133905,1126337,1126398,feed,feed,1,20,both,30,30,515abe5645f0293773b2fe62c6f51312ebea0e77106dc55f8f615883fce77729,The image degree identity takes hp.2 from the presentation and hb from the geometric hypothesis. The field and scalar tower are implicit context.
+1133905,1126337,1126411,feed,join,1,20,second,36,36,88b76ce933df98686bd2e9b0a2c36bb0f2771a89bd75dd2bf59e0359e2efd557,The presentation supplies the dimension via hp.1 and the two image identities via hp.2. The rank equality uses readiness and the frames independently. They meet in the rewrite at hc.
+1133905,1126337,1132349,feed,join,1,19,D,,,,Hilbert–Samuel rewrite
+1133905,1126337,1132443,feed,feed,1,20,both,31,31,8a4339101703d70cae7cb1ed79e1dd6d8fc26720f1e87560ff21f84375cddb28,The image height theorem uses hp.2 directly with birationality and the totally complex condition to certify the tuple height predicate.
+1133905,1126337,1133881,feed,feed,1,20,both,32,32,857cef21e21ac286dc9811b46b30eadd41cc418dcd3c71f51c3b9a0d7521e156,The presentation reaches the arithmetic estimate through the height witness hh at 31. The degree identity from the same presentation is reserved for the rewrite at 36.
+1133905,1126337,1133904,join,join,0,agreement,,,,,
+1133905,1126398,1126411,feed,join,1,20,second,36,36,88b76ce933df98686bd2e9b0a2c36bb0f2771a89bd75dd2bf59e0359e2efd557,"The reverse degree identity and the terminal rank equality are successive independent substitutions in hc, relating the image degree to del and the rank to cusp dimension."
+1133905,1126398,1132349,join,join,0,agreement,,,,,
+1133905,1126398,1132443,join,join,0,agreement,,,,,
+1133905,1126398,1133881,join,join,0,agreement,,,,,
+1133905,1126398,1133904,join,join,0,agreement,,,,,
+1133905,1126411,1132349,feed,join,1,20,second,36,36,88b76ce933df98686bd2e9b0a2c36bb0f2771a89bd75dd2bf59e0359e2efd557,"The rank equality and the T, n and constant identities arise separately from readiness. They meet as substitutions in hc, with the auxiliary J identity discarded."
+1133905,1126411,1132443,feed,join,1,20,second,36,36,88b76ce933df98686bd2e9b0a2c36bb0f2771a89bd75dd2bf59e0359e2efd557,The image height witness is carried in hc from 32. The terminal rank equality is introduced only when rewriting that estimate into component variables.
+1133905,1126411,1133881,feed,join,1,20,second,36,36,88b76ce933df98686bd2e9b0a2c36bb0f2771a89bd75dd2bf59e0359e2efd557,The arithmetic theorem yields hc at 32 before the independent terminal rank identity is supplied as a rewrite at 36.
+1133905,1126411,1133904,feed,join,1,20,second,36,36,88b76ce933df98686bd2e9b0a2c36bb0f2771a89bd75dd2bf59e0359e2efd557,The terminal rank equality and the degree equality hm at j = P.T are parallel substitutions for different entries of the same component estimate.
+1133905,1132349,1132443,join,join,0,agreement,,,,,
+1133905,1132349,1133881,join,join,0,agreement,,,,,
+1133905,1132349,1133904,join,join,0,agreement,,,,,
+1133905,1132443,1133881,feed,feed,1,20,both,32,32,857cef21e21ac286dc9811b46b30eadd41cc418dcd3c71f51c3b9a0d7521e156,The arithmetic bound consumes hh as its height witness for precisely the datum and Λ₀ in hH. The two implicit instances do not alter this application.
+1133905,1132443,1133904,join,join,0,agreement,,,,,
+1133905,1133881,1133904,join,join,0,agreement,,,,,
+1133907,113962,123198,context,context,0,context,,,,,
+1133907,113962,1126063,context,context,0,context,,,,,
+1133907,113962,1126217,context,context,0,context,,,,,
+1133907,113962,1132282,context,context,0,context,,,,,
+1133907,113962,1132351,context,context,0,context,,,,,
+1133907,113962,1133329,context,context,0,context,,,,,
+1133907,113962,1133906,context,context,0,context,,,,,
+1133907,123198,1126063,context,context,0,context,,,,,
+1133907,123198,1126217,context,context,0,context,,,,,
+1133907,123198,1132282,context,context,0,context,,,,,
+1133907,123198,1132351,context,context,0,context,,,,,
+1133907,123198,1133329,context,context,0,context,,,,,
+1133907,123198,1133906,context,context,0,context,,,,,
+1133907,1126063,1126217,multiple,multiple,0,19,M,,,,two weights
+1133907,1126063,1132282,multiple,multiple,0,19,M,,,,two weights
+1133907,1126063,1132351,feed,feed,0,agreement,,,,,
+1133907,1126063,1133329,feed,feed,1,20,second,74,74,279e27ddfeda04127ef56af53f23b1cdc4c1497693ad54096b304658fc3ac5d5,"The choice at 53 supplies readiness h. The cast of one_le_n uses h.geo with the frames, zero section and constants, independently of the short basis estimate and its rank rewrite."
+1133907,1126063,1133906,feed,feed,0,agreement,,,,,
+1133907,1126217,1132282,join,join,0,agreement,,,,,
+1133907,1126217,1132351,feed,feed,0,agreement,,,,,
+1133907,1126217,1133329,feed,join,1,20,second,74,76,575c00a4b07e8a03aec24a04773f193a1fdeaa90e2b024b4254313abf5469601,Both ratio-generation calls reach the second conjunct through hyp and hC. The independent first conjunct uses h.geo to prove the frame size lower bound.
+1133907,1126217,1133906,feed,feed,0,agreement,,,,,
+1133907,1132282,1132351,feed,feed,0,agreement,,,,,
+1133907,1132282,1133329,feed,join,1,20,second,74,76,575c00a4b07e8a03aec24a04773f193a1fdeaa90e2b024b4254313abf5469601,"The two short family constructions reach hC through the level zero, dimension and terminal inputs of hyp. Their only meeting with the frame size bound is the final conjunction."
+1133907,1132282,1133906,feed,feed,0,agreement,,,,,
+1133907,1132351,1133329,feed,join,1,20,second,74,76,575c00a4b07e8a03aec24a04773f193a1fdeaa90e2b024b4254313abf5469601,The constructed geometric hypothesis hyp supplies the component estimate at 69. The frame size bound at 74 uses the separate ready geometry h.geo directly. The two results are paired.
+1133907,1132351,1133906,feed,feed,0,agreement,,,,,
+1133907,1133329,1133906,feed,join,1,20,second,74,76,575c00a4b07e8a03aec24a04773f193a1fdeaa90e2b024b4254313abf5469601,"The component bound with log and rank rewritten supplies the second conjunct. The first is the independent unit lower bound from h.geo, with no estimate needed."
+1138088,1088164,1088481,multiple,multiple,0,19,M,,,,maps
+1138088,1088164,1088800,multiple,multiple,0,19,M,,,,slope and core
+1138088,1088164,1088857,join,join,0,agreement,,,,,
+1138088,1088164,1088934,multiple,multiple,0,19,M,,,,existence
+1138088,1088164,1112127,multiple,multiple,0,19,M,,,,maps
+1138088,1088164,1123912,multiple,multiple,0,19,M,,,,maps
+1138088,1088164,1125869,multiple,multiple,0,19,M,,,,component
+1138088,1088164,1126593,multiple,multiple,0,19,M,,,,component
+1138088,1088164,1132084,join,join,0,agreement,,,,,
+1138088,1088164,1133929,join,join,0,agreement,,,,,
+1138088,1088164,1133961,join,join,0,agreement,,,,,
+1138088,1088164,1134061,join,join,0,agreement,,,,,
+1138088,1088164,1134110,feed,feed,0,agreement,,,,,
+1138088,1088164,1135489,feed,feed,0,agreement,,,,,
+1138088,1088164,1135607,feed,feed,0,agreement,,,,,
+1138088,1088164,1137454,feed,feed,0,agreement,,,,,
+1138088,1088164,1137499,join,join,0,agreement,,,,,
+1138088,1088164,1137523,feed,feed,0,agreement,,,,,
+1138088,1088164,1137535,join,join,0,agreement,,,,,
+1138088,1088164,1137593,feed,feed,0,agreement,,,,,
+1138088,1088164,1137613,feed,feed,0,agreement,,,,,
+1138088,1088164,1137670,join,join,0,agreement,,,,,
+1138088,1088164,1137932,feed,feed,0,agreement,,,,,
+1138088,1088164,1138062,feed,feed,0,agreement,,,,,
+1138088,1088164,1138070,feed,feed,0,agreement,,,,,
+1138088,1088164,1138087,join,join,0,agreement,,,,,
+1138088,1088481,1088800,join,join,0,agreement,,,,,
+1138088,1088481,1088857,join,join,0,agreement,,,,,
+1138088,1088481,1088934,multiple,multiple,0,19,M,,,,existence
+1138088,1088481,1112127,multiple,multiple,0,19,M,,,,degree and maps
+1138088,1088481,1123912,multiple,multiple,0,19,M,,,,degree and maps
+1138088,1088481,1125869,feed,feed,0,agreement,,,,,
+1138088,1088481,1126593,feed,feed,0,agreement,,,,,
+1138088,1088481,1132084,feed,feed,0,agreement,,,,,
+1138088,1088481,1133929,feed,feed,0,agreement,,,,,
+1138088,1088481,1133961,feed,feed,0,agreement,,,,,
+1138088,1088481,1134061,join,join,0,agreement,,,,,
+1138088,1088481,1134110,feed,feed,0,agreement,,,,,
+1138088,1088481,1135489,join,join,0,agreement,,,,,
+1138088,1088481,1135607,join,join,0,agreement,,,,,
+1138088,1088481,1137454,feed,feed,0,agreement,,,,,
+1138088,1088481,1137499,feed,feed,0,agreement,,,,,
+1138088,1088481,1137523,feed,feed,0,agreement,,,,,
+1138088,1088481,1137535,join,join,0,agreement,,,,,
+1138088,1088481,1137593,feed,feed,0,agreement,,,,,
+1138088,1088481,1137613,join,join,0,agreement,,,,,
+1138088,1088481,1137670,join,join,0,agreement,,,,,
+1138088,1088481,1137932,feed,feed,0,agreement,,,,,
+1138088,1088481,1138062,join,join,0,agreement,,,,,
+1138088,1088481,1138070,join,join,0,agreement,,,,,
+1138088,1088481,1138087,join,join,0,agreement,,,,,
+1138088,1088800,1088857,join,join,0,agreement,,,,,
+1138088,1088800,1088934,join,join,0,agreement,,,,,
+1138088,1088800,1112127,join,join,0,agreement,,,,,
+1138088,1088800,1123912,join,join,0,agreement,,,,,
+1138088,1088800,1125869,join,join,0,agreement,,,,,
+1138088,1088800,1126593,join,join,0,agreement,,,,,
+1138088,1088800,1132084,join,join,0,agreement,,,,,
+1138088,1088800,1133929,join,join,0,agreement,,,,,
+1138088,1088800,1133961,join,join,0,agreement,,,,,
+1138088,1088800,1134061,join,join,0,agreement,,,,,
+1138088,1088800,1134110,join,join,0,agreement,,,,,
+1138088,1088800,1135489,join,join,0,agreement,,,,,
+1138088,1088800,1135607,join,join,0,agreement,,,,,
+1138088,1088800,1137454,join,join,0,agreement,,,,,
+1138088,1088800,1137499,join,join,0,agreement,,,,,
+1138088,1088800,1137523,join,join,0,agreement,,,,,
+1138088,1088800,1137535,join,join,0,agreement,,,,,
+1138088,1088800,1137593,feed,feed,0,agreement,,,,,
+1138088,1088800,1137613,join,join,0,agreement,,,,,
+1138088,1088800,1137670,join,join,0,agreement,,,,,
+1138088,1088800,1137932,join,join,0,agreement,,,,,
+1138088,1088800,1138062,feed,feed,0,agreement,,,,,
+1138088,1088800,1138070,feed,feed,0,agreement,,,,,
+1138088,1088800,1138087,join,join,0,agreement,,,,,
+1138088,1088857,1088934,join,join,0,agreement,,,,,
+1138088,1088857,1112127,join,join,0,agreement,,,,,
+1138088,1088857,1123912,join,join,0,agreement,,,,,
+1138088,1088857,1125869,join,join,0,agreement,,,,,
+1138088,1088857,1126593,join,join,0,agreement,,,,,
+1138088,1088857,1132084,join,join,0,agreement,,,,,
+1138088,1088857,1133929,join,join,0,agreement,,,,,
+1138088,1088857,1133961,join,join,0,agreement,,,,,
+1138088,1088857,1134061,join,join,0,agreement,,,,,
+1138088,1088857,1134110,feed,feed,0,agreement,,,,,
+1138088,1088857,1135489,feed,feed,0,agreement,,,,,
+1138088,1088857,1135607,join,join,0,agreement,,,,,
+1138088,1088857,1137454,join,join,0,agreement,,,,,
+1138088,1088857,1137499,join,join,0,agreement,,,,,
+1138088,1088857,1137523,join,join,0,agreement,,,,,
+1138088,1088857,1137535,feed,feed,0,agreement,,,,,
+1138088,1088857,1137593,feed,feed,0,agreement,,,,,
+1138088,1088857,1137613,join,join,0,agreement,,,,,
+1138088,1088857,1137670,join,join,0,agreement,,,,,
+1138088,1088857,1137932,join,join,0,agreement,,,,,
+1138088,1088857,1138062,join,join,0,agreement,,,,,
+1138088,1088857,1138070,join,join,0,agreement,,,,,
+1138088,1088857,1138087,join,join,0,agreement,,,,,
+1138088,1088934,1112127,multiple,multiple,0,19,M,,,,existence
+1138088,1088934,1123912,multiple,multiple,0,19,M,,,,existence
+1138088,1088934,1125869,multiple,multiple,0,19,M,,,,existence
+1138088,1088934,1126593,multiple,multiple,0,19,M,,,,existence
+1138088,1088934,1132084,join,join,0,agreement,,,,,
+1138088,1088934,1133929,join,join,0,agreement,,,,,
+1138088,1088934,1133961,join,join,0,agreement,,,,,
+1138088,1088934,1134061,join,join,0,agreement,,,,,
+1138088,1088934,1134110,feed,feed,0,agreement,,,,,
+1138088,1088934,1135489,join,join,0,agreement,,,,,
+1138088,1088934,1135607,join,join,0,agreement,,,,,
+1138088,1088934,1137454,join,join,0,agreement,,,,,
+1138088,1088934,1137499,join,join,0,agreement,,,,,
+1138088,1088934,1137523,join,join,0,agreement,,,,,
+1138088,1088934,1137535,join,join,0,agreement,,,,,
+1138088,1088934,1137593,feed,feed,0,agreement,,,,,
+1138088,1088934,1137613,join,join,0,agreement,,,,,
+1138088,1088934,1137670,join,join,0,agreement,,,,,
+1138088,1088934,1137932,feed,feed,0,agreement,,,,,
+1138088,1088934,1138062,join,join,0,agreement,,,,,
+1138088,1088934,1138070,join,join,0,agreement,,,,,
+1138088,1088934,1138087,join,join,0,agreement,,,,,
+1138088,1112127,1123912,multiple,multiple,0,19,M,,,,degree and maps
+1138088,1112127,1125869,feed,feed,0,agreement,,,,,
+1138088,1112127,1126593,feed,feed,0,agreement,,,,,
+1138088,1112127,1132084,feed,feed,0,agreement,,,,,
+1138088,1112127,1133929,feed,feed,0,agreement,,,,,
+1138088,1112127,1133961,feed,feed,0,agreement,,,,,
+1138088,1112127,1134061,join,join,0,agreement,,,,,
+1138088,1112127,1134110,feed,feed,0,agreement,,,,,
+1138088,1112127,1135489,join,join,0,agreement,,,,,
+1138088,1112127,1135607,join,join,0,agreement,,,,,
+1138088,1112127,1137454,feed,feed,0,agreement,,,,,
+1138088,1112127,1137499,feed,feed,0,agreement,,,,,
+1138088,1112127,1137523,join,join,0,agreement,,,,,
+1138088,1112127,1137535,feed,feed,0,agreement,,,,,
+1138088,1112127,1137593,feed,feed,0,agreement,,,,,
+1138088,1112127,1137613,join,join,0,agreement,,,,,
+1138088,1112127,1137670,join,join,0,agreement,,,,,
+1138088,1112127,1137932,feed,feed,0,agreement,,,,,
+1138088,1112127,1138062,join,join,0,agreement,,,,,
+1138088,1112127,1138070,join,join,0,agreement,,,,,
+1138088,1112127,1138087,join,join,0,agreement,,,,,
+1138088,1123912,1125869,feed,feed,0,agreement,,,,,
+1138088,1123912,1126593,feed,feed,0,agreement,,,,,
+1138088,1123912,1132084,feed,feed,0,agreement,,,,,
+1138088,1123912,1133929,feed,feed,0,agreement,,,,,
+1138088,1123912,1133961,feed,feed,0,agreement,,,,,
+1138088,1123912,1134061,feed,feed,0,agreement,,,,,
+1138088,1123912,1134110,feed,feed,0,agreement,,,,,
+1138088,1123912,1135489,join,join,0,agreement,,,,,
+1138088,1123912,1135607,feed,feed,0,agreement,,,,,
+1138088,1123912,1137454,feed,feed,0,agreement,,,,,
+1138088,1123912,1137499,feed,feed,0,agreement,,,,,
+1138088,1123912,1137523,feed,feed,0,agreement,,,,,
+1138088,1123912,1137535,feed,feed,0,agreement,,,,,
+1138088,1123912,1137593,feed,feed,0,agreement,,,,,
+1138088,1123912,1137613,join,join,0,agreement,,,,,
+1138088,1123912,1137670,join,join,0,agreement,,,,,
+1138088,1123912,1137932,feed,feed,0,agreement,,,,,
+1138088,1123912,1138062,join,join,0,agreement,,,,,
+1138088,1123912,1138070,join,join,0,agreement,,,,,
+1138088,1123912,1138087,join,join,0,agreement,,,,,
+1138088,1125869,1126593,feed,feed,0,agreement,,,,,
+1138088,1125869,1132084,feed,feed,0,agreement,,,,,
+1138088,1125869,1133929,feed,feed,0,agreement,,,,,
+1138088,1125869,1133961,feed,feed,0,agreement,,,,,
+1138088,1125869,1134061,join,join,0,agreement,,,,,
+1138088,1125869,1134110,feed,feed,0,agreement,,,,,
+1138088,1125869,1135489,join,join,0,agreement,,,,,
+1138088,1125869,1135607,join,join,0,agreement,,,,,
+1138088,1125869,1137454,join,join,0,agreement,,,,,
+1138088,1125869,1137499,feed,feed,0,agreement,,,,,
+1138088,1125869,1137523,join,join,0,agreement,,,,,
+1138088,1125869,1137535,join,join,0,agreement,,,,,
+1138088,1125869,1137593,feed,feed,0,agreement,,,,,
+1138088,1125869,1137613,join,join,0,agreement,,,,,
+1138088,1125869,1137670,join,join,0,agreement,,,,,
+1138088,1125869,1137932,feed,feed,0,agreement,,,,,
+1138088,1125869,1138062,join,join,0,agreement,,,,,
+1138088,1125869,1138070,join,join,0,agreement,,,,,
+1138088,1125869,1138087,join,join,0,agreement,,,,,
+1138088,1126593,1132084,join,join,0,agreement,,,,,
+1138088,1126593,1133929,feed,feed,0,agreement,,,,,
+1138088,1126593,1133961,feed,feed,0,agreement,,,,,
+1138088,1126593,1134061,join,join,0,agreement,,,,,
+1138088,1126593,1134110,feed,feed,0,agreement,,,,,
+1138088,1126593,1135489,join,join,0,agreement,,,,,
+1138088,1126593,1135607,join,join,0,agreement,,,,,
+1138088,1126593,1137454,join,join,0,agreement,,,,,
+1138088,1126593,1137499,feed,feed,0,agreement,,,,,
+1138088,1126593,1137523,join,join,0,agreement,,,,,
+1138088,1126593,1137535,join,join,0,agreement,,,,,
+1138088,1126593,1137593,feed,feed,0,agreement,,,,,
+1138088,1126593,1137613,join,join,0,agreement,,,,,
+1138088,1126593,1137670,join,join,0,agreement,,,,,
+1138088,1126593,1137932,feed,feed,0,agreement,,,,,
+1138088,1126593,1138062,join,join,0,agreement,,,,,
+1138088,1126593,1138070,join,join,0,agreement,,,,,
+1138088,1126593,1138087,join,join,0,agreement,,,,,
+1138088,1132084,1133929,join,join,0,agreement,,,,,
+1138088,1132084,1133961,feed,feed,0,agreement,,,,,
+1138088,1132084,1134061,join,join,0,agreement,,,,,
+1138088,1132084,1134110,feed,feed,0,agreement,,,,,
+1138088,1132084,1135489,join,join,0,agreement,,,,,
+1138088,1132084,1135607,join,join,0,agreement,,,,,
+1138088,1132084,1137454,join,join,0,agreement,,,,,
+1138088,1132084,1137499,join,join,0,agreement,,,,,
+1138088,1132084,1137523,join,join,0,agreement,,,,,
+1138088,1132084,1137535,join,join,0,agreement,,,,,
+1138088,1132084,1137593,feed,feed,0,agreement,,,,,
+1138088,1132084,1137613,join,join,0,agreement,,,,,
+1138088,1132084,1137670,join,join,0,agreement,,,,,
+1138088,1132084,1137932,join,join,0,agreement,,,,,
+1138088,1132084,1138062,join,join,0,agreement,,,,,
+1138088,1132084,1138070,join,join,0,agreement,,,,,
+1138088,1132084,1138087,join,join,0,agreement,,,,,
+1138088,1133929,1133961,feed,feed,0,agreement,,,,,
+1138088,1133929,1134061,join,join,0,agreement,,,,,
+1138088,1133929,1134110,feed,feed,0,agreement,,,,,
+1138088,1133929,1135489,join,join,0,agreement,,,,,
+1138088,1133929,1135607,join,join,0,agreement,,,,,
+1138088,1133929,1137454,join,join,0,agreement,,,,,
+1138088,1133929,1137499,join,join,0,agreement,,,,,
+1138088,1133929,1137523,join,join,0,agreement,,,,,
+1138088,1133929,1137535,join,join,0,agreement,,,,,
+1138088,1133929,1137593,feed,feed,0,agreement,,,,,
+1138088,1133929,1137613,join,join,0,agreement,,,,,
+1138088,1133929,1137670,join,join,0,agreement,,,,,
+1138088,1133929,1137932,join,join,0,agreement,,,,,
+1138088,1133929,1138062,join,join,0,agreement,,,,,
+1138088,1133929,1138070,join,join,0,agreement,,,,,
+1138088,1133929,1138087,join,join,0,agreement,,,,,
+1138088,1133961,1134061,feed,feed,0,agreement,,,,,
+1138088,1133961,1134110,feed,feed,0,agreement,,,,,
+1138088,1133961,1135489,join,join,0,agreement,,,,,
+1138088,1133961,1135607,join,join,0,agreement,,,,,
+1138088,1133961,1137454,join,join,0,agreement,,,,,
+1138088,1133961,1137499,join,join,0,agreement,,,,,
+1138088,1133961,1137523,join,join,0,agreement,,,,,
+1138088,1133961,1137535,join,join,0,agreement,,,,,
+1138088,1133961,1137593,feed,feed,0,agreement,,,,,
+1138088,1133961,1137613,join,join,0,agreement,,,,,
+1138088,1133961,1137670,join,join,0,agreement,,,,,
+1138088,1133961,1137932,join,join,0,agreement,,,,,
+1138088,1133961,1138062,join,join,0,agreement,,,,,
+1138088,1133961,1138070,join,join,0,agreement,,,,,
+1138088,1133961,1138087,join,join,0,agreement,,,,,
+1138088,1134061,1134110,feed,feed,0,agreement,,,,,
+1138088,1134061,1135489,join,join,0,agreement,,,,,
+1138088,1134061,1135607,join,join,0,agreement,,,,,
+1138088,1134061,1137454,join,join,0,agreement,,,,,
+1138088,1134061,1137499,join,join,0,agreement,,,,,
+1138088,1134061,1137523,join,join,0,agreement,,,,,
+1138088,1134061,1137535,join,join,0,agreement,,,,,
+1138088,1134061,1137593,feed,feed,0,agreement,,,,,
+1138088,1134061,1137613,join,join,0,agreement,,,,,
+1138088,1134061,1137670,join,join,0,agreement,,,,,
+1138088,1134061,1137932,join,join,0,agreement,,,,,
+1138088,1134061,1138062,join,join,0,agreement,,,,,
+1138088,1134061,1138070,join,join,0,agreement,,,,,
+1138088,1134061,1138087,join,join,0,agreement,,,,,
+1138088,1134110,1135489,feed,feed,0,agreement,,,,,
+1138088,1134110,1135607,feed,feed,0,agreement,,,,,
+1138088,1134110,1137454,feed,feed,0,agreement,,,,,
+1138088,1134110,1137499,feed,feed,0,agreement,,,,,
+1138088,1134110,1137523,feed,feed,0,agreement,,,,,
+1138088,1134110,1137535,feed,feed,0,agreement,,,,,
+1138088,1134110,1137593,feed,feed,0,agreement,,,,,
+1138088,1134110,1137613,join,join,0,agreement,,,,,
+1138088,1134110,1137670,join,join,0,agreement,,,,,
+1138088,1134110,1137932,join,join,0,agreement,,,,,
+1138088,1134110,1138062,join,join,0,agreement,,,,,
+1138088,1134110,1138070,join,join,0,agreement,,,,,
+1138088,1134110,1138087,join,join,0,agreement,,,,,
+1138088,1135489,1135607,join,join,0,agreement,,,,,
+1138088,1135489,1137454,join,join,0,agreement,,,,,
+1138088,1135489,1137499,join,join,0,agreement,,,,,
+1138088,1135489,1137523,join,join,0,agreement,,,,,
+1138088,1135489,1137535,join,join,0,agreement,,,,,
+1138088,1135489,1137593,feed,feed,0,agreement,,,,,
+1138088,1135489,1137613,join,join,0,agreement,,,,,
+1138088,1135489,1137670,join,join,0,agreement,,,,,
+1138088,1135489,1137932,join,join,0,agreement,,,,,
+1138088,1135489,1138062,join,join,0,agreement,,,,,
+1138088,1135489,1138070,join,join,0,agreement,,,,,
+1138088,1135489,1138087,join,join,0,agreement,,,,,
+1138088,1135607,1137454,join,join,0,agreement,,,,,
+1138088,1135607,1137499,join,join,0,agreement,,,,,
+1138088,1135607,1137523,join,join,0,agreement,,,,,
+1138088,1135607,1137535,join,join,0,agreement,,,,,
+1138088,1135607,1137593,feed,feed,0,agreement,,,,,
+1138088,1135607,1137613,join,join,0,agreement,,,,,
+1138088,1135607,1137670,join,join,0,agreement,,,,,
+1138088,1135607,1137932,join,join,0,agreement,,,,,
+1138088,1135607,1138062,join,join,0,agreement,,,,,
+1138088,1135607,1138070,join,join,0,agreement,,,,,
+1138088,1135607,1138087,join,join,0,agreement,,,,,
+1138088,1137454,1137499,join,join,0,agreement,,,,,
+1138088,1137454,1137523,join,join,0,agreement,,,,,
+1138088,1137454,1137535,join,join,0,agreement,,,,,
+1138088,1137454,1137593,feed,feed,0,agreement,,,,,
+1138088,1137454,1137613,join,join,0,agreement,,,,,
+1138088,1137454,1137670,join,join,0,agreement,,,,,
+1138088,1137454,1137932,join,join,0,agreement,,,,,
+1138088,1137454,1138062,join,join,0,agreement,,,,,
+1138088,1137454,1138070,join,join,0,agreement,,,,,
+1138088,1137454,1138087,join,join,0,agreement,,,,,
+1138088,1137499,1137523,join,join,0,agreement,,,,,
+1138088,1137499,1137535,join,join,0,agreement,,,,,
+1138088,1137499,1137593,feed,feed,0,agreement,,,,,
+1138088,1137499,1137613,join,join,0,agreement,,,,,
+1138088,1137499,1137670,join,join,0,agreement,,,,,
+1138088,1137499,1137932,join,join,0,agreement,,,,,
+1138088,1137499,1138062,join,join,0,agreement,,,,,
+1138088,1137499,1138070,join,join,0,agreement,,,,,
+1138088,1137499,1138087,join,join,0,agreement,,,,,
+1138088,1137523,1137535,join,join,0,agreement,,,,,
+1138088,1137523,1137593,feed,feed,0,agreement,,,,,
+1138088,1137523,1137613,join,join,0,agreement,,,,,
+1138088,1137523,1137670,join,join,0,agreement,,,,,
+1138088,1137523,1137932,join,join,0,agreement,,,,,
+1138088,1137523,1138062,join,join,0,agreement,,,,,
+1138088,1137523,1138070,join,join,0,agreement,,,,,
+1138088,1137523,1138087,join,join,0,agreement,,,,,
+1138088,1137535,1137593,feed,feed,0,agreement,,,,,
+1138088,1137535,1137613,join,join,0,agreement,,,,,
+1138088,1137535,1137670,join,join,0,agreement,,,,,
+1138088,1137535,1137932,join,join,0,agreement,,,,,
+1138088,1137535,1138062,join,join,0,agreement,,,,,
+1138088,1137535,1138070,join,join,0,agreement,,,,,
+1138088,1137535,1138087,join,join,0,agreement,,,,,
+1138088,1137593,1137613,feed,feed,0,agreement,,,,,
+1138088,1137593,1137670,feed,feed,0,agreement,,,,,
+1138088,1137593,1137932,feed,feed,0,agreement,,,,,
+1138088,1137593,1138062,feed,feed,0,agreement,,,,,
+1138088,1137593,1138070,feed,feed,0,agreement,,,,,
+1138088,1137593,1138087,feed,feed,0,agreement,,,,,
+1138088,1137613,1137670,join,join,0,agreement,,,,,
+1138088,1137613,1137932,join,join,0,agreement,,,,,
+1138088,1137613,1138062,join,join,0,agreement,,,,,
+1138088,1137613,1138070,join,join,0,agreement,,,,,
+1138088,1137613,1138087,join,join,0,agreement,,,,,
+1138088,1137670,1137932,join,join,0,agreement,,,,,
+1138088,1137670,1138062,join,join,0,agreement,,,,,
+1138088,1137670,1138070,join,join,0,agreement,,,,,
+1138088,1137670,1138087,join,join,0,agreement,,,,,
+1138088,1137932,1138062,join,join,0,agreement,,,,,
+1138088,1137932,1138070,join,join,0,agreement,,,,,
+1138088,1137932,1138087,join,join,0,agreement,,,,,
+1138088,1138062,1138070,join,join,0,agreement,,,,,
+1138088,1138062,1138087,join,join,0,agreement,,,,,
+1138088,1138070,1138087,feed,feed,0,agreement,,,,,
+1268099,968294,1016303,feed,feed,0,agreement,,,,,
+1268099,968294,1045955,feed,feed,0,agreement,,,,,
+1268099,968294,1052925,feed,feed,0,agreement,,,,,
+1268099,968294,1075226,feed,feed,0,agreement,,,,,
+1268099,968294,1200125,feed,feed,0,agreement,,,,,
+1268099,968294,1200136,feed,feed,0,agreement,,,,,
+1268099,968294,1200266,feed,feed,0,agreement,,,,,
+1268099,968294,1204222,feed,feed,0,agreement,,,,,
+1268099,968294,1209863,feed,feed,0,agreement,,,,,
+1268099,968294,1209866,feed,feed,0,agreement,,,,,
+1268099,968294,1213200,feed,feed,0,agreement,,,,,
+1268099,968294,1217521,feed,feed,0,agreement,,,,,
+1268099,968294,1217570,feed,feed,0,agreement,,,,,
+1268099,968294,1240864,feed,feed,0,agreement,,,,,
+1268099,968294,1248162,feed,feed,0,agreement,,,,,
+1268099,968294,1249036,feed,feed,0,agreement,,,,,
+1268099,968294,1252413,feed,feed,0,agreement,,,,,
+1268099,968294,1254108,feed,feed,0,agreement,,,,,
+1268099,968294,1265929,feed,feed,0,agreement,,,,,
+1268099,968294,1268098,feed,feed,0,agreement,,,,,
+1268099,1016303,1045955,join,join,0,agreement,,,,,
+1268099,1016303,1052925,join,join,0,agreement,,,,,
+1268099,1016303,1075226,join,join,0,agreement,,,,,
+1268099,1016303,1200125,join,join,0,agreement,,,,,
+1268099,1016303,1200136,join,join,0,agreement,,,,,
+1268099,1016303,1200266,join,join,0,agreement,,,,,
+1268099,1016303,1204222,join,join,0,agreement,,,,,
+1268099,1016303,1209863,join,join,0,agreement,,,,,
+1268099,1016303,1209866,join,join,0,agreement,,,,,
+1268099,1016303,1213200,join,join,0,agreement,,,,,
+1268099,1016303,1217521,join,join,0,agreement,,,,,
+1268099,1016303,1217570,join,join,0,agreement,,,,,
+1268099,1016303,1240864,join,join,0,agreement,,,,,
+1268099,1016303,1248162,join,join,0,agreement,,,,,
+1268099,1016303,1249036,join,join,0,agreement,,,,,
+1268099,1016303,1252413,join,join,0,agreement,,,,,
+1268099,1016303,1254108,join,join,0,agreement,,,,,
+1268099,1016303,1265929,join,join,0,agreement,,,,,
+1268099,1016303,1268098,join,join,0,agreement,,,,,
+1268099,1045955,1052925,join,join,0,agreement,,,,,
+1268099,1045955,1075226,join,join,0,agreement,,,,,
+1268099,1045955,1200125,join,join,0,agreement,,,,,
+1268099,1045955,1200136,join,join,0,agreement,,,,,
+1268099,1045955,1200266,join,join,0,agreement,,,,,
+1268099,1045955,1204222,join,join,0,agreement,,,,,
+1268099,1045955,1209863,join,join,0,agreement,,,,,
+1268099,1045955,1209866,join,join,0,agreement,,,,,
+1268099,1045955,1213200,join,join,0,agreement,,,,,
+1268099,1045955,1217521,join,join,0,agreement,,,,,
+1268099,1045955,1217570,join,join,0,agreement,,,,,
+1268099,1045955,1240864,join,join,0,agreement,,,,,
+1268099,1045955,1248162,join,join,0,agreement,,,,,
+1268099,1045955,1249036,join,join,0,agreement,,,,,
+1268099,1045955,1252413,join,join,0,agreement,,,,,
+1268099,1045955,1254108,join,join,0,agreement,,,,,
+1268099,1045955,1265929,join,join,0,agreement,,,,,
+1268099,1045955,1268098,join,join,0,agreement,,,,,
+1268099,1052925,1075226,join,join,0,agreement,,,,,
+1268099,1052925,1200125,join,join,0,agreement,,,,,
+1268099,1052925,1200136,join,join,0,agreement,,,,,
+1268099,1052925,1200266,join,join,0,agreement,,,,,
+1268099,1052925,1204222,join,join,0,agreement,,,,,
+1268099,1052925,1209863,join,join,0,agreement,,,,,
+1268099,1052925,1209866,join,join,0,agreement,,,,,
+1268099,1052925,1213200,join,join,0,agreement,,,,,
+1268099,1052925,1217521,join,join,0,agreement,,,,,
+1268099,1052925,1217570,join,join,0,agreement,,,,,
+1268099,1052925,1240864,join,join,0,agreement,,,,,
+1268099,1052925,1248162,join,join,0,agreement,,,,,
+1268099,1052925,1249036,join,join,0,agreement,,,,,
+1268099,1052925,1252413,join,join,0,agreement,,,,,
+1268099,1052925,1254108,join,join,0,agreement,,,,,
+1268099,1052925,1265929,join,join,0,agreement,,,,,
+1268099,1052925,1268098,join,join,0,agreement,,,,,
+1268099,1075226,1200125,join,join,0,agreement,,,,,
+1268099,1075226,1200136,join,join,0,agreement,,,,,
+1268099,1075226,1200266,join,join,0,agreement,,,,,
+1268099,1075226,1204222,join,join,0,agreement,,,,,
+1268099,1075226,1209863,join,join,0,agreement,,,,,
+1268099,1075226,1209866,join,join,0,agreement,,,,,
+1268099,1075226,1213200,join,join,0,agreement,,,,,
+1268099,1075226,1217521,join,join,0,agreement,,,,,
+1268099,1075226,1217570,join,join,0,agreement,,,,,
+1268099,1075226,1240864,join,join,0,agreement,,,,,
+1268099,1075226,1248162,join,join,0,agreement,,,,,
+1268099,1075226,1249036,join,join,0,agreement,,,,,
+1268099,1075226,1252413,join,join,0,agreement,,,,,
+1268099,1075226,1254108,join,join,0,agreement,,,,,
+1268099,1075226,1265929,join,join,0,agreement,,,,,
+1268099,1075226,1268098,join,join,0,agreement,,,,,
+1268099,1200125,1200136,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,G are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1200266,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,H are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1204222,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,I are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1209863,together,feed,1,20,first,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,J are bare proof passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1209866,together,feed,1,20,first,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,K are bare proof passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1213200,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,L are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1217521,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,M are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1217570,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,N are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1240864,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,O are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1248162,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,P are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1249036,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,Q are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1252413,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,R are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1254108,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,S are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1265929,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,T are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200125,1268098,together,feed,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"F,U are separate O application passed to the head at 812. The head takes fifteen proofs."
+1268099,1200136,1200266,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,H are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200136,1204222,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,I are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200136,1209863,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,J are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200136,1209866,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,K are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200136,1213200,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,L are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200136,1217521,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,M are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200136,1217570,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,N are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200136,1240864,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,O are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200136,1248162,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,P are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200136,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,Q are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200136,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,R are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200136,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200136,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200136,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"G,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200266,1204222,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,I are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200266,1209863,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,J are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200266,1209866,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,K are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200266,1213200,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,L are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200266,1217521,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,M are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200266,1217570,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,N are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1200266,1240864,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,O are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200266,1248162,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,P are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200266,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,Q are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200266,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,R are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200266,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200266,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1200266,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"H,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1204222,1209863,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,J are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1204222,1209866,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,K are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1204222,1213200,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,L are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1204222,1217521,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,M are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1204222,1217570,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,N are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1204222,1240864,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,O are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1204222,1248162,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,P are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1204222,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,Q are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1204222,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,R are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1204222,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1204222,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1204222,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"I,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209863,1209866,together,together,1,20,first,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,K are two bare proofs at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1209863,1213200,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,L are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1209863,1217521,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,M are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1209863,1217570,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,N are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1209863,1240864,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,O are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209863,1248162,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,P are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209863,1249036,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,Q are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209863,1252413,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,R are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209863,1254108,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,S are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209863,1265929,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,T are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209863,1268098,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"J,U are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209866,1213200,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,L are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1209866,1217521,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,M are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1209866,1217570,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,N are a bare proof and a separate O application at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1209866,1240864,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,O are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209866,1248162,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,P are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209866,1249036,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,Q are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209866,1252413,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,R are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209866,1254108,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,S are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209866,1265929,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,T are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1209866,1268098,together,join,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"K,U are a bare proof and a separate O application at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1213200,1217521,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,M are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1213200,1217570,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,N are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1213200,1240864,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,O are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1213200,1248162,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,P are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1213200,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,Q are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1213200,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,R are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1213200,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1213200,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1213200,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"L,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217521,1217570,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,N are two separate O applications at 812. Inside the recipient inspect deep_slim_use at 22–22."
+1268099,1217521,1240864,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,O are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217521,1248162,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,P are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217521,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,Q are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217521,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,R are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217521,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217521,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217521,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"M,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217570,1240864,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"N,O are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217570,1248162,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"N,P are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217570,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"N,Q are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217570,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"N,R are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217570,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"N,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217570,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"N,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1217570,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"N,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1240864,1248162,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"O,P are two separate O applications at 812. Inside the recipient inspect hH via hF at 19–20."
+1268099,1240864,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"O,Q are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1240864,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"O,R are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1240864,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"O,S are two separate O applications at 812. Inside the recipient inspect hH via hF at 19–20."
+1268099,1240864,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"O,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1240864,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"O,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1248162,1249036,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"P,Q are two separate O applications at 812. Inside the recipient inspect hX at 18–18."
+1268099,1248162,1252413,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"P,R are two separate O applications at 812. Inside the recipient inspect hX at 18–18."
+1268099,1248162,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"P,S are two separate O applications at 812. Inside the recipient inspect hH via hF at 19–20."
+1268099,1248162,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"P,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1248162,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"P,U are two separate O applications at 812. Inside the recipient inspect hX at 18–18."
+1268099,1249036,1252413,together,together,1,20,revise,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"Q,R are two separate O applications at 812. Inside the recipient inspect hX at 18–18."
+1268099,1249036,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"Q,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1249036,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"Q,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1249036,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"Q,U are two separate O applications at 812. Inside the recipient inspect hX at 18–18."
+1268099,1252413,1254108,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"R,S are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1252413,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"R,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1252413,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"R,U are two separate O applications at 812. Inside the recipient inspect hX at 18–18."
+1268099,1254108,1265929,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"S,T are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1254108,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"S,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1268099,1265929,1268098,together,join,1,20,second,812,812,fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25,"T,U are two separate O applications at 812. Inside the recipient inspect topCovolG including nested evidence at 21–22."
+1359579,238746,1359548,feed,feed,0,agreement,,,,,
+1359579,238746,1359549,feed,feed,0,agreement,,,,,
+1359579,238746,1359550,feed,feed,0,agreement,,,,,
+1359579,238746,1359551,feed,feed,0,agreement,,,,,
+1359579,238746,1359552,feed,feed,0,agreement,,,,,
+1359579,238746,1359553,feed,feed,0,agreement,,,,,
+1359579,238746,1359557,feed,feed,0,agreement,,,,,
+1359579,238746,1359560,feed,feed,0,agreement,,,,,
+1359579,238746,1359564,feed,feed,0,agreement,,,,,
+1359579,238746,1359566,feed,feed,0,agreement,,,,,
+1359579,238746,1359578,feed,feed,0,agreement,,,,,
+1359579,1359548,1359549,join,join,0,agreement,,,,,
+1359579,1359548,1359550,feed,feed,0,agreement,,,,,
+1359579,1359548,1359551,join,join,0,agreement,,,,,
+1359579,1359548,1359552,join,join,0,agreement,,,,,
+1359579,1359548,1359553,feed,feed,0,agreement,,,,,
+1359579,1359548,1359557,feed,feed,1,20,first,110,110,5f1aab92980e3da2588ceeb81a582a0452e40ebd1db179652c4b568e26598ef7,The admitted functions at 44 give hmain at 45 and hence hBa via 92 and 101. The call hBa E hE′ uses the compositum proof from 109. Admissibility recurs explicitly in the minus call at 112.
+1359579,1359548,1359560,feed,feed,0,agreement,,,,,
+1359579,1359548,1359564,feed,feed,0,agreement,,,,,
+1359579,1359548,1359566,feed,feed,0,agreement,,,,,
+1359579,1359548,1359578,feed,feed,0,agreement,,,,,
+1359579,1359549,1359550,feed,feed,0,agreement,,,,,
+1359579,1359549,1359551,join,join,0,agreement,,,,,
+1359579,1359549,1359552,join,join,0,agreement,,,,,
+1359579,1359549,1359553,join,join,0,agreement,,,,,
+1359579,1359549,1359557,feed,feed,1,20,revise,122,122,8f73f4625b9bc5b4b4b4f5f895bda958f343d2232f20e52f17ae03824239dd17,"The cutoff uses K early, but the actual comparison hK at 121 supplies hmb to VVminusLe.mono alongside hm from hCb with hE′ at 112."
+1359579,1359549,1359560,feed,feed,0,agreement,,,,,
+1359579,1359549,1359564,feed,feed,0,agreement,,,,,
+1359579,1359549,1359566,feed,feed,0,agreement,,,,,
+1359579,1359549,1359578,feed,feed,0,agreement,,,,,
+1359579,1359550,1359551,join,join,0,agreement,,,,,
+1359579,1359550,1359552,join,join,0,agreement,,,,,
+1359579,1359550,1359553,join,join,0,agreement,,,,,
+1359579,1359550,1359557,feed,feed,1,20,revise,129,129,10f8c7e4cbc38890a38e4dc6f0c77cc489c2462629398e321ca582c75eb651c1,Choosing xT affects the common cutoff. Its estimate hxT yields htot at 128 and only VVle.mono pairs this bound with hv assembled at 123 using the compositum at 110 and 112.
+1359579,1359550,1359560,feed,feed,0,agreement,,,,,
+1359579,1359550,1359564,feed,feed,0,agreement,,,,,
+1359579,1359550,1359566,feed,feed,0,agreement,,,,,
+1359579,1359550,1359578,feed,feed,0,agreement,,,,,
+1359579,1359551,1359552,join,join,0,agreement,,,,,
+1359579,1359551,1359553,join,join,0,agreement,,,,,
+1359579,1359551,1359557,feed,feed,1,20,revise,122,122,8f73f4625b9bc5b4b4b4f5f895bda958f343d2232f20e52f17ae03824239dd17,"The threshold xN occurs in the common maximum. The estimate hxN first gives hNt at 120, then hmb at 121, which weakens the compositum-dependent hm at 122."
+1359579,1359551,1359560,feed,feed,0,agreement,,,,,
+1359579,1359551,1359564,feed,feed,0,agreement,,,,,
+1359579,1359551,1359566,feed,feed,0,agreement,,,,,
+1359579,1359551,1359578,feed,feed,0,agreement,,,,,
+1359579,1359552,1359553,join,join,0,agreement,,,,,
+1359579,1359552,1359557,feed,feed,1,20,first,110,110,5f1aab92980e3da2588ceeb81a582a0452e40ebd1db179652c4b568e26598ef7,The logarithm bound at 73 is adjusted to J at 80–82 and passed to hmain at 92. Its two-place estimate uses hE′ at 110. The second logarithm call at 118 serves the later conductor bound.
+1359579,1359552,1359560,feed,feed,0,agreement,,,,,
+1359579,1359552,1359564,feed,feed,0,agreement,,,,,
+1359579,1359552,1359566,feed,feed,0,agreement,,,,,
+1359579,1359552,1359578,feed,feed,0,agreement,,,,,
+1359579,1359553,1359557,feed,feed,1,20,first,110,110,5f1aab92980e3da2588ceeb81a582a0452e40ebd1db179652c4b568e26598ef7,The four prime inequalities at 72 give the pair and size tests at 88–92. The chosen window supplies hBa to hBa E hE′. The same pair separately enters hCb at 112.
+1359579,1359553,1359560,feed,feed,0,agreement,,,,,
+1359579,1359553,1359564,feed,feed,0,agreement,,,,,
+1359579,1359553,1359566,feed,feed,0,agreement,,,,,
+1359579,1359553,1359578,feed,feed,0,agreement,,,,,
+1359579,1359557,1359560,feed,join,1,20,second,112,112,db03131702118c446f8bc4fee6bbc08cb841ba3a015781ff52894504dc197168,The CM instance from 108 and compositum proof from 109 are independent. ThmBc takes both at 112 after the two-place and plus estimates have used them separately.
+1359579,1359557,1359564,join,join,0,agreement,,,,,
+1359579,1359557,1359566,feed,feed,0,agreement,,,,,
+1359579,1359557,1359578,feed,feed,0,agreement,,,,,
+1359579,1359560,1359564,join,join,0,agreement,,,,,
+1359579,1359560,1359566,feed,feed,0,agreement,,,,,
+1359579,1359560,1359578,feed,feed,0,agreement,,,,,
+1359579,1359564,1359566,feed,feed,0,agreement,,,,,
+1359579,1359564,1359578,feed,feed,0,agreement,,,,,
+1359579,1359566,1359578,feed,feed,0,agreement,,,,,
+1359914,1334169,1334170,context,context,0,context,,,,,
+1359914,1334169,1334678,multiple,multiple,1,19,M,,,,membership
+1359914,1334169,1334900,multiple,multiple,1,19,M,,,,size and index
+1359914,1334169,1336863,together,feed,1,20,second,70,70,3bdf4055015c8db17f1d57805ebb23bdabdd540c870cae117688a4adfd641f28,"At 69 h.N_pos gives NeZero for the totient, the specific instance used in exists_coef at 70. NeZero for the original level is a distinct instance."
+1359914,1334169,1359148,context,context,0,context,,,,,
+1359914,1334169,1359615,feed,join,1,19,D,,,,prime reduction
+1359914,1334169,1359669,feed,feed,1,20,first,79,79,02024f6caab0a730167af5d2430eb6e3a32346c27bbfb41ba9e76bf84b53735b,"The positive totient permits choosing c at 70. The case theorem takes the ring of c ℓ and the character over it at 79, independently of the choice of closure Ω0."
+1359914,1334169,1359671,feed,feed,0,agreement,,,,,
+1359914,1334169,1359820,feed,feed,0,agreement,,,,,
+1359914,1334169,1359890,multiple,multiple,1,19,M,,,,closure
+1359914,1334169,1359893,feed,feed,1,20,first,105,111,7fe37a3930c7534c90fef732c52d45361f10733aa3f17150064962f14e702a8a,"Level positivity gives hN1 and the comparisons with M, hence the lower and upper bounds for ℓNe used in VLe.mono. No membership projection enters the power inequalities."
+1359914,1334169,1359905,feed,feed,0,agreement,,,,,
+1359914,1334169,1359909,join,join,0,agreement,,,,,
+1359914,1334169,1359913,feed,feed,0,agreement,,,,,
+1359914,1334170,1334678,context,context,0,context,,,,,
+1359914,1334170,1334900,context,context,0,context,,,,,
+1359914,1334170,1336863,context,context,0,context,,,,,
+1359914,1334170,1359148,context,context,0,context,,,,,
+1359914,1334170,1359615,context,context,0,context,,,,,
+1359914,1334170,1359669,context,context,0,context,,,,,
+1359914,1334170,1359671,context,context,0,context,,,,,
+1359914,1334170,1359820,context,context,0,context,,,,,
+1359914,1334170,1359890,context,context,0,context,,,,,
+1359914,1334170,1359893,context,context,0,context,,,,,
+1359914,1334170,1359905,context,context,0,context,,,,,
+1359914,1334170,1359909,context,context,0,context,,,,,
+1359914,1334170,1359913,context,context,0,context,,,,,
+1359914,1334678,1334900,multiple,multiple,1,19,M,,,,size and index
+1359914,1334678,1336863,multiple,multiple,1,19,M,,,,membership
+1359914,1334678,1359148,context,context,0,context,,,,,
+1359914,1334678,1359615,join,join,0,agreement,,,,,
+1359914,1334678,1359669,together,feed,1,20,first,79,79,02024f6caab0a730167af5d2430eb6e3a32346c27bbfb41ba9e76bf84b53735b,Project h.IsChar ψ from Host.mem_X at 78 and pass hchar directly to cases with the prime and exponent tests. The closure in the surrounding VLe goal is unnecessary here.
+1359914,1334678,1359671,feed,feed,0,agreement,,,,,
+1359914,1334678,1359820,feed,feed,0,agreement,,,,,
+1359914,1334678,1359890,multiple,multiple,1,19,M,,,,closure
+1359914,1334678,1359893,join,feed,1,19,D,,,,case applications
+1359914,1334678,1359905,feed,feed,0,agreement,,,,,
+1359914,1334678,1359909,join,join,0,agreement,,,,,
+1359914,1334678,1359913,feed,feed,0,agreement,,,,,
+1359914,1334900,1336863,multiple,multiple,1,19,M,,,,size and index
+1359914,1334900,1359148,context,context,0,context,,,,,
+1359914,1334900,1359615,feed,join,1,19,D,,,,prime reduction
+1359914,1334900,1359669,join,multiple,1,19,M,,,,three cases
+1359914,1334900,1359671,feed,feed,0,agreement,,,,,
+1359914,1334900,1359820,feed,feed,0,agreement,,,,,
+1359914,1334900,1359890,multiple,multiple,1,19,M,,,,closure
+1359914,1334900,1359893,feed,feed,1,20,first,105,111,7fe37a3930c7534c90fef732c52d45361f10733aa3f17150064962f14e702a8a,"Outside Case I the divisibility at 80–82 activates bchiFacts at 83, giving ℓ ≤ 2t. This feeds ℓNe ≤ M³ used in the change of bound independently of the character classification."
+1359914,1334900,1359905,feed,feed,0,agreement,,,,,
+1359914,1334900,1359909,feed,feed,0,agreement,,,,,
+1359914,1334900,1359913,feed,feed,0,agreement,,,,,
+1359914,1336863,1359148,context,context,0,context,,,,,
+1359914,1336863,1359615,feed,join,1,19,D,,,,prime reduction
+1359914,1336863,1359669,feed,feed,1,20,first,79,79,02024f6caab0a730167af5d2430eb6e3a32346c27bbfb41ba9e76bf84b53735b,"The positive totient permits choosing c at 70. The case theorem takes the ring of c ℓ and the character over it at 79, independently of the choice of closure Ω0."
+1359914,1336863,1359671,feed,feed,0,agreement,,,,,
+1359914,1336863,1359820,feed,feed,0,agreement,,,,,
+1359914,1336863,1359890,multiple,multiple,1,19,M,,,,closure
+1359914,1336863,1359893,feed,feed,1,20,first,105,111,7fe37a3930c7534c90fef732c52d45361f10733aa3f17150064962f14e702a8a,VLe.mono explicitly fixes Ω0 from 61 and c ℓ from 70 while raising the exponent and enlarging the base. The membership-based alternatives supply a VLe premise only when key is invoked at 114–118.
+1359914,1336863,1359905,feed,feed,0,agreement,,,,,
+1359914,1336863,1359909,join,join,0,agreement,,,,,
+1359914,1336863,1359913,feed,feed,0,agreement,,,,,
+1359914,1359148,1359615,context,context,0,context,,,,,
+1359914,1359148,1359669,context,context,0,context,,,,,
+1359914,1359148,1359671,context,context,0,context,,,,,
+1359914,1359148,1359820,context,context,0,context,,,,,
+1359914,1359148,1359890,context,context,0,context,,,,,
+1359914,1359148,1359893,context,context,0,context,,,,,
+1359914,1359148,1359905,context,context,0,context,,,,,
+1359914,1359148,1359909,context,context,0,context,,,,,
+1359914,1359148,1359913,context,context,0,context,,,,,
+1359914,1359615,1359669,join,join,0,agreement,,,,,
+1359914,1359615,1359671,join,join,0,agreement,,,,,
+1359914,1359615,1359820,feed,feed,0,agreement,,,,,
+1359914,1359615,1359890,join,join,0,agreement,,,,,
+1359914,1359615,1359893,join,join,0,agreement,,,,,
+1359914,1359615,1359905,feed,feed,0,agreement,,,,,
+1359914,1359615,1359909,join,join,0,agreement,,,,,
+1359914,1359615,1359913,feed,feed,0,agreement,,,,,
+1359914,1359669,1359671,feed,feed,0,agreement,,,,,
+1359914,1359669,1359820,feed,feed,0,agreement,,,,,
+1359914,1359669,1359890,join,feed,1,19,D,,,,case applications
+1359914,1359669,1359893,join,multiple,1,19,M,,,,three cases
+1359914,1359669,1359905,join,join,0,agreement,,,,,
+1359914,1359669,1359909,join,join,0,agreement,,,,,
+1359914,1359669,1359913,feed,feed,0,agreement,,,,,
+1359914,1359671,1359820,join,join,0,agreement,,,,,
+1359914,1359671,1359890,feed,feed,0,agreement,,,,,
+1359914,1359671,1359893,feed,feed,0,agreement,,,,,
+1359914,1359671,1359905,join,join,0,agreement,,,,,
+1359914,1359671,1359909,join,join,0,agreement,,,,,
+1359914,1359671,1359913,feed,feed,0,agreement,,,,,
+1359914,1359820,1359890,feed,feed,0,agreement,,,,,
+1359914,1359820,1359893,feed,feed,0,agreement,,,,,
+1359914,1359820,1359905,feed,feed,0,agreement,,,,,
+1359914,1359820,1359909,join,join,0,agreement,,,,,
+1359914,1359820,1359913,feed,feed,0,agreement,,,,,
+1359914,1359890,1359893,feed,feed,1,20,first,105,111,7fe37a3930c7534c90fef732c52d45361f10733aa3f17150064962f14e702a8a,VLe.mono explicitly fixes Ω0 from 61 and c ℓ from 70 while raising the exponent and enlarging the base. The membership-based alternatives supply a VLe premise only when key is invoked at 114–118.
+1359914,1359890,1359905,feed,feed,0,agreement,,,,,
+1359914,1359890,1359909,join,join,0,agreement,,,,,
+1359914,1359890,1359913,feed,feed,0,agreement,,,,,
+1359914,1359893,1359905,join,join,0,agreement,,,,,
+1359914,1359893,1359909,join,join,0,agreement,,,,,
+1359914,1359893,1359913,feed,feed,0,agreement,,,,,
+1359914,1359905,1359909,join,join,0,agreement,,,,,
+1359914,1359905,1359913,feed,feed,0,agreement,,,,,
+1359914,1359909,1359913,feed,feed,0,agreement,,,,,
+1359915,1359659,1359839,feed,feed,0,agreement,,,,,
+1359915,1359659,1359861,feed,feed,0,agreement,,,,,
+1359915,1359659,1359889,feed,feed,0,agreement,,,,,
+1359915,1359659,1359914,feed,feed,0,agreement,,,,,
+1359915,1359839,1359861,feed,feed,0,agreement,,,,,
+1359915,1359839,1359889,together,feed,1,20,both,18,18,8a4383d8356cc81bcacf1089ab96a8ceda37235f9ddbe8f1d57ac5ac7dd952b9,"sumIn takes countIV directly after the Case II, V and Vs arguments. Forwarding the Case IV proof separately changes only the division into stages."
+1359915,1359839,1359914,join,join,0,agreement,,,,,
+1359915,1359861,1359889,feed,join,1,20,both,18,18,8a4383d8356cc81bcacf1089ab96a8ceda37235f9ddbe8f1d57ac5ac7dd952b9,countVs uses the global and local hypotheses and LemmaK at CK. Its result and the separate countIV proof are sibling inputs to sumIn for primes in Bchi.
+1359915,1359861,1359914,join,join,0,agreement,,,,,
+1359915,1359889,1359914,join,join,0,agreement,,,,,
+1361203,995516,1359148,context,context,0,context,,,,,
+1361203,995516,1361202,context,context,0,context,,,,,
+1361203,1359148,1361202,context,context,0,context,,,,,
+1361234,82373,355979,feed,feed,1,20,revise,152,152,5a040979cf87fd53b8a6fc6d28f8f610cf6acc7472cb8110395d2c3de9c94c62,"exists_isFrob consumes hB from the extension of w at 151. The choice of ι and the integer estimate are inherited from different groupings, neither required for the lift."
+1361234,82373,828458,feed,multiple,1,19,MD,,,,specialization and target
+1361234,82373,995516,context,context,0,context,,,,,
+1361234,82373,1275688,context,context,0,context,,,,,
+1361234,82373,1361184,join,join,0,agreement,,,,,
+1361234,82373,1361219,join,feed,1,19,D,,,,specialization
+1361234,82373,1361220,feed,feed,1,20,revise,152,152,5a040979cf87fd53b8a6fc6d28f8f610cf6acc7472cb8110395d2c3de9c94c62,"exists_isFrob consumes hB from the extension of w at 151. The choice of ι and the integer estimate are inherited from different groupings, neither required for the lift."
+1361234,82373,1361221,join,feed,1,19,D,,,,specialization
+1361234,82373,1361224,join,feed,1,19,D,,,,specialization
+1361234,82373,1361225,join,join,0,agreement,,,,,
+1361234,82373,1361227,multiple,multiple,1,19,M,,,,target and singleton
+1361234,82373,1361228,feed,feed,1,20,revise,156,156,c98bbf363af3353f7995e7240366d3c62add828ed39c305c2f2b023050c7502b,"frob_val explicitly takes hp, hN, hlp, hw, hB and hσ to compute both Frobenius values. The earlier comparison ι and the uniform integer proof enter neither computation."
+1361234,82373,1361230,join,join,0,agreement,,,,,
+1361234,82373,1361231,feed,feed,1,20,first,159,160,dfb6c0937b28068b55a2c54a56a6488fb49809ddc5356a9cef7a2931a5ae7aea,"After rewriting by hE and map_inv, t_eq takes both outputs f1 and f2 of frob_val for the chosen place, extension and Frobenius. The inverse Frobenius target is independent of hdiv."
+1361234,82373,1361233,feed,feed,0,agreement,,,,,
+1361234,355979,828458,feed,multiple,1,19,MD,,,,specialization and target
+1361234,355979,995516,context,context,0,context,,,,,
+1361234,355979,1275688,context,context,0,context,,,,,
+1361234,355979,1361184,join,join,0,agreement,,,,,
+1361234,355979,1361219,join,feed,1,19,D,,,,specialization
+1361234,355979,1361220,feed,feed,1,20,revise,151,151,a7f867a3dde89f29d2cfb30508b21797556dfb304f159877fd075eee9c16ec95,Extend the place w chosen at 130 using the algebraic closure over K at 147–149. Both ι from the adjacent line and the proof of the integer bound are extraneous to this extension.
+1361234,355979,1361221,join,feed,1,19,D,,,,specialization
+1361234,355979,1361224,join,feed,1,19,D,,,,specialization
+1361234,355979,1361225,join,join,0,agreement,,,,,
+1361234,355979,1361227,multiple,multiple,1,19,M,,,,target and singleton
+1361234,355979,1361228,feed,feed,1,20,revise,156,156,c98bbf363af3353f7995e7240366d3c62add828ed39c305c2f2b023050c7502b,"frob_val explicitly takes hp, hN, hlp, hw, hB and hσ to compute both Frobenius values. The earlier comparison ι and the uniform integer proof enter neither computation."
+1361234,355979,1361230,join,join,0,agreement,,,,,
+1361234,355979,1361231,feed,feed,1,20,first,159,160,dfb6c0937b28068b55a2c54a56a6488fb49809ddc5356a9cef7a2931a5ae7aea,"After rewriting by hE and map_inv, t_eq takes both outputs f1 and f2 of frob_val for the chosen place, extension and Frobenius. The inverse Frobenius target is independent of hdiv."
+1361234,355979,1361233,feed,feed,0,agreement,,,,,
+1361234,828458,995516,context,context,0,context,,,,,
+1361234,828458,1275688,context,context,0,context,,,,,
+1361234,828458,1361184,join,join,0,agreement,,,,,
+1361234,828458,1361219,join,feed,1,19,D,,,,specialization
+1361234,828458,1361220,join,feed,1,19,D,,,,target
+1361234,828458,1361221,join,feed,1,19,D,,,,specialization
+1361234,828458,1361224,join,feed,1,19,D,,,,specialization
+1361234,828458,1361225,join,join,0,agreement,,,,,
+1361234,828458,1361227,feed,feed,1,20,first,154,155,aa2a0f04ae6c804040390388758d7099e46b3c6f10f045b7f6e6f208b2ad7551,"orb_equiv takes the coefficient inclusion composed with ι, its injectivity and the seed membership h₀. Choosing w and establishing the number estimate do not furnish this equivalence."
+1361234,828458,1361228,feed,join,1,19,D,,,,target
+1361234,828458,1361230,join,join,0,agreement,,,,,
+1361234,828458,1361231,feed,feed,1,20,first,159,160,dfb6c0937b28068b55a2c54a56a6488fb49809ddc5356a9cef7a2931a5ae7aea,"The target uses ι⁻¹ and the inverse value of E ψ at norm w. Rewriting by the orbit comparison hE lets t_eq apply the two Frobenius values, without the integer estimate."
+1361234,828458,1361233,feed,feed,0,agreement,,,,,
+1361234,995516,1275688,context,context,0,context,,,,,
+1361234,995516,1361184,context,context,0,context,,,,,
+1361234,995516,1361219,context,context,0,context,,,,,
+1361234,995516,1361220,context,context,0,context,,,,,
+1361234,995516,1361221,context,context,0,context,,,,,
+1361234,995516,1361224,context,context,0,context,,,,,
+1361234,995516,1361225,context,context,0,context,,,,,
+1361234,995516,1361227,context,context,0,context,,,,,
+1361234,995516,1361228,context,context,0,context,,,,,
+1361234,995516,1361230,context,context,0,context,,,,,
+1361234,995516,1361231,context,context,0,context,,,,,
+1361234,995516,1361233,context,context,0,context,,,,,
+1361234,1275688,1361184,context,context,0,context,,,,,
+1361234,1275688,1361219,context,context,0,context,,,,,
+1361234,1275688,1361220,context,context,0,context,,,,,
+1361234,1275688,1361221,context,context,0,context,,,,,
+1361234,1275688,1361224,context,context,0,context,,,,,
+1361234,1275688,1361225,context,context,0,context,,,,,
+1361234,1275688,1361227,context,context,0,context,,,,,
+1361234,1275688,1361228,context,context,0,context,,,,,
+1361234,1275688,1361230,context,context,0,context,,,,,
+1361234,1275688,1361231,context,context,0,context,,,,,
+1361234,1275688,1361233,context,context,0,context,,,,,
+1361234,1361184,1361219,join,feed,1,20,first,157,158,0e72e7c601c2f2696536119d6de0129fcaaae3e200046d483e07a44d2d8e0e5f,"The CM instance is required by hOne at 157. Its next argument at 158 is GD transferred by the two membership projections and gdFacts, whose own hypotheses require no CM instance."
+1361234,1361184,1361220,join,feed,1,20,first,157,160,553cf4ec04b8c026cd3dc3abbfebd11a1e85e04eb65c58ab6f55d3b8e869aa21,hOne takes transferred GD at 158 together with σ⁻¹ above w and the identified target evaluated at norm w. The kernel argument proving GD makes no use of w.
+1361234,1361184,1361221,join,feed,1,20,first,157,163,25c74d356626b0fee94f352dc0824de4cdd47ea2a075df2d1186296608cb79d7,The root and symmetry checks support hdiv through the chosen integer. Its specialization hD supplies the singleton exclusion at 161–163 alongside the independently transferred GD at 158 in hOne.
+1361234,1361184,1361224,join,feed,1,20,first,157,163,25c74d356626b0fee94f352dc0824de4cdd47ea2a075df2d1186296608cb79d7,The root and symmetry checks support hdiv through the chosen integer. Its specialization hD supplies the singleton exclusion at 161–163 alongside the independently transferred GD at 158 in hOne.
+1361234,1361184,1361225,join,join,0,agreement,,,,,
+1361234,1361184,1361227,join,join,0,agreement,,,,,
+1361234,1361184,1361228,join,join,0,agreement,,,,,
+1361234,1361184,1361230,together,feed,1,20,first,158,158,340fa57b08515b990fd22c15c51cdb12f29575ea071551bdede55775a298e557,"Apply mem_orb twice, compose the first kernel equality with the reverse of the second, and use gdFacts on ψ₀ to transfer GD to ψ. This works before any use of the integer assertion."
+1361234,1361184,1361231,join,join,0,agreement,,,,,
+1361234,1361184,1361233,feed,feed,0,agreement,,,,,
+1361234,1361219,1361220,join,feed,1,19,D,,,,number estimate
+1361234,1361219,1361221,join,feed,1,20,first,132,140,92e2693434df594d101757ec1f4b5e4ff574d0f106f7669aa13e9e91d30c8218,"The CM field instance specializes hNum at 119. Its output hC receives the root and symmetry checks for the same orbit, each proved independently of that CM specialization."
+1361234,1361219,1361224,join,feed,1,20,first,132,140,92e2693434df594d101757ec1f4b5e4ff574d0f106f7669aa13e9e91d30c8218,"The CM field instance specializes hNum at 119. Its output hC receives the root and symmetry checks for the same orbit, each proved independently of that CM specialization."
+1361234,1361219,1361225,feed,feed,1,20,both,142,145,e7150cdfd6c24c52c6c0699701a2f2619058617c2e0de99fcd60a2c28edae4e2,"After hC supplies hsz for the fixed complex orbit, card_orb and nonnegativity of log p permit replacing the orbit size by the totient bound. The extra implicit context provides no further named inference."
+1361234,1361219,1361227,join,feed,1,19,D,,,,local calls
+1361234,1361219,1361228,join,feed,1,19,D,,,,local calls
+1361234,1361219,1361230,join,feed,1,20,first,157,158,0e72e7c601c2f2696536119d6de0129fcaaae3e200046d483e07a44d2d8e0e5f,"The CM instance is required by hOne at 157. Its next argument at 158 is GD transferred by the two membership projections and gdFacts, whose own hypotheses require no CM instance."
+1361234,1361219,1361231,join,feed,1,20,first,157,160,553cf4ec04b8c026cd3dc3abbfebd11a1e85e04eb65c58ab6f55d3b8e869aa21,hOne combines its CM instance with the target equality at 160. The rewrite and t_eq use the orbit comparison and Frobenius values independently of the CM number theorem.
+1361234,1361219,1361233,feed,feed,0,agreement,,,,,
+1361234,1361220,1361221,feed,feed,1,20,first,134,136,ff6adc81249dc50376940b33255b0926002688ad5a5ed9ad23632145e22d226b,"cop_norm uses primality, the level exclusion and hw to make norm w a unit. The positive character order then kills the inverse value. This calculation needs no CM specialization."
+1361234,1361220,1361224,join,feed,1,20,second,137,140,444cc0758beb7994176df958a45764ad092071c9b5aea75b55a8c17d0b7d1499,Both ker_comp applications preserve the common kernel independently of w. The permutation they define transports the inverse value at norm w by map_inv₀ in the final clause at 140.
+1361234,1361220,1361225,feed,feed,1,20,both,142,145,e7150cdfd6c24c52c6c0699701a2f2619058617c2e0de99fcd60a2c28edae4e2,"After hC supplies hsz for the fixed complex orbit, card_orb and nonnegativity of log p permit replacing the orbit size by the totient bound. The extra implicit context provides no further named inference."
+1361234,1361220,1361227,multiple,feed,1,19,MD,,,,target and singleton
+1361234,1361220,1361228,feed,feed,1,20,revise,156,156,c98bbf363af3353f7995e7240366d3c62add828ed39c305c2f2b023050c7502b,"frob_val explicitly takes hp, hN, hlp, hw, hB and hσ to compute both Frobenius values. The earlier comparison ι and the uniform integer proof enter neither computation."
+1361234,1361220,1361230,join,feed,1,20,first,157,160,553cf4ec04b8c026cd3dc3abbfebd11a1e85e04eb65c58ab6f55d3b8e869aa21,hOne takes transferred GD at 158 together with σ⁻¹ above w and the identified target evaluated at norm w. The kernel argument proving GD makes no use of w.
+1361234,1361220,1361231,feed,feed,1,20,first,159,160,dfb6c0937b28068b55a2c54a56a6488fb49809ddc5356a9cef7a2931a5ae7aea,"After rewriting by hE and map_inv, t_eq takes both outputs f1 and f2 of frob_val for the chosen place, extension and Frobenius. The inverse Frobenius target is independent of hdiv."
+1361234,1361220,1361233,feed,feed,0,agreement,,,,,
+1361234,1361221,1361224,join,join,1,20,both,132,140,92e2693434df594d101757ec1f4b5e4ff574d0f106f7669aa13e9e91d30c8218,The root and automorphism arguments are separate premises of hC for the same inverse-value family. The difference in support concerns unnamed instances only.
+1361234,1361221,1361225,feed,feed,1,20,both,142,145,e7150cdfd6c24c52c6c0699701a2f2619058617c2e0de99fcd60a2c28edae4e2,"After hC supplies hsz for the fixed complex orbit, card_orb and nonnegativity of log p permit replacing the orbit size by the totient bound. The extra implicit context provides no further named inference."
+1361234,1361221,1361227,join,feed,1,19,D,,,,local calls
+1361234,1361221,1361228,join,feed,1,19,D,,,,local calls
+1361234,1361221,1361230,join,feed,1,20,first,157,163,25c74d356626b0fee94f352dc0824de4cdd47ea2a075df2d1186296608cb79d7,The root and symmetry checks support hdiv through the chosen integer. Its specialization hD supplies the singleton exclusion at 161–163 alongside the independently transferred GD at 158 in hOne.
+1361234,1361221,1361231,join,feed,1,20,first,157,163,25c74d356626b0fee94f352dc0824de4cdd47ea2a075df2d1186296608cb79d7,"The root and symmetry checks reach hOne via hdiv, hD and the singleton trace exclusion at 161–163. The target equality at 160 is a separate premise proved by t_eq."
+1361234,1361221,1361233,feed,feed,0,agreement,,,,,
+1361234,1361224,1361225,feed,feed,1,20,both,142,145,e7150cdfd6c24c52c6c0699701a2f2619058617c2e0de99fcd60a2c28edae4e2,"After hC supplies hsz for the fixed complex orbit, card_orb and nonnegativity of log p permit replacing the orbit size by the totient bound. The extra implicit context provides no further named inference."
+1361234,1361224,1361227,join,feed,1,19,D,,,,local calls
+1361234,1361224,1361228,join,feed,1,19,D,,,,local calls
+1361234,1361224,1361230,join,feed,1,20,first,157,163,25c74d356626b0fee94f352dc0824de4cdd47ea2a075df2d1186296608cb79d7,The root and symmetry checks support hdiv through the chosen integer. Its specialization hD supplies the singleton exclusion at 161–163 alongside the independently transferred GD at 158 in hOne.
+1361234,1361224,1361231,join,feed,1,20,first,157,163,25c74d356626b0fee94f352dc0824de4cdd47ea2a075df2d1186296608cb79d7,"The root and symmetry checks reach hOne via hdiv, hD and the singleton trace exclusion at 161–163. The target equality at 160 is a separate premise proved by t_eq."
+1361234,1361224,1361233,feed,feed,0,agreement,,,,,
+1361234,1361225,1361227,join,join,0,agreement,,,,,
+1361234,1361225,1361228,join,join,0,agreement,,,,,
+1361234,1361225,1361230,join,join,0,agreement,,,,,
+1361234,1361225,1361231,join,join,0,agreement,,,,,
+1361234,1361225,1361233,join,join,0,agreement,,,,,
+1361234,1361227,1361228,join,join,1,20,first,159,160,dfb6c0937b28068b55a2c54a56a6488fb49809ddc5356a9cef7a2931a5ae7aea,"The target uses ι⁻¹ and the inverse value of E ψ at norm w. Rewriting by the orbit comparison hE lets t_eq apply the two Frobenius values, without the integer estimate."
+1361234,1361227,1361230,join,join,0,agreement,,,,,
+1361234,1361227,1361231,feed,feed,1,20,first,159,160,dfb6c0937b28068b55a2c54a56a6488fb49809ddc5356a9cef7a2931a5ae7aea,"The target uses ι⁻¹ and the inverse value of E ψ at norm w. Rewriting by the orbit comparison hE lets t_eq apply the two Frobenius values, without the integer estimate."
+1361234,1361227,1361233,feed,feed,0,agreement,,,,,
+1361234,1361228,1361230,join,join,0,agreement,,,,,
+1361234,1361228,1361231,feed,feed,1,20,first,159,160,dfb6c0937b28068b55a2c54a56a6488fb49809ddc5356a9cef7a2931a5ae7aea,"After rewriting by hE and map_inv, t_eq takes both outputs f1 and f2 of frob_val for the chosen place, extension and Frobenius. The inverse Frobenius target is independent of hdiv."
+1361234,1361228,1361233,feed,feed,0,agreement,,,,,
+1361234,1361230,1361231,join,join,0,agreement,,,,,
+1361234,1361230,1361233,feed,feed,0,agreement,,,,,
+1361234,1361231,1361233,feed,feed,0,agreement,,,,,
+1363699,1275422,1275688,context,context,0,context,,,,,
+1363699,1275422,1338114,context,context,0,context,,,,,
+1363699,1275422,1338121,context,context,0,context,,,,,
+1363699,1275422,1338359,context,context,0,context,,,,,
+1363699,1275422,1347135,context,context,0,context,,,,,
+1363699,1275422,1361092,context,context,0,context,,,,,
+1363699,1275422,1361170,context,context,0,context,,,,,
+1363699,1275422,1361171,context,context,0,context,,,,,
+1363699,1275422,1361200,context,context,0,context,,,,,
+1363699,1275422,1361203,context,context,0,context,,,,,
+1363699,1275422,1361234,context,context,0,context,,,,,
+1363699,1275422,1361407,context,context,0,context,,,,,
+1363699,1275422,1363489,context,context,0,context,,,,,
+1363699,1275422,1363573,context,context,0,context,,,,,
+1363699,1275422,1363661,context,context,0,context,,,,,
+1363699,1275422,1363698,context,context,0,context,,,,,
+1363699,1275688,1338114,context,context,0,context,,,,,
+1363699,1275688,1338121,context,context,0,context,,,,,
+1363699,1275688,1338359,context,context,0,context,,,,,
+1363699,1275688,1347135,context,context,0,context,,,,,
+1363699,1275688,1361092,context,context,0,context,,,,,
+1363699,1275688,1361170,context,context,0,context,,,,,
+1363699,1275688,1361171,context,context,0,context,,,,,
+1363699,1275688,1361200,context,context,0,context,,,,,
+1363699,1275688,1361203,context,context,0,context,,,,,
+1363699,1275688,1361234,context,context,0,context,,,,,
+1363699,1275688,1361407,context,context,0,context,,,,,
+1363699,1275688,1363489,context,context,0,context,,,,,
+1363699,1275688,1363573,context,context,0,context,,,,,
+1363699,1275688,1363661,context,context,0,context,,,,,
+1363699,1275688,1363698,context,context,0,context,,,,,
+1363699,1338114,1338121,together,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"LemmaM, LemmaM′ and LemmaP occupy separate consecutive argument positions in the one-character theorem. Naming their forwarding steps changes only the grouping."
+1363699,1338114,1338359,together,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"LemmaM, LemmaM′ and LemmaP occupy separate consecutive argument positions in the one-character theorem. Naming their forwarding steps changes only the grouping."
+1363699,1338114,1347135,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The one-character theorem takes the algebraic proof directly. Adjoint lifting reaches it through two different rigidity arguments, with fresh applications to hH on 53 and 54."
+1363699,1338114,1361092,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,The one-character call takes hC from 50 alongside the algebraic proofs. It also supplies hC separately to both rigidity arguments and even-level admissibility.
+1363699,1338114,1361170,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,Linkage yields hE at 51. First rigidity and even-level admissibility carry hE into the same one-character call that accepts the algebraic proofs. Second rigidity has no hE argument.
+1363699,1338114,1361171,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,Linkage yields hE at 51. First rigidity and even-level admissibility carry hE into the same one-character call that accepts the algebraic proofs. Second rigidity has no hE argument.
+1363699,1338114,1361200,feed,feed,0,agreement,,,,,
+1363699,1338114,1361203,feed,feed,0,agreement,,,,,
+1363699,1338114,1361234,feed,feed,0,agreement,,,,,
+1363699,1338114,1361407,join,join,0,agreement,,,,,
+1363699,1338114,1363489,together,feed,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The one-character implication takes main_holds, mprime_holds and lemmaP directly at 53, with the remaining rigidity and admissibility arguments completed at 54."
+1363699,1338114,1363573,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The algebraic proofs and even-level admissibility meet as inputs to the one-character theorem. The admissibility application itself takes hC, hH and hE at 54."
+1363699,1338114,1363661,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"First rigidity at 53 takes hC, hH, adjoint lifting and hE. Its result is a separate input alongside the algebraic proofs to the one-character theorem."
+1363699,1338114,1363698,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"Second rigidity at 54 takes hC, hH and a fresh application of adjoint lifting. Its result joins the algebraic proofs in the one-character theorem."
+1363699,1338121,1338359,together,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"LemmaM, LemmaM′ and LemmaP occupy separate consecutive argument positions in the one-character theorem. Naming their forwarding steps changes only the grouping."
+1363699,1338121,1347135,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The one-character theorem takes the algebraic proof directly. Adjoint lifting reaches it through two different rigidity arguments, with fresh applications to hH on 53 and 54."
+1363699,1338121,1361092,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,The one-character call takes hC from 50 alongside the algebraic proofs. It also supplies hC separately to both rigidity arguments and even-level admissibility.
+1363699,1338121,1361170,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,Linkage yields hE at 51. First rigidity and even-level admissibility carry hE into the same one-character call that accepts the algebraic proofs. Second rigidity has no hE argument.
+1363699,1338121,1361171,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,Linkage yields hE at 51. First rigidity and even-level admissibility carry hE into the same one-character call that accepts the algebraic proofs. Second rigidity has no hE argument.
+1363699,1338121,1361200,feed,feed,0,agreement,,,,,
+1363699,1338121,1361203,feed,feed,0,agreement,,,,,
+1363699,1338121,1361234,feed,feed,0,agreement,,,,,
+1363699,1338121,1361407,join,join,0,agreement,,,,,
+1363699,1338121,1363489,together,feed,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The one-character implication takes main_holds, mprime_holds and lemmaP directly at 53, with the remaining rigidity and admissibility arguments completed at 54."
+1363699,1338121,1363573,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The algebraic proofs and even-level admissibility meet as inputs to the one-character theorem. The admissibility application itself takes hC, hH and hE at 54."
+1363699,1338121,1363661,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"First rigidity at 53 takes hC, hH, adjoint lifting and hE. Its result is a separate input alongside the algebraic proofs to the one-character theorem."
+1363699,1338121,1363698,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"Second rigidity at 54 takes hC, hH and a fresh application of adjoint lifting. Its result joins the algebraic proofs in the one-character theorem."
+1363699,1338359,1347135,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The one-character theorem takes the algebraic proof directly. Adjoint lifting reaches it through two different rigidity arguments, with fresh applications to hH on 53 and 54."
+1363699,1338359,1361092,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,The one-character call takes hC from 50 alongside the algebraic proofs. It also supplies hC separately to both rigidity arguments and even-level admissibility.
+1363699,1338359,1361170,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,Linkage yields hE at 51. First rigidity and even-level admissibility carry hE into the same one-character call that accepts the algebraic proofs. Second rigidity has no hE argument.
+1363699,1338359,1361171,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,Linkage yields hE at 51. First rigidity and even-level admissibility carry hE into the same one-character call that accepts the algebraic proofs. Second rigidity has no hE argument.
+1363699,1338359,1361200,feed,feed,0,agreement,,,,,
+1363699,1338359,1361203,feed,feed,0,agreement,,,,,
+1363699,1338359,1361234,feed,feed,0,agreement,,,,,
+1363699,1338359,1361407,join,join,0,agreement,,,,,
+1363699,1338359,1363489,together,feed,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The one-character implication takes main_holds, mprime_holds and lemmaP directly at 53, with the remaining rigidity and admissibility arguments completed at 54."
+1363699,1338359,1363573,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"The algebraic proofs and even-level admissibility meet as inputs to the one-character theorem. The admissibility application itself takes hC, hH and hE at 54."
+1363699,1338359,1363661,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"First rigidity at 53 takes hC, hH, adjoint lifting and hE. Its result is a separate input alongside the algebraic proofs to the one-character theorem."
+1363699,1338359,1363698,feed,join,1,20,both,53,54,95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd,"Second rigidity at 54 takes hC, hH and a fresh application of adjoint lifting. Its result joins the algebraic proofs in the one-character theorem."
+1363699,1347135,1361092,multiple,multiple,0,19,M,,,,two rigidity arguments
+1363699,1347135,1361170,feed,join,1,20,second,53,53,2bef308aba9daa46404af49a3118b0acdfdd2aeb14772b326a829356921c5802,The first rigidity call joins adjoint lifting applied to hH with hE obtained by converting linkage at 51. The lifting subcall uses hH independently of that conversion.
+1363699,1347135,1361171,feed,join,1,20,second,53,53,2bef308aba9daa46404af49a3118b0acdfdd2aeb14772b326a829356921c5802,The first rigidity call joins adjoint lifting applied to hH with hE obtained by converting linkage at 51. The lifting subcall uses hH independently of that conversion.
+1363699,1347135,1361200,feed,feed,0,agreement,,,,,
+1363699,1347135,1361203,feed,feed,0,agreement,,,,,
+1363699,1347135,1361234,feed,feed,0,agreement,,,,,
+1363699,1347135,1361407,join,join,0,agreement,,,,,
+1363699,1347135,1363489,feed,feed,0,agreement,,,,,
+1363699,1347135,1363573,join,join,0,agreement,,,,,
+1363699,1347135,1363661,together,feed,1,20,second,53,53,2bef308aba9daa46404af49a3118b0acdfdd2aeb14772b326a829356921c5802,"Apply adjoint_lifting_of_cohomology to hH and pass its result into rigIUE_alt with hC, hH and hE. This is the first of two distinct lifting subcalls."
+1363699,1347135,1363698,together,feed,1,20,second,54,54,e7e86cb2f7d5921748b1afdd698b0f31c073a4bf6d6ff53d4f987cdb16105053,"rigII_a_alt receives a second application of adjoint_lifting_of_cohomology to hH together with hC and hH, without hE."
+1363699,1361092,1361170,multiple,multiple,0,19,M,,,,two rigidity arguments
+1363699,1361092,1361171,multiple,multiple,0,19,M,,,,two rigidity arguments
+1363699,1361092,1361200,feed,feed,0,agreement,,,,,
+1363699,1361092,1361203,feed,feed,0,agreement,,,,,
+1363699,1361092,1361234,feed,feed,0,agreement,,,,,
+1363699,1361092,1361407,join,join,0,agreement,,,,,
+1363699,1361092,1363489,feed,feed,0,agreement,,,,,
+1363699,1361092,1363573,feed,feed,0,agreement,,,,,
+1363699,1361092,1363661,feed,feed,0,agreement,,,,,
+1363699,1361092,1363698,feed,feed,0,agreement,,,,,
+1363699,1361170,1361171,together,feed,1,20,second,51,51,83392cb5b2b20a696ac9474a88b55912f4fc9dcb0e12fd5b070726e753d258da,Apply linkedUnlE_alt to hH and pass the resulting linkage to unlEnd3E. The resulting hE serves first rigidity and even-level admissibility.
+1363699,1361170,1361200,feed,feed,0,agreement,,,,,
+1363699,1361170,1361203,feed,feed,0,agreement,,,,,
+1363699,1361170,1361234,feed,feed,0,agreement,,,,,
+1363699,1361170,1361407,join,join,0,agreement,,,,,
+1363699,1361170,1363489,feed,feed,0,agreement,,,,,
+1363699,1361170,1363573,feed,feed,0,agreement,,,,,
+1363699,1361170,1363661,feed,feed,0,agreement,,,,,
+1363699,1361170,1363698,join,join,0,agreement,,,,,
+1363699,1361171,1361200,feed,feed,0,agreement,,,,,
+1363699,1361171,1361203,feed,feed,0,agreement,,,,,
+1363699,1361171,1361234,feed,feed,0,agreement,,,,,
+1363699,1361171,1361407,join,join,0,agreement,,,,,
+1363699,1361171,1363489,feed,feed,0,agreement,,,,,
+1363699,1361171,1363573,feed,feed,0,agreement,,,,,
+1363699,1361171,1363661,feed,feed,0,agreement,,,,,
+1363699,1361171,1363698,join,join,0,agreement,,,,,
+1363699,1361200,1361203,feed,feed,0,agreement,,,,,
+1363699,1361200,1361234,feed,feed,0,agreement,,,,,
+1363699,1361200,1361407,feed,feed,0,agreement,,,,,
+1363699,1361200,1363489,feed,feed,0,agreement,,,,,
+1363699,1361200,1363573,feed,feed,0,agreement,,,,,
+1363699,1361200,1363661,feed,feed,0,agreement,,,,,
+1363699,1361200,1363698,feed,feed,0,agreement,,,,,
+1363699,1361203,1361234,feed,feed,0,agreement,,,,,
+1363699,1361203,1361407,feed,feed,0,agreement,,,,,
+1363699,1361203,1363489,feed,feed,0,agreement,,,,,
+1363699,1361203,1363573,feed,feed,0,agreement,,,,,
+1363699,1361203,1363661,feed,feed,0,agreement,,,,,
+1363699,1361203,1363698,feed,feed,0,agreement,,,,,
+1363699,1361234,1361407,feed,feed,0,agreement,,,,,
+1363699,1361234,1363489,feed,feed,0,agreement,,,,,
+1363699,1361234,1363573,feed,feed,0,agreement,,,,,
+1363699,1361234,1363661,feed,feed,0,agreement,,,,,
+1363699,1361234,1363698,feed,feed,0,agreement,,,,,
+1363699,1361407,1363489,join,join,0,agreement,,,,,
+1363699,1361407,1363573,join,join,0,agreement,,,,,
+1363699,1361407,1363661,join,join,0,agreement,,,,,
+1363699,1361407,1363698,join,join,0,agreement,,,,,
+1363699,1363489,1363573,feed,feed,0,agreement,,,,,
+1363699,1363489,1363661,feed,feed,0,agreement,,,,,
+1363699,1363489,1363698,feed,feed,0,agreement,,,,,
+1363699,1363573,1363661,join,join,0,agreement,,,,,
+1363699,1363573,1363698,join,join,0,agreement,,,,,
+1363699,1363661,1363698,join,join,0,agreement,,,,,
+1388518,1268099,1268819,feed,feed,0,agreement,,,,,
+1388518,1268099,1388517,feed,feed,0,agreement,,,,,
+1388518,1268819,1388517,join,join,0,agreement,,,,,
+1394667,1344450,1391934,feed,feed,0,agreement,,,,,
+1394667,1344450,1392827,together,feed,1,20,both,22,22,de31539014fa707e385d8ef5ff176900cf09ce2f04f25e8c36cf4a7d9bcd6af5,toCoreK takes congPhi_holds and descOffT directly alongside the lift and odd-rank limit. Separating these forwarded arguments leaves the same core inference.
+1394667,1344450,1394446,together,join,1,20,both,22,22,de31539014fa707e385d8ef5ff176900cf09ce2f04f25e8c36cf4a7d9bcd6af5,"Closure under approximation and descent away from T are independent arguments of toCoreK, joined there with the lift and limit before passing to CoreAll."
+1394667,1344450,1394666,feed,join,1,20,both,22,22,de31539014fa707e385d8ef5ff176900cf09ce2f04f25e8c36cf4a7d9bcd6af5,limFinOdd_of uses seed and cong alone. Its odd-rank limit joins the separately supplied closure and descent statements in toCoreK.
+1394667,1391934,1392827,feed,feed,0,agreement,,,,,
+1394667,1391934,1394446,feed,feed,0,agreement,,,,,
+1394667,1391934,1394666,feed,feed,0,agreement,,,,,
+1394667,1392827,1394446,together,feed,1,20,both,22,22,de31539014fa707e385d8ef5ff176900cf09ce2f04f25e8c36cf4a7d9bcd6af5,toCoreK takes congPhi_holds and descOffT directly alongside the lift and odd-rank limit. Separating these forwarded arguments leaves the same core inference.
+1394667,1392827,1394666,feed,feed,0,agreement,,,,,
+1394667,1394446,1394666,feed,join,1,20,both,22,22,de31539014fa707e385d8ef5ff176900cf09ce2f04f25e8c36cf4a7d9bcd6af5,limFinOdd_of uses seed and cong alone. Its odd-rank limit joins the separately supplied closure and descent statements in toCoreK.
+1484700,1480551,1484699,together,feed,1,20,both,6,6,9b1f19b756ad9cdefeec6fcbdb062e6e4c6042fe61c69ee48c430b18a4ce4055,galoisRepresentations_of_thetaLift takes tLiftK as its sole displayed input to obtain the representation statement at recT. Isolating the bare lift changes only the grouping.
