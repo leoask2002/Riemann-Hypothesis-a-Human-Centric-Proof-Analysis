@@ -1,0 +1,40 @@
+142813 38-42 Include NodeSizes in the global size conditions alongside an independent reciprocal cutoff.
+142825 44-46 Bundle the all-character tail and the selected three values with the growth sizes.
+142833 12-14 Demand family connection from one request under host existence and the class hypothesis.
+143017 35-41 Store subgroup sizes and the all-character tail. Require coverage and containment separately.
+143070 32-35 Define the kept mass using the character weight.
+143379 183-185 Use the weight only on the retained branch of vv.
+143384 212-270 Compare vv by cases. Resolve the kept weight by restriction and charge a norm on the omitted branch.
+143387 187-200 Expand vv and the two sums. The weight passes through unchanged. Split by membership and subtract the omitted norms.
+143530 124-138 Evaluate the thin bound at the moving argument after proving it clears the threshold.
+143679 285-320 Unpack sizes, pass the tail into th_le, identify De by ch_balance, then unfold the pointwise gap to pay for Th.
+143689 348-441 Unpack CharsA. Use proximity for one_char and sum its vv score via sum_vv to obtain GmA minus SigA. Pass sizes, tail and gap to core.
+144601 43-52 Align the translated gap with the difference between the two real aggregates before applying the bound.
+144607 41-60 Expand omitted mass. Read primitive values and combine a uniform estimate with the omitted count.
+144627 94-149 Identify the kept weights through the primitive map, then reindex the kept sum, separating the trivial term.
+144628 55-62 Pass host facts, sizes and thin bound. Supply CharsA, obtain the gap from coverage and ch_top, rewrite the kept sum and bound the omitted sum.
+144635 15-26 Restrict global weights and cutoff to the subgroup for SizesA. Retain the tail and discard the three-value assertion here.
+145339 26-34 Obtain the connected family for a character request and hand its data to the tied-window criterion.
+145496 23-30 Project hEx and the remaining fields at a single selected record. Specialize the row predicate at this caller.
+145497 31-32 Pass the record through the universal wrapper.
+172192 221-229 Specify the two conditional character estimates with a common choice of ell.
+172673 491-504 Transport the all-character estimate through GPsi_eq. For the three named characters use three separate inductions of primitive characters.
+172674 153-157 Discard the tail implication. Use only the chC scalar conjunct of ValuesAtX to bound the real logarithmic derivative.
+173836 263-278 Assemble global node bounds and cutoff. Apply the two character implications at one index to form the remaining hypotheses.
+174377 11-13 Project inertia_d alone from the transported host facts.
+183981 13-17 Pass Frobenius congruence into the lifted column order alongside distinct integrality and degree arguments.
+203019 129-131 Pair the identity substitution with the uniform order statement.
+203028 92-107 Apply Frobenius congruence to inverse entries. Reduce the displaced exponent and identify the segment position for the scalar column.
+203033 186-201 Apply the same congruence, period reduction and segment identification before the minor calculation.
+203061 54-78 Compare the inverse row after reduction by the uniformizer. Close the full cycle by reducing the exponent index.
+203605 107-114 Pass Frobenius congruence through the lifted column order in the renamed construction.
+203964 144-159 Use the residual monomial of the identity lift for the exact factor certificate alongside a separate order estimate.
+206391 276-281 Insert the threshold functions into the first closed-form theorem as part of the local-to-global conjunction.
+227154 22-31 Intersect the closed conditions, choose one family at their common threshold, and assemble connection.
+245508 12-15 Eliminate nonemptiness and pass the chosen record to the shape theorem.
+245509 16-18 Pass nonemptiness through the zero-free theorem to the imprimitive argument.
+967797 73-87 Verify largeness for the chosen family before specializing the scale assertion.
+967886 637-640 Forward the threshold theorem at the stated tools and inputs.
+968121 46-101 Use classSel with simultaneous rows. Construct the record with the frozen-class conversion in hEx and the selected rRows.
+968289 57-61 Specialize the record builder with unramified bundles and DefiniteSideCondition.
+968290 64-68 Supply the linked bundles and specialize the unramified exponent theorem to obtain record existence.
