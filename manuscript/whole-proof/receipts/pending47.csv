@@ -1,0 +1,567 @@
+meeting,name,open_pairs,equal,missing_inputs
+1032587,GlobalTheory.CompanionTheory.WeberRay.adjoin_weberSet_eq_rayClassField,1,1,1032584 1032586
+1065953,PositivityTheory.ThKG.Leaves.claim,1,1,1065949 1065952
+1065961,PositivityTheory.ThKG.agree_of_leaves,3,3,1065958 1065959 1065960
+1075342,PositivityTheory.MbHsUse.HSUse,3,3,1075306 1075334 1075341
+1138803,GroundTheory.Heights₂.Heights.HilbertSamuel.G5.top_tensor_constLine,1,1,1075300 1138773
+1138804,GroundTheory.Heights₂.Heights.HilbertSamuel.G5.proof',6,6,1075301 1075306 1138773 1138803
+1138908,PositivityTheory.MbHsUse.HSUse.z1,10,10,1075306 1075334 1075341 1075342 1138804
+1139091,GroundTheory.Heights₂.Heights.HilbertSamuel.G1.proof,1,1,1075301 1139090
+1139095,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeBig.of_moriwakiBig,1,1,1075301 1075346
+1139113,GroundTheory.Heights₂.Heights.Telescope.proof,1,1,1075300 1138773
+1139120,GroundTheory.Heights₂.Heights.HilbertSamuel.TopConstantTwist.proof,1,1,1075301 1139113
+1139198,GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet.inter_constLine_one,1,1,1075300 1139190
+1139200,GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet.inter_powLine,3,3,1075300 1139191 1139198
+1139243,GroundTheory.Heights₂.Heights.HilbertSamuel.SmallSectionPointHeight.proof,10,10,1075300 1075301 1139190 1139191 1139200
+1139335,GroundTheory.Heights₂.Heights.ForSecondHalf.Z2.proof,36,36,1075301 1075346 1138773 1139093 1139095 1139106 1139120 1139164 1139243
+1139336,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeBig.arithmeticVolumeBig_smoothFibre,1,1,1075301 1139093
+1139337,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeBig.of_moriwakiBig_only,1,1,1075346 1139095
+1139338,GroundTheory.Heights₂.Heights.ForSecondHalf.BigLineBundleMoriwaki.of_moriwakiBig,3,3,1075346 1139336 1139337
+1139342,GroundTheory.Heights₂.Heights.LowerBoundFree.ZhangLowerX.proof,1,1,1075301 1138751
+1139349,GlobalTheory.CompanionTheory.Ar.Giv.exists_family_of_system,10,10,1075301 1138709 1138710 1139347 1139348
+1139579,PositivityTheory.HtPt.Aig.genDeg_of_coord,1,1,1139347 1139512
+1139600,PositivityTheory.HtPt.Aig.pfCoord_of_system,15,15,1075301 1138709 1138710 1139347 1139512 1139599
+1139604,GlobalTheory.CompanionTheory.Ar.Giv.genDeg_of_system,3,3,1138710 1139582 1139603
+1140660,GroundTheory.Heights₂.Heights.IntCoordChange.proof,1,1,1075301 1139599
+1141141,GroundTheory.Heights₂.Heights.DualTopBasisChange.proof,1,1,1075301 1140614
+1142922,GroundTheory.Heights₂.Heights.Inter.Conservation.statement_holds,3,3,1075300 1142914 1142915
+1142927,GroundTheory.Heights₂.Heights.TopDualSimpleStacked.geomDeg_proj_eq_one,1,1,1075301 1142923
+1142928,GroundTheory.Heights₂.Heights.DualTopSimpleStacked.proof,10,10,1075301 1139511 1142882 1142896 1142927
+1143011,GroundTheory.Heights₂.Heights.TopDualStacked.degForm_self,1,1,1075301 1141060
+1143012,GroundTheory.Heights₂.Heights.TopDualStacked.degForm_of_eq,6,6,1141060 1143007 1143008 1143011
+1143035,GroundTheory.Heights₂.Heights.TopDualStacked.DegForm.trans,1,1,1075301 1143007
+1143036,GroundTheory.Heights₂.Heights.TopDualStacked.degForm_of_cover,1,1,1075301 1143006
+1143037,GroundTheory.Heights₂.Heights.TopDualStacked.degForm_of_le,15,15,1141060 1143006 1143007 1143012 1143035 1143036
+1143038,GroundTheory.Heights₂.Heights.DualTopStacked.proof,6,6,1075301 1141060 1143006 1143037
+1143041,GroundTheory.Heights₂.Heights.DualTopSimpleSub.proof,3,3,1075301 1141060 1142771
+1143052,GroundTheory.Heights₂.Heights.HilbertSamuel.ChangeOfModel.proof,3,3,1139347 1139511 1143047
+1143053,GroundTheory.Heights₂.Heights.Targets.ChangeOfModel.of_found,3,3,1139511 1143047 1143052
+1143073,GroundTheory.Heights₂.Heights.HilbertSamuel.IsomInvariance.snoc_eq,1,1,1075300 1143057
+1143074,GroundTheory.Heights₂.Heights.HilbertSamuel.IsomInvariance.update_eq,3,3,1075300 1143057 1143073
+1143075,GroundTheory.Heights₂.Heights.HilbertSamuel.IsomInvariance.proof,3,3,1075300 1143058 1143074
+1143118,GroundTheory.Heights₂.Heights.DualStdBaseChange.proof,1,1,1075301 1143044
+1143139,GroundTheory.Heights₂.Heights.DualTopBound.Statement,1,1,1075301 1138743
+1143141,GroundTheory.Heights₂.Heights.LineOfLargeDegreeFromZ.proofDual,15,15,1138743 1138751 1139347 1139348 1143137 1143139
+1143333,GroundTheory.Heights₂.Heights.GrassHeightBound.Statement,1,1,1075301 1138743
+1143337,GroundTheory.Heights₂.Heights.DualTopBound.proof,15,15,1075301 1138743 1143327 1143328 1143329 1143333
+1143349,GroundTheory.Heights₂.Heights.DualTopMetricChange.proof,1,1,1075301 1139107
+1143357,GroundTheory.Heights₂.Heights.DualTopLatticeChange.proof,1,1,1075301 1143350
+1143358,GroundTheory.Heights₂.Heights.DualTopSubLattice.proof,3,3,1075301 1141060 1143005
+1143360,GroundTheory.Heights₂.Heights.DualTopStandard.proof,3,3,1075301 1143107 1143131
+1143369,GroundTheory.Heights₂.Heights.GrassHeightBound.proof,3,3,1075301 1138743 1143366
+1143476,GroundTheory.Heights₂.Heights.GrassHeightBound.full,1,1,1143369 1143463
+1143504,GroundTheory.Heights₂.Heights.LineOfLargeDegreeFromZ.ofOpen,21,21,1141060 1143005 1143107 1143131 1143141 1143326 1143477
+1143509,GroundTheory.Heights₂.Heights.GrassLinesProj.proof,1,1,1075301 1139512
+1143514,GlobalTheory.CompanionTheory.Ar.Giv.degree_of_system.match_1_1,1,1,1138709 1138710
+1143523,GroundTheory.Heights₂.Heights.Inter.Conservation.conservation_degree_form_of_existence,3,3,1139347 1142915 1143521
+1143524,GlobalTheory.CompanionTheory.Ar.Giv.degree_of_isIntersectionSystem,6,6,1075301 1139347 1142922 1143523
+1143525,GlobalTheory.CompanionTheory.Ar.Giv.degree_of_system,10,10,1075301 1138709 1138710 1143514 1143524
+1143697,GlobalTheory.CompanionTheory.Ar.PB.Inputs,6,6,1138752 1143057 1143687 1143689
+1143708,GlobalTheory.CompanionTheory.Ar.Prov.HS,36,36,1075340 1138743 1138746 1138751 1138752 1143698 1143700 1143705 1143707
+1143820,GlobalTheory.CompanionTheory.Ar.Prov.ZhangDimensionPushDownGrassmannianHeightBounds,3,3,1138748 1143783 1143819
+1148648,GroundTheory.Heights₂.Heights.MetricLocalB.induct,1,1,1075300 1148647
+1148649,GroundTheory.Heights₂.Heights.MetricLocalB.full,1,1,1075300 1148648
+1148654,GroundTheory.Heights₂.Heights.Inter.pfAt_zero,1,1,1139347 1139511
+1148655,GroundTheory.Heights₂.Heights.Inter.PushforwardProjLineFlag.proof,6,6,1139347 1139511 1148652 1148654
+1148671,GroundTheory.Heights₂.Heights.Inter.PFStep.proof,3,3,1139347 1148657 1148665
+1148877,GroundTheory.Heights₂.Heights.Targets.ContractMixed.aux,1,1,1139347 1148865
+1148878,GroundTheory.Heights₂.Heights.Targets.ContractMixed.of_contract,3,3,1139347 1148865 1148877
+1148890,GroundTheory.Heights₂.Heights.Inter.PushforwardProjectivePoint.proof,1,1,1139347 1148889
+1148892,GroundTheory.Heights₂.Heights.Targets.ContractMixed.of_found,1,1,1148878 1148891
+1148928,GlobalTheory.CompanionTheory.Ar.Giv.ProjF.pfStep,3,3,1148671 1148675 1148927
+1148929,GlobalTheory.CompanionTheory.Ar.Giv.ProjF.projFormula,6,6,1138710 1139605 1148655 1148928
+1155815,GlobalTheory.CompanionTheory.Ar.Small.selfIntersection_le_volNm_of_moriwakiBig,1,1,1075301 1075346
+1155817,PositivityTheory.MbHsUse.HSUse.g7p,6,6,1075306 1075334 1075341 1075342
+1155957,GroundTheory.Heights₂.Heights.HilbertSamuel.TwistIntersectionAnyDegree.proof,3,3,1075300 1075301 1155956
+1156009,GlobalTheory.CompanionTheory.Ar.Tele.step,3,3,1075300 1138773 1143687
+1156015,GroundTheory.Heights₂.Heights.ForSecondHalf.MetricLocal.full,1,1,1075300 1139599
+1156023,GlobalTheory.CompanionTheory.Ar.Giv.position_change,3,3,1075300 1156009 1156015
+1156024,GlobalTheory.CompanionTheory.Ar.Giv.word_change,1,1,1075300 1156023
+1156025,GlobalTheory.CompanionTheory.Ar.Giv.mass_eq_of_degrees,10,10,1075301 1138709 1138710 1155997 1156024
+1156068,GlobalTheory.CompanionTheory.Ar.Giv.sum_log_unit_mul_mass_eq_zero,6,6,1075301 1138709 1138710 1155997
+1156070,GlobalTheory.CompanionTheory.Ar.Giv.pieceDegree,3,3,1138710 1156026 1156069
+1156072,GlobalTheory.CompanionTheory.Ar.Giv.embeddingPieces_of_resK,1,1,1138710 1156071
+1156078,GroundTheory.Heights₂.Heights.HilbertSamuel.TwistMetric.proof,1,1,1075301 1155951
+1156097,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeNefDual.proof,3,3,1075301 1075341 1156074
+1156148,GroundTheory.Heights₂.Heights.Inter.fam_snoc_zpow_nat,1,1,1075300 1156147
+1156150,GroundTheory.Heights₂.Heights.Inter.fam_snoc_zpow,3,3,1075300 1156147 1156148
+1156153,GroundTheory.Heights₂.Heights.HilbertSamuel.Mono.fam_hermZpow,3,3,1075300 1156145 1156150
+1156158,GroundTheory.Heights₂.Heights.HilbertSamuel.G3.proof,15,15,1075300 1075301 1075334 1139093 1156112 1156153
+1156172,GroundTheory.Heights₂.Heights.HilbertSamuel.ConstantShift.proof,1,1,1075300 1138773
+1156173,PositivityTheory.MbHsUse.HSUse.g7,6,6,1075306 1075334 1075341 1075342
+1156174,GlobalTheory.CompanionTheory.Ar.Giv.selfIntersection_le_of_boundedInjection_use,15,15,1075342 1075346 1139337 1156158 1156172 1156173
+1156194,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeMultiplicative.proof,3,3,1075301 1143705 1156175
+1156196,GroundTheory.Heights₂.Heights.HilbertSamuel.TwistIntersectionInt.proof,3,3,1075300 1075301 1155956
+1156233,GlobalTheory.CompanionTheory.Ar.Giv.arithmetic_hilbert_samuel_of_systems,28,28,1075342 1075346 1138710 1143525 1156073 1156174 1156194 1156196
+1156244,GroundTheory.Heights₂.Heights.LowerBoundFree.PushDown.proof,15,15,1075301 1138709 1139511 1148652 1148653 1148655
+1156517,GlobalTheory.CompanionTheory.Ar.Giv.pushDown,6,6,1138710 1139605 1148928 1156244
+1156530,GroundTheory.Heights₂.Heights.LowerBoundFree.GrassHeightE.full,3,3,1075301 1138743 1156529
+1156531,GroundTheory.Heights₂.Heights.LowerBoundFree.GrassmannianHeightZTwo.proof,6,6,1075301 1138743 1156519 1156530
+1156639,GlobalTheory.CompanionTheory.Ar.PB.Inputs.projFormula,10,10,1138752 1143057 1143687 1143689 1143697
+1156674,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.I_snoc_congr,3,3,1075300 1156150 1156671
+1156676,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.I_snoc_fsHerm_add,1,1,1075300 1156674
+1156677,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.I_update_fsHerm_add,3,3,1075300 1156145 1156676
+1156678,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.fsMultilin._proof_1,1,1,1075300 1156677
+1156679,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.fsMultilin._proof_2,1,1,1075300 1156677
+1156680,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.fsMultilin,3,3,1075300 1156678 1156679
+1156681,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.fsMultilin_apply,1,1,1075300 1156680
+1156682,GroundTheory.Heights₂.Heights.LowerBoundFree.FlagHeightMultilinear.I_fsHerm_sum,3,3,1075300 1156680 1156681
+1156687,GroundTheory.Heights₂.Heights.LowerBoundFree.HFlProdLinear.proof,6,6,1075300 1075301 1156682 1156686
+1156701,GroundTheory.Heights₂.Heights.LowerBoundFree.FsInvPow.intersection_update_fsHerm_neg_one,1,1,1075301 1156700
+1156704,GroundTheory.Heights₂.Heights.LowerBoundFree.FsInvPow.proof,1,1,1075301 1156701
+1156721,GlobalTheory.CompanionTheory.Ar.Giv.ptsIntegral_projection,6,6,1139347 1139348 1142923 1143689
+1156741,GlobalTheory.CompanionTheory.Ar.Giv.Push.snoc_update_add,3,3,1075300 1156145 1156676
+1156742,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin._proof_1,1,1,1075300 1156741
+1156743,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin._proof_2,1,1,1075300 1156741
+1156744,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin,3,3,1075300 1156742 1156743
+1156745,GlobalTheory.CompanionTheory.Ar.Giv.Push.snocMultilin_apply,1,1,1075300 1142923
+1156746,GlobalTheory.CompanionTheory.Ar.Giv.Push.pts_fsHerm_sum,3,3,1075300 1156744 1156745
+1156750,GlobalTheory.CompanionTheory.Ar.Giv.Push.pts_linForms,3,3,1075300 1075301 1156746
+1158559,GlobalTheory.CompanionTheory.Ar.PB.Inputs.convergenceSigned,10,10,1138752 1143057 1143687 1143689 1143697
+1158586,GlobalTheory.CompanionTheory.Ar.PB.anSys_proportional,1,1,1143697 1158559
+1158602,GlobalTheory.CompanionTheory.Ar.PB.Inputs.degree,10,10,1138752 1143057 1143687 1143689 1143697
+1158606,GlobalTheory.CompanionTheory.Ar.PB.flLines_polys,15,15,1075300 1075301 1138709 1143697 1156682 1158602
+1158608,GlobalTheory.CompanionTheory.Ar.IndefiniteRowSideFullHecke.FlDegC.degFl_vand,28,28,1138709 1138752 1143057 1143687 1143689 1143697 1158587 1158607
+1158639,GlobalTheory.CompanionTheory.Ar.Top.FlDeg.Base.ptsIntegral_bot,1,1,1075301 1142923
+1158646,GlobalTheory.CompanionTheory.Ar.Top.FlDeg.Base.ptsIntegral_first,3,3,1075301 1138709 1158639
+1158648,GlobalTheory.CompanionTheory.Ar.IndefiniteRowSideFullHecke.FlDegC.base,1,1,1138709 1158647
+1158775,GlobalTheory.CompanionTheory.Ar.PB.Inputs.fibreDim,10,10,1138752 1143057 1143687 1143689 1143697
+1158835,GlobalTheory.CompanionTheory.Ar.IndefiniteRowSideFullHecke.FlDegC.tie,1,1,1075300 1075301
+1158840,GlobalTheory.CompanionTheory.Ar.IndefiniteRowSideFullHecke.FlDegC.step,15,15,1075301 1138709 1143697 1156639 1158775 1158835
+1158841,GlobalTheory.CompanionTheory.Ar.IndefiniteRowSideFullHecke.FlDegC.tower,6,6,1138709 1143697 1158648 1158840
+1158864,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_eq_II,3,3,1075301 1138709 1158863
+1158876,RootFieldNumerics.intersection_multilinear_one_position,1,1,1075301 1138709
+1158878,RootFieldNumerics.intersection_multilinear_expansion,1,1,1138709 1158876
+1158881,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_comb,3,3,1138709 1158864 1158880
+1158882,GlobalTheory.CompanionTheory.Ar.Top.degreeStatement_of_intersectionSystem,1,1,1075301 1143524
+1158884,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_deg,3,3,1075301 1138709 1158883
+1158885,GlobalTheory.CompanionTheory.Ar.Top.GeoMix.pts_perm,3,3,1075301 1138709 1158864
+1158886,GlobalTheory.CompanionTheory.Ar.Top.geo_multilin,6,6,1138709 1158881 1158884 1158885
+1158964,GlobalTheory.CompanionTheory.Ar.IndefiniteRowSideFullHecke.degFlPoly_eval',15,15,1138709 1143697 1158607 1158608 1158841 1158887
+1158967,GlobalTheory.CompanionTheory.Ar.Giv.borel_word,6,6,1138709 1138710 1143697 1158966
+1158970,GlobalTheory.CompanionTheory.Ar.Giv.Push.pts_neg_eq,3,3,1075300 1156744 1156745
+1159039,GlobalTheory.CompanionTheory.Ar.Giv.grassmann_height_Z2_of_push,15,15,1138710 1138743 1143697 1156531 1158602 1158972
+1159043,GlobalTheory.CompanionTheory.Ar.Link.given_of_use,21,15,1075342 1075346 1138710 1146237 1155251 1156234 1159042
+1164555,GlobalTheory.CompanionTheory.Ar.Num.FamEx.familyExistsPos_holds,6,6,1162149 1162426 1162879 1164554
+1164780,GlobalTheory.CompanionTheory.Ar.PB.Inputs.pullback,10,10,1138752 1143057 1143687 1143689 1143697
+1164781,GlobalTheory.CompanionTheory.Ar.Cmp.BuildK.joint_system,1,1,1143697 1164780
+1164826,GlobalTheory.CompanionTheory.Ar.Cmp.OneSlot.inter_sub_eq_neg_mInt,1,1,1075300 1143057
+1164834,GlobalTheory.CompanionTheory.Ar.Cmp.OneModel.step_eq,3,3,1075300 1143057 1164827
+1164835,GlobalTheory.CompanionTheory.Ar.PB.Inputs.ratR,10,10,1138752 1143057 1143687 1143689 1143697
+1164844,GlobalTheory.CompanionTheory.Ar.Cmp.OneModel.cmp_one,28,28,1075300 1075301 1138709 1143697 1158559 1164789 1164834 1164835
+1164846,GlobalTheory.CompanionTheory.Relay.comparison_of_inputs_avoidance,10,10,1075301 1138709 1143697 1164781 1164844
+1166340,GlobalTheory.CompanionTheory.Ar.Cmp.PairTop.cmpSt_of_eq,1,1,1138709 1164561
+1166350,GlobalTheory.CompanionTheory.Ar.PB.Inputs.metricLocal,10,10,1138752 1143057 1143687 1143689 1143697
+1166351,GlobalTheory.CompanionTheory.Ar.Cmp.Root.word_expand,10,10,1075301 1138709 1143697 1158880 1166350
+1166354,GlobalTheory.CompanionTheory.Ar.Cmp.Root.cmp_root,3,3,1138709 1143697 1166351
+1166356,GlobalTheory.CompanionTheory.Ar.Cmp.PairTop.cmpPair,10,10,1138709 1143697 1164561 1166340 1166355
+1167839,GlobalTheory.CompanionTheory.Ar.TopTower.level_data,3,3,1143840 1167279 1167838
+1168785,GlobalTheory.CompanionTheory.Ar.PB.Inputs.regGlobal,10,10,1138752 1143057 1143687 1143689 1143697
+1168827,AnalyticReference.An.of_local,1,1,1143697 1168785
+1169204,AnalyticReference.An.label_data,1,1,1143840 1169007
+1169205,AnalyticReference.An.root_data,1,1,1143840 1169204
+1169354,AnalyticReference.An.local_bounds,1,1,1143840 1169205
+1169395,AnalyticReference.reference_geometry_holomorphic_inverse,6,1,1169354
+1169442,GlobalTheory.CompanionTheory.Ar.PB.Inputs.resExists,10,10,1138752 1143057 1143687 1143689 1143697
+1169584,PositivityTheory.Xgp.t_nef_curve,3,3,1143697 1158602 1169442
+1169587,PositivityTheory.Xgp.t_deg_generic,1,1,1143697 1158602
+1169591,GlobalTheory.CompanionTheory.Ar.PB.Inputs.siuZ,10,10,1138752 1143057 1143687 1143689 1143697
+1169596,GlobalTheory.CompanionTheory.Ar.PB.nefPol,10,10,1143697 1169442 1169586 1169589 1169591
+1169703,AnalyticReference.locChart,3,3,1143840 1169612 1169617
+1169708,AnalyticReference.unif_of,10,10,1143840 1169612 1169617 1169624 1169703
+1169950,GlobalTheory.CompanionTheory.Ar.Cusp.FibreEx.exists_riemLat_of_interior,1,1,1143840 1169944
+1169992,RootFieldNumerics.frameVals,5,1,1169951
+1170522,SheetDecomposition.baseUnifEx,1,1,1143840 1170521
+1170535,RootFieldNumerics.countGen_of,3,3,1143840 1170172 1170522
+1170572,RootFieldNumerics.Rig.side,11,3,1169617 1169951
+1170577,RootFieldNumerics.genRigid_of,3,3,1143840 1169617 1170572
+1170601,GlobalTheory.CompanionTheory.Ar.ExRefEff.exists_eff,6,1,1170583
+1170729,GlobalTheory.CompanionTheory.Ar.TopTower.comp_data,11,3,1169396 1170602
+1170730,GlobalTheory.CompanionTheory.Ar.TopTower.exists_good_tower,6,6,1143840 1166364 1167839 1170729
+1170912,GlobalTheory.CompanionTheory.Ar.PB.AgreementPos,1,1,1138709 1143697
+1170930,GlobalTheory.CompanionTheory.Ar.PB.Inputs.convergenceRate,10,10,1138752 1143057 1143687 1143689 1143697
+1170945,GlobalTheory.CompanionTheory.Ar.PB.Tele.position_metric,3,3,1075301 1143687 1170943
+1170961,GlobalTheory.CompanionTheory.Ar.PB.num_sub_num,15,15,1075301 1138709 1143697 1166350 1169442 1170945
+1170963,GlobalTheory.CompanionTheory.Ar.PB.agree_cauchy,6,6,1138709 1143697 1170930 1170962
+1170973,GlobalTheory.CompanionTheory.Ar.PB.agreementPos,3,3,1138709 1143697 1170963
+1171023,RootFieldNumerics.Un.locChart,3,3,1143840 1169612 1169617
+1171027,RootFieldNumerics.Un.unif_of,10,10,1143840 1169612 1169617 1169624 1171023
+1171068,RootFieldNumerics.global_model_real_tower,21,15,1138709 1143840 1169846 1169992 1170535 1170577 1171027
+1171086,GlobalTheory.CompanionTheory.Ar.Top.RealGeo.geoMono_word,1,1,1143697 1169442
+1171124,GlobalTheory.CompanionTheory.Ar.Top.geoFun_linA_pow_of_realTie,3,3,1138709 1143697 1171086
+1171129,GlobalTheory.CompanionTheory.Ar.Top.RealProp.exists_geoFun_eq,6,6,1138709 1143697 1171072 1171125
+1171153,GlobalTheory.CompanionTheory.Ar.Top.rootTower_proportional_of_unif,10,10,1138709 1143697 1171072 1171125 1171129
+1172656,GlobalTheory.CompanionTheory.Ar.PB.WSq.ansq_exists,1,1,1143697 1164780
+1173307,PositivityTheory.Xgp.t_c_sqsys,15,15,1138752 1143057 1143687 1143689 1143697 1172657
+1173310,GlobalTheory.CompanionTheory.Ar.PB.flagVarieties_flagSys,1,1,1143697 1173309
+1173313,GlobalTheory.CompanionTheory.Ar.PB.TopProp.degFl_yLines,1,1,1143697 1158602
+1173314,GlobalTheory.CompanionTheory.Ar.PB.TopProp.degFl_eq,21,21,1138752 1143057 1143687 1143689 1143697 1173311 1173313
+1173317,GlobalTheory.CompanionTheory.Ar.PB.proportional,3,3,1143697 1158587 1173314
+1173328,_private.Development.WeilBound.CoreStatements.PluriharmonicCharts.XReComb.0.II_update_combLine,3,3,1075301 1138709 1143687
+1173332,_private.Development.WeilBound.CoreStatements.PluriharmonicCharts.XReComb.0.II_combLine_eq_polar,3,3,1138709 1143687 1173328
+1173333,PositivityTheory.Xgp.t_re_comb,3,3,1138709 1143687 1173332
+1173359,GlobalTheory.CompanionTheory.Ar.Top.RootNum.word_eq,6,6,1075301 1138709 1143687 1173335
+1173378,GlobalTheory.CompanionTheory.Ar.Top.RootNum.arFun_lin,3,3,1075301 1138709 1173374
+1173382,GlobalTheory.CompanionTheory.Ar.Top.RootNum.num_eq,6,6,1138709 1143687 1173359 1173378
+1173385,GlobalTheory.CompanionTheory.Ar.Top.RootNum.exists_lim_arMono,3,3,1138709 1143687 1173359
+1173388,GlobalTheory.CompanionTheory.Ar.Top.RootNum.arith_degrees,15,15,1138709 1143687 1143697 1166350 1173382 1173385
+1173395,GlobalTheory.CompanionTheory.Ar.Top.real_tower_convergence_I2,6,6,1138709 1143697 1170912 1173389
+1173405,GlobalTheory.CompanionTheory.Ar.PB.Coefficients,1,1,1138709 1143697
+1173417,GlobalTheory.CompanionTheory.Ar.Top.TowerOverReals.tower_I1_of_reference_linked,10,10,1138709 1143697 1170912 1173389 1173405
+1173426,GlobalTheory.CompanionTheory.Ar.PB.CoeffWord.abs_sub_le_telescope,1,1,1075301 1138709
+1173434,GlobalTheory.CompanionTheory.Ar.PB.Inputs.kleimanNef,10,10,1138752 1143057 1143687 1143689 1143697
+1173436,PositivityTheory.Xgp.t_lemma_v,15,15,1075301 1138709 1143697 1158602 1173428 1173434
+1173457,GlobalTheory.CompanionTheory.Ar.PB.abs_num_sub_num_le,15,15,1075301 1138709 1143697 1169442 1173426 1173438
+1173470,GlobalTheory.CompanionTheory.Ar.PB.Top.coefficients,6,6,1138709 1143697 1170974 1173458
+1173877,GlobalTheory.CompanionTheory.Ar.PB.pb_indep_cover,1,1,1075301 1138709
+1174309,RootFieldNumerics.Ref.level,1,1,1138709 1173878
+1174437,RootFieldNumerics.real_tower_mean_slope_condition,1,1,1138709 1143697
+1175114,GlobalTheory.CompanionTheory.Ar.Top.m2_of_good_tower,1,0,1138709 1143840
+1175770,CoverDenseAlt.intersection_number_eq_line_height,1,1,1075300 1075301
+1175840,GlobalTheory.CompanionTheory.Ar.Ht.RefTower.point_bound,1,1,1075301 1175772
+1175841,GlobalTheory.CompanionTheory.Ar.Ht.RefTower.i5_of_hasRef_of_refLower,1,1,1075301 1175840
+1175976,GlobalTheory.CompanionTheory.Ar.Ht.TopLower.i5_of_hasRef_of_fibreInput,1,1,1075301 1175842
+1175978,GlobalTheory.CompanionTheory.Ar.TopGood.tower_intersection_of_ample_flat,1,1,1075301 1175977
+1177592,GlobalTheory.CompanionTheory.Ar.TopFibre.fibreInput,1,1,1143646 1177286
+1177669,GlobalTheory.CompanionTheory.Ar.Ht.pointCurve_height,1,1,1075300 1075301
+1177750,GlobalTheory.CompanionTheory.Ar.Ht.UpperTower.tower_upper,1,1,1075301 1177670
+1177775,RootFieldNumerics.tower_nef_generic_dominant,6,6,1138709 1143697 1158602 1169441
+1177793,RootFieldNumerics.global_model_tower_bounds,1,0,1138709 1143840
+1177836,SquareStatements.StCmp,3,3,1138709 1143697 1164561
+1177837,GlobalTheory.CompanionTheory.Ar.PB.Antisymmetry,1,1,1138709 1143697
+1177839,SquareStatements.AntisymmetryFibreSquares,6,6,1138709 1143697 1170912 1177837
+1177923,GlobalTheory.CompanionTheory.Ar.PB.Realis.limNum_perm,1,1,1075301 1138709
+1178003,PositivityTheory.Xgp.sq_R.sq_sub,3,3,1075300 1156671 1177976
+1178004,PositivityTheory.Xgp.t_sq_R,28,28,1075300 1075301 1138709 1143697 1164835 1173438 1177976 1178003
+1178043,GlobalTheory.CompanionTheory.Relay.algebraic_square_intersection_pullback,21,21,1075301 1138709 1138752 1143057 1143687 1143689 1143697
+1178116,GlobalTheory.CompanionTheory.Ar.PB.SqFirst.firstHalf,10,10,1075301 1138709 1143697 1178006 1178044
+1178132,GlobalTheory.CompanionTheory.Ar.PB.first_half_at_scale,15,15,1138709 1143697 1166350 1169442 1173335 1178117
+1178144,GlobalTheory.CompanionTheory.Ar.PB.Inputs.unifInt,10,10,1138752 1143057 1143687 1143689 1143697
+1178147,PositivityTheory.Xgp.sq_limit.singular_part,1,1,1143697 1178144
+1178156,GlobalTheory.CompanionTheory.Relay.analytic_square_regularized_convergence,15,15,1138752 1143057 1143687 1143689 1143697 1178147
+1178761,GlobalTheory.CompanionTheory.Ar.PB.AnSq.sum_polar_gH_eq,3,3,1143697 1158559 1178157
+1178763,GlobalTheory.CompanionTheory.Ar.PB.thmA_limit,21,21,1138709 1143697 1170974 1177923 1178133 1178157 1178762
+1178893,GlobalTheory.CompanionTheory.Ar.PB.thmA_swap,3,3,1138709 1143697 1178764
+1178948,SquareStatements.sq_of,8,1,1178900
+1180017,GlobalTheory.CompanionTheory.Ar.PB.BMx.baseMetricExists_of_given,18,6,1179842 1179991 1180007
+1180298,GlobalTheory.CompanionTheory.Ar.PB.FA.flagAn_exists,3,3,1143697 1164780 1168785
+1180300,GlobalTheory.CompanionTheory.Ar.PB.ConjOf.flagAn_exists_conj,1,1,1143697 1180299
+1180306,SquareStatements.tie_of,15,3,1179756 1180018
+1180307,SquareStatements.good_tower_antisymmetry_of,23,3,1178948 1180306
+1180555,RootFieldNumerics.Sq.degNum_eq,3,3,1143697 1158602 1169442
+1180556,SquareStatements.poly_smul_of_sameSing,15,15,1138709 1143697 1164561 1166340 1170974 1180555
+1180570,SquareStatements.stCmp,6,6,1138709 1143697 1164561 1180556
+1180584,GlobalTheory.CompanionTheory.Ar.Top.hhFl_linRoot_pow,3,3,1075301 1138709 1173374
+1180589,SquareStatements.antisymmetry_transposition_factor,36,36,1138709 1143697 1158966 1170912 1171125 1173318 1173389 1177837 1180585
+1180590,SquareStatements.antisymmetry_of_singular_statement,3,1,1180307 1180570 1180589
+1181210,GlobalTheory.CompanionTheory.Ar.Num.PullModel.arMono_eq,1,1,1075301 1138709
+1181213,GlobalTheory.CompanionTheory.Ar.Num.PullModel.geoMono_eq,3,3,1075301 1138709 1181212
+1181214,GlobalTheory.CompanionTheory.Ar.Num.PullModel.numbers_of_cover,3,3,1138709 1181210 1181213
+1181264,GlobalTheory.CompanionTheory.Ar.Num.Swap.arList_swap_one,3,3,1075300 1181229 1181261
+1181266,GlobalTheory.CompanionTheory.Ar.Num.Swap.arList_swap_map,1,1,1075300 1181264
+1181267,GlobalTheory.CompanionTheory.Ar.Num.Link.arMono_swapA,10,10,1075300 1075301 1138709 1181229 1181266
+1181272,GlobalTheory.CompanionTheory.Ar.Top.Link.link_step,3,3,1138709 1181215 1181268
+1181299,GlobalTheory.CompanionTheory.Ar.Num.arNum_linear_arList_symm,1,1,1075300 1181229
+1181300,GlobalTheory.CompanionTheory.Ar.Num.arMono_mapDomain_some,3,3,1075300 1075301 1181299
+1181301,GlobalTheory.CompanionTheory.Ar.Num.arFun_toA_eq_arNum,1,1,1075301 1181300
+1181371,GlobalTheory.CompanionTheory.Ar.Num.TopLink.link_monomial,3,3,1075300 1181229 1181261
+1181372,GlobalTheory.CompanionTheory.Ar.Num.TopLink.arNum_eq_sum_log_val,1,1,1075300 1181371
+1181374,GlobalTheory.CompanionTheory.Ar.Num.Prop6Model.arNum_mixDiff,1,1,1075300 1181299
+1181568,GlobalTheory.CompanionTheory.Ar.Num.ptsIntegral_one_eq_intNum,1,1,1075300 1181565
+1181571,GlobalTheory.CompanionTheory.Ar.Num.GeoModel.geoMono_mapDomain_some,1,1,1075301 1181569
+1181572,GlobalTheory.CompanionTheory.Ar.Num.GeoModel.geoFun_toA_eq,1,1,1075301 1181571
+1181574,GlobalTheory.CompanionTheory.Ar.Num.power_sum_height_model_change,10,10,1075301 1181301 1181373 1181374 1181573
+1181589,GlobalTheory.CompanionTheory.Ar.Num.power_sum_term_linked_tower,1,1,1075301 1181575
+1181602,GlobalTheory.CompanionTheory.Ar.Top.PermInv.arMono_word,1,1,1075301 1173374
+1181604,GlobalTheory.CompanionTheory.Ar.Top.PermInv.limUnder_arMono_perm,1,1,1075301 1181602
+1181605,GlobalTheory.CompanionTheory.Ar.Top.PermInv.propA_of_limits,1,1,1075301 1181604
+1181614,GlobalTheory.CompanionTheory.Ar.Cmp.HodgeA.propA_of_hodgeTower,6,6,1075301 1138709 1165381 1181606
+1181629,GlobalTheory.CompanionTheory.Ar.TowerPropA.propA_of_origin,3,3,1138709 1165381 1181615
+1181705,GlobalTheory.CompanionTheory.Ar.Flat.SumRoots.inter_tens._f,1,1,1075300 1181702
+1181706,GlobalTheory.CompanionTheory.Ar.Flat.SumRoots.inter_tens,1,1,1075300 1181705
+1181796,GlobalTheory.CompanionTheory.Ar.Flat.FlatHerm.inter_eq_neg_integral,6,6,1075300 1138773 1181748 1181794
+1181818,GlobalTheory.CompanionTheory.Ar.Flat.ptsIntegral_eq_mean,1,1,1075300 1181797
+1181822,GlobalTheory.CompanionTheory.Ar.Flat.FlatHerm.inter_eq,3,3,1075300 1181797 1181819
+1181824,GlobalTheory.CompanionTheory.Ar.Flat.sum_roots_eq,10,10,1075300 1143687 1181702 1181706 1181823
+1181844,GlobalTheory.CompanionTheory.Ar.Flat.RootSum.sum_arMono,6,6,1075301 1143687 1181825 1181836
+1181846,GlobalTheory.CompanionTheory.Ar.Flat.RootSum.PP_mono,3,3,1075301 1143687 1181844
+1181847,GlobalTheory.CompanionTheory.Ar.Flat.root_flat_pushforward_eq,3,3,1075301 1143687 1181846
+1181870,GlobalTheory.CompanionTheory.Ar.Flat.propFTop,3,3,1075301 1143687 1181848
+1182015,RootFieldNumerics.RF.exists_norms,5,1,1181881
+1182256,RootFieldNumerics.RF.core,1,1,1162035 1182116
+1182327,PositivityTheory.Xgn.points_integral_small_limit,3,3,1143697 1158559 1169442
+1182338,PositivityTheory.Xgn.root_of_realisation_telescoping,3,3,1143697 1169442 1182327
+1182558,RootFieldNumerics.rootFlatOnHodge,3,1,1143840 1182353 1182365
+1182559,RootFieldNumerics.global_model_tower_final_condition,3,0,1138709 1143840 1182558
+1182565,SheetDecomposition.DegPush,10,6,1138709 1143840 1164561 1170912 1171072
+1182899,GlobalTheory.CompanionTheory.Ar.Cusp.phMu_eq_log_small_blocks_abelian,1,1,1143840 1182898
+1182913,GlobalTheory.CompanionTheory.Ar.Cusp.phMu_eq_ballPot_half,1,1,1143840 1182900
+1182916,SheetDecomposition.Sheets.pieces._proof_11,1,1,1143840 1182914
+1182917,SheetDecomposition.Sheets.pieces,1,1,1143840 1182916
+1184005,SheetDecomposition.degMu_eq,3,3,1143840 1182574 1182917
+1184151,GlobalTheory.CompanionTheory.Ar.FS.heights_fsMulti,1,1,1075301 1184146
+1184152,GlobalTheory.CompanionTheory.Ar.exists_fubiniStudy_line,3,3,1075301 1138709 1184151
+1184179,GlobalTheory.CompanionTheory.Ar.exists_hermMetric_hodge,1,1,1143840 1169007
+1184201,GlobalTheory.CompanionTheory.Ar.exists_componentData_origin,10,4,1138709 1143840 1184112 1184153 1184180
+1184596,SheetDecomposition.volEq_of_degPush,10,10,1170521 1182565 1184208 1184289 1184595
+1184597,SheetDecomposition.GeoPF,1,1,1138709 1143697
+1184622,SheetDecomposition.MuMass,1,0,1138709 1143840
+1184788,SheetDecomposition.PF.ii_cst,15,15,1075301 1138752 1143057 1143687 1143689 1143697
+1184822,SheetDecomposition.geoPF,36,36,1075301 1138709 1138752 1143057 1143687 1143689 1143697 1184788 1184816
+1184914,SheetDecomposition.geoFun_word,1,1,1143697 1158602
+1184915,SheetDecomposition.geoFun_prod,1,1,1143697 1184914
+1184922,SheetDecomposition.geoTest,1,1,1143697 1184915
+1184955,GlobalTheory.CompanionTheory.Ar.Cusp.WeightEx.exists_isWeightAt,5,1,1169950
+1184989,GlobalTheory.CompanionTheory.Ar.Cusp.WeightEx.exists_cuspWeight,1,1,1143840 1184955
+1185161,GlobalTheory.CompanionTheory.Ar.Cusp.ChartUnif.exists_unif_of_interior,5,1,1169951
+1185234,GlobalTheory.CompanionTheory.Ar.Cusp.ChartFree.exists_actPeriods_chart,6,6,1143840 1182898 1185045 1185162
+1185241,GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.point_formula,1,1,1143840 1182898
+1185244,GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.chart_formula,6,6,1143840 1182898 1185235 1185241
+1185462,GlobalTheory.CompanionTheory.Ar.Cusp.CorrPsh.near_all,1,1,1143840 1185244
+1185463,GlobalTheory.CompanionTheory.Relay.cusp_intersection_positive,1,1,1143840 1185462
+1185678,GlobalTheory.CompanionTheory.Ar.Cusp.CorrBdd.near_bdd,1,1,1143840 1185244
+1185679,GlobalTheory.CompanionTheory.Ar.Cusp.CorrBdd.corr_bdd,3,3,1143840 1185464 1185678
+1186378,GlobalTheory.CompanionTheory.Relay.cusp_weight_regularisations_tied,6,6,1143840 1184990 1185464 1185680
+1187049,GlobalTheory.CompanionTheory.Ar.Tele.word_step,3,3,1075300 1143687 1156009
+1187052,GlobalTheory.CompanionTheory.Ar.Tele.telescope,10,10,1075300 1075301 1138709 1143687 1187049
+1187056,GlobalTheory.CompanionTheory.Ar.Cusp.tendsto_arLimFun,3,3,1138709 1143687 1187053
+1187114,GlobalTheory.CompanionTheory.Ar.Giv.genDegGeomDeg_of_system,1,1,1138710 1143525
+1187125,SheetDecomposition.muMass,19,3,1186379 1187059
+1187289,SheetDecomposition.degPush,6,2,1184747 1184822 1184922 1187125
+1187290,SheetDecomposition.volEq_of_isFullIntersectionSystem,1,1,1184596 1187289
+1187320,GlobalTheory.CompanionTheory.Ar.Top.slX_lower_of_stokesAt,1,1,1075301 1138748
+1187321,GlobalTheory.CompanionTheory.Ar.Top.ppc_lower_of_setting,3,3,1075301 1138748 1187320
+1187322,GlobalTheory.CompanionTheory.Ar.Top.slope_lower_of_base_settings,3,3,1075301 1138748 1187321
+1187354,LevelTowerAlt.Comparison₂.Replace,1,1,1138709 1143697
+1187388,LevelTowerAlt.Comparison₂.anCore,6,6,1138709 1143697 1164780 1187354
+1187400,LevelTowerAlt.Comparison₂.arFun_word,3,3,1075301 1138709 1173374
+1187401,LevelTowerAlt.Comparison₂.arFun_prod,3,3,1138709 1158880 1187400
+1187406,LevelTowerAlt.Comparison₂.pts_deg,1,1,1143697 1158602
+1187409,LevelTowerAlt.Comparison₂.geoFun_pts,3,3,1143697 1158602 1184915
+1187410,LevelTowerAlt.Comparison₂.tie_of,18,1,1187352
+1187467,LevelTowerAlt.Comparison₂.common,5,1,1187415
+1187507,LevelTowerAlt.Comparison₂.position_zero,1,1,1075300 1187506
+1187510,LevelTowerAlt.Comparison₂.ii_comb_snoc,1,1,1138709 1158880
+1187511,LevelTowerAlt.Comparison₂.replace_gen,10,10,1075301 1138709 1164789 1187507 1187510
+1187512,LevelTowerAlt.Comparison₂.replace,3,3,1138709 1143697 1187511
+1187553,GlobalTheory.CompanionTheory.Relay.ptsIntegral_fibre_append_eq_mul_image,10,10,1075301 1138709 1148930 1184816 1187408
+1187629,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.fam_congr_blocks,1,1,1075300 1187624
+1187630,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.top_sub_top,3,3,1075300 1187624 1187629
+1187634,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.top_sub_top_le,1,1,1075300 1187630
+1187641,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesTelescope.proof,1,1,1075301 1187634
+1187675,GroundTheory.Heights₂.Heights.HilbertSamuel.ZCombLimit.fam_update_zcomb_int,3,3,1075300 1156145 1156150
+1187695,GroundTheory.Heights₂.Heights.HilbertSamuel.ZCombExpand.proof,3,3,1075300 1187675 1187690
+1187698,GroundTheory.Heights₂.Heights.LowerBoundFree.TopNMixedExpand.proof,3,3,1075301 1143047 1187695
+1187704,GroundTheory.Heights₂.Heights.LowerBoundFree.TopNPoly.proof,3,3,1075301 1143047 1187695
+1187846,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitT.proof,1,1,1075301 1187845
+1187848,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitTTop.proof,3,3,1075301 1187596 1187665
+1187863,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitEps.proof,10,10,1075301 1187066 1187699 1187844 1187851
+1187909,GroundTheory.Heights₂.Heights.LowerBoundFree.StokesLimitPos.proof,6,6,1075301 1187605 1187844 1187849
+1188004,GlobalTheory.CompanionTheory.Ar.Giv.Mix.Tele.word_step,3,3,1075300 1138773 1148650
+1188005,GlobalTheory.CompanionTheory.Ar.Giv.Mix.Tele.positionTelescope,1,1,1075300 1188004
+1188008,GlobalTheory.CompanionTheory.Ar.Giv.mixed_limit,1,1,1075301 1188006
+1188028,ModelDimension.OrbitMargin.stokes_of_model,3,3,1187109 1187910 1188009
+1188032,GlobalTheory.CompanionTheory.Ar.Cusp.TopBase.base_setting_of_good_origin,36,3,1184202 1186379 1187586
+1188036,GlobalTheory.CompanionTheory.Ar.PB.FlagHeight,1,1,1138709 1143697
+1188096,GlobalTheory.CompanionTheory.Ar.Top.ht_combLine_integral_multiple,1,1,1138709 1188094
+1188111,RootFieldNumerics.root_model_points_integral,1,1,1138709 1158887
+1188116,RootFieldNumerics.root_model_arithmetic_intersection,6,6,1075301 1138709 1158878 1173372
+1188119,GlobalTheory.CompanionTheory.Ar.Top.zhang_lower_bound_root_model,15,15,1075301 1138709 1138751 1188097 1188113 1188118
+1188121,GlobalTheory.CompanionTheory.Ar.Top.zhang_upper_bound_root_model,15,15,1075301 1138709 1138743 1188097 1188113 1188118
+1188125,GlobalTheory.CompanionTheory.Ar.Top.mbarTop_squeeze,10,10,1138709 1138743 1138751 1188120 1188122
+1188174,RootFieldNumerics.DegB.geo_mixed,1,1,1138709 1188113
+1188175,RootFieldNumerics.arithmetic_intersection_divisor_support,1,1,1138709 1143525
+1188180,RootFieldNumerics.DegB.geomDeg_comb,1,1,1138709 1158887
+1188182,RootFieldNumerics.DegB.nef_comb,1,1,1138709 1188180
+1188183,RootFieldNumerics.DegB.nef_prod,6,6,1138709 1188174 1188177 1188182
+1188214,RootFieldNumerics.points_integral_section_snoc,6,6,1075300 1075301 1138709 1158861
+1188215,GlobalTheory.CompanionTheory.Ar.Top.EffLat.deg_tensor,3,3,1075301 1138709 1158861
+1188222,GlobalTheory.CompanionTheory.Ar.Top.eff_lat,3,3,1138709 1188214 1188215
+1188226,RootFieldNumerics.EffN.last_lin,1,1,1138709 1158887
+1188227,RootFieldNumerics.intersection_section_log_integral,6,6,1138709 1188177 1188223 1188226
+1188230,RootFieldNumerics.DegB.eff_prod,6,6,1138709 1188174 1188182 1188229
+1188232,RootFieldNumerics.tower_rational_weight_bound,3,3,1138709 1188183 1188230
+1188241,GlobalTheory.CompanionTheory.Ar.Top.thmW_tower,10,10,1138709 1138743 1138751 1188126 1188234
+1188255,RootFieldNumerics.HH.hhFl_word,1,1,1075301 1156686
+1188256,RootFieldNumerics.flag_height_power_sum_zero,10,10,1075301 1138709 1156680 1156681 1188255
+1188259,GlobalTheory.CompanionTheory.Ar.Top.flag_height_I9,10,10,1138709 1143697 1180585 1188036 1188258
+1188321,GlobalTheory.CompanionTheory.Ar.Top.hhFl_labelInv,3,3,1075301 1138709 1188255
+1188412,GlobalTheory.CompanionTheory.Ar.Top.HhTestProof.hhTestBound_hhFl,10,10,1075301 1138709 1143697 1143819 1188258
+1190283,_private.Development.WeilBound.CoreStatements.PluriharmonicCharts.IsBlockMapOmitV.0.PositivityTheory.Xgp.block_hermitian_pullback.II_fsHerm_yDeg_eq_zero_of_ne,1,1,1075301 1138709
+1190284,PositivityTheory.Xgp.block_hermitian_pullback.flZero_main,15,15,1075300 1075301 1138709 1143697 1156682 1190283
+1190295,PositivityTheory.Xgp.block_hermitian_pullback.FlPos.self_nonneg,1,1,1075301 1138752
+1190299,PositivityTheory.Xgp.t_top_flh,6,6,1138709 1143697 1190284 1190298
+1190663,LevelTowerAlt.height_comparison_global_model,5,0,1190563
+1190726,GlobalTheory.CompanionTheory.Ar.Cusp.U4.flat_hermitian_fibre_signature,1,1,1143840 1190685
+1190727,GlobalTheory.CompanionTheory.Ar.Cusp.U4.flat_saturation_of_degree,1,1,1143840 1190726
+1190728,GlobalTheory.CompanionTheory.Relay.phiDeg_fibLat_le_of_isOFamily_of_isAdapted,1,0,1190663 1190727
+1190809,GlobalTheory.CompanionTheory.Ar.Cusp.PtHt.datum,1,1,1143840 1182900
+1191054,GlobalTheory.CompanionTheory.Ar.Cusp.PtHt.g_height,1,1,1143840 1190809
+1191082,LevelTowerAlt.Val.chart_centre,6,6,1143840 1182898 1185045 1185162
+1191091,GlobalTheory.CompanionTheory.Ar.Cusp.GVal.point_formula,1,1,1143840 1182898
+1191095,GlobalTheory.CompanionTheory.Ar.Cusp.GVal.corrW_lower_near,6,6,1143840 1182898 1191082 1191091
+1191099,GlobalTheory.CompanionTheory.Relay.cusp_intersection_finite,1,1,1143840 1191096
+1191105,GlobalTheory.CompanionTheory.Ar.Cusp.TopHt.htU_of_given,28,9,1075301 1138709 1143840 1175772 1190729 1190797 1191055 1191100
+1191110,SheetDecomposition.exists_base,1,1,1143840 1170202
+1191111,SheetDecomposition.pieces_of,6,6,1143840 1170202 1182917 1191110
+1191112,SheetDecomposition.sheet_pieces_existence,3,3,1143840 1170522 1191111
+1191131,GlobalTheory.CompanionTheory.Ar.Cusp.top_mean_cusp_weight,3,1,1138709 1143840 1191114
+1191218,GlobalTheory.CompanionTheory.Ar.PB.Inputs.kleimanNefF,10,10,1138752 1143057 1143687 1143689 1143697
+1191220,LevelTowerAlt.ample_generic_fibre_of_combination,15,15,1138709 1143525 1143697 1158887 1188177 1191218
+1191223,GlobalTheory.CompanionTheory.Ar.Cusp.posU_of_nefOnFibres,6,6,1138709 1143697 1191172 1191222
+1191350,GlobalTheory.CompanionTheory.Relay.hodge_comp_cover_cm_signs,7,0,1191293
+1191354,GlobalTheory.CompanionTheory.Relay.intersection_degree_upper,1,0,1143840 1191351
+1191356,GlobalTheory.CompanionTheory.Relay.intersection_degree_lower,7,0,1191355
+1191358,GlobalTheory.CompanionTheory.Ar.Cusp.TopNine.nineGeoU_of_given,15,3,1138709 1143840 1170856 1191106 1191132 1191357
+1195765,GlobalTheory.CompanionTheory.Ar.Small.tower_seq,3,3,1138709 1188112 1188117
+1195768,GlobalTheory.CompanionTheory.Ar.Plug.exists_section_of_nef,3,3,1143697 1158602 1169591
+1195806,GlobalTheory.CompanionTheory.Ar.Plug.exists_small_basis,8,1,1195760
+1195829,GlobalTheory.CompanionTheory.Ar.Plug.geomDeg_combLine_one,1,1,1143697 1169442
+1195833,GlobalTheory.CompanionTheory.Ar.Plug.geomDeg_combLine_top,3,3,1143697 1169442 1171086
+1196159,GlobalTheory.CompanionTheory.Ar.Plug.CuspHodge.cusp_hodgeLe,1,1,1143840 1196155
+1196249,GlobalTheory.CompanionTheory.Ar.Plug.cusp_mem_chartLatNm,1,1,1143840 1196160
+1196256,GlobalTheory.CompanionTheory.Ar.Plug.growth_le_vol_deg,33,6,1195807 1195832 1196250
+1196369,GlobalTheory.CompanionTheory.Ar.Plug.many_sections,10,4,1138709 1143840 1195760 1195766 1195832
+1196478,GlobalTheory.CompanionTheory.Ar.Plug.TraceRuleSec.chart_reg,1,1,1143840 1196396
+1196479,GlobalTheory.CompanionTheory.Ar.Plug.exists_section_of_trace,1,1,1143840 1196478
+1196542,GlobalTheory.CompanionTheory.Ar.Plug.BirEx.bir_exists,1,1,1143840 1195402
+1196598,GlobalTheory.CompanionTheory.Ar.Plug.Arch.exists_frame_of_hom,1,1,1143840 1196155
+1196606,GlobalTheory.CompanionTheory.Ar.Plug.Arch.bound_at_frame,1,1,1143840 1196598
+1196649,GlobalTheory.CompanionTheory.Ar.Plug.vs_arch,3,3,1143840 1196543 1196606
+1196650,GlobalTheory.T.uniform_norm_tower_bound,1,1,1143840 1196649
+1196655,GlobalTheory.CompanionTheory.Ar.Plug.IndependentCountBound.card_le_rank,3,3,1143840 1196481 1196650
+1196657,GlobalTheory.CompanionTheory.Ar.Plug.IndependentCountBound.vol_mul_flagDeg_le_growthOn,10,6,1138709 1143840 1195807 1196370 1196655
+1196727,GlobalTheory.CompanionTheory.Ar.Plug.topGrowth,6,3,1138709 1143840 1196257 1196659
+1196800,GlobalTheory.CompanionTheory.Ar.Small.selfInt_shiftH,1,1,1075301 1139120
+1196804,GlobalTheory.CompanionTheory.Ar.Plug.le_countVol_of_nef,3,3,1075301 1143698 1196800
+1196807,GlobalTheory.CompanionTheory.Ar.Plug.volume_ge_slope,21,11,1075301 1138709 1143698 1143840 1195760 1195766 1196804
+1196833,GlobalTheory.CompanionTheory.Ar.Plug.FinLink.linked,1,1,1143840 1196543
+1197099,GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.compare,1,0,1143840 1197056
+1197103,GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.diag_bound,3,1,1143840 1197025 1197099
+1197105,GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.reads_roots,1,0,1143840 1197103
+1197110,GlobalTheory.CompanionTheory.Relay.uniform_all_root_origin_bound,1,0,1143840 1197106
+1197257,GlobalTheory.CompanionTheory.Ar.Plug.FinTr.Approx.approx_main,1,1,1143840 1197219
+1197288,GlobalTheory.CompanionTheory.Ar.Plug.vs_fin,6,3,1143840 1196834 1197111 1197258
+1197289,GlobalTheory.T.uniform_all_tower_bound,1,0,1143840 1197288
+1197290,GlobalTheory.CompanionTheory.Ar.Plug.descent_small,6,3,1143840 1196481 1196650 1197289
+1197306,GlobalTheory.CompanionTheory.Ar.Plug.SlopeVol.modelSmall_encard_le,1,0,1143840 1197291
+1197329,GlobalTheory.CompanionTheory.Ar.Plug.SlopeVolM.slope_sub_cost_le_compVolSlope,28,11,1138709 1143698 1143840 1195807 1196728 1196776 1196808 1197306
+1197420,GlobalTheory.CompanionTheory.Ar.Plug.deepStR_of_volume,9,1,1138710 1143698
+1197426,GroundTheory.Heights₂.Heights.Targets.ArithIntersectionSystem.multilin_of_isFamily,1,1,1075300 1139347
+1197427,GroundTheory.Heights₂.Heights.Targets.ArithIntersectionSystem.of_found,28,28,1075301 1138709 1138710 1139347 1139512 1143521 1148665 1197426
+1199124,GroundTheory.Heights₂.Heights.Inter.ArithmeticIntersectionCycle.proof,1,1,1139347 1199117
+1199134,GroundTheory.Heights₂.Heights.Inter.ArithmeticIntersectionHorizontal.proof,1,1,1139347 1148879
+1199138,GroundTheory.Heights₂.Heights.Inter.ArithmeticIntersectionHorizontal.full,1,1,1199134 1199137
+1199341,GroundTheory.Heights₂.Heights.Inter.ArithmeticIntersectionCycle.of_remaining,1,1,1199124 1199138
+1199425,GroundTheory.Heights₂.Heights.Inter.PushforwardArithIntersection.genDegAt_succ,3,3,1139347 1143058 1199081
+1199426,GroundTheory.Heights₂.Heights.Inter.PushforwardArithIntersection.proof,15,15,1139347 1139510 1139511 1143058 1199081 1199425
+1199427,GroundTheory.Heights₂.Heights.Targets.GenDeg.of_found,3,3,1143058 1199081 1199426
+1199431,GroundTheory.Heights₂.Heights.Targets.GenDeg.of_pts,3,3,1143084 1199081 1199427
+1199432,GlobalTheory.CompanionTheory.Ar.Pub.genDeg_of_resExists,3,3,1199081 1199341 1199431
+1199433,GroundTheory.Heights₂.Heights.Targets.PFCoord.of_found,1,1,1139347 1139510
+1199436,GlobalTheory.CompanionTheory.Ar.Pub.pfCoord_of_genDeg,1,1,1139510 1199433
+1199437,GlobalTheory.CompanionTheory.Ar.Pub.genDeg_and_pfCoord,6,6,1139510 1139512 1199432 1199436
+1199440,GlobalTheory.CompanionTheory.Ar.Pub.arithIntersectionSystem_of_poincareLelong_resK,15,10,1139510 1139512 1197427 1198959 1199438 1199439
+1200125,SelfIntersectionVolumeEstimates.topCovolSlim2_use_alt_alt,3,1,1075342 1075346 1200124
+1204664,GroundTheory.Heights₂.Heights.HilbertSamuel.ZCombLimit.proof,3,3,1075300 1075301 1187675
+1204674,GroundTheory.Heights₂.Heights.HilbertSamuel.G2.proof,1,1,1075301 1204660
+1205398,GroundTheory.Heights₂.Heights.HilbertSamuel.PowerBlockTop.update_tensorPowH,1,1,1197426 1205381
+1205400,GroundTheory.Heights₂.Heights.HilbertSamuel.PowerBlockTop.const_tensorPowH,1,1,1205381 1205398
+1205401,GroundTheory.Heights₂.Heights.HilbertSamuel.PowerBlockTop.proof,6,6,1139512 1143047 1205381 1205400
+1205543,GroundTheory.Heights₂.Heights.Targets.LiftCountAlongMultiples.proof,3,3,1075301 1205382 1205525
+1205638,GroundTheory.Heights₂.Heights.HilbertSamuel.GraphChangeOfModel.proof,3,3,1139347 1139511 1143047
+1205880,GroundTheory.Heights₂.Heights.HilbertSamuel.TheoremHSMBlock.proof,3,3,1205381 1205876 1205877
+1205896,GroundTheory.Heights₂.Heights.HilbertSamuel.ReductionToProjectiveBlock.proof,6,6,1205381 1205887 1205888 1205890
+1205950,GroundTheory.Heights₂.Heights.HilbertSamuel.ReductionToProjective.defect_pullFS,1,1,1205381 1205906
+1205954,GroundTheory.Heights₂.Heights.HilbertSamuel.ReductionToProjective.proof,10,10,1205381 1205905 1205906 1205910 1205950
+1206559,GroundTheory.Heights₂.Heights.HilbertSamuel.ChangeOfLattice.proof,1,1,1205381 1206535
+1206583,GroundTheory.Heights₂.Heights.HilbertSamuel.ChangeOfLatticeNested.proof,3,3,1205381 1206564 1206566
+1206621,GroundTheory.Heights₂.Heights.HilbertSamuel.TwoBlockChainSum.proof,1,1,1205381 1206587
+1206628,GroundTheory.Heights₂.Heights.HilbertSamuel.TwoBlockStepLocal.proof,1,1,1205381 1206625
+1206681,GroundTheory.Heights₂.Heights.HilbertSamuel.TwoBlockCoeffCycle.proof,1,1,1075300 1205381
+1206732,GroundTheory.Heights₂.Heights.HilbertSamuel.TwoBlockTop.proof,1,1,1139512 1205381
+1206749,GroundTheory.Heights₂.Heights.HilbertSamuel.TopPullFS.proof,1,1,1143044 1205381
+1206829,GroundTheory.Heights₂.Heights.HilbertSamuel.MetricToFS.proof,1,1,1205381 1206828
+1206890,ReciprocityTheory.ChartRestriction.G.ArakelovGeometry.fam_degZero,1,1,1075300 1205381
+1206891,GroundTheory.Heights₂.Heights.HilbertSamuel.top_sub_top_mixPot,1,1,1205381 1206890
+1206892,GroundTheory.Heights₂.Heights.HilbertSamuel.DefectMetricChange.proof,1,1,1205381 1206891
+1207259,GroundTheory.Heights₂.Heights.HilbertSamuel.BlockMetricChange.proof,1,1,1205381 1207256
+1207352,GroundTheory.Heights₂.Heights.HilbertSamuel.top_sub_top_blockMixPot,1,1,1205381 1207350
+1207354,GroundTheory.Heights₂.Heights.HilbertSamuel.BlockDefectMetricChange.proof,1,1,1205381 1207352
+1207652,GroundTheory.Heights₂.Heights.HilbertSamuel.BlockImageTop.proof,1,1,1205381 1205635
+1207690,GroundTheory.Heights₂.Heights.HilbertSamuel.SecondVeronese.proof,1,1,1205381 1207679
+1207914,GroundTheory.Heights₂.Heights.HilbertSamuel.VeroneseTop.proof,3,3,1205381 1205635 1207912
+1208478,GroundTheory.Heights₂.Heights.Targets.AmpleCountAlongMultiples.proofAmple,1,1,1075301 1205522
+1208493,GroundTheory.Heights₂.Heights.Targets.NefBigCountAlongMultiples.along_of_shift,3,3,1075301 1156172 1208476
+1208495,GroundTheory.Heights₂.Heights.Targets.NefBigCountAlongMultiples.proof,6,6,1075301 1204667 1208476 1208493
+1208501,GroundTheory.Heights₂.Heights.Targets.AmpleCountAlongMultiples.statementB,1,1,1075301 1208479
+1208597,GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet.inter_nonneg,1,1,1075300 1139190
+1208600,GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet.inter_constLine_le,1,1,1075300 1139190
+1208604,GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet.inter_congr,1,1,1075300 1139190
+1208605,GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet.inter_invLine,6,6,1075300 1139191 1139198 1208604
+1208606,GroundTheory.Heights₂.Heights.IndefiniteRowSideFullHecke.HeightsSet.HeightComparison.proof,15,15,1075300 1139191 1139200 1208597 1208600 1208605
+1208610,GroundTheory.Heights₂.Heights.LowerBoundFree.inter_constLine_eq,1,1,1075300 1139190
+1208894,PositivityTheory.Pf1.MbRank.ShiftSectionsRankUpper.of_ais,1,1,1138710 1143525
+1208895,PositivityTheory.Pf1.MbRank.ShiftVolumeBound.of_ais,1,1,1138710 1208894
+1208899,GroundTheory.Heights₂.Heights.HilbertSamuel.ShiftIntersectionPolynomial.proof,3,3,1075300 1075301 1187675
+1208913,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeDegreeZero.proof,3,3,1075301 1208496 1208896
+1208915,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeBig.proof,3,3,1075301 1208496 1208905
+1208932,GroundTheory.Heights₂.Heights.Targets.CurveDegreeVert.proof,1,1,1075300 1075301
+1209209,GroundTheory.Heights₂.Heights.Targets.CurveCountLower.proof,1,1,1075301 1208918
+1209211,GroundTheory.Heights₂.Heights.Targets.MoriwakiBigCurve.proof,1,1,1075301 1209205
+1209219,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedKleimanLow.Statement,1,1,1209217 1209218
+1209226,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedKleimanLow.proof,1,1,1075301 1209217
+1209242,GroundTheory.Heights₂.Heights.HilbertSamuel.G4.proof,3,3,1075301 1139093 1156112
+1209245,GroundTheory.Heights₂.Heights.HilbertSamuel.CurveSmallCountLower.proof,10,10,1208918 1209205 1209209 1209243 1209244
+1209248,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeBigDimensionOne.proof,1,1,1075301 1209243
+1209250,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeDimensionOne.proof,3,3,1075301 1156172 1209246
+1209276,GroundTheory.Heights₂.Heights.HilbertSamuel.SmallSectionMixed.proof,3,3,1075301 1209240 1209249
+1209277,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedSectionStep.Statement,1,1,1075301 1209217
+1209284,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedSectionStep.proof,15,15,1075301 1143058 1187674 1187675 1209217 1209252
+1209298,GroundTheory.Heights₂.Heights.HilbertSamuel.ScaledFSTopPos.step,1,1,1075300 1075301
+1209299,GroundTheory.Heights₂.Heights.HilbertSamuel.ScaledFSTopPos.proof,1,1,1075301 1209298
+1209315,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedKleimanTop.Statement,3,3,1209217 1209218 1209314
+1209317,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedKleimanTop.proof,15,15,1075301 1187674 1209217 1209218 1209277 1209285
+1209322,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedKleiman.atDim_of_steps,15,15,1075301 1209217 1209218 1209219 1209315 1209319
+1209323,GroundTheory.Heights₂.Heights.HilbertSamuel.MixedKleiman.proof,6,6,1075301 1209219 1209315 1209322
+1209327,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithKleiman.proof,1,1,1075301 1209318
+1209702,GroundTheory.Heights₂.Heights.HilbertSamuel.TensorPowerL2Degree.proof,3,3,1075301 1205382 1205525
+1209706,GroundTheory.Heights₂.Heights.HilbertSamuel.EuclideanSectionsPower.proof,1,1,1075301 1209701
+1209758,GroundTheory.Heights₂.Heights.HilbertSamuel.EuclideanSections.proof,1,1,1075301 1209705
+1209797,GroundTheory.Heights₂.Heights.HilbertSamuel.G7.proof,1,1,1075301 1209753
+1209836,GroundTheory.Heights₂.Heights.HilbertSamuel.UpperNormalisation.proof,3,3,1075301 1075334 1156172
+1209849,GroundTheory.Heights₂.Heights.HilbertSamuel.fam_update_zcomb,3,3,1075300 1156145 1156150
+1209850,GroundTheory.Heights₂.Heights.HilbertSamuel.fam_eq_famExt_zcomb,1,1,1075300 1209849
+1209852,GroundTheory.Heights₂.Heights.HilbertSamuel.tendsto_fam_zcomb,1,1,1075300 1209850
+1209853,GroundTheory.Heights₂.Heights.HilbertSamuel.ArithmeticVolumeNef.proof,3,3,1075301 1209828 1209852
+1209863,PositivityTheory.Pf1.HilbertSamuelMoriwaki.hsUse_outright,2,0,1209862
+1209864,GroundTheory.Heights₂.Heights.Targets.MoriwakiBig.of_found,3,3,1075301 1139093 1204225
+1209866,PositivityTheory.Pf1.HilbertSamuelMoriwaki.moriwakiBig_outright,2,0,1209862
+1236271,GlobalTheory.Mum.exists_canonOn_of_isMonomialTau,1,1,1235750 1236270
+1236615,GlobalTheory.TChart.exists_chart_at,1,1,1236374 1236441
+1239486,GlobalTheory.SiegJoin.chartSt5_holds,1,1,1239333 1239485
+1253151,GlobalTheory.CompanionTheory.MixZ.rec_eq,3,3,1075301 1138709 1143057
+1253153,GlobalTheory.CompanionTheory.MixZ.curve_eq,3,3,1138709 1143057 1253151
+1253155,GlobalTheory.ArithmeticHeightTower.FormZc.last_powLine,1,1,1075301 1138709
+1253156,GlobalTheory.ArithmeticHeightTower.FormZc.rec_pow,6,6,1075301 1138709 1143057 1253155
+1253158,GlobalTheory.ArithmeticHeightTower.FormZc.exists_height,6,6,1138709 1143057 1253153 1253156
+1253448,GlobalTheory.ArithmeticHeightTower.FormZc.formZ_direct,15,15,1075301 1138709 1138710 1143057 1148635 1253158
+1253451,GlobalTheory.CompanionTheory.MixZ.mixZ_of,3,3,1075301 1138709 1143057
+1253467,GlobalTheory.CompanionTheory.MixZ.curve_eq',3,3,1138709 1143057 1253153
+1253468,GlobalTheory.CompanionTheory.MixZ.rec_eq',3,3,1138709 1143057 1253151
+1253469,GlobalTheory.CompanionTheory.MixZ.heightEq_of,6,6,1138709 1143057 1253467 1253468
+1253470,GlobalTheory.CompanionTheory.MixZ.heightEq_holds,3,3,1138709 1143057 1253469
+1253473,GlobalTheory.CompanionTheory.MixZ.mixZ_direct,15,15,1138709 1138710 1143057 1148636 1253451 1253471
+1253589,GlobalTheory.CompanionTheory.MPDict.height_eq_direct,3,3,1138709 1148636 1253471
+1253599,GlobalTheory.CompanionTheory.MPDict.projQ_direct,6,6,1075301 1138709 1138710 1253589
+1253640,GlobalTheory.ArithmeticHeightTower.ArakelovDirectHeights.arCalc_direct,10,6,1138710 1209856 1253448 1253473 1253599
+1269252,UpperTheory.V.ZK.lemmaK_of_steps,1,1,1269155 1269230
+1272149,UpperTheory.V.ZK.lemmaK_of_litN_alt,1,0,1269155 1272146
+1359147,UpperTheory.V.HV.DescentVanishingReductions.sp4In0_alt,1,1,1357865 1358468
+1371268,GlobalTheory.EisM.eigF_value_ne_zero,1,1,1370721 1371214
+1371452,GlobalTheory.EisM.chapterM_of_level,1,1,1370721 1371269
+1391363,UpperTheory.Gal.InertialTypesAlt.suppBC_holds,1,1,1391104 1391362
+1396968,UpperTheory.Gal.Int.galoisLocalGlobalStrong_of_geometry_lift,1,0,1388579 1396967
+1466752,UpperTheory.Gal.FiniteEtaleModels.stepB,1,1,1464693 1466751
+1466827,UpperTheory.Gal.FiniteEtaleModels.ksGood_holds,15,15,1464693 1466331 1466333 1466454 1466581 1466752
+1474264,UpperTheory.Gal.Int.Geo.kodaira_spencer_of_weight_one,3,3,1464694 1466827 1466930
