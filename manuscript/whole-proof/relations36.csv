@@ -1,0 +1,5 @@
+id,relation,observed,next_test
+C04,different settings,The Stacks Project uses a valuation ring above a local domain. Pramanik uses the localization of the normalized curve.,Check the Hartshorne passage credited in the report for prior links to the specialization argument.
+C06,shared method,Tate and Mathlib apply a common bound to coefficient addition. The Lean proofs also share implementations within Mathlib.,Read the exact Tate edition and trace the sources used for the Mathlib proof.
+C16,shared method,Lee and the Szamuely lecture notes both pass by Shapiro to a residue layer in the unit filtration.,Compare the paths back to the same class field theory texts and trace possible dependence.
+828458,shared method,Steinitz and Seewoo Lee each use classification by cardinality in the uncountable case.,Check the route from the classification theorem to the modern proof of Monsky's theorem.
