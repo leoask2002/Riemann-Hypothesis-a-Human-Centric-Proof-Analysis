@@ -1,0 +1,63 @@
+body,consumer,placement
+82373,1361234,L151-L153 Use the lift over B to supply the divisibility statement. L156-L160 Use the same lift for the Frobenius value and inverse action.
+143682,143688,L523-L524 Recover x. L555-L558 Cancel opposite exponents. L580-L585 Regroup the powers for the final allowance.
+143683,143688,L527-L527 Bound the unweighted term. L531-L540 Combine with three other estimates.
+143684,143688,L528-L528 Bound the weighted term. L531-L540 Combine in the same four-term sum.
+203032,203033,L186-L201 Supply the matrix congruence. L202-L215 Supply the concentrated rows and apply the minor test. L216-L220 Extract a quotient for each coefficient.
+240286,240310,L38-L38 Obtain the rank threshold. L49-L55 Choose one cutoff. L129-L135 Use the bound after identifying the character field to restrict the permitted height.
+240304,240310,L98-L109 Use the lower endpoint with the frame upper endpoint to bound the auxiliary modulus.
+240308,240310,L129-L131 Identify the field before applying the window bound.
+242208,242365,L175-L180 Include the cutoff for C = 4. L246-L246 Absorb the real logarithmic derivative bound.
+242276,242365,"L183-L190 Choose temporary data to get a modulus estimate, then discard it. L210-L221 The final host is constructed separately."
+242284,242365,L205-L206 Descend both auxiliary primes before the host construction. L227-L227 Retain the common congruences.
+242286,242365,L208-L209 Take only the rational congruence from the first conjunct. L214-L214 Use it for coprimality. L237-L238 Use it again for splitting.
+242297,242365,"L210-L216 Build the second host with the chosen data. L217-L223 Obtain rows and replace TT, preserving the other fields. L224-L228 Use the retained parameters and split bound."
+242298,242365,L211-L211 Use the condition modulo 15. L214-L215 Use the condition modulo N for coprimality. L231-L240 Reuse the latter condition for prime counts and splitting.
+242301,242365,L212-L215 Check all five entries by the same residue argument.
+242316,242365,L231-L232 Convert the split place counts to prime ideal counts at two primes.
+242320,242365,L248-L249 Use only the odd part directly. L221-L221 The separate call to hof_box also uses the support condition internally.
+242340,242365,L228-L228 Pass the rescaled estimate to floors to recover the split bound.
+242363,242365,L246-L246 Use the estimate after the change to TT and immediately absorb its logarithm.
+242364,242365,L247-L255 Transport the thin estimate after checking the odd part and the size of the conductor.
+355979,1361234,L151-L156 Use B both to choose a Frobenius lift and to evaluate the divisibility and local value claims.
+358835,968290,L52-L54 Use matching to select the evaluation grid.
+358836,968290,L52-L54 Use integral agreement in the same grid selection.
+411761,968290,L47-L50 Include the separation input in the row test and deduce row rationality.
+772777,867985,L47-L49 Include the lemma in member hypotheses. L55-L58 Use it in the multiplicative closure argument as well.
+779817,968290,L57-L62 Transfer openness at the larger grid threshold to the extended data.
+780438,867985,"L43-L46 Instantiate the hypotheses. L54-L62 Use them for saturation, the mass ratio, membership and block existence."
+781240,867985,L50-L54 Apply with the row and member data before saturation. L61-L62 Reuse the cover hypotheses for both lattice steps.
+802635,867985,L54-L54 Obtain the saturated state. L61-L61 Spend it in a base lattice theorem and take membership alone.
+802645,867985,L55-L58 Instantiate at the origin extension. L61-L61 Use this condition for membership before the extra property is imposed.
+826189,867985,L59-L61 Extract elliptic and local Langlands hypotheses and discard the two middle components.
+826217,867985,L61-L61 Transfer membership from the origin extension using the supplied evaluation property.
+828458,1361234,"L150-L160 Use the ring equivalence for divisibility, character transport and inverse evaluation."
+867963,867985,L62-L63 Supply movability for the extended lattice conclusion.
+867965,867985,L61-L61 Take only the membership projection. L62-L63 Establish the extended lattice by a separate argument.
+867984,867985,L62-L63 Use the extension law and movability at the origin to obtain the extended lattice conclusion.
+1275422,1363699,L49-L54 Implicit instance in the CountI construction. No explicit torsion argument occurs in the source text.
+1275688,1361234,L110-L172 Implicit field instance in PropGK. The text does not isolate the elaborated use.
+1275688,1363699,L49-L54 Implicit field instance in CountI. The text does not isolate the elaborated use.
+1334169,1359914,L63-L69 Bound the level below and deduce positivity of its totient.
+1334170,1359914,L69-L79 Implicit nonzero level is available in the character arguments. L191-L191 The cardinality call takes this instance.
+1336863,1359914,L69-L70 Select one coefficient ring per prime. L134-L145 Use its properties in reduction.
+1359148,1359914,L70-L70 The call to exists_coef requires the implicit prime fact.
+1359548,1359579,L43-L45 Feed the joint window with the floored height. L112-L115 Reuse admissibility for the minus estimate and the height limits.
+1359549,1359579,L47-L48 Fix K before the error threshold. L120-L122 Apply the bound at the actual conductor and height.
+1359550,1359579,L48-L48 Choose a uniform cutoff. L124-L129 Apply after proving the conductor and height product is at least one.
+1359551,1359579,L49-L49 Fix the threshold. L113-L121 Bound the log product for the minus estimate. L128-L129 Use it again for the total error.
+1359552,1359579,L73-L82 Rescale for the joint window. L117-L120 Rescale again for the conductor estimate.
+1359553,1359579,L51-L54 Increase the scale and constant before fixing the cutoff. L72-L72 Apply at the common scale. L84-L92 Deduce coprimality and meet the joint window conditions.
+1359557,1359579,L109-L112 Use only the implication from character field to composite field.
+1359560,1359579,L105-L112 Install the CM structure at the selected field before the component estimates.
+1359671,1359914,L191-L191 Use only the unrestricted first projection. The conductor descent is absent from this call.
+1359890,1359914,L61-L61 Select one closure. L114-L118 Supply it across the noninitial cases. L127-L129 Use it for the initial case as well.
+1359909,1359914,L192-L199 Bound the number of exceptional primes by 2t. L200-L208 Sum their common estimate.
+1359913,1359914,L227-L231 Combine the weight count and the two estimates in a single polynomial bound.
+1361184,1361234,L157-L158 Identify the two characters’ kernels before applying the single character theorem.
+1361219,1361234,L113-L119 Use the criterion only after dismissing the incompatible field branch.
+1361220,1361234,L130-L135 Use one place to define the character values. L151-L153 Prolong that place before choosing Frobenius.
+1361221,1361234,L134-L136 Evaluate the character at a unit to use its finite order.
+1361224,1361234,L137-L140 Preserve the fixed kernel under both an automorphism and its inverse.
+1361225,1361234,L141-L145 Bound the size of the integer via the number of eligible complex characters.
+1361233,1361234,L165-L167 Apply to the selected family at the original integer. L168-L172 Reindex the bound along the character equivalence.

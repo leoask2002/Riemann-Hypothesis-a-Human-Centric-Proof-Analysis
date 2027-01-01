@@ -2,6 +2,8 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+[Review 33](guide33.md) checks all 245 direct uses of the 35 local candidates, locates the missing conductor argument and tests 21 historical comparisons. See the [local register](receipts/local33.csv), [placements](receipts/checked33.csv) and [replay](replay33.md). The main register is unchanged.
+
 [Review 32](guide32.md) traces 61 priority bodies outside the pair selection, separates 35 substantive candidates from 26 relays, and records two earlier uses of V03. See the [current register](receipts/status32.csv), [local register](receipts/local32.csv) and [replay](replay32.md).
 
 [Review 31](guide31.md) completes the second reading of 3,732 pairs, records five constituent applications, and tests uniform choices for G08, G09, G13 and the downstream use of G31. See its [register](receipts/status31.csv) and [replay](replay31.md).
