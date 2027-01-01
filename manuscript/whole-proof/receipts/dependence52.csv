@@ -1,0 +1,9 @@
+id,left,right,common_result,limitation,independent_gap
+621623,auxiliary52-uses.csv#L2,auxiliary52-uses.csv#L3,eq_of_heq,Both applications use the same named result.,1
+968290,boundary52-uses.csv#L2,boundary52-uses.csv#L3,unresolved,Common order laws for maximum. The two eventual implications are in different arguments.,1
+1197366,end52-uses.csv#L4,end52-uses.csv#L5,Natural logarithm factorization,Both applications use the same named result.,1
+1174365,front52-uses.csv#L2,front52-uses.csv#L3,Finset.single_le_sum,Both applications use the same named result.,1
+1180017,front52-uses.csv#L4,front52-uses.csv#L5,Finset.single_le_sum,Both applications use the same named result.,1
+1187125,middle52-uses.csv#L2,middle52-uses.csv#L3,tendsto_nhds_unique,Both applications use the same named result.,1
+1349213,rank52-uses.csv#L2,rank52-uses.csv#L3,unresolved,Two articles. The earlier inputs behind their identifications require a source genealogy.,1
+800206,transfer52-uses.csv#L2,transfer52-uses.csv#L3,unresolved,Shared right inverse infrastructure. Identical full proof not established.,1
