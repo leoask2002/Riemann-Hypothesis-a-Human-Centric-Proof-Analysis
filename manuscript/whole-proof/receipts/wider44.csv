@@ -1,0 +1,13 @@
+rule,dates,records,denominator,need_first,one,two_or_more,need_second
+method,register,131,197,82,100,15,182
+method,dated,38,197,170,16,11,186
+method,including leads,120,197,91,93,13,184
+hold C09,register,130,197,83,99,15,182
+hold C09,dated,37,197,171,15,11,186
+hold C09,including leads,119,197,92,92,13,184
+hold new,register,129,197,84,98,15,182
+hold new,dated,36,197,172,14,11,186
+hold new,including leads,118,197,93,91,13,184
+hold new and section uses,register,127,197,84,99,14,183
+hold new and section uses,dated,34,197,173,14,10,187
+hold new and section uses,including leads,116,197,93,92,12,185

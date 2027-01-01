@@ -1,0 +1,22 @@
+id,name,ownership,evidence,count,first_gap,second_gap,exact_target_gap,independent_gap
+B44-035,ThinScales,one,,0,1,1,1,1
+B44-036,ValuesAtX,one,,0,1,1,1,1
+B44-037,NodeSizes,one,,0,1,1,1,1
+B44-063,frobCong,several,,0,1,1,1,1
+B44-064,sigPow_mod' and segPos_val,several,,0,1,1,1,1
+B44-078,first_theorem_threshold_functions,several,,0,1,1,1,1
+B44-081,DC.WClosed,one,,0,1,1,1,1
+B44-085,HypsAlt.hEx,one,,0,1,1,1,1
+B44-102,CharacterBalanceMoves.sum_vv,several,,0,1,1,1,1
+B44-119,FamilyClassConnected,one,,0,1,1,1,1
+B44-120,GlobalTheory.Fc.HypsAlt,one,,0,1,1,1,1
+B44-121,GlobalTheory.Fc.HypsAlt,one,,0,1,1,1,1
+B44-123,GlobalTheory.Fc.HypsAlt,one,,0,1,1,1,1
+B44-143,key_lift_identity_lower,one,minor44-uses.csv#L2 minor44-uses.csv#L3,1,0,1,1,1
+B44-144,UpperTheory.Comparison₂.hostFactsS,one,,0,1,1,1,1
+B44-145,SizesA,one,,0,1,1,1,1
+B44-146,gapA,one,,0,1,1,1,1
+B44-147,CharsA,one,,0,1,1,1,1
+B44-150,CharacterBalanceMoves.th_le,one,,0,1,1,1,1
+B44-151,ch_balance,one,,0,1,1,1,1
+B44-152,"wtA, GmA and SigA",several,,0,1,1,1,1
