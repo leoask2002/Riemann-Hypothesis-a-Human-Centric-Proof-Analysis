@@ -1,0 +1,395 @@
+id,scope,slot,catalogue,chosen_grade,url,locator,assigned_one,assigned_both
+A22,discovery,1,Pre-existent,C,https://arxiv.org/abs/1409.2357,"Hallouin & Perret, From Hodge index to point counts, Gram matrices of projected Frobenius graphs and point bounds",True,True
+A22,discovery,2,Pre-existent,,https://arxiv.org/abs/2006.13771,"Connes & Consani, Weil positivity and trace formula, the archimedean place, introduction and archimedean positivity theorem",False,True
+A23,discovery,1,Pre-existent,W,https://www.math.tau.ac.il/~rudnick/papers/KeatingRudnickIMRNfinal.pdf,"Keating & Rudnick, Variance of prime polynomials, Theorems 2.1–2.2 and proofs",True,True
+A23,discovery,2,Pre-existent,,https://web.williams.edu/Mathematics/sjmiller/public_html/RH/KeatingSnaith_RandomMatrixThAndZeta%28s%2Bit%29.pdf,"Keating & Snaith, Random matrix theory and ζ (2000), §2, characteristic-polynomial moments",False,True
+A24,discovery,1,Pre-existent,C,https://link.springer.com/article/10.1007/s40993-017-0079-5,"Jones & Roberts, Artin L-functions of small conductor (2017), §§3.1–3.3, (3.1), Lemma 3.1",True,False
+A24,discovery,2,Pre-existent,,https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n2-p09.pdf,"Cohn & Elkies, New upper bounds on sphere packings I (2003), §3, Theorem 3.1",False,False
+A25,discovery,1,Pre-existent,,https://arxiv.org/abs/math/9901141,"Iwaniec–Luo–Sarnak, Low lying zeros of families of L-functions, §4, Eq. (4.11) and Lemma 4.1",True,True
+A25,discovery,2,Pre-existent,W,https://link.springer.com/article/10.1007/s40993-017-0079-5,"Jones–Roberts, Artin L-functions of small conductor (2017), §3 and Lemma 3.1",False,True
+A26,discovery,1,Pre-existent,,https://arxiv.org/pdf/1912.00853,"Schlage-Puchta, Oscillations of the error term, Theorem 3 and §2",True,True
+A26,discovery,2,Pre-existent,W,https://msp.org/ant/2017/11-5/ant-v11-n5-p04-s.pdf,"Thorner–Zaman, A bound for the least prime ideal, §5, Prop. 5.1 and Thms 5.2–5.3",False,True
+C01,cluster,1,Pre-existent,,https://stacks.math.columbia.edu/tag/0C4S,"Stacks Project, effective Cartier divisors and invertible sheaves",False,False
+C01,cluster,2,Pre-existent,W,https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/musix2.pdf,"Ando–Hopkins–Strickland, cubical structures and the Witten genus",True,False
+C02,cluster,1,Pre-existent,,https://stacks.math.columbia.edu/tag/0C4S,"Stacks Project, pullback of an effective Cartier divisor",True,True
+C02,cluster,2,Pre-existent,W,https://pi.math.cornell.edu/~tsh/cornell-only/cox-little-schenck-toric.pdf,"Cox, Little & Schenck, Toric Varieties (2011), Proposition 6.2.7, pp. 281–282",False,True
+C03,cluster,1,Pre-existent,,https://msp.org/pjm/2009/239-2/pjm-v239-n2-p01-s.pdf,"André–Neto, supercharacters of Sylow p-subgroups",True,False
+C03,cluster,2,Pre-existent,W,https://arxiv.org/abs/math/9802056,"Fomin–Zelevinsky, double Bruhat cells and factorization",False,False
+C04,cluster,1,Pre-existent,W,https://stacks.math.columbia.edu/tag/01KA,"Stacks Project, Lemma 26.20.4 and the valuative criterion",True,True
+C04,cluster,2,Pre-existent,,https://arxiv.org/abs/math/0304159,"Knaf–Kuhlmann, local uniformization of Abhyankar places",False,True
+C05,cluster,1,Pre-existent,C,https://virtualmath1.stanford.edu/~conrad/mordellsem/Notes/L06.pdf,"Rubinstein-Salzedo, Cartier duality §1, cyclic example",True,True
+C05,cluster,2,Pre-existent,,https://www.terpconnect.umd.edu/~abarg/ECC/macwilliams1963.pdf,"MacWilliams, weight distribution theorem",False,True
+C06,cluster,1,Pre-existent,W,https://www.mathnet.ru/php/archive.phtml?jrnid=mat&option_lang=eng&paperid=511&wshow=paper,"Tate, Rigid analytic spaces, affinoid algebras",True,True
+C06,cluster,2,Pre-existent,,https://arxiv.org/abs/math/0408311,"Einsiedler–Kapranov–Lind, hypersurface case",False,True
+C07,cluster,1,Pre-existent,,https://arxiv.org/abs/math/0105182,"Khuri-Makdisi, linear algebra algorithms for divisors",True,True
+C07,cluster,2,Pre-existent,W,https://onlinelibrary.wiley.com/doi/10.1002/mana.19821090103,"Tsfasman–Vlăduţ–Zink, curve codes",False,True
+C08,cluster,1,Earlier components,,https://arxiv.org/abs/1006.1002,"Bhargava–Shankar, binary quartic orbit counts",True,True
+C08,cluster,2,Earlier components,C,https://aareyanmanzoor.github.io/assets/articles/lagarias-odlyzko.pdf,"Lagarias–Odlyzko, effective Chebotarev, §§2–4",False,True
+C09,cluster,1,Pre-existent,C,https://arxiv.org/abs/2402.03552,"Adams–Afgoustidis, lowest K-types and local Langlands",True,True
+C09,cluster,2,Pre-existent,,https://arxiv.org/abs/1510.02650,"Afgoustidis, Mackey–Higson bijection",False,True
+C10,cluster,1,Pre-existent,W,https://annals.math.princeton.edu/2018/187-2/p03,"Andreatta et al., CM types and the averaged height theorem",True,False
+C10,cluster,2,Pre-existent,,https://math.berkeley.edu/~swshin/StableGal.pdf,"Shin, unitary-group and archimedean data",False,False
+C11,cluster,1,Pre-existent,,https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/regularization.pdf,"Demailly, Regularization of closed positive currents",True,True
+C11,cluster,2,Pre-existent,W,https://arxiv.org/abs/2005.04033,"Harvey–Lawson–Pliś, Richberg technique",False,True
+C12,cluster,1,Pre-existent,,https://arxiv.org/abs/math/9802056,"Fomin–Zelevinsky, elementary root factors",True,True
+C12,cluster,2,Pre-existent,W,https://modernrobotics.northwestern.edu/nu-gm-book-resource/4-1-2-product-of-exponentials-formula-in-the-end-effector-frame/,"Lynch–Park, product-of-exponentials formula",False,True
+C13,cluster,1,Pre-existent,W,https://www.numdam.org/item/ASENS_1977_4_10_4_441_0/,"Bernstein–Zelevinsky, induced representations I, §2",True,True
+C13,cluster,2,Pre-existent,,https://www.claymath.org/wp-content/uploads/2022/03/cmip013c.pdf,"Casselman, Jacquet modules and asymptotics",False,True
+C14,cluster,1,Pre-existent,,https://www.numdam.org/articles/10.1007/BF02684373/,"Deligne, La conjecture de Weil I",True,True
+C14,cluster,2,Pre-existent,W,https://math.berkeley.edu/~swshin/StableGal.pdf,"Shin, Shimura-variety cohomology",False,True
+C15,cluster,1,Pre-existent,W,https://www.numdam.org/article/PMIHES_1965__25__5_0.pdf,"Iwahori–Matsumoto, Hecke ring of a p-adic group",True,True
+C15,cluster,2,Pre-existent,,https://jvoight.github.io/articles/orthohecke-240123.pdf,"Greenberg–Voight, lattice methods for algebraic modular forms",False,True
+C16,cluster,1,Pre-existent,C,https://stacks.math.columbia.edu/tag/0A3J,"Stacks Project, Artin–Schreier sequence",True,True
+C16,cluster,2,Pre-existent,,https://arxiv.org/abs/1807.11564,"Nguyễn Duy Tân, Special unipotent groups are split",False,True
+D01,project,1,Pre-existent,,https://arxiv.org/abs/1109.3687,"Alama, Mamane & Urban, Coq and Mizar dependency extraction",False,False
+D01,project,2,Pre-existent,C,https://arxiv.org/abs/2306.15626,"Yang et al., LeanDojo data extraction and premise retrieval",True,False
+D02,project,1,Pre-existent,,https://git-scm.com/book/en/v2/Git-Internals-Git-Objects,"Git, object database and tree objects",True,True
+D02,project,2,Pre-existent,C,https://arxiv.org/abs/2004.00514,"Di Cosmo, Gruenpeter & Zacchiroli, source-code archiving and reference",False,True
+D03,project,1,Earlier components,,https://github.com/scip-code/scip/blob/main/docs/scip.md,"SCIP, documents, symbols and occurrences",True,False
+D03,project,2,Earlier components,C,https://arxiv.org/abs/2306.15626,"Yang et al., LeanDojo data extraction and premise retrieval",False,False
+D04,project,1,Pre-existent,W,https://arxiv.org/abs/1109.3687,"Alama, Mamane & Urban, Coq and Mizar dependency extraction",True,False
+D04,project,2,Pre-existent,,https://arxiv.org/abs/cond-mat/0306335,"Kossinets, missing-data experiments",False,False
+D05,project,1,Pre-existent,W,https://homes.cs.washington.edu/~notkin/papers/p158-murphy.pdf,"Murphy et al., comparison of static call-graph extractors",True,True
+D05,project,2,Pre-existent,,https://arxiv.org/abs/1109.3687,"Alama, Mamane & Urban, Coq and Mizar dependency extraction",False,True
+D06,project,1,Pre-existent,,https://arxiv.org/abs/1402.3578,"Kaliszyk & Urban, HOL and Flyspeck lemma mining",True,False
+D06,project,2,Pre-existent,W,https://arxiv.org/abs/1710.04936,"Decan, Mens & Grosjean, seven package ecosystems",False,False
+D07,project,1,Pre-existent,W,https://doi.org/10.1007/BF02289026,"Katz, status from weighted chains",True,True
+D07,project,2,Pre-existent,,https://arxiv.org/abs/0707.0756,"Estrada & Hatano, network communicability",False,True
+D08,project,1,Pre-existent,C,https://janders.eecg.utoronto.ca/1387/readings/lee.pdf,"Lee, path connections and routing",False,False
+D08,project,2,Pre-existent,,https://arxiv.org/abs/1011.5599,"Boldi, Rosa & Vigna, HyperANF neighbourhood function",True,False
+D09,project,1,Earlier components,C,https://arxiv.org/abs/1101.3863,"Leydesdorff et al., percentile-rank impact indicators",True,True
+D09,project,2,Earlier components,,https://archives.iw3c2.org/www10/cdrom/papers/577/index.html,"Dwork et al., aggregation of Web rankings",False,True
+D10,project,1,Pre-existent,,https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/,"Brin & Page, Google search engine, §2.1",True,True
+D10,project,2,Pre-existent,W,https://arxiv.org/abs/1402.3578,"Kaliszyk & Urban, HOL and Flyspeck lemma mining",False,True
+D11,project,1,Earlier components,C,https://cs.odu.edu/~cmo/classes/old/cs791sp05/readings/HorwitzRepsBinkley90.pdf,"Horwitz, Reps & Binkley, dependence-graph slicing",True,False
+D11,project,2,Earlier components,,https://arxiv.org/abs/1710.04936,"Decan, Mens & Grosjean, seven package ecosystems",False,False
+D12,project,1,Earlier components,C,https://janders.eecg.utoronto.ca/1387/readings/lee.pdf,"Lee, path connections and routing",True,True
+D12,project,2,Earlier components,,https://cs.odu.edu/~cmo/classes/old/cs791sp05/readings/HorwitzRepsBinkley90.pdf,"Horwitz, Reps & Binkley, dependence-graph slicing",False,True
+D13,project,1,Pre-existent,C,https://www.cs.utexas.edu/~pingali/CS380C/2010/papers/ssaCytron.pdf,"Cytron et al., dominance frontiers for SSA construction",True,True
+D13,project,2,Pre-existent,,https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/concepts/dominatortree.html,"Eclipse Memory Analyzer, dominator tree and retained set",False,True
+D14,project,1,Pre-existent,W,https://arxiv.org/abs/1710.04936,"Decan, Mens & Grosjean, seven package ecosystems",True,True
+D14,project,2,Pre-existent,,https://arxiv.org/abs/2306.15626,"Yang et al., LeanDojo data extraction and premise retrieval",False,True
+D15,project,1,Earlier components,,https://arxiv.org/abs/0912.3882,"Rafols, Porter & Leydesdorff, science overlay maps",False,True
+D15,project,2,Earlier components,C,https://arxiv.org/abs/1607.02452,"Perianes-Rodriguez et al., full and fractional counting",True,True
+D16,project,1,Pre-existent,W,https://users.sussex.ac.uk/~ir28/docs/porter-rafols-2009.pdf,"Porter & Rafols, reference diversity in six fields",True,False
+D16,project,2,Pre-existent,,https://lileicc.github.io/pubs/henderson2012rolx.pdf,"Henderson et al., RolX structural roles",False,False
+D17,project,1,Earlier components,C,https://arxiv.org/abs/0707.0609,"Rosvall & Bergstrom, map of scientific communication",True,False
+D17,project,2,Earlier components,,https://stuff.mit.edu/people/eppinger/pdf/Pimmler_DTM1994.pdf,"Pimmler & Eppinger, climate-control design structure matrix",False,False
+D18,project,1,Earlier components,C,https://arxiv.org/abs/0705.0599,"Henry, Fekete & McGuffin, NodeTrix",False,False
+D18,project,2,Earlier components,,https://arxiv.org/abs/0912.3882,"Rafols, Porter & Leydesdorff, science overlay maps",True,False
+D19,project,1,Pre-existent,W,https://static.aminer.org/pdf/PDF/000/836/884/directed_hypergraphs_and_applications.pdf,"Gallo et al., directed hypergraphs and applications",False,False
+D19,project,2,Pre-existent,,https://aclanthology.org/J99-4004.pdf,"Goodman, semiring parsing",True,False
+D20,project,1,Pre-existent,W,https://arxiv.org/abs/1902.09302,"Chodrow, configuration models of random hypergraphs",True,True
+D20,project,2,Pre-existent,,https://pmc.ncbi.nlm.nih.gov/articles/PMC5133458/,"Benson, Gleich & Leskovec, higher-order organization",False,True
+D21,project,1,Pre-existent,,https://www.sciencedirect.com/science/article/pii/0020027163900160,"Kessler, bibliographic coupling over time",True,True
+D21,project,2,Pre-existent,C,https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.4630240406,"Small, co-citation in scientific literature",False,True
+D22,project,1,Earlier components,C,https://doi.org/10.1080/0022250X.1971.9989788,"Lorrain & White, structural equivalence",True,True
+D22,project,2,Earlier components,,https://doi.org/10.1109/SEQUEN.1997.666900,"Broder, resemblance and containment of documents",False,True
+D23,project,1,Earlier components,,https://dmice.ohsu.edu/bedricks/courses/cs635_spring_2017/pdf/sparck_jones_1972.pdf,"Spärck Jones, term specificity in retrieval",True,True
+D23,project,2,Earlier components,C,https://research.google/pubs/improved-consistent-sampling-weighted-minhash-and-l1-sketching/,"Ioffe, weighted MinHash and L1 sketching",False,True
+D24,project,1,Pre-existent,W,https://archives.iw3c2.org/www2008/papers/pdf/p131-xiaoA.pdf,"Xiao et al., exact similarity joins for near duplicates",True,True
+D24,project,2,Pre-existent,,https://ra.ethz.ch/cdstore/www2007/www2007.org/papers/paper342.pdf,"Bayardo, Ma & Srikant, scaling all-pairs similarity search",False,True
+D25,project,1,Earlier components,C,https://www.vldb.org/conf/1994/P487.PDF,"Agrawal & Srikant, frequent itemsets and rule confidence",False,False
+D25,project,2,Earlier components,,https://www.nature.com/articles/nature03607,"Palla et al., overlapping communities",True,False
+D26,project,1,Earlier components,C,https://onlinelibrary.wiley.com/doi/abs/10.1002/asi.21075,"van Eck & Waltman, normalization of co-occurrences",True,True
+D26,project,2,Earlier components,,https://www.cs.cmu.edu/~natassa/courses/15-721/papers/p207-agrawal.pdf,"Agrawal, Imieliński & Swami, transaction association rules",False,True
+D27,project,1,Pre-existent,,https://www.vldb.org/conf/1994/P487.PDF,"Agrawal & Srikant, frequent itemsets and rule confidence",False,False
+D27,project,2,Pre-existent,W,https://www.cs.rpi.edu/~zaki/PaperDir/DMKD04.pdf,"Zaki & Hsiao, CHARM closed-itemset mining",True,False
+D28,project,1,Pre-existent,C,https://www2.cs.sfu.ca/CourseCentral/741/jpei/readings/PBTL99.pdf,"Pasquier et al., frequent closed itemsets",True,True
+D28,project,2,Pre-existent,,https://www.vldb.org/conf/1994/P487.PDF,"Agrawal & Srikant, frequent itemsets and rule confidence",False,True
+D29,project,1,Earlier components,C,https://www.vldb.org/conf/1994/P487.PDF,"Agrawal & Srikant, frequent itemsets and rule confidence",False,False
+D29,project,2,Earlier components,,https://florianhartig.github.io/publications/roberts2017cross/,"Roberts et al., validation respecting group structure",True,False
+D30,project,1,Earlier components,,https://www.numericalecology.com/Reprints/Legendre_%26_Gallagher.pdf,"Legendre & Gallagher, Hellinger transformation for species tables",True,True
+D30,project,2,Earlier components,C,https://lileicc.github.io/pubs/henderson2012rolx.pdf,"Henderson et al., RolX structural roles",False,True
+D31,project,1,Pre-existent,,https://www.cs.cmu.edu/~bhiksha/courses/mlsp.fall2010/class14/macqueen.pdf,"MacQueen, classification of multivariate observations",True,True
+D31,project,2,Pre-existent,W,https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf,"Arthur & Vassilvitskii, k-means++",False,True
+D32,project,1,Earlier components,,https://www.cs.williams.edu/~jeannie/papers/kneedle-simplex11.pdf,"Satopaa et al., Kneedle",True,False
+D32,project,2,Earlier components,C,https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf,"Rousseeuw, silhouettes and neighbouring clusters",False,False
+D33,project,1,Pre-existent,W,https://home.cis.rit.edu/~cnspci/references/dip/feature_extraction/lowe2004.pdf,"Lowe, distinctive image features, §7.1",True,False
+D33,project,2,Pre-existent,,https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf,"Rousseeuw, silhouettes and neighbouring clusters",False,False
+D34,project,1,Pre-existent,C,https://iv.cns.iu.edu/sw/data/ward.pdf,"Ward, hierarchical grouping by an objective function",True,True
+D34,project,2,Pre-existent,,https://dsf.berkeley.edu/cs286/papers/birch-sigmod1996.pdf,"Zhang, Ramakrishnan & Livny, BIRCH",False,True
+D35,project,1,Pre-existent,C,https://arxiv.org/abs/0803.0476,"Blondel et al., fast unfolding",True,True
+D35,project,2,Pre-existent,,https://arxiv.org/abs/1810.08473,"Traag, Waltman & van Eck, Leiden connectivity tests",False,True
+D36,project,1,Pre-existent,C,https://doi.org/10.1007/BF01908075,"Hubert & Arabie, comparing partitions",True,False
+D36,project,2,Pre-existent,,https://jmlr.org/papers/v11/vinh10a.html,"Vinh, Epps & Bailey, comparing clusterings",False,False
+D37,project,1,Pre-existent,W,https://arxiv.org/abs/cond-mat/0209450,"Newman, mixing patterns in networks",True,True
+D37,project,2,Pre-existent,,https://doi.org/10.1007/BF01908075,"Hubert & Arabie, comparing partitions",False,True
+D38,project,1,Pre-existent,C,https://ntrs.nasa.gov/citations/20180000844,NASA Work Breakdown Structure Handbook,True,True
+D38,project,2,Pre-existent,,https://stuff.mit.edu/people/eppinger/pdf/Pimmler_DTM1994.pdf,"Pimmler & Eppinger, climate-control design structure matrix",False,True
+D39,project,1,Pre-existent,W,https://ohiostate.elsevierpure.com/en/publications/hypergraph-partitioning-based-decomposition-for-parallel-sparse-m/,"Çatalyürek & Aykanat, sparse matrix–vector multiplication",True,True
+D39,project,2,Pre-existent,,https://janders.eecg.utoronto.ca/1387/readings/hMetis.pdf,"Karypis et al., multilevel hypergraph partitioning for VLSI",False,True
+D40,project,1,Pre-existent,W,https://rj.urbanek.nz/issues/2011-2/RJ-2011-2.pdf,"Wang & Song, ordered univariate clustering",True,True
+D40,project,2,Pre-existent,,https://arxiv.org/abs/1101.1438,"Killick, Fearnhead & Eckley, exact changepoint detection",False,True
+D41,project,1,Earlier components,,https://researchportal.helsinki.fi/en/publications/colored-range-queries-and-document-retrieval/,"Gagie, Kärkkäinen, Navarro & Puglisi, colored range queries",True,True
+D41,project,2,Earlier components,C,https://onlinelibrary.wiley.com/doi/10.1002/spe.4380240306,"Fenwick, cumulative frequency tables",False,True
+D42,project,1,Pre-existent,W,https://haoxintu.github.io/files/1-A%20Unified%20Approach%20to%20Global%20Program%20Optimization.pdf,"Kildall, global dataflow analysis",True,True
+D42,project,2,Pre-existent,,https://arxiv.org/abs/1011.5599,"Boldi, Rosa & Vigna, HyperANF neighbourhood function",False,True
+D43,project,1,Earlier components,C,https://www.ics.uci.edu/~eppstein/261/BenFar-LCA-00.pdf,"Bender & Farach-Colton, lowest common ancestor and range-minimum queries",True,True
+D43,project,2,Earlier components,,https://pmc.ncbi.nlm.nih.gov/articles/PMC3941112/,"Wu et al., reconciliation using labeled coalescent trees",False,True
+D44,project,1,Pre-existent,W,https://doi.org/10.1109/SEQUEN.1997.666900,"Broder, resemblance and containment of documents",True,False
+D44,project,2,Pre-existent,,https://www.vldb.org/conf/1994/P487.PDF,"Agrawal & Srikant, frequent itemsets and rule confidence",False,False
+D45,project,1,Earlier components,C,https://www.sciencedirect.com/science/article/abs/pii/0006320795001026,"Church, Stoms & Davis, reserve selection as maximal covering",True,False
+D45,project,2,Earlier components,,https://aclanthology.org/P11-1052/,"Lin & Bilmes, coverage and diversity in summaries",False,False
+D46,project,1,Earlier components,,https://doi.org/10.1103/PhysRevE.74.016110,"Reichardt & Bornholdt, community resolution in a spin model",True,False
+D46,project,2,Earlier components,C,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0001049,"Sporns, Honey & Kötter, hubs in brain networks",False,False
+D47,project,1,Earlier components,C,https://arxiv.org/abs/q-bio/0502035,"Guimerà & Amaral, metabolic cartography, eq. 4",True,True
+D47,project,2,Earlier components,,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0001049,"Sporns, Honey & Kötter, hubs in brain networks",False,True
+D48,project,1,Earlier components,C,https://www.biz.uiowa.edu/faculty/nstreet/Fagin03.pdf,"Fagin, Kumar & Sivakumar, comparing top-k lists",True,True
+D48,project,2,Earlier components,,https://arxiv.org/abs/cond-mat/0306335,"Kossinets, missing-data experiments",False,True
+D49,project,1,Pre-existent,W,https://cse.hkust.edu.hk/~raywong/reading/paper/skyline.pdf,"Börzsönyi, Kossmann & Stocker, skyline operator",False,True
+D49,project,2,Pre-existent,,https://sci2s.ugr.es/sites/default/files/files/Teaching/OtherPostGraduateCourses/MasterEstructuras/bibliografia/Deb_NSGAII.pdf,"Deb et al., NSGA-II nondominated sorting",True,True
+D50,project,1,Pre-existent,W,https://static.aminer.org/pdf/PDF/000/836/884/directed_hypergraphs_and_applications.pdf,"Gallo et al., directed hypergraphs and applications",True,True
+D50,project,2,Pre-existent,,https://aclanthology.org/J99-4004.pdf,"Goodman, semiring parsing",False,True
+D51,project,1,Earlier components,C,https://doi.org/10.1145/368996.369025,"Kahn, topological sorting of large networks",True,True
+D51,project,2,Earlier components,,https://web.engr.oregonstate.edu/~huanlian/papers/knuth77.pdf,"Knuth, grammar derivations and generalized shortest paths",False,True
+D52,project,1,Pre-existent,C,https://doi.org/10.1145/800076.802486,"Hong & Kung, red-blue pebble game",True,True
+D52,project,2,Pre-existent,,https://epubs.siam.org/doi/10.1137/1.9780898717761.ch12,"Griewank & Walther, reversal schedules and checkpointing",False,True
+D53,project,1,Earlier components,C,https://pmc.ncbi.nlm.nih.gov/articles/PMC5800132/,Automotive paint-shop scheduling objectives,True,True
+D53,project,2,Earlier components,,https://aclanthology.org/P11-1052/,"Lin & Bilmes, coverage and diversity in summaries",False,True
+D54,project,1,Pre-existent,,https://cse.hkust.edu.hk/~raywong/reading/paper/skyline.pdf,"Börzsönyi, Kossmann & Stocker, skyline operator",True,False
+D54,project,2,Pre-existent,C,https://aclanthology.org/P11-1052/,"Lin & Bilmes, coverage and diversity in summaries",False,False
+D55,project,1,Earlier components,,https://ijcai.org/proceedings/1985/208,"Korf, iterative-deepening heuristic search",True,True
+D55,project,2,Earlier components,C,https://arxiv.org/abs/1811.04568,"Seki et al., beam search for speech recognition",False,True
+G28,teaching,1,Pre-existent,C,https://www.ams.org/mcom/1968-22-103/S0025-5718-1968-0226829-0/S0025-5718-1968-0226829-0.pdf,"Bareiss, integer-preserving Gaussian elimination",True,True
+G28,teaching,2,Pre-existent,,https://specfun.inria.fr/bostan/publications/BoGaSc07.pdf,"Bostan–Gaudry–Schost, polynomial matrix products",False,True
+G36,discovery,1,Pre-existent,W,https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=2197&wshow=paper,"Stepanov, point-count argument",True,True
+G36,discovery,2,Pre-existent,,https://people.maths.ox.ac.uk/pila/Ovals.pdf,"Bombieri–Pila, arcs and ovals",False,True
+G37,discovery,1,Earlier components,,https://web.math.princeton.edu/~nmk/old/congKlvS.pdf,"Katz, Bernoulli–Hurwitz congruences",True,False
+G37,discovery,2,Earlier components,C,https://arxiv.org/abs/math/0610163,"Bannai–Kobayashi, generating function and p-adic interpolation",False,False
+G38,discovery,1,Pre-existent,,https://web.math.princeton.edu/~nmk/addmult15.pdf,"Katz, Theorems 1.1–1.2",True,True
+G38,discovery,2,Pre-existent,C,https://arxiv.org/abs/0911.5508,"Forney, normal-factor-graph duality theorem",False,True
+G39,discovery,1,Earlier components,C,https://arxiv.org/abs/math/0610163,"Bannai–Kobayashi, Poincaré-bundle construction",True,True
+G39,discovery,2,Earlier components,,https://pazuki.perso.math.cnrs.fr/index_fichiers/Mumford66.pdf,"Mumford, theta groups and multiplication formulas",False,True
+G40,discovery,1,Pre-existent,,https://pmihes.centre-mersenne.org/item/10.1007/BF02698770.pdf,"Kazhdan–Patterson, Metaplectic forms",True,True
+G40,discovery,2,Pre-existent,W,https://arxiv.org/abs/2306.11875,"David–Dunn–Hamieh–Lin, quartic Gauss sums",False,True
+G41,discovery,1,Pre-existent,C,https://www.math.lsu.edu/~hongyu/pub/ggp_hhe_final.pdf,"Hongyu He, main branching theorem",True,True
+G41,discovery,2,Pre-existent,,https://arxiv.org/pdf/1409.6824,"Gan–Ichino, Fourier–Jacobi case",False,True
+G42,discovery,1,Earlier components,,https://arxiv.org/abs/1204.2969,"Sun–Zhu, conservation relations",True,True
+G42,discovery,2,Earlier components,C,https://arxiv.org/pdf/1207.4709,"Gan–Qiu–Takeda, global nonvanishing",False,True
+G43,discovery,1,Pre-existent,W,https://pubmed.ncbi.nlm.nih.gov/16588908/,"Chowla–Selberg, On Epstein's zeta function I",True,True
+G43,discovery,2,Pre-existent,,https://annals.math.princeton.edu/1993/138-3/p07,"Colmez, Périodes des variétés abéliennes à multiplication complexe",False,True
+G44,discovery,1,Earlier components,C,https://web.math.princeton.edu/~jonhanke/Web-02/Mass-Formula-of-Shimura/shimura-mass.pdf,"Gan–Hanke–Yu, exact mass formula",True,True
+G44,discovery,2,Earlier components,,https://gaetan.chenevier.perso.math.cnrs.fr/articles/dimform.pdf,"Chenevier–Renard, dimension formulas",False,True
+G45,discovery,1,Earlier components,C,https://arxiv.org/abs/0903.3591,"Michel–Venkatesh, period amplification",True,False
+G45,discovery,2,Earlier components,,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B3E68012A2D52921315F6AA9AE59CD3/S0010437X02000453a.pdf/adjoint_lvalues_and_primes_of_congruence_for_hilbert_modular_forms.pdf,"Ghate, congruence-prime theorem",False,False
+G46,discovery,1,Pre-existent,,https://annals.math.princeton.edu/2014/180-3/p04,"W. Zhang, relative trace-formula comparison",True,True
+G46,discovery,2,Pre-existent,C,https://annals.math.princeton.edu/1995/141-2/p03,"Iwaniec–Sarnak, amplified pre-trace estimate",False,True
+G47,discovery,1,Pre-existent,,https://arxiv.org/abs/0912.2121,"Buhler–Harvey, computational theorem",True,True
+G47,discovery,2,Pre-existent,C,https://www.numdam.org/item/10.5802/jtnb.933.pdf,"Mazur–Rubin, dual Selmer-group bound",False,True
+G48,discovery,1,Earlier components,C,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B3E68012A2D52921315F6AA9AE59CD3/S0010437X02000453a.pdf/adjoint_lvalues_and_primes_of_congruence_for_hilbert_modular_forms.pdf,"Ghate, Hilbert modular forms",True,True
+G48,discovery,2,Earlier components,,https://math.berkeley.edu/~ribet/Articles/invent_34.pdf,"Ribet, integral lattice and unramified extension",False,True
+H01,project,1,Pre-existent,W,https://gowers.wordpress.com/2014/02/03/how-to-work-out-proofs-in-analysis-i/,"Gowers, worked analysis example",True,True
+H01,project,2,Pre-existent,,https://arxiv.org/abs/2001.02657,"Morris, Carleman’s inequality, §§2–3",False,True
+H02,project,1,Pre-existent,,https://arxiv.org/abs/math/9404236,"Thurston, §2 on the derivative",True,False
+H02,project,2,Pre-existent,W,https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/,"Tao, Lemma 6 and equations (2)–(9)",False,False
+H03,project,1,Pre-existent,W,https://doi.org/10.1007/s10649-010-9292-z,"Weber and Mejía-Ramos, §4",True,False
+H03,project,2,Pre-existent,,https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/,"Tao, blueprint tour of Lemma 3.13",False,False
+H04,project,1,Pre-existent,,https://leanprover-community.github.io/liquid/sect0001.html,"Liquid Tensor blueprint, introduction and section graph",False,True
+H04,project,2,Pre-existent,W,https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/,"Tao, PFR blueprint walkthrough",True,True
+H05,project,1,Pre-existent,W,https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf,"Hales et al., §§8–10",True,False
+H05,project,2,Pre-existent,,https://arxiv.org/abs/1605.00723,"Heule, Kullmann and Marek, SAT 2016",False,False
+H06,project,1,Pre-existent,W,https://arxiv.org/abs/2108.08555,"Freund and Kohlenbach, introduction and worked bounds",True,True
+H06,project,2,Pre-existent,,https://arxiv.org/abs/1409.8361,"Tao, Polymath8 retrospective",False,True
+H07,project,1,Pre-existent,,https://homepages.math.uic.edu/~smiths/papers/quasithin/quasithin.pdf,"Aschbacher and Smith, Quasithin, Vol. I §0 and Vol. II §16",True,False
+H07,project,2,Pre-existent,W,https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,"Gonthier, four-colour proof, unavoidability and reducibility",False,False
+H08,project,1,Pre-existent,,https://annals.math.princeton.edu/1995/141-3/p02,"Taylor and Wiles, ring-theoretic properties of Hecke algebras",True,True
+H08,project,2,Pre-existent,W,https://arxiv.org/abs/1512.00699,"Morgan and Tian, correction pp. 8–9",False,True
+H09,project,1,Pre-existent,W,https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf,"Gonthier, formal four-colour theorem",True,True
+H09,project,2,Pre-existent,,https://www.cs.unibo.it/~asperti/PAPERS/odd_order.pdf,"Gonthier et al., odd-order theorem §§3–4",False,True
+H10,project,1,Pre-existent,W,https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf,"Hales et al., §8",False,False
+H10,project,2,Pre-existent,,https://leanprover-community.github.io/liquid/sect0001.html,"Liquid Tensor blueprint, technical theorem and final deduction",True,False
+H11,project,1,Pre-existent,W,https://arxiv.org/abs/1605.00723,"Heule, Kullmann and Marek, cube-and-conquer",True,True
+H11,project,2,Pre-existent,,https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf,"Hales et al., §§8–9",False,True
+H12,project,1,Pre-existent,W,https://arxiv.org/abs/1512.00699,"Morgan and Tian, Lemma 0.4 and final estimates",False,False
+H12,project,2,Pre-existent,,https://arxiv.org/pdf/0902.0350,"Hales et al., revision §8 and Figure 3",True,False
+H13,project,1,Pre-existent,W,https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/,"Tao, Sendov Examples 4–5",False,True
+H13,project,2,Pre-existent,,https://arxiv.org/abs/math/0405251,"Tao, quantitative Szemerédi theorem, introduction",True,True
+H14,project,1,Pre-existent,W,https://www.andrew.cmu.edu/user/avigad/Papers/formal_system_for_euclids_elements.pdf,"Avigad, Dean and Mumma, system E §4.2",True,False
+H14,project,2,Pre-existent,,https://arxiv.org/pdf/0902.0350,"Hales et al., Figure 3 and §8",False,False
+H15,project,1,Earlier components,C,https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/,"Tao, Sendov digestion, Examples 4–5 and Lemma 6",True,False
+H15,project,2,Earlier components,,https://leanprover-community.github.io/liquid/sect0001.html,"Liquid Tensor blueprint, linked technical and final sections",False,False
+L01,project,1,Pre-existent,W,https://www.sciencedirect.com/science/article/abs/pii/S0022537172800069,"Bransford & Johnson, 1972",True,True
+L01,project,2,Pre-existent,,https://doi.org/10.1016/j.lindif.2024.102442,"Demir, Haverkamp, Braasch & Bråten, 2024",False,True
+L02,project,1,Pre-existent,W,https://doi.org/10.1207/s1532690xci1401_1,"McNamara, E. Kintsch, Songer & W. Kintsch, 1996",True,False
+L02,project,2,Pre-existent,,https://doi.org/10.1037/a0016026,"Rittle-Johnson, Star & Durkin, 2009",False,False
+L03,project,1,Pre-existent,,https://www.cmu.edu/teaching/resources/Research/cognitive/Chi1981.pdf,"Chi, Feltovich & Glaser, 1981",True,True
+L03,project,2,Pre-existent,C,https://doi.org/10.1038/s41598-023-39309-w,"Michaela A. Meier et al., 2023",False,True
+L04,project,1,Pre-existent,W,https://doi.org/10.1037/a0019902,"Butler, 2010",True,True
+L04,project,2,Pre-existent,,https://doi.org/10.1007/s10648-015-9297-3,"van Gog et al., 2015",False,True
+L05,project,1,Earlier components,,https://doi.org/10.1037/0096-3445.130.2.224,"Ashcraft & Kirk, 2001",True,True
+L05,project,2,Earlier components,C,https://doi.org/10.1073/pnas.1821936116,"Deslauriers et al., 2019",False,True
+L06,project,1,Pre-existent,W,https://doi.org/10.1016/0010-0285%2883%2990002-6,"Gick & Holyoak, 1983",True,True
+L06,project,2,Pre-existent,,https://doi.org/10.1037/0022-0663.95.2.393,"Gentner, Loewenstein & Thompson, 2003",False,True
+L07,project,1,Pre-existent,,https://doi.org/10.1126/science.1154659,"Kaminski, Sloutsky & Heckler, 2008",True,True
+L07,project,2,Pre-existent,W,https://doi.org/10.1111/cogs.12851,"Trninic, Kapur & Sinha, 2020",False,True
+L08,project,1,Pre-existent,,https://doi.org/10.1016/S0959-4752%2802%2900017-8,"Schnotz & Bannert, 2003",True,True
+L08,project,2,Pre-existent,C,https://eric.ed.gov/?id=ED599716,"Jana T. Beitlich et al., 2014",False,True
+L09,project,1,Pre-existent,,https://doi.org/10.1177/0956797613518351,"Novack, Congdon, Hemani-Lopez & Goldin-Meadow, 2014",True,True
+L09,project,2,Pre-existent,C,https://doi.org/10.1037/edu0000638,"Mitchell J. Nathan et al., 2021",False,True
+L10,project,1,Pre-existent,C,https://doi.org/10.1207/s15516709cog2605_1,"Rozenblit & Keil, 2002",True,False
+L10,project,2,Pre-existent,,https://doi.org/10.1016/j.learninstruc.2024.101922,"Hepner et al., 2024",False,False
+L11,project,1,Pre-existent,,https://doi.org/10.1016/j.neuron.2017.06.041,"Baldassano et al., 2017",True,True
+L11,project,2,Pre-existent,C,https://doi.org/10.1037/a0034024,"DuBrow & Davachi, 2013",False,True
+L12,project,1,Pre-existent,W,https://doi.org/10.1073/pnas.0702503104,"Ellenbogen et al., 2007",True,True
+L12,project,2,Pre-existent,,https://doi.org/10.1101/lm.054219.126,"Lu, Ji, Tompary & Schechtman, 2026",False,True
+L13,project,1,Pre-existent,C,https://jieem.pgsscogna.com.br/jieem/article/download/84/74,"Evan Fuller et al., 2014",True,True
+L13,project,2,Pre-existent,,https://doi.org/10.1007/s10763-025-10621-3,"Neuhaus-Eckhardt, Sommerhoff, Rach & Ufer, 2025",False,True
+L14,project,1,Pre-existent,C,https://doi.org/10.1007/s10649-010-9292-z,"Keith Weber & Juan Pablo Mejía-Ramos, 2011",False,True
+L14,project,2,Pre-existent,,https://doi.org/10.5951/jresematheduc.43.4.0358,"Matthew Inglis & Lara Alcock, 2012",True,True
+L15,project,1,Pre-existent,W,https://doi.org/10.5951/jresematheduc.45.1.0062,"Mark Hodds, Lara Alcock & Matthew Inglis, 2014",True,True
+L15,project,2,Pre-existent,,https://doi.org/10.1016/j.learninstruc.2020.101438,"Andreas Lachner et al., 2021",False,True
+L16,project,1,Pre-existent,C,https://doi.org/10.1016/j.dcn.2017.09.007,"Amalric, Denghien & Dehaene, 2018",True,True
+L16,project,2,Pre-existent,,https://doi.org/10.1073/pnas.0407470102,"Varley et al., 2005",False,True
+L17,project,1,Pre-existent,,https://doi.org/10.1371/journal.pbio.0020097,"Jung-Beeman et al., 2004",True,True
+L17,project,2,Pre-existent,W,https://doi.org/10.1207/s15516709cog2605_1,"Rozenblit & Keil, 2002",False,True
+L18,project,1,Earlier components,,https://doi.org/10.1016/j.neuron.2012.05.010,"Zeithamova, Dominick & Preston, 2012",True,True
+L18,project,2,Earlier components,C,https://doi.org/10.1038/ncomms9151,"Schlichting, Mumford & Preston, 2015",False,True
+L19,project,1,Pre-existent,,https://doi.org/10.1016/j.neuropsychologia.2013.05.027,"van Kesteren et al., 2013",True,False
+L19,project,2,Pre-existent,C,https://doi.org/10.1523/JNEUROSCI.0251-18.2018,"Baldassano, Hasson & Norman, 2018",False,False
+L20,project,1,Pre-existent,,https://doi.org/10.1111/j.1467-9280.2006.01693.x,"Roediger & Karpicke, 2006",True,True
+L20,project,2,Pre-existent,W,https://doi.org/10.1037/a0035934,"Blunt & Karpicke, 2014",False,True
+L21,project,1,Pre-existent,,https://doi.org/10.1111/j.1467-9280.2008.02209.x,"Cepeda et al., 2008",True,False
+L21,project,2,Pre-existent,W,https://doi.org/10.1007/s11251-007-9015-8,"Rohrer & Taylor, 2007",False,False
+L22,project,1,Pre-existent,,https://doi.org/10.1007/s11251-007-9015-8,"Rohrer & Taylor, 2007",True,True
+L22,project,2,Pre-existent,W,https://doi.org/10.1037/edu0000367,"Rohrer, Dedrick, Hartwig & Cheung, 2020",False,True
+L23,project,1,Pre-existent,,https://doi.org/10.1207/s1532690xci0201_3,"Sweller & Cooper, 1985",False,False
+L23,project,2,Pre-existent,W,https://doi.org/10.1037/0022-0663.95.4.774,"Atkinson, Renkl & Merrill, 2003",True,False
+L24,project,1,Pre-existent,W,https://doi.org/10.1111/cogs.12107,"Kapur, 2014",True,True
+L24,project,2,Pre-existent,,https://doi.org/10.1007/s11251-020-09525-2,"Nachtigall, Serova & Rummel, 2020",False,True
+L25,project,1,Pre-existent,W,https://doi.org/10.1126/science.1165919,"Michelle K. Smith et al., 2009",True,True
+L25,project,2,Pre-existent,,https://doi.org/10.1007/s40753-022-00167-y,"Thomas Bauer, Rolf Biehler & Elisa Lankeit, 2023",False,True
+L26,project,1,Pre-existent,,https://doi.org/10.1002/sce.20306,"Victor Sampson & Douglas Clark, 2009",True,False
+L26,project,2,Pre-existent,W,https://doi.org/10.1207/S15327809JLS1203_1,"Brigid Barron, 2003",False,False
+L27,project,1,Pre-existent,W,https://doi.org/10.1037/0022-0663.91.2.358,"Moreno & Mayer, 1999",True,True
+L27,project,2,Pre-existent,,https://doi.org/10.1002/acp.877,"Leahy, Chandler & Sweller, 2003",False,True
+L28,project,1,Pre-existent,W,https://doi.org/10.1037/0022-0663.90.3.414,"Harp & Mayer, 1998",True,True
+L28,project,2,Pre-existent,,https://doi.org/10.1002/brb3.2322,"Tislar & Steelman, 2021",False,True
+L29,project,1,Pre-existent,,https://doi.org/10.3390/mti8070057,"Riga & Kouroupetroglou, 2024",True,False
+L29,project,2,Pre-existent,W,https://doi.org/10.1002/ets2.12132,"Frankel, Brownstein & Soiffer, 2017",False,False
+L30,project,1,Pre-existent,W,https://doi.org/10.1145/3830398.3830614,"Kambhamettu, Crichton, Welleck, Goldstein & Head, 2026",False,True
+L30,project,2,Pre-existent,,https://andrewhead.info/assets/pdf/proof-reading.pdf,"Shi, Pierce & Head, 2023",True,True
+L31,project,1,Pre-existent,W,https://doi.org/10.17863/CAM.81869,"Ayers, 2021",True,True
+L31,project,2,Pre-existent,,https://doi.org/10.1007/978-3-319-15201-1_1,"Beckert, Grebing & Böhl, 2015",False,True
+L32,project,1,Earlier components,C,https://doi.org/10.1126/science.284.5416.970,"Dehaene et al., 1999",True,True
+L32,project,2,Earlier components,,https://doi.org/10.1007/978-3-319-42333-3_3,"Linker, Burton & Blake, 2016",False,True
+L33,project,1,Earlier components,C,https://doi.org/10.1523/JNEUROSCI.3684-10.2011,"Lerner et al., 2011",True,True
+L33,project,2,Earlier components,,https://doi.org/10.1523/JNEUROSCI.0251-18.2018,"Baldassano, Hasson & Norman, 2018",False,True
+L34,project,1,Pre-existent,W,https://doi.org/10.1037/0022-0663.95.1.66,"Thiede, Anderson & Therriault, 2003",True,True
+L34,project,2,Pre-existent,,https://doi.org/10.1016/j.learninstruc.2024.101922,"Hepner et al., 2024",False,True
+L35,project,1,Pre-existent,W,https://doi.org/10.1007/s40753-021-00157-6,"Ben Davies & Ian Jones, 2022",True,True
+L35,project,2,Pre-existent,,https://doi.org/10.1007/s40753-026-00319-4,"Huixin Gao & Tanya Evans, 2026",False,True
+L36,project,1,Pre-existent,C,https://doi.org/10.1002/acp.1730,"Femke Kirschner, Fred Paas & Paul A. Kirschner, 2011",True,True
+L36,project,2,Pre-existent,,https://doi.org/10.1207/S15327809JLS1203_1,"Brigid Barron, 2003",False,True
+L37,project,1,Pre-existent,,https://doi.org/10.1177/0145482X18822024,"van Leendert et al., 2019",True,True
+L37,project,2,Pre-existent,W,https://doi.org/10.3390/mti8070057,"Riga & Kouroupetroglou, 2024",False,True
+L38,project,1,Pre-existent,,https://doi.org/10.1037/edu0000367,"Rohrer, Dedrick, Hartwig & Cheung, 2020",True,False
+L38,project,2,Pre-existent,W,https://escholarship.org/uc/item/9429f5h9,"Matlen et al., 2026",False,False
+L39,project,1,Pre-existent,,https://doi.org/10.1207/s1532690xci0201_3,"Sweller & Cooper, 1985",True,True
+L39,project,2,Pre-existent,W,https://doi.org/10.1016/j.chb.2008.12.011,"Schwonke et al., 2009",False,True
+M01,alternative,1,Pre-existent,,https://arxiv.org/pdf/math/9811068,"Connes, Trace formula in noncommutative geometry (1998) · §III and introduction",False,False
+M01,alternative,2,Pre-existent,C,https://arxiv.org/abs/math/0412277,"Meyer, A spectral interpretation (2004) · construction and character formula",True,False
+M02,alternative,1,Pre-existent,C,https://arxiv.org/pdf/math/9811068,"Connes, Trace formula in noncommutative geometry (1998) · §VII Thm 4 and §VIII Thm 5",False,False
+M02,alternative,2,Pre-existent,,https://www.claymath.org/library/cw/arthur/pdf/39.pdf,"Arthur, A local trace formula (1991) · introduction and main local trace formula",True,False
+M03,alternative,1,Pre-existent,,https://arxiv.org/pdf/math/9811068,"Connes, Trace formula in noncommutative geometry (1998) · §V Thm 3 and Appendix II Thm 6",False,False
+M03,alternative,2,Pre-existent,C,https://arxiv.org/pdf/2006.13771,"Connes & Consani, Weil positivity at the archimedean place (2020) · introduction, Thm 1 and Appendix B, Eq. (150)",True,False
+M04,alternative,1,Pre-existent,,https://www.sas.rochester.edu/mth/people/faculty/gonek-steve/assets/pdf/8-landau-form.pdf,"Gonek, A formula of Landau (1985) · opening Landau formula and uniform theorem",True,True
+M04,alternative,2,Pre-existent,C,https://arxiv.org/pdf/2006.13771,"Connes & Consani, Weil positivity at the archimedean place (2020) · introduction and Appendix B, Eq. (149)",False,True
+M05,alternative,1,Pre-existent,W,https://arxiv.org/abs/1408.1681,"Moitra, Super-resolution and the condition number (2014) · main conditioning and impossibility theorems",True,True
+M05,alternative,2,Pre-existent,,https://arxiv.org/abs/1203.5871,"Candès & Fernandez-Granda, Towards a mathematical theory of super-resolution (2012) · Thm 1.2 and dual polynomial construction",False,True
+M06,alternative,1,Pre-existent,W,https://arxiv.org/pdf/0804.2543,"Bornemann, Numerical evaluation of Fredholm determinants (2008) · §8, Airy kernel factorization",True,True
+M06,alternative,2,Pre-existent,,https://msp.org/pjm/1991/150-2/pjm-v150-n2-p03-s.pdf,"Brislawn, Traceable integral kernels (1991) · §§3–4, diagonal trace formula",False,True
+M07,alternative,1,Pre-existent,,https://arxiv.org/pdf/math/9811068,"Connes, Trace formula in noncommutative geometry (1998) · §III Eq. (14) and Appendix I Eqs. (32)–(36)",True,True
+M07,alternative,2,Pre-existent,W,https://u.cs.biu.ac.il/~reznikov/courses/kudla-1.pdf,"Kudla, Tate’s thesis, §§3–4 · §§3–4, local and global functional equations",False,True
+M08,alternative,1,Pre-existent,,https://math.mit.edu/classes/18.785/2018fa/LectureNotes18.pdf,"Sutherland, Dirichlet L-functions and primes in progressions · lecture 18, pp. 3–4",True,True
+M08,alternative,2,Pre-existent,C,https://kskedlaya.org/Math254B/zetafunction.pdf,"Cañizo Rincón, Dedekind zeta and the class number formula (2002) · §2, application to quadratic class numbers",False,True
+M09,alternative,1,Pre-existent,W,https://www-personal.umich.edu/~hlm/paircor1.pdf,"Montgomery, The pair correlation of zeros (1973) · theorem and simple-zeros corollary",True,True
+M09,alternative,2,Pre-existent,,https://arxiv.org/abs/2306.04799,"Baluyot, Goldston, Suriajaya & Turnage-Butterbaugh (2023) · main unconditional pair-correlation theorem",False,True
+M10,alternative,1,Earlier components,C,https://www.bdim.eu/item?id=RLIN_2000_9_11_3_183_0,"Bombieri, Remarks on Weil’s quadratic functional I (2000) · introduction and finite-dimensional part",True,True
+M10,alternative,2,Earlier components,,https://www.math.auckland.ac.nz/~waldron/Preprints/Welch-bound/CLN-02-481.pdf,"Waldron, Generalised Welch bound equality sequences (2003) · Eq. (1.1) and generalized Welch inequality",False,True
+M11,alternative,1,Earlier components,,https://arxiv.org/html/2608.13637v2,"Alpöge & Furman, More than two thirds (August 2026) · §§1.2, 3 and 5",True,True
+M11,alternative,2,Earlier components,C,https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n2-p09.pdf,"Cohn & Elkies, New upper bounds on sphere packings I (2003) · Thm 3.2 and its proof",False,True
+M12,alternative,1,Pre-existent,,https://www.mathnet.ru/eng/im1456,"Karatsuba, Zeta zeros on short intervals (1984) · main theorem",True,True
+M12,alternative,2,Pre-existent,W,https://doi.org/10.1023/A:1019767816190,"Steuding, Simple zeros in short intervals (2002) · main result, pp. 259–308",False,True
+M13,alternative,1,Pre-existent,,https://arxiv.org/abs/0705.0723,"Soundararajan, Partial sums of the Möbius function (2007) · introduction and Perron-contour proof",True,True
+M13,alternative,2,Pre-existent,C,https://www.numdam.org/item/JTNB_2021__33_2_273_0.pdf,"Inoue, Partial sums of Möbius functions (2021) · §1, statements for progressions and abelian number fields",False,True
+M14,alternative,1,Earlier components,,https://arxiv.org/abs/2410.03048v1,"David, de Faveri, Dunn & Stucky, Non-vanishing for cubic Hecke L-functions (2024 v1) · Thm 1.1 and method of proof",True,True
+M14,alternative,2,Earlier components,C,https://annals.math.princeton.edu/2024/200-3/p03,"Dunn & Radziwiłł, Bias in cubic Gauss sums (2024) · main theorem and Voronoi-formula byproduct",False,True
+M15,alternative,1,Pre-existent,W,https://ora.ox.ac.uk/objects/uuid%3Ab188b365-d8d1-4267-8548-49f01e6cb6a7,"Heath-Brown, A mean value estimate for real character sums (1995) · main quadratic large sieve theorem and proof",True,True
+M15,alternative,2,Pre-existent,,https://arxiv.org/abs/1112.1650,"Blomer, Goldmakher & Louvel, L-functions with n-th order twists (2011) · Thm 1.3, §3 and Cor. 1.6",False,True
+M16,alternative,1,Earlier components,,https://doi.org/10.1112/S0025579300002540,"Huxley, The large sieve inequality for algebraic number fields (1968) · main number-field large sieve",True,True
+M16,alternative,2,Earlier components,C,https://arxiv.org/html/2206.11729,"Maynard & Pratt, Half-isolated zeros and zero-density estimates (2022) · Appendix C, classical zero-detection argument",False,True
+M17,alternative,1,Earlier components,,https://doi.org/10.1007/s10240-001-8191-3,"Bost, Algebraic leaves of algebraic foliations (2001) · Props. 4.5–4.6",True,True
+M17,alternative,2,Earlier components,C,https://web.mit.edu/~dbertsim/www/papers/ioana/Optimal-inequalities-in-probability-theory-A-convex-optimization-approach-SIAM15.pdf,"Bertsimas & Popescu, Optimal inequalities in probability theory (2005) · §2, moment problem and its dual",False,True
+M18,alternative,1,Earlier components,,https://www.sciencedirect.com/science/article/pii/S0378375800001154,"Shimodaira, Improving predictive inference under covariate shift (2000) · weighted likelihood and target-risk derivation",True,True
+M18,alternative,2,Earlier components,C,https://www.imo.universite-paris-saclay.fr/~pierre-loic.meliot/symmetric/texts/Diaconis%2C%20Shahshahani%20-%20Generating%20a%20random%20permutation%20with%20random%20transpositions.pdf,"Diaconis & Shahshahani, Generating a random permutation (1981) · upper bound lemma and random-transposition theorem",False,True
+M19,alternative,1,Earlier components,,https://personal.math.ubc.ca/~gerg/teaching/592-Fall2018/papers/1986.Kaczorowski_1.pdf,"Kaczorowski & Pintz, Oscillatory properties I (1986) · Thm 1, Eq. (2.2) and Cor. 1",True,True
+M19,alternative,2,Earlier components,C,https://www.cs.uleth.ca/~kadiri/articles/explicit_zerofree_regions_for_dirichlet_l_functions.pdf,"Kadiri, Explicit zero-free regions for Dirichlet L-functions · positive trigonometric polynomial and zero-free-region argument",False,True
+M20,alternative,1,Earlier components,C,https://algo.inria.fr/flajolet/Publications/FlGoDu95.pdf,"Flajolet, Gourdon & Dumas, Mellin transforms and asymptotics (1995) · fundamental correspondence and harmonic-sum applications",True,True
+M20,alternative,2,Earlier components,,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4850E213441EB81915C2D2C5587C74D4/S0008414X00018733a.pdf/on-a-conjecture-of-birch-and-swinnerton-dyer.pdf,"Kuo & Murty, On a conjecture of Birch and Swinnerton-Dyer (2005) · §§2–3, weighted prime-power sums",False,True
+S01,project,1,Pre-existent,W,https://oli.cmu.edu/wp-content/uploads/2012/05/VanLehn_2005_Andes_Physics_Tutoring_System.pdf,"VanLehn et al., Andes physics tutor",True,True
+S01,project,2,Pre-existent,,https://pact.cs.cmu.edu/pubs/Anderson-CKP-95.pdf,"Anderson et al., Cognitive Tutors",False,True
+S02,project,1,Earlier components,,https://leanprover-community.github.io/liquid/sect0001.html,Liquid Tensor blueprint,False,False
+S02,project,2,Earlier components,C,https://doi.org/10.1037/0022-0663.95.2.393,"Gentner et al., negotiation cases",True,False
+S03,project,1,Pre-existent,C,https://www.cs.cmu.edu/afs/cs/project/pscico-guyb/realworld/www/papers/kleinberg.pdf,"Kleinberg, hub and authority computations",True,True
+S03,project,2,Pre-existent,,https://arxiv.org/abs/cond-mat/9804163,"Redner, citation distribution and ranking",False,True
+S04,project,1,Pre-existent,,https://doi.org/10.1145/3830398.3830614,"Kambhamettu et al., Lean-grounded display experiment",True,False
+S04,project,2,Pre-existent,W,https://doi.org/10.1037/edu0000367,"Rohrer et al., randomized mathematics practice",False,False
+S05,project,1,Earlier components,C,https://terrytao.wordpress.com/2023/11/18/formalizing-the-proof-of-pfr-in-lean4-using-blueprint-a-short-tour/,"Tao, PFR blueprint lemma tour",False,False
+S05,project,2,Earlier components,,https://arxiv.org/abs/1512.00699,"Morgan and Tian, curvature correction",True,False
+S06,project,1,Earlier components,,https://www.vldb.org/conf/1994/P487.PDF,"Agrawal and Srikant, Apriori and AprioriTid",True,False
+S06,project,2,Earlier components,C,https://www.cl.cam.ac.uk/~jrh13/papers/kepler.pdf,"Hales et al., §8 main theorem and computer-assisted components",False,False
+S07,project,1,Pre-existent,W,https://pmc.ncbi.nlm.nih.gov/articles/PMC4699315/,"Piper et al., factorial screening experiment",True,True
+S07,project,2,Pre-existent,,https://pmc.ncbi.nlm.nih.gov/articles/PMC2697448/,"Strecher et al., web-based cessation program",False,True
+S08,project,1,Pre-existent,W,https://doi.org/10.1037/a0016026,"Rittle-Johnson et al., equation-solving comparison",True,True
+S08,project,2,Pre-existent,,https://doi.org/10.1037/0022-0663.93.3.579,"Kalyuga et al., when problem solving beats worked examples",False,True
+S09,project,1,Earlier components,C,https://doi.org/10.1177/2515245918810225,"Klein et al., Many Labs 2",True,True
+S09,project,2,Earlier components,,https://escholarship.org/uc/item/9429f5h9,"Matlen et al., systematic replication of interleaved mathematics practice",False,True
+S10,project,1,Pre-existent,,https://clok.uclan.ac.uk/13978/1/13978_Ball%20et%20al.%20TAR%20-%20Insight%20Ms%20-%20Final.pdf,"Ball et al., proportion of insight problems solved over time",True,True
+S10,project,2,Pre-existent,W,https://doi.org/10.3390/jintelligence13030036,"Macchi et al., time-to-solution analysis",False,True
+V01,project,1,Pre-existent,,https://leanprover-community.github.io/liquid/dep_graph_section_1.html,"Liquid Tensor Experiment, section 1 dependency graph",True,False
+V01,project,2,Pre-existent,C,https://arxiv.org/pdf/0902.0350,"Hales et al., revised Kepler proof, §8.1, Figs. 3–4",False,False
+V02,project,1,Pre-existent,W,https://lamport.org/pubs/proof.pdf,"Lamport, How to Write a 21st Century Proof",False,False
+V02,project,2,Pre-existent,,https://doi.org/10.1287/opre.7.5.646,"Malcolm et al., program evaluation network for Polaris",True,False
+V03,project,1,Earlier components,,https://teorth.github.io/pfr/blueprint/dep_graph_document.html,"Polynomial Freiman–Ruzsa blueprint, dependency graph",True,False
+V03,project,2,Earlier components,C,https://doi.org/10.1287/opre.7.5.646,"Malcolm et al., program evaluation network for Polaris",False,False
+V04,project,1,Pre-existent,C,https://www.iso.org/sites/JCGM/GUM/JCGM100/C045315e-html/C045315e_FILES/MAIN_C045315e/AH_e.html,"JCGM, worked uncertainty budgets, Annex H",True,True
+V04,project,2,Pre-existent,,https://arxiv.org/abs/1604.00439,"LIGO Scientific Collaboration, detector noise budget",False,True
+V05,project,1,Pre-existent,W,https://people.math.osu.edu/cogdell.1/6112-Eilenberg%26MacLane-www.pdf,"Eilenberg & Mac Lane, natural equivalences",True,True
+V05,project,2,Pre-existent,,https://arxiv.org/abs/0906.4725,"Coecke & Duncan, interacting quantum observables",False,True
+V06,project,1,Pre-existent,W,https://www.prisma-statement.org/prisma-2020-flow-diagram,PRISMA 2020 flow diagrams,True,True
+V06,project,2,Pre-existent,,https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1000251,"Schulz, Altman & Moher, CONSORT participant flow",False,True
+V07,project,1,Pre-existent,,https://lamport.org/pubs/proof.pdf,"Lamport, How to Write a 21st Century Proof",True,True
+V07,project,2,Pre-existent,W,https://arxiv.org/pdf/0902.0350,"Hales et al., revised Kepler proof, §8.1, Figs. 3–4",False,True
+V08,project,1,Pre-existent,W,https://teorth.github.io/pfr/blueprint/dep_graph_document.html,"Polynomial Freiman–Ruzsa blueprint, dependency graph",False,False
+V08,project,2,Pre-existent,,https://leanprover-community.github.io/liquid/dep_graph_section_1.html,"Liquid Tensor Experiment, section 1 dependency graph",False,False
+V09,project,1,Pre-existent,C,https://leanprover-community.github.io/liquid/dep_graph_section_1.html,"Liquid Tensor Experiment, section 1 dependency graph",False,False
+V09,project,2,Pre-existent,,https://teorth.github.io/pfr/blueprint/dep_graph_document.html,"Polynomial Freiman–Ruzsa blueprint, dependency graph",False,False
+V10,project,1,Pre-existent,W,https://faculty.washington.edu/aragon/classes/hcde411/w13/readings/cleveland84.pdf,"Cleveland & McGill, graphical perception experiments",False,True
+V10,project,2,Pre-existent,,https://pure.tue.nl/ws/files/80918653/lakeequi2017.pdf,"Lakens, equivalence tests and bounds, Fig. 1",True,True
+V11,project,1,Pre-existent,C,https://www.cs.cmu.edu/afs/cs/user/bhiksha/WWW/courses/dsp/spring2013/WWW/schedule/readings/windows_comparison2_harris.pdf,"Harris, window profiles and spectral leakage",True,True
+V11,project,2,Pre-existent,,https://www.math.ucdavis.edu/~saito/data/ONR15/PSWF-V.pdf,"Slepian, discrete concentration, Part V",False,True
+V12,project,1,Pre-existent,,https://doi.org/10/bhbwhf,"Torrence & Compo, wavelet scales and cone of influence, Fig. 1",True,True
+V12,project,2,Pre-existent,C,https://arxiv.org/abs/1505.01160,"Rafelski et al., ultraviolet to near-infrared coverage",False,True
+V13,project,1,Pre-existent,W,https://escholarship.org/uc/item/5tz795vq,"Williams, Waterman & Patterson, Roofline performance model",True,True
+V13,project,2,Pre-existent,,https://www.sciencedirect.com/science/article/abs/pii/S0096300310011203,Truncation and roundoff in three-point derivative approximations,False,True
+V14,project,1,Earlier components,,https://dlmf.nist.gov/25.3.F3,"NIST DLMF, Fig. 25.3.3, complex ζ modulus",True,True
+V14,project,2,Earlier components,C,https://arxiv.org/abs/1007.2295,"Wegert & Semmler, phase plots of complex functions",False,True
+V15,project,1,Pre-existent,C,https://arxiv.org/abs/cond-mat/9804163,"Redner, citation distribution and rank plot",True,False
+V15,project,2,Pre-existent,,https://faculty.washington.edu/aragon/classes/hcde411/w13/readings/cleveland84.pdf,"Cleveland & McGill, graphical perception experiments",False,False
+V16,project,1,Pre-existent,W,https://eprints.soton.ac.uk/50742/2/Hohenwarter_Jones_link_geom_alg_GeoGebra_2007.pdf,"Hohenwarter & Jones, linking geometry and algebra in GeoGebra",True,True
+V16,project,2,Pre-existent,,https://phet.colorado.edu/publications/PhET_Interviews_II.pdf,"Adams et al., PhET interface study, Part II",False,True
+V17,project,1,Pre-existent,W,https://teorth.github.io/pfr/blueprint/dep_graph_document.html,"Polynomial Freiman–Ruzsa blueprint, dependency graph",False,True
+V17,project,2,Pre-existent,,https://andrewhead.info/assets/pdf/explorable-proofs.pdf,"Kambhamettu et al., Explorable Proofs",True,True
+V18,project,1,Earlier components,,https://graphics.cs.wisc.edu/Papers/2011/GAWJHR11/paper.pdf,"Gleicher et al., visual comparison by juxtaposition, superposition and encoding differences",True,True
+V18,project,2,Earlier components,C,https://doi.org/10.1287/opre.7.5.646,"Malcolm et al., program evaluation network for Polaris",False,True
+V19,project,1,Pre-existent,C,https://arxiv.org/abs/0705.0599,"NodeTrix, adjacency matrices inside a network",True,True
+V19,project,2,Pre-existent,,https://botsteinlab.scholar.princeton.edu/sites/g/files/toruqf4046/files/botsteinlab/files/1998_eisen_cluster.pdf,"Eisen et al., cluster analysis and display of expression patterns",False,True
+V20,project,1,Pre-existent,,https://faculty.washington.edu/aragon/classes/hcde411/w13/readings/cleveland84.pdf,"Cleveland & McGill, graphical perception experiments",True,False
+V20,project,2,Pre-existent,C,https://pubmed.ncbi.nlm.nih.gov/26356912/,"Lex et al., UpSet and its element view",False,False
+V21,project,1,Earlier components,C,https://pubmed.ncbi.nlm.nih.gov/26356912/,"Lex et al., UpSet and its element view",True,True
+V21,project,2,Earlier components,,https://www.cs.ubc.ca/~tmm/papers/tj/,"Munzner et al., TreeJuxtaposer",False,True
+V22,project,1,Earlier components,C,https://wis.kuleuven.be/statdatascience/robust/papers/publications-1987/rousseeuw-silhouettes-jcam-sciencedirectopenarchiv.pdf,"Rousseeuw, silhouettes",True,True
+V22,project,2,Earlier components,,https://www.cs.williams.edu/~jeannie/papers/kneedle-simplex11.pdf,"Satopaa et al., Kneedle and system performance curves",False,True
+V23,project,1,Pre-existent,,https://teorth.github.io/pfr/blueprint/dep_graph_document.html,"Polynomial Freiman–Ruzsa blueprint, dependency graph",False,False
+V23,project,2,Pre-existent,W,https://pmc.ncbi.nlm.nih.gov/articles/PMC403769/,"Shannon et al., Cytoscape",True,False

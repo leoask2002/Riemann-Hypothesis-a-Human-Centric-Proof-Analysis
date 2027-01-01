@@ -1,0 +1,22 @@
+role14,evidence,n,unassigned_pair,unassigned_declaration,theorem_path
+disconnected,generated,2,2,1,0
+disconnected,shared_only,950,950,859,0
+disconnected,unresolved,6,6,5,0
+missing,shared_only,834,834,833,
+missing,unresolved,1643,1641,1608,
+mutual,generated,2,2,2,
+named cover via helpers,generated,1359,1359,1236,49
+named cover via helpers,shared_only,12285,12284,10880,780
+"named cover, direct",generated,4141,4141,4134,
+"named cover, direct",named,613184,63982,155077,562599
+order,generated,3,3,2,0
+order,shared_only,1339,1339,1214,0
+order,unresolved,6,6,3,0
+via one maximal input,generated,1212,1212,1197,10
+via one maximal input,named,95926,47668,84896,54146
+via one maximal input,shared_only,3863,3863,2833,132
+via one maximal input,unresolved,130,130,129,5
+via several maximal inputs,generated,981,981,974,6
+via several maximal inputs,named,67776,47856,64701,14308
+via several maximal inputs,shared_only,1321,1321,1262,29
+via several maximal inputs,unresolved,35,35,35,5

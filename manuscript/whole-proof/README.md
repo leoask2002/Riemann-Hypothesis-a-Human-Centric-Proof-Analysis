@@ -2,9 +2,13 @@
 
 **The whole-proof claim remains conjectural.** We can now follow every reached kernel constant back to each export it supports, compare the two inventories and identify 41,865 previously unassigned proof bodies that forward another theorem. The number of substantive mathematical operations and compositions in the common core is still unknown. This study leaves [Edition 16](../trace/) unchanged.
 
+## Which inputs need to be read together?
+
+[Review and replay](cover.md) isolates **293 input and consumer pairs** at the 36 priority locations. The [new historical tests](wider-audit.md) expose a trade-off between distinct addresses and graded comparisons. [Two lifts](two-lifts.md) recover the full Case I count conditionally. [The period estimate](period-next.md) and [the fixed-power interval](prime-next.md) retain their upstream hypotheses. The structural queues now have **4,527 declarations and 7,394,762 pairs pending**. All five local operations and six overlapping checks remain open.
+
 ## Can the shorter proofs coexist?
 
-[The substitution review and replay](statement.md) tests 236,736 pairs of matching statements across the five paths. [The character example](character-cycle.md) explains one 75-line penalty for circular reasoning. [Fifteen earlier comparisons](statement.md#which-older-uses-qualify) include two local whole uses. [The G31 estimate](period-input.md) reduces the loss in passing from lattices to minors. [The G17 estimate](prime-input.md) weakens the required frequency of good arithmetic windows. Both are conditional. [The structural queues](receipts/statement-review.json) now have **331,881 declarations and 7,579,594 pairs pending**. The five open operations and six overlapping checks remain open.
+[The substitution review and replay](statement.md) tests 236,736 pairs of matching statements across the five paths. [The character example](character-cycle.md) explains one 75-line penalty for circular reasoning. [Fifteen earlier comparisons](statement.md#which-older-uses-qualify) include two local whole uses. [The G31 estimate](period-input.md) reduces the loss in passing from lattices to minors. [The G17 estimate](prime-input.md) weakens the required frequency of good arithmetic windows. Both are conditional. [The structural queues](receipts/statement-review.json) then had **331,881 declarations and 7,579,594 pairs pending**. The five open operations and six overlapping checks remain open.
 
 ## From one period map to sampled windows
 
