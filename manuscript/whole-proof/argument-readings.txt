@@ -1,0 +1,30 @@
+additional 4 238747.arithmetic part Enlarging the summation range enters through the monotonicity input.
+additional 5 240310.specialize part Same monotonicity, separate application. Does not supply the scale identification.
+classes-seventeen 1 1038944.types context Normality of the closure is an implicit input. Its exact insertion point is unresolved.
+earlier-seventeen 1 240310.field part Field characters from the subgroup. Consumer lines alone would assign this too late.
+earlier-seventeen 3 240310.analytic nearby The character intersection is further upstream. The consumer does not exhibit it.
+exterior-eighteen 1 1361203.sum,1361203.again part Product divisibility via congruences inside the supplier used twice.
+exterior-eighteen 2 1361203.sum,1361203.again part Coprime powers in a polynomial ring inside the same supplier comparison.
+exterior-eighteen 3 1361203.sum,1361203.again part Product divisibility for first powers only.
+exterior-eighteen 4 1361203.sum,1361203.again part Log of the prime-power product. Full support in the earlier example.
+exterior-eighteen 5 1359914.base,1359914.exceptional,1359914.local part Split on the weight divisibility condition and retain complementary information. The later operation differs.
+further 1 238747.parameters nearby Selection is an input to the window argument. These lines do not prove a fibre estimate.
+further 2 238747.parameters nearby Earlier one-cell averaging does not imply the conditional window supply.
+host-eighteen 2 968290.grid nearby Only the singleton variant in the new reduction. No primitive element test at this call.
+host 1 1361234.number part Positive integer controlling primary parts. Not the one-character argument.
+host 2 1361234.number part Common integer before testing primes. No fixed-kernel multiplicity control.
+host 3 242365.cutoff part Common maximum only.
+host 4 240310.host part Use the same chosen object after uniform estimates. No varying host construction.
+host 5 968290.volume nearby Reference to an integral lattice, with no invocation of the volume estimate proved by the example.
+host 6 968290.volume part Volume using the same lattice, no grid comparison.
+host 8 240310.ranks part Equality transfer at the selected object. Here the data are richer.
+host 9 240310.ranks part Equality of the base to reuse a fibre object, without the arithmetic outputs.
+peer 1 1133905.degree part Top intersection transport inside image degree. No arithmetic height or lattice bound.
+priority-sources 2 1361234.number nearby Exact order is used in the number input upstream. The label alone does not certify the orbit.
+priority-sources 3 1361234.number nearby Repetition of a value upstream. Not the cardinality estimate on the orbit here.
+priority-sources 5 240310.point part One choice satisfying two tests. No arithmetic host supply.
+priority-sources 6 143688.total trade Multiplicity comparison only. The release also needs four separate estimates.
+priority-sources 7 143688.total trade Residue and analytic trade-off. Does not bound the four terms.
+second 1 1388518.literature nearby Completion is upstream of the local parameter package. No comparison of the package.
+second 9 1363699.single part Length inside the supplied estimate. Does not combine the three one-character hypotheses.
+second 10 1363699.single part Tangent cohomology inside one input, without the rigidity and automorphy step.

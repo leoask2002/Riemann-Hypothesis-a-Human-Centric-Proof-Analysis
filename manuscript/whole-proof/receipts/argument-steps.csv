@@ -1,0 +1,311 @@
+c,stage,lo,hi,role,suppliers,depends_on,reading,span_sha256
+88181,finite,12,14,contract,,,Require finite strict lengths at every prime and every weight below t for the same local data.,032abd09bf6b7c47eb5d77c8aa287830489c306e8f41033ea3140d80b6ab79f5
+88181,sum,15,17,contract,,finite,Bound the log-weighted sum for every finite prime set after natural-number conversion.,3dcdc3c95a23edae57ceef7448d425f154fed0f53ae7ff0e59816b62f2cb3e4a
+142798,frame,17,18,contract,,,"Impose the Hida setting, divisors, two comparisons, count and slopes on one datum.",b8e53a6f47e244c1b6995f1a4a06db1e7d3a76bcaf234073e2eaa0c9b7791850
+142798,rest,19,19,contract,,frame,"Require the quotient slopes, losses, numerical slope inequality, height and frame parameters there.",9e6e624ef643cfdf2155be7ed9db720c32f3ef223a1fb84e1bdcb03d125aee69
+142831,choice,97,103,contract,,,"Quantify one index, point map, datum, constants, weights, equivalences and error parameters.",6db3b55fc85d794fad82fd1147304aa167bb4aaec28bfaec02a3b193339007ee
+142831,ties,104,108,contract,,choice,"Tie the points, global and local data and arithmetic to the same host, scale and labels.",c2bfdc6266ced07eb371137997c7c58b871aa912cf1c31065bb96cd640ce05db
+142831,size,109,111,contract,,ties,Use SizeData₂ on the chosen datum together with its error and bad-set bounds.,53041363e1be5f316d8eb179240c8a606803dc068853b4dc541bb8e6f456d779
+142831,growth,112,114,contract,,size,Require the arithmetic growth inputs and both cost and residual size windows on the chosen sets.,4f0ac8b9022dcd26b2c7e57c1ad9f8847beb78320639225391e85ac3f3c50dcb
+143688,base,507,521,bound,,,"Extract the window inequalities, positivity and monotonicity of the powers.",4fc82ad0479c5a409ef1beffdc75cd7564c20e178a9d7708de65515fc3d1ef70
+143688,product,522,526,rewrite,143682,base,Split x into complementary powers and use the lower bound for m.,c1881724b6a51ac81a27e50cc9d953dae651a05c133fdb9ca273b7232f67c17d
+143688,first,527,527,bound,143683,product base,Control the first error with that product.,c5a50e6154a5c40a96dd0da4be21192a0095c41daf694b1067932131618de404
+143688,second,528,528,bound,143684,base,Bound the second term with the lower cutoff on k.,a9c68bb999408485109be6d4b208bd629a6f9ae4a3b0b66b27cc645a209cc657
+143688,third,529,529,bound,143686,base,Use the upper bound on m and the first size inequality.,27bdcc2634d5906f12e78f9641ef0b99ca8cc0a763ca6a7261e9beccd06fcf6f
+143688,fourth,530,530,bound,143687,base,Use the second size estimate and upper cutoff on k.,5e8fce4e0139b5e1dc4c7c32d74771277f6809ea1855537ba5ac9b46de12da33
+143688,total,531,546,bound,,first second third fourth,"Expand the error, add the four estimates and restore the nonnegative power.",f573c4bcb8b26e1d71291baff401a1b4b9f58a06423cd93ebba11e293aa0f4bc
+143688,scale,547,554,rewrite,,total base,Name the common factors and use positivity of the density.,0e8d6a570f2b75e42f18baba071b715764518bb8737055baee32c80c4692e4ab
+143688,density,555,558,rewrite,143682,base scale,Multiply the lower density bound by its reciprocal power.,18663210fc2868df726cde72d2648cb3564981545e8325bb2a870b09f2557a45
+143688,cancel,559,569,bound,,scale total,Absorb the small error and cancel the positive mass to get the coefficient 22.,c5e0969d323614d8bb83e0adce1a1c285540bf8ea289f7f2e1ddb9e4adc4d159
+143688,sign,570,579,case,,cancel density,Treat the sign before multiplying by the density majorant.,5ea796db73ce19f8438934f7777d961a584cc681b16bb251a497209167a63952
+143688,powers,580,585,rewrite,143682,base scale,Combine the powers and reserve exponent slack.,d6bfab462c992ca50143b91d3d6077e1602203c8d36e625ba2febd268154389c
+143688,absorb,586,592,bound,,sign powers,Bound by 26 times the comparison power then use the large-scale assumption.,b1bd62a69331b4ace91e6f2dcb4a1a470311c8c2893f2c9e193c415609f16ec9
+144628,core,16,22,bound,143689,,Normalize the reciprocal coefficient before choosing the core threshold.,4717b8855b16bbe4f75a25196003ab42b61bf84feeb4f8d4ca60573d0d2bec88
+144628,large,23,23,pick,143694,,Obtain the separate large-scale threshold.,2ca63285ce571dabe0225fc459aec44381301b8d814314a5217949ce18b385e2
+144628,threshold,24,29,pick,,core large,Take the maximum with the threshold for absorbing the character count.,cf76c48325cb6f1ae55f94f86b40328c58a0d8c293aa644f1d26894f247cabb1
+144628,open,30,47,project,,threshold,"Open the core witness, lower the height constant and resolve the maximum of the error exponent.",008bbb095bbcb808594eba488a360216e2d05db6fdcf839c6c61ecf743c36a9b
+144628,exponent,48,54,bound,,open,Bound the error bracket and raise its exponent using positivity.,bf27fc104b59981b601fca85eda1cf74391b27a1bba021919abb874052938336
+144628,host,56,56,apply,144409,,Specialize the host facts.,d82faee64f2ec3c4c497e1ac6af394c8b3ef557c4fb9c7f0ed3aa4010213f995
+144628,chars,57,57,apply,144553,open,Supply the kept characters and analytic estimates.,5c90acd8938d4f0860fd2c436af6135b96351ec2703ecb9632b6cbb31e9e6d47
+144628,top,57,60,apply,144601,exponent,Choose a covering preimage before invoking the top estimate.,9815b035719caaf64d087bb518b0c29e0d586b5fe3de5382110308c76aa2342d
+144628,main,55,60,apply,,core host chars top,Apply the core bound to this frame with its original window and costs.,df965f8c323fe0d8a180a8e73046d65d016c71ed79b535255b19290bd7c0d712
+144628,mainterm,61,61,rewrite,144627,main,Identify the main term with the level statistic.,bb977a87e15c2453e96380ce249c7d32b7f32ae8e4f8981b480d7aa19a5ed93a
+144628,error,62,62,bound,144607,open,Estimate the remaining character sum.,68ab7d78cf9d749e0e9bbd7f32599cdb4c34cd07629744229e6f2a95062bd13e
+144628,finish,63,74,bound,,mainterm error threshold,Absorb the fixed multiplicity with one spare power.,c9be8d75a21644f6842c046c40feff3bec0ed1623cd2b5766c04e9555908937c
+144629,threshold,20,22,pick,144628,,"Take the maximum of the core, tie and analytic thresholds.",1ac7230b6b18233a8d1a5fe14e40806709ab835d44a4d1d2315a0bc0a4d20df3
+144629,finish,23,25,apply,,threshold,Obtain the index from the tie and apply both estimates at that same index.,8c73b93b79e81daaed584ea04206d177c34639f45148dcec4542bf57df8abfe4
+203032,quotient,132,141,rewrite,,,Pass to the quotient by w where p vanishes by the square relation.,f64369ce63d2d09a277200c135330137c231d6ab325d47b40859695dc3a4f896
+203032,row,142,148,rewrite,,quotient,Collapse either weighted sum to row zero in the quotient.,664c14cb055318bfa12eb20b32c3657a9c6d04e3f9f9b569d18566ee590e97a8
+203032,power,149,152,rewrite,,quotient,Specialize the entrywise congruence to the first row.,9669768908ce540e1953db1e660ab6d1580a648ef143a1d8ef03b15527c39626
+203032,minor,153,155,apply,,row power,Substitute the four row reductions and the two power identities to cancel the minor.,8506729b64c0b8739f084c1ee03fe3cb50a6d57c8058af25b8450afbe2005a20
+227154,closed,23,23,pack,171681,,Intersect nine closed properties before choosing the dependence parameter.,910e4dfa6caea65b1967603743828e188276ea5e05062d66b15f7120af07e50d
+227154,family,24,27,pick,,closed,Take the smaller epsilon cutoff and realize one family at the chosen parameter.,ec42072afcd393d393ab6ab6b0aac7f7417770973dc2889eb8030f8ce6262629
+227154,unpack,28,28,project,,family,Extract all nine consequences for that family.,c0c1601869da9089363d28351716ccb75f77411f6929f674fe46f703aec3f297
+227154,division,29,29,apply,227147,unpack,Obtain divisibility from HypV and use it in the division link.,04193d9348ea09c2ae01e249a5e508fa6c84ca08666d1f8243025b41cd5ee6b0
+227154,mass,31,31,apply,210809 227153,family,Derive the two mass conditions from size and DGam.,dc4c0af8c8a7ea73b5d1a618273385139397a140a8645d8c9e4bd8b57cb45566
+227154,link,31,31,apply,227149,division mass unpack,Use both rank projections from the same chosen element and the division link.,dc4c0af8c8a7ea73b5d1a618273385139397a140a8645d8c9e4bd8b57cb45566
+227154,finish,30,31,pack,,link unpack division,Feed the links including the chosen geometry into the global assembly.,b77e87dbc87f4d557b0362d39b26c9b8ba691b7441668fc59a273eb7833ae5fb
+238747,parameters,9,13,pick,238738,,Choose the page rule before the arithmetic window and the analytic threshold.,f7ce9431a6bfc41954b548f3520fef42b4741ae2b76b3d0b315a36e887f7b364
+238747,rescale,14,19,pick,,,Take the positive root of c giving the rescaling factor.,b251f59bcf754f96daf62c420aa8bc76f8a3cb6e2c5f9aec8e74af5a28c6c3c1
+238747,thresholds,20,33,bound,,parameters rescale,Raise a common threshold covering the two powers of the rescaling and invert the scale.,d3e6329ed355cbbb5e7dc85e6b69e3bed3944abd2cb7f45930fc664e0c58fddb
+238747,pair,34,39,pick,,thresholds,"Choose the good pair and then its window, keeping its lower endpoint.",9f7ea3220a0ae91bef25c288e10ea11d4c775948453032a64dcedf267dc96c1d
+238747,fit,40,51,bound,,pair,Use the cube cutoff to fit the three-halves power in the square.,0153d02d43b807173f0957425d2406b0f11778668164e88d9f1d729d5c2c314d
+238747,page,52,64,rewrite,,fit parameters rescale,Pull x back by the scaling factor and obtain the page bounds there.,e512f566164601023bf4588ea45361ced31a025e9a745373fd71606efcb1cc3b
+238747,analytic,65,68,apply,238743,pair page,Restrict the analytic good-pair estimates to x.,4ded0d45b31492e1957a807a0774a751984fcc005e8a49e625ec2f10a1f58e37
+238747,pages,69,73,bound,,page,Multiply both page inequalities by the nonnegative constant.,c5ec28a37e47e363b970d65076fdff5823a32006d7e790ca298b142f22ec94b5
+238747,arithmetic,74,81,apply,238746,page pair thresholds,Restrict the arithmetic estimate using the power-400 cutoff and monotonicity of the budget.,27d9873775985b57bcc9fef11c9059bb6818a6c1e3f94cc666ccadff07c149ed
+238747,output,65,81,pack,,analytic pages arithmetic,"Give the pair, exponent and both estimates for every x in the interval.",6953d245a0b5ce1495fe4051920a04e7975160046ab92de6fa0b458103e8e53e
+240310,field,24,28,pick,238732,,"Fix the field construction, including the page factor and exponent threshold.",0163d63f62fc74867d9d98025712d0da30e31dfbd0aa8855b260d01903bc4b74
+240310,window,29,29,apply,238747 240280,field,Use the analytic pair supplier with the arithmetic window at that factor.,7fc1ba3f060f2e6a7c1ec08fbd806ec2ecd7c12c5117290108f9490ff1518df0
+240310,hostbound,30,36,bound,,window,"Dominate J, the order and eight times the modulus before demanding the host constants.",1966d1b97afe1029171f4efa6c43b4e73cb1e0b08288e4c68c652c98b615fc9f
+240310,rank,37,38,pick,240286,,Obtain admissibility and rank thresholds.,ddb69b9398e1b2b0a60c97897fb2b69b7a2dc79f228d3da7e78197213a5e8739
+240310,cutoff,39,55,bound,,field hostbound rank,Combine all thresholds and force the modulus and exponent lower bounds at the later scale.,5d88c8387a9adf612a82e316d07dad8338ba3f158a2661f0d25b76d9fd12add5
+240310,point,56,67,pick,,cutoff window,"Take one window point with Y, both primes and the page, and transfer the lower bound to Y.",be39983e4017f7a6b15138eb02f9d3f6e5b85bd248bbc31fcd00f9810113cdc6
+240310,prime,68,77,apply,240299,point,Extract the Jacobi conditions and exclude the small first prime.,ce96ead81682348a68fb249d7c70af552eb90313870a46c9c879f5e7f461cd75
+240310,level,78,92,bound,,point prime,"Check the page exponent, floor and Jacobi bounds.",d4a34eeb3a7a3d5c2660ce2b7327527e84e0dacdde2ff335c1f4a28847bcff21
+240310,frame,93,94,pick,,field prime level,"Obtain one frame with its field, row data, kernel and twists.",28ea1eee6035b8c58e9cfbeca38944cc1041135117de87e45206458720c06bfb
+240310,ranks,95,97,pick,,frame rank point,Extend that frame to admissible ranks and substitute its identification.,a536a7c8af6b509570fdb0cd5fe8547edf92cb07414332a70f74c49dacfd7c3c
+240310,order,98,109,bound,240304,ranks hostbound,Use the rank lower bound to bound QS by C0 times the rank.,be52edca1176a5b57abffbca61bf155c79416247732db773026427ffaaac3ae5
+240310,host,110,115,pick,,frame ranks order point hostbound,Realize the host while preserving the underlying field and the good-pair data.,f994c72c20042fcbdd46105e75a9f4226134726ac8465dc5dde764b3aacf1719
+240310,support,117,124,bound,,host frame,Restrict prime support to twice the modulus.,50b9f457597c99fdecfc55f556441c8c71b38d68511af1a0983f4daa3f002ccf
+240310,analytic,125,128,apply,240307,support host point,Combine bounded twists with the kept characters and sharing estimate.,f80b16aa166553946a706dd79bff3728638dae9d3f6d4d5eb36bdf2e475ee236
+240310,arithmetic,129,131,apply,240308,host frame point,Identify the selected character field and apply the window estimate there.,a9d4919eaac5a260525129088b016f3c6732f619adc11943d2915968a0c3b488
+240310,specialize,132,135,apply,238746,arithmetic rank ranks,Lower the cutoff to the actual rank parameter and identify the scale budget.,5b250a34b5127823755d075c2da89351fa49b8923648fe160d08d84c681df5c1
+240310,finish,116,135,pack,,analytic specialize host,Return the two estimates on the same host.,77b1d3a6d339adde7161bf42d0b617bd660a0f665c8882f04011ee8a8138192a
+242365,level,166,168,pick,240473,,Set the exponent and level threshold using short norm and small one.,2668083456e6b6a61e88f9df690e93e1242d99dc6753fb1b0fc14fec2e572c87
+242365,thin,169,170,pick,241970,,Fix the thinness constants.,faa8aac0fdf8abfa379bc5985236e863dae446ed914de78a3bdf7c6864b50920
+242365,tops,171,171,pick,242145,,Obtain the top-set threshold before introducing the host.,763cc8ec2c95612a6f335323ea0d7627b4c2916647a369baaeb44ee8e2e93639
+242365,rows,172,172,pick,242200,,Fix the pair-row threshold.,f19c455b713172a0dd59799ea46c1095f80bcf967e3bf5624554190105329d50
+242365,thick,173,174,pick,242207,,Fix the thickness constant and threshold.,1a3fbf1b67537c0b6472a946c70fae6cb48f2a51545aab90449bc69f08115976
+242365,log,175,175,pick,242208,,Fix the logarithmic threshold.,d01e12f7365c4990e533173b42e32bc6fe0510f24fbd298f34ffd25b08d25466
+242365,primes,176,176,pick,242212,,Fix the threshold for the large primes.,e0d9014d03aec0b0ae814768c5e1f5c20ffbac0e7d54b1c2bd53b2a7c7924c5c
+242365,cutoff,177,181,bound,,level thin tops rows thick log primes,Take the common maximum and recover all thresholds on the given scale.,4d9161ca2532c2d0cbe0d1b728c2b0b140031d3a595aa1733a287b967d79bb4d
+242365,large,182,182,apply,,cutoff primes,Obtain both prime lower bounds.,8dd61cde53a30f30fcbe7c86751d6dfd23185ca4748f8c28183e97b7b1689dbb
+242365,temporary,183,190,pick,242276 242279,large rows,Choose a temporary host and use its pair row to bound the conductor logarithm.,786e910fa6e4f5a6e32d2260d81a28b07be259819a018b810977cf2eef15148f
+242365,choices,191,198,pick,,temporary large level,"Use the conductor estimate to choose the two norm primes, two split primes and auxiliary prime.",6585148200d2bc391e15d0eb9be0e984cff7fbc8341dfd2bd77c77c04ba7559c
+242365,lcm,199,206,rewrite,242284,choices,Enlarge the power bounds and pass both product congruences to the least common multiple.,2fecb15835c74b376a7d9be79f014ee1475e96694791763f46aadb5aa5f6bf07
+242365,thickness,207,207,pick,,thick cutoff,Obtain the large thick set used in the initial construction.,701f1e2e20a4297c9aa62a7ab7a8dadcd1d5bbc2a8926e9c4186c63fed47050f
+242365,norms,208,209,rewrite,242286,choices,Obtain the norm congruence at both primes.,2e26e9268e89e91194f50db45990f9713d4c08039d8d59bdf2f4a4f6efd7e39b
+242365,build,210,216,pick,242297 242298 242301,norms lcm choices thickness large,Use coprimality at the five primes to build a host on the given base.,063443c61a288051ef044eeb39b57c8ca406b4c0c5ce374c3f1a8e1e76ce1c49
+242365,row,217,217,apply,,rows build,Apply the pair-row estimate anew to that host.,15c0c4c73f1a01642ff00809889bd4f05a831bf469d097af897e48177fb12c53
+242365,replace,218,218,pick,,row tops,Choose the replacement set with bad-set and sharing bounds.,9f1fd09b3c74075a5a30320b337c8876c9fdc821f1670c9a092a3a9c0e57b09a
+242365,normsout,219,219,rewrite,242309,build choices,Convert the chosen norm conditions to the host.,8a8927cae10648d2092b8f5d3d3c8c8270f70f4eb82fe3ecc95df71f06305ef4
+242365,split,220,220,apply,242319,build,Obtain the splitting criterion.,1f691ed363040548593b440476c15a86f0c75fc8342ab801910d43440390c4c3
+242365,box,221,222,apply,242339,replace build,Construct the boxes after replacing the top set.,a80c8e62ebd5cd34c58bc20d27df2024d718fc7753c6e3f8d38eda0e48d542c0
+242365,cutoffrow,228,228,bound,242340,build,Compare the row cutoff with the available one.,39bdf95a0ed62aad129af46b22fc4700f731263be4405c7211a9195f522790e8
+242365,witness,229,230,project,,normsout,Retain the norm witnesses.,728232af60969e75b545139f590ebd9ff9e6b6c728a3f983a30298d69e7b646b
+242365,count,231,232,rewrite,242298 242316,split build lcm,Count all places above each splitting prime.,20263ea2f58481253615a8651af1b288b930e13d91fe5215d3fb32c1ff055031
+242365,support,233,241,case,242298,split norms lcm build,"Treat the two norm primes, the two split primes and the auxiliary prime.",6268ef61e17a4dea03cad531dee2987276e7b76b57129537ea5ee2566f7d0f89
+242365,ties,242,245,rewrite,,build thickness,Transfer the two thickness restrictions.,d95897617f4efbc0b15d59291c312f3ecdeab2cd9cbf832aca62f43e1eb6b300
+242365,logbound,246,246,bound,242363,row log replace,Combine the logarithmic derivative estimate with its scale threshold.,1462661a6e70808e5fbb0d1f670a42b278d76db9bed7a5b2b8bb475ccc267f13
+242365,thinbound,247,255,apply,242320 242364,temporary thin box build,"Use the odd conductor bound, the earlier logarithmic estimate and the box for thinness.",38fdda5ac9998fa4922070752162d5f09e3eafc568b75f5c188f9f2948a4c2d7
+242365,final,223,255,pack,,replace box cutoffrow witness count support ties logbound thinbound,"Return the updated host with the same underlying data, good-set and sharing estimates.",0acf88b2747db173a840ae81fce254d9dc92f329fa62898d5c50c6c0a091f906
+245421,finish,23,23,apply,240310 245420,,Specialize the conditional supply theorem to the proved host constructor.,fa3d0bc411e1cabdd7d34b298f78aa22de1792cf429664d32fbe8699c56f4170
+867985,context,33,63,context,113962 123198,,Supply the host and number field instances through generated terms.,e0e13149a6c432ad62f1a8343da8e29b4608f6f21b071fb275cf78e389982e0a
+867985,member,42,46,apply,780438,,Build the compatible-system member hypotheses from the unitary hypotheses.,32538917dc29a6834a2ab0502d19942c5ff3e7de1009735d6bdafc333b442f8d
+867985,properties,47,49,pack,772777,,Include the geometric lemma in the analytic hypotheses.,77462280d9e89b6ab5ea9cc2a86e3d1ca9140f1392c7119ec734e48a158a7691
+867985,rational,50,53,apply,781240,properties,Produce rational weights with row rationality.,e71fbc2aca302b148d279dea375b8304a81111b8d702601a102a8edf7a4f1b9b
+867985,saturated,54,54,apply,802635,member rational,Establish weight-one saturation.,53cdc7654656a3d9c2d8265f0cd5feb1f3467178522595b9b169972166668244
+867985,closure,55,58,apply,772777 802645,context,Use the geometric lemma again to obtain multiplicative closure on the original extension.,abbf7243d8a4057532aa93117b56f9413f2a29d1530f86c25a1bbd916a5f5821
+867985,layer,59,59,project,826189,,Extract the geometric and Galois layer hypotheses.,c49c26eec0629a26ae5f48b5a716fb3958124f636b08f0e85743e61c1cd26448
+867985,base,61,61,apply,867965,member layer rational saturated closure,Take the member assertion from existence of the base lattice.,31b8ebc872e7d6cc808861b2ed8667b6ec78ebe1e2495cf242236906ba8c9937
+867985,transfer,61,61,apply,826217,base,Extend membership using the eventual large-grid condition.,31b8ebc872e7d6cc808861b2ed8667b6ec78ebe1e2495cf242236906ba8c9937
+867985,block,62,63,apply,867963 867984,member rational properties,Use the slot condition with origin to establish nonvanishing on the matching extension.,d5c065e11e925fd02799990437771b76030b31394a65e58b1a43965e1854e8e3
+867985,result,60,63,pack,,transfer block member,"Provide the mass ratio, membership and lattice assertions on that extension.",f763ee7becd8de6b2ab49e461cd50ba5995929b61d99dd73ae324ee4cd3309e3
+968290,context,44,68,context,113962 123198,,Supply host and number field instances through generated terms.,7c64a85613593761729e25e8e59316e93e4566b0495623843333ac8a5102d27e
+968290,separate,47,48,apply,315104 315681,,Use unramified Howe with Siegel–Weil convergence to separate the functionals.,9c3243d4cbbbd74c1d5768a4f361c756dc6267fa210ca71c0136a2a12368af62
+968290,rational,49,50,apply,315764 411761,separate,Assemble the test vectors and derive rationality of the row.,d1a2922e640b21c734547ec2034b53a02bf4d522a2099b0dbc4bf99253e8ff2d
+968290,fit,51,51,apply,454905 620641,separate,Use the lower lambda projection to obtain the Fourier coefficient fit.,1f1f2bcd98b475c7d9a109cba1fc5d1d7fd32a2632e68bda69a890b4f6691963
+968290,grid,52,54,apply,315923 358835 358836 620732,separate,"Combine convergence, matching and integral equality to obtain a grid threshold.",4eb18d51a14f191737151cf9e11b9051f2d2c39c9f8c0964eca908d70db7f752
+968290,functional,55,56,apply,622505,fit,Obtain the independent threshold for row functionals.,8a73aee2d5cd2673d0fc5512de7fccf0344dd088a7a13ab6f6ea35a7924711cf
+968290,maximum,57,57,bound,,grid functional,Fix the larger threshold for the eventual grid condition.,b7c4bbd886448b41d1dd8090f4f5d92d3498334d2706f78be031b9a4c5990d29
+968290,open,58,58,apply,779817,maximum,Obtain openness at that same dependence parameter.,18d4f9685f9ad1fbf6b68b653cc31f9f2b31ab50ad01e7f594ab67f82126d9e4
+968290,stronger,59,62,apply,780357,open maximum context,Transport openness to the stronger extension.,cd5d4a788495aea5d27d2dfad8daaf10df0b13ea4a428924aa6c0db55be5c118
+968290,rows,63,64,apply,,stronger functional maximum,Use the functional estimate on the extension with the common threshold.,7fb0c94fa1e98162fcd11ed2bb16371284bcd83efc89414d1b0003d773ad2457
+968290,volume,65,67,apply,780363,stronger maximum,Use the supplied covolume estimate on that same extension.,74af77d9d96a30e51d0c7fc4cf7d8f3b7f9b45ff2ad90b5709b474be31b5f2c9
+968290,finish,68,68,pack,968289,rational rows volume maximum,"Combine row rationality, the grid assertion, the norm, the functional and the covolume estimates.",23ab3538a04dec5295ce0de518af2d8643b60d4f3577b6610185936ad783c3e1
+1038944,types,13,16,context,88007 88152 105158,,"Supply quotient normality, scalar continuity and dual discreteness through generated terms.",04ebd366a9f3663dc50fcbd76ac20ac9ef7a242bd65ddb818cdb631456e4297f
+1038944,data,15,15,pick,1038800,,Eliminate nonemptiness to choose foundation data for the action.,a7558dc9989c69a3273d39ab15446fd3a1002d134520a1ca77ca7e30b40c22c3
+1038944,nine,16,16,apply,1038943,data types,Supply those data with the original invariants and normalization to the additive sequence.,4590b6a05d342bc1b5741d791e40af6f3944ab57b399884e9e8b9fd93d97d195
+1038945,compare,19,19,apply,1038795 1038944,,Convert the additive exact sequence to its comparison form.,e5b0dc80f852ec4d6dc01c0e2b76b60019d4feac2912425e1d4315cf47173e0d
+1038945,normalized,19,19,apply,1038776,compare,Pass the comparison to normalized duality.,e5b0dc80f852ec4d6dc01c0e2b76b60019d4feac2912425e1d4315cf47173e0d
+1132084,short,22,22,apply,1129080,,Obtain short covering data.,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d
+1132084,geometry,22,22,apply,1129105,,Obtain geometric height information at the same host.,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d
+1132084,frame,22,22,apply,1129135 1131578 1132009,,Supply the reference and a Bergman-bounded section to the carrying frame.,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d
+1132084,budget,22,22,apply,1088967 1132082 1132083,,Combine the host count and lift weight numerator with size.,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d
+1132084,mean,22,22,apply,1127384,short geometry frame budget,Pass to the height lower bound via the mean estimate.,1c3c1d9ce2abb7ef10af53d23b0fde9fe64e7f6b9ff51e3ab1539327107f0a8d
+1133333,tower,23,47,context,1126226,,The scalar tower input appears in the compiled term without a named call.,0355cfdf322ae0b11029f999ba13df740a46af0660b8a66d1cdbada4f3df0ae5
+1133333,bertini,24,26,pick,,,Select a polynomial and its Bertini data at its degree.,2327b91b5d0d3a8f404eb0a6c9ab6e2829c720cb3fe0799e1d7ed5b4f444f5ec
+1133333,lattice,27,27,apply,1132570,,Verify the lattice system assumptions.,3bcb29959d7f585c1f5f1157f42b30d9930af4c0ce23ae9b55138561452b9000
+1133333,filtration,28,28,apply,1133316,bertini,Obtain the filtration at good sections.,6a8771dd594e88f59951ef84cdbc753b188494ae010ef555dcd9a764deb0dbd5
+1133333,irreducible,29,29,apply,1132431,bertini,Descend irreducibility from the mapped polynomial.,76c41960c1d2eb0cf25be6a24886ffeb610edee017d95c29da0de617ffc0e2b8
+1133333,slope,30,30,apply,,lattice filtration irreducible,Invoke the supplied slope bound for this polynomial and filtration.,36de460be58d14a6e815ba6eb1865a58fbcde316756d628b807dbabe1235a279
+1133333,rank,31,32,rewrite,1126408,,Identify the dimension through the inclusion equivalence.,728f8a065c28b7a92a7736ad3c0452719db1cde293e76d50b899ad4bd23d7fbe
+1133333,degree,33,37,rewrite,1133322,tower,Transport degree across the same isometric identification.,5e9edb53c41670013d5c00e570fcea65e81f719318c5200cb89d88933bc90e0a
+1133333,height,38,38,apply,,lattice bertini,Specialize the tie at power one and the selected polynomial.,258e9a9060623e222d238be112fe61f1279976a1649a2b99f452f66ada646dd6
+1133333,change,39,41,rewrite,,slope rank degree bertini,"Rewrite rank, degree and the chosen degree parameter.",a73c3432ed32c9552f3c34aceef9bf8f547c1fc76ed6caac2085b239c1100555
+1133333,result,42,47,apply,1133326 1133329,lattice change height,Use the determinant slope inequality and normalized height comparison.,123086d423cff3044454be7bc36919efab71e98f73ca06e764b87efc31efed59
+1133880,bertini,20,20,apply,1133522,,Extract Bertini from the quoted input.,5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539
+1133880,tie,20,20,apply,1133530 1133535,,Derive the height tie from multiplicativity.,5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539
+1133880,explicit,20,20,apply,1133334 1133879,bertini tie,"Supply Bertini, the tie and off-hypersurface slope to the arithmetic estimate.",5ecc65c8386929fe27df05b90d070990e4f4fa5a830b9ac2c48f0f1c03850539
+1133905,context,26,37,context,123198 1088147,,Number field and tower instances appear without written calls.,16e3a1cd3faf21cb33a81f0e2e26a8e754d135d63d5c40481166b6fc0b536442
+1133905,data,28,29,apply,1126337,,Obtain the presentation and retain birationality.,0c9c8f227f00b6a79c6277fb1f4977f0b9e744276e182b2c36b6c5d3e8e4013a
+1133905,degree,30,30,apply,1126398,data,Identify the degree of the image.,515abe5645f0293773b2fe62c6f51312ebea0e77106dc55f8f615883fce77729
+1133905,height,31,31,apply,1132443,data,Identify image height with the tuple height.,8a4339101703d70cae7cb1ed79e1dd6d8fc26720f1e87560ff21f84375cddb28
+1133905,hilbert,32,32,apply,1133881,height,Apply the arithmetic bound.,857cef21e21ac286dc9811b46b30eadd41cc418dcd3c71f51c3b9a0d7521e156
+1133905,lattice,33,33,apply,1133904,,Identify degree at the final lattice component.,183e825ebd6b1f67c84ee4e2eba795e707918a9296b2622cbdc0af3d71df36b5
+1133905,parameters,34,35,project,1132349,data,Extract dimension and numerical parameter identities.,e514c7e303d02dbce2c6dfd92d09fdca19fcac4d8876f412092e6c7cfce2aa99
+1133905,result,36,37,rewrite,1126411,degree hilbert lattice parameters context,Rewrite the estimate in the original parameters.,cc7ecdfcbb5c40138cc66295bfbb7df0d1a9e3f55254ccb1f27f126b66d2f20e
+1133907,field,33,52,context,113962 123198,,Keep the implicit host and field data.,b182f35ebfba86502421cb8385bea7db239db0bf45c47c4372341105ca229bc9
+1133907,model,53,53,pick,1126063,field,"Choose one bundle, modification and system.",bf346b92eb6cc2aa4dffa126a709a378491f132d307d52ad5df76d39e2a706ff
+1133907,constants,54,56,bound,,,Use nonnegativity to fix exponential constants and the zero section.,36f39bc36d078e9b8a5cefc28d244fcf1693a34617b6dcdee961808ee8e637b1
+1133907,first,57,57,apply,1126217,model,Generate the first ratios using the first birationality hypothesis.,1b0d42ff90931b44b64edb32bd3c23d1928a8a6808a6d8a71bb34ed22ac9d3df
+1133907,second,58,58,apply,1126217,model,Generate the second ratios using the second birationality hypothesis.,f1aa693f1b57a4964f4c0c25b2a5ad6bdc631df10575434d9932d2fc3af0db56
+1133907,short,59,62,apply,1132282,model constants,Obtain short families at all allowed levels from spanning.,804a54c7861e6b39781901208f55fc2a794c28137ebc13b7c28858cf96bed011
+1133907,origin,63,65,apply,1132282,model constants,Obtain the separately scaled family at zero.,13691a58fb729d6fabe61d27a19deb30dab68c581847546ea8106089cecf960f
+1133907,geometric,66,68,apply,1132351,first second short origin,Use the dimension cutoff and top level on the same system.,cce04b49e2c18882cbf0a29c95320321552c9302ecc03082ffe87146b08e6e95
+1133907,estimate,69,69,apply,1133906,geometric,Invoke the component bound.,7aadd8376d4b825d0372ac8dba4adb4d2454bc81d3d82fce8e48c5b80569af75
+1133907,rank,70,73,rewrite,,model estimate,Recover top rank and remove the exponential from the estimate.,b4d42b0c722806755f28dc8415e35be50d19f75defdf1bfc89309f3338c07041
+1133907,finish,74,76,pack,1133329,rank model,Supply positivity of the frame size and the rewritten estimate.,575c00a4b07e8a03aec24a04773f193a1fdeaa90e2b024b4254313abf5469601
+1133912,pass,83,85,forward,1133911,,Forward the short Hilbert–Samuel claim with tactic alternatives.,7b67ceb076d809b8b289386960650c16f0d32a2070b669c1132a9a0605aa3f1f
+1133929,pass,127,129,forward,1133928,,Forward the component estimates with tactic alternatives.,38b74a14a1e20b70fe4ea453163cbcc67d23b28e081b16b13de2ac38bf122606
+1133961,pass,10,12,forward,1133960,,Forward the uniform lower bound on sums with tactic alternatives.,ff22171296b7826dcffe3635c4c8822cbca4cd55742738530710adc80e610a88
+1138088,setup,38,44,project,,,"Extract the Siegel, toroidal and semiabelian hypotheses.",bca21ddd5433d6f5e88be82152cf33dedbc3e02bcef790ed1b9ee43d371d82e4
+1138088,gram,45,45,apply,1088164,,Obtain the covering Gram condition.,f6776302a76f74199064ed756bdfc3dadecf6e17d196f2c9e194d45ec681712b
+1138088,size,46,46,apply,1088481,,Fix the size estimate.,f10b273aca6e2e15509ab3dd3e273778f3d49db005d6829e6cab98b10beca3ac
+1138088,measure,47,47,apply,1088800,,Supply the covering measure.,e81da52f4fdb6c2d7264c7d08d24cb2cd1a22916506078c980ef269724ad398e
+1138088,anchor,48,48,apply,1088857,,Obtain the anchor bound.,430fc021975ba7f39102ac58bdc0e4f55a955b80c1fb847515b2da8ee23ca151
+1138088,deep,49,49,apply,1088934,,Obtain existence of deep data.,390136d51d00b784e4417ee1aff786d8e8ad92adafc680ed8e0922a97ec8f542
+1138088,good,50,50,apply,1123912,setup,Build deep goodness with the three extracted hypotheses.,b6eaf0aab9dc40153ac72cfb6d76f0327bc49e7063f0eca21b43c5fa4261cfcb
+1138088,flat,51,51,apply,1112127,,Build the flat degree condition.,a5ff7df4cf0cf51e7acfa5560db85b5582956a9ab0e2bb577a01d25d8c0722f2
+1138088,degree,52,52,apply,1125869,good size flat setup,Bound cover degree by deformation and the same geometric estimates.,6aab5f0778c943a6f533761f129da5afe65fe36e3268968e423aa57767607be2
+1138088,share,53,53,apply,1126593,good size flat degree setup,Derive the share at that degree.,f48b3651312e099ec78a8a2cc9869d2af40f7043b1edc3f1f3ae3a3c5abdfffa
+1138088,height,54,54,apply,1132084,good size degree flat,Establish the general height lower bound.,7441c488c03c4810369c948d182a4e0ed4694361b1ac7437b9cfe699df17673c
+1138088,sum,55,55,apply,1133929,good size flat degree share setup,Derive the cover height sum.,d6923fda1f2806ccb9a0d6bc82972f9873d2d5e22b9d154f184b1f3e09c159d7
+1138088,correction,56,56,apply,1134061,good,Bound the correction from deep goodness.,92716046e95b3e58ecc09b54f25266e7ffc3d312ce325103b6df9f17097aaf7d
+1138088,uniform,56,56,apply,1133961,good size degree share height sum correction,Combine both heights with the correction and share.,92716046e95b3e58ecc09b54f25266e7ffc3d312ce325103b6df9f17097aaf7d
+1138088,lowdef,57,57,apply,1135489,gram anchor,Obtain the lower defining estimate.,556594622e9bb4e03836fedbe6b016c0112286e4cd70bb158882a0fc06481deb
+1138088,ring,57,57,apply,1135607,gram good,Provide the covering ring.,556594622e9bb4e03836fedbe6b016c0112286e4cd70bb158882a0fc06481deb
+1138088,maps,57,57,apply,1137454,gram good size flat setup,Build the covering maps.,556594622e9bb4e03836fedbe6b016c0112286e4cd70bb158882a0fc06481deb
+1138088,rank,57,57,apply,1137499,good size flat degree share setup,Bound the covering rank by degree and share.,556594622e9bb4e03836fedbe6b016c0112286e4cd70bb158882a0fc06481deb
+1138088,minimum,57,57,apply,1137523,gram good size,Establish the lower Gram estimate.,556594622e9bb4e03836fedbe6b016c0112286e4cd70bb158882a0fc06481deb
+1138088,flatness,57,57,apply,1137535,good flat anchor,Establish flatness using the anchor.,556594622e9bb4e03836fedbe6b016c0112286e4cd70bb158882a0fc06481deb
+1138088,lower,57,57,apply,1134110,size lowdef deep good ring maps rank minimum flatness uniform,Pass all covering estimates to the lower bound for the lift.,556594622e9bb4e03836fedbe6b016c0112286e4cd70bb158882a0fc06481deb
+1138088,recursion,58,58,apply,1137613,gram,Get recursion from the Gram estimate.,c3f1a7c9c95a8325f543a8e13bbea94ca7bf9965c37acfa93b66d2f06fac7052
+1138088,truncation,58,58,apply,1137670,,Supply truncation.,c3f1a7c9c95a8325f543a8e13bbea94ca7bf9965c37acfa93b66d2f06fac7052
+1138088,bad,58,58,apply,1137932,gram deep good size flat degree share setup,Control the bad set together with the Green hypothesis.,c3f1a7c9c95a8325f543a8e13bbea94ca7bf9965c37acfa93b66d2f06fac7052
+1138088,lambda,58,58,apply,1138062,gram measure,Control lambda with the covering measure.,c3f1a7c9c95a8325f543a8e13bbea94ca7bf9965c37acfa93b66d2f06fac7052
+1138088,rational,58,58,apply,1138087,,Supply rationality of the lift.,c3f1a7c9c95a8325f543a8e13bbea94ca7bf9965c37acfa93b66d2f06fac7052
+1138088,core,58,58,apply,1138070,gram measure rational,"Pass rationality, Gram and measure to the core estimate.",c3f1a7c9c95a8325f543a8e13bbea94ca7bf9965c37acfa93b66d2f06fac7052
+1138088,final,58,58,apply,1137593,gram recursion truncation bad lambda size core lower,Supply one lower bound and the companion estimates to obtain the covolume bound.,c3f1a7c9c95a8325f543a8e13bbea94ca7bf9965c37acfa93b66d2f06fac7052
+1268099,eigen,811,811,apply,1045955,,Extract the eigenvalue results from the literature bundle.,59d291c3e9f9e5981232fb82c678146ed08c76459b74922a07184b6753499adb
+1268099,first,811,811,apply,1052925,,Extract the first set of published results from the same bundle.,59d291c3e9f9e5981232fb82c678146ed08c76459b74922a07184b6753499adb
+1268099,match,811,811,project,1075226,,Project integral agreement and local matching separately from the same result.,59d291c3e9f9e5981232fb82c678146ed08c76459b74922a07184b6753499adb
+1268099,volume,812,812,pack,1200125 1200136 1200266 1204222 1209863 1209866 1213200 1217521 1217570 1240864 1248162 1249036 1252413 1254108 1265929 1268098,,"Supply resolution, principalisation, curvature, volume, bundle, degree and deformation inputs to the slim covolume estimate.",fdbee33ba404a1685f67c01ae69f783337996913986a966dd5c5d6b3e0b65e25
+1268099,local,813,813,apply,1016303,,Extract existence of the local parameter.,7130bffa7b8a46ec8cc2329346250b3616b4fd220ce448c49f7d051b6ecc9bc0
+1268099,result,811,813,apply,968294,eigen first match volume local,Combine these inputs with the given window for all characters.,0233a502f3f670af3eca349699b9cec726ef020f50e9b4215f78f940d13c8f48
+1359579,admitted,41,45,pick,1359548,,Choose the floor function and get joint-window constants for it.,851d57a28ceec8c338fdc65b1b5468d974a6a029f231218a2f4783791fb0cf1a
+1359579,minus,46,47,pick,1359549,,Obtain the minus estimate constants from ThmBc.,acef577c0b80bdc75cee56a75fd464e73290d4cc8a92ac07e057ab332bdc5d34
+1359579,error,48,48,pick,1359550,admitted minus,Obtain the error threshold for both sets of constants.,7dd9da12cb8b9402c0b53081e5ff0adc9c75d2f5427970bee5e51e403714f40a
+1359579,height,49,49,pick,1359551,,Fix the conductor-height threshold.,bd11c468194a89184f1a583be15e2d7e5582f23cfe746b6dc58779bfcbf65bad
+1359579,log,50,50,pick,1359552,,Fix the log threshold.,45727955d2cbf549b0c941be13a16215c2f08496eabaa8f22d5080fbe9ff61a5
+1359579,boundary,51,54,pick,1359553,admitted,Enlarge the exponent and prime thresholds before choosing the eventual pair cutoff.,fea95f8482d51859dc38af3476c17380e6cd4a68ea4628489e09fc31a7b572f1
+1359579,cut,55,59,bound,,error height log,Take a common maximum including two.,9ba74989152fc72e60d9d1b958b6f36fb538318dad8583b262a346ea51a619c8
+1359579,root,60,71,bound,,cut boundary,"Enforce the joint threshold, the pair cutoff and the root lower bound.",7197004b8200d1af2c4307e25b72eea06ecff4bceb4da5940cafe32509f9df25
+1359579,primes,72,72,apply,,boundary root,Obtain pair bounds strictly above the enlarged thresholds.,dfd03de3983af68c3b213f4689d977d00466e81e25031a7181638860d56a67ca
+1359579,logJ,73,82,rewrite,,log root boundary,Convert the prime log estimate back to the original window exponent.,96951e7f6e415b98af82843600ca12560bc1e52a695cf49a2ac95677e6818b93
+1359579,coprime,83,90,bound,,primes boundary,Use the modulus threshold to get coprimality.,0beee690a26f77ff4137c356a30d71c293fc3ac26ffb34d549a6ef1398b8c1b3
+1359579,point,91,95,pick,,admitted primes coprime logJ,Obtain one window with the weakened lower endpoint.,8803e70c2a43b967248216a1b10f5f26fefe2ff3ac8b583301ac683d21670ce1
+1359579,all,96,101,project,,point root,Extract both estimates and the common lower cutoff throughout that window.,e5bfc96edae0d4d3c6089d62ea6b24a5d22469ecf06c05c6e52ed18d6b831e92
+1359579,cm,102,109,apply,1359560,all,Establish CM from the first prime residue.,70e9c8c2180b2e71e6c060cd3caed67775d0fee64cad71a9ad1538d6b649887f
+1359579,field,109,112,apply,1359557,cm all coprime admitted,Obtain the composite field and specialize the three given estimates.,22c66447e7520469df4301076deb00e70f8f97bee9a2bea8981afaebd296ba1e
+1359579,conductor,113,113,apply,1359564,all,Bound conductor and degree there.,47297fac4db9256cd01c8c304a87f85f160bf6e809c4b68621c62434c0ff0eaf
+1359579,growth,114,119,bound,,admitted all log root,Recover the height bounds and apply the log estimate again at the point.,4c75ce4c5fd02245fe13f08dd4cbf9f3e6eb7291ac763a345e371a542c409a27
+1359579,product,120,120,apply,,conductor growth height all,Bound the log of conductor times height.,464e8287a13505ac930908672601266cdf88c5b41f9e823db9895ebcd9c0a629
+1359579,budget,121,121,apply,,minus product conductor growth,Bound the minus error.,48e8cee33b48096f7e938b6721cf0044f3e1f37b32781c02b890a9ee129947a1
+1359579,weaken,122,122,apply,1359566,field budget,Raise its allowed error.,8f73f4625b9bc5b4b4b4f5f895bda958f343d2232f20e52f17ae03824239dd17
+1359579,combine,123,123,apply,1359578,field weaken,Assemble the two sides and the additional estimate.,64e3120031dff0e12227c5301c05a6d8ffe0cc574d3bdc59541c299feb21d411
+1359579,total,124,128,bound,,conductor growth product error all,Use positivity and the error threshold to absorb the total.,5387041a01518da740155fb06432d43cd348e4721cfc2a56dcc05ddc6f4d29ef
+1359579,finish,129,129,apply,238746,combine total,Increase the budget to the requested exponential error.,10f8c7e4cbc38890a38e4dc6f0c77cc489c2462629398e321ca582c75eb651c1
+1359914,context,49,231,context,1334170 1359148,,Retain unnamed level and prime instances.,7b685cf03da0e1c71b6098feed58a1cd2c1bb1040c5df0feb4c6708ad0ca03a9
+1359914,inputs,53,60,pick,,,Choose all four exponents and the Case I thresholds.,db2548f4bd4c8fdb0b83518310f67a62478b59a61cdc642106dead1689859025
+1359914,closure,61,61,pick,1359890,,Use a single algebraic closure for the estimates.,a65f4a3fa66f8a84d4740d8c767272cde75bee19e476f69c5cdb74f7fd7e1f8c
+1359914,size,62,68,bound,1334169,inputs,Bound the level and t by their common product M.,1a3c40fe0ced22190ba57b166006bc99bb22e4151dfe8655734caac9e99b9bae
+1359914,ring,69,70,pick,1334169 1336863,context,Choose coefficient data at each prime using positivity of the totient.,7c2a44ea99bc8976bf4fa1452787c5ff46d05afce752ea2b221014ccfc5aaf37
+1359914,facts,71,72,apply,1334900,,Specialize character facts to primes in the given set.,cc3ea7ffc155ebcb82a5b415c361b7c807d42cb623229c5d6e90b45e3dbddc27
+1359914,cases,73,79,apply,1334678 1359669,ring inputs,Split by cases for a character in X.,908e16911409a82a8ba77d8867a6f9fdd9506069ed305c6d1da4ee4c88f74b27
+1359914,base,80,104,bound,,facts size,Outside Case I use divisibility to bound the base between one and M cubed.,67ac3cc074f7af8fa86aced3c19d9650827267b7be800e7c283a89dfdbc8050e
+1359914,common,105,111,apply,1359893,base closure ring,Raise the exponent and then the base by monotonicity.,7fe37a3930c7534c90fef732c52d45361f10733aa3f17150064962f14e702a8a
+1359914,other,112,118,case,,cases common inputs,"Exclude Case I and apply the respective Z, II and III estimates.",ef4e4cc7fbc35135976c7ad01bd1e93a9b273119ce9608090be771fb4b50d34e
+1359914,finite,119,129,case,,other inputs closure ring,Use Case I on a singleton for finiteness and the common bound otherwise.,29d111a8b6b1d208e87598e1caf20fa0ef928adf4825854aa5fa30ace35b2de0
+1359914,level,134,138,apply,1359615,facts ring,Obtain the level and index conditions.,4524a137b58a5c5e5969917c44c12ccb7118c3b9a18a960e7cdf8e8d9c2e789d
+1359914,even,139,143,rewrite,1334678,ring,Identify X with the even character set.,ca9831726a3040e5700b0aa90149706839bfc28c9869d2b4979f571055ade1dd
+1359914,reduce,144,145,apply,1359905,even level closure,Supply the prime reduction at every nonzero exponent.,a53d5cf895af483208c693e9309b62dc9f0fb8185c70abc1065b32d82cbcd95b
+1359914,return,146,159,apply,1359820,reduce finite,Transfer finite lengths and the sum estimate through a finite union with zero auxiliary loss.,79b36c127b69e535df1ed3ac6c60eed23e8faaf52a0befe526824e4ca902978a
+1359914,simplify,160,166,rewrite,,return,Remove zero terms and restrict to the exponent interval.,76052fa23ef175f82f3667e59190cccc1bc99c0b03b1b34e424fdfa2be969773
+1359914,exceptional,167,176,apply,,inputs closure ring,Split the prime sum and apply Case I to the entire first filter.,6cab393e5c7ff68e0706c618e4a89de6c3028b9866722fd2714d46c944cb65cd
+1359914,each,177,191,bound,1359671,other,Bound each sum on the complementary filter by the character count times the common power.,afbac8784b624d041e2985c2f40755ca00a7630fcfa37c597a085aa2c6a02fa3
+1359914,count,192,199,bound,1359909,facts,Bound its prime count by twice t.,c1b53cc151452a04c2087cdb810eeabb9161009abe4d5d99402e06bf2dd52e8b
+1359914,local,200,209,bound,,each count exceptional size,Sum the complementary estimate and add the Case I bound.,c98dd21b37ae16dac1b47ef4216896ad3e1d9e374b8293ee2ebb8a3118bf448d
+1359914,exchange,210,221,rewrite,,simplify,"Retain finite lengths, weight by log and interchange the sums.",109fa3b48db3333936576ae232e0b86ab86c9a1f7ec65c879ebd412e932d2972
+1359914,multiply,222,230,bound,,exchange local,Count at most t exponents.,a02463fd35fc1f3ef919957b23621aca6cde74ee9200a9492f78ff5836d3188f
+1359914,finish,231,231,apply,1359913,multiply size,Absorb both terms in the final power of M.,76e857df0ceccf66fcbe1e8b21d2e400b77c6e5959b124024d71530c456240da
+1359915,small,18,18,apply,1359861,,"Obtain Case Vs using global duality, both local hypotheses and the same K bound.",8a4383d8356cc81bcacf1089ab96a8ceda37235f9ddbe8f1d57ac5ac7dd952b9
+1359915,inside,18,18,apply,1359839 1359889,small,"Combine II, V, Vs and IV in the interior estimate.",8a4383d8356cc81bcacf1089ab96a8ceda37235f9ddbe8f1d57ac5ac7dd952b9
+1359915,outside,18,18,apply,1359914,,"Combine I, Z, II and III in the exterior estimate.",8a4383d8356cc81bcacf1089ab96a8ceda37235f9ddbe8f1d57ac5ac7dd952b9
+1359915,point,18,18,apply,1359659,inside outside,Assemble the two estimates for the pointwise conclusion.,8a4383d8356cc81bcacf1089ab96a8ceda37235f9ddbe8f1d57ac5ac7dd952b9
+1361203,context,37,73,context,995516 1359148,,Prime and algebraic instance dependencies are unnamed at this scope.,f2ea81afe2db1bca371b4c198c1a4be9c3db299d594347907cd0d4954c62bdc4
+1361203,split,39,43,case,,,Keep both constants and separate the empty prime set.,407c021379ca9cf18fbf1b07442680afd28f5896ccfc4a714cc7b5d677b4f7de
+1361203,empty,44,48,bound,,split,Use nonnegativity of both logarithms for the empty sum.,206ab8bc2a26f496fdc66475afbab48511ad25e2560ea7900e74379201e1c258
+1361203,positive,49,51,project,,split,Obtain positive exponent from one chosen prime and character.,b3ab5f9f613674ade92e7ba72a9524a7b06e2fdee3a95a228c213d139bf524ad
+1361203,first,52,52,pick,,positive,Obtain the integer for the first prime.,0477df2fbcd454339c9e9911cb673920091aebfb8d728c812a872ebdf9a697a5
+1361203,second,53,53,pick,,positive,Obtain the integer for the second prime.,0f8d88a9c39e83548414a67912d0ee62f6582c3d0135d63388b3dfd8a73aa857
+1361203,local,54,64,case,,context first second,"At the first prime use the second integer, elsewhere the first. Add the unused nonnegative valuation.",5939a190c146abde428fd36892d0c5cce237caff1b94defef5a54532f7d8e997
+1361203,finite,65,65,project,,local,Extract the finite lengths.,949c395afeda776ce8cdf0016bbef38aff3ff3e73283ec85b7262beb908df262
+1361203,sum,66,66,apply,1361202,first,Apply the log bound to the first integer.,c43c1613a27c428ba78acd7ceca991f0173f5da8c7af4e9b6304cf2e259b8a15
+1361203,again,67,67,apply,1361202,second,Apply the log bound to the second integer.,7a6326817a527d7d3d851720aa90c50afa3653fc307eaac14cfd9930faf3bed0
+1361203,distribute,68,72,rewrite,,local,Sum with nonnegative log weights and separate the valuations.,526ed88fab2c15a1384a617b1935977e574391fadbdd4458a024acb4324699ff
+1361203,finish,65,73,bound,,empty finite distribute sum again,Apply both size estimates to return the uniform bound with finiteness.,d52b0db03d4d8187b6512dcc7bebc4b05dc2a0190b1d0df3e1dff60cd43988c1
+1361218,value,49,54,contract,,,"Specify the coefficient ring, good data and value of the three-term character trace at one element.",f8cb0896a13c9d2bcd2258941f89ac282d496a52d51c5f6c14f8429e7efcb26e
+1361218,separation,55,56,contract,,value,Require simultaneous avoidance for both admissibility alternatives.,506aa6c3c5914d26fb16df131b060e84df5757eb0c1d1c5ceb36feb625e85969
+1361218,bound,57,59,contract,,separation,Require finite length and a finite isomorphism-separated set giving the trace-valuation bound.,2945dedbbe98994bc3977be18f7616fa7a6263ac3dd84442cf89c98f22e39b86
+1361234,context,110,172,context,995516 1275688,,Retain the unnamed algebraic dependencies of the compiled declaration.,aa9d0d760c967689d1ff4826da0278c0f631449c412e83c433cdecda49a9e35a
+1361234,trivial,113,117,case,,,Supply the unit witness away from the imaginary quadratic case by contradiction.,e57d8768dcf342dd49a280186e0e2aba8870b622d0f349767f68d5b071bece0f
+1361234,cm,118,120,pick,1361219,,Use the CM instance and fix the number constants.,627dfda5db274db64282901abb6ac6e4f795cd58cbaf7bfc6050c5e95e160f46
+1361234,exclude,121,129,bound,,,"Exclude level, discriminant and small prime divisors.",3e967c1e291d088ddfe111fdfd9bab0917219d43f1bf5ae62f2239e01921ee34
+1361234,place,130,130,pick,1361220,,Choose a place above the prime.,70f8c3a8f855140afdc2fb1650fe136499f5b4de51f154ae6144792e94ad4bd8
+1361234,order,134,136,rewrite,1361221,place exclude,Use the coprime norm to evaluate the inverse power on each character.,ff6adc81249dc50376940b33255b0926002688ad5a5ed9ad23632145e22d226b
+1361234,orbit,137,140,rewrite,1361224,,Preserve the kernel in both directions of conjugation.,444cc0758beb7994176df958a45764ad092071c9b5aea75b55a8c17d0b7d1499
+1361234,number,131,141,pick,,cm place exclude order orbit context,Obtain a single integer over all characters with the fixed kernel.,f39949214ac09729eefa10c236a2bc0f20579560863cc73f387380bb767757b2
+1361234,size,142,145,bound,1361225,number,Convert its cardinality factor to the orbit bound.,e7150cdfd6c24c52c6c0699701a2f2619058617c2e0de99fcd60a2c28edae4e2
+1361234,complex,146,150,pick,828458,,Obtain the complex comparison and closure instances after receiving a character.,f021f3f456d24d966d2d7cdd214a8946e5b64686ef7781b40acd9dcf03ffc69b
+1361234,above,151,151,pick,355979,place complex,Take an extension of the chosen place.,a7f867a3dde89f29d2cfb30508b21797556dfb304f159877fd075eee9c16ec95
+1361234,lift,152,152,pick,82373,above,Choose its Frobenius.,5a040979cf87fd53b8a6fc6d28f8f610cf6acc7472cb8110395d2c3de9c94c62
+1361234,divisibility,153,153,apply,,number complex above lift,"Specialize divisibility to this closure, place and lift.",99485e11bce25b2f7817518aafd4876c253259ac7fd660cbf7938986e3f435ed
+1361234,identify,154,155,pick,1361227,complex,Identify the whole orbit with the complex characters.,aa2a0f04ae6c804040390388758d7099e46b3c6f10f045b7f6e6f208b2ad7551
+1361234,values,156,156,apply,1361228,place exclude above lift,Compute the two needed Frobenius values.,c98bbf363af3353f7995e7240366d3c62add828ed39c305c2f2b023050c7502b
+1361234,good,158,158,apply,1361184 1361230,,Transfer the good-data condition by comparing the two orbit memberships.,340fa57b08515b990fd22c15c51cdb12f29575ea071551bdede55775a298e557
+1361234,trace,160,160,rewrite,1361231,identify values,Compute the trace argument using the orbit comparison and both Frobenius values.,48b2158f94d8797e3e16f3f9ed39e82882cce256aab6784417dfc89c13ecdf0b
+1361234,avoid,161,163,apply,,divisibility identify,Test on singleton families for the separation condition.,f69cce3220d59f53a65f2d0391ced3940572f402101865cbd33920caa3dca09e
+1361234,sets,157,165,pick,,trace good avoid,"Apply the one-character input, retaining finiteness and choosing the separated sets.",98e3d2d2f30f680d281c5e9d11725e32b7734480da79b2a454d757cb6e0e6109
+1361234,together,166,166,apply,,sets identify divisibility,Test divisibility again on the full transported family.,ba1199bc1a7a5b7155e256d04c00acb1bfe23ade02de0b9bd2121e25fe04ffea
+1361234,valuations,167,167,bound,1361233,together number,Control the combined valuation by the integer.,d4385d1eb6bdb2a34ced0ba7d9ea082621768d394e48168fd3a8426720d77d3c
+1361234,finish,164,172,pack,,trivial size sets valuations identify,Reindex the sum and combine the length and size bounds.,238bcc4c82bd6f36ba462c166c2474f7f4a078b1a26d6d851ffc8dcda08797c6
+1363699,context,49,54,context,1275422 1275688,,The compiled term uses both torsion-free facts without naming them here.,3970adb13bfb7042a1bd5a6a90a9d568007421cf78b646ea14672abf40434992
+1363699,cohom,50,50,apply,1361092,,Build cohomology data from the literature projection and the K bound.,7feff0be892e0e65bef73cd7297d2df3a93c740927d605cade0a07ab8ed16a13
+1363699,end,51,51,apply,1361170 1361171,,Extract the unlabelled endomorphism condition from the linkage.,83392cb5b2b20a696ac9474a88b55912f4fc9dcb0e12fd5b070726e753d258da
+1363699,number,52,52,apply,1361407,,Obtain the count of representations from the classical projection.,d0f43e7f0262fd632e220062313b99b8be13d8589ce3d3e241ec866c51a7004b
+1363699,rigone,53,53,apply,1347135 1363661,cohom end,"Use adjoint lifting, the cohomology input and the endomorphism condition for first rigidity.",2bef308aba9daa46404af49a3118b0acdfdd2aeb14772b326a829356921c5802
+1363699,rigtwo,54,54,apply,1347135 1363698,cohom,Use adjoint lifting and the same cohomology input for second rigidity.,e7e86cb2f7d5921748b1afdd698b0f31c073a4bf6d6ff53d4f987cdb16105053
+1363699,admissible,54,54,apply,1363573,cohom end,Establish admissibility at even level.,e7e86cb2f7d5921748b1afdd698b0f31c073a4bf6d6ff53d4f987cdb16105053
+1363699,single,53,54,apply,1338114 1338121 1338359 1363489,cohom rigone rigtwo admissible context,"Supply M, M-prime and P with Kato, the rigidity pair, admissibility and automorphy to the one-character estimate.",95f29750329e5abe165b9cd9c77e4e0a4ada9ceb51f9369074fd8daa7e0fa9cd
+1363699,joint,52,54,apply,1361234,number single,Combine that estimate with the representation count in propGK.,89a5b4dda0ddc247147655dd3d71d4cccb75d930c879b9a9634118be99900f55
+1363699,corollary,52,54,apply,1361203,joint,Pass to the corollary on the same data.,89a5b4dda0ddc247147655dd3d71d4cccb75d930c879b9a9634118be99900f55
+1363699,count,52,54,apply,1361200,corollary,Obtain CountI.,89a5b4dda0ddc247147655dd3d71d4cccb75d930c879b9a9634118be99900f55
+1388518,literature,8,8,pack,1268819,,Use the row twice in the literature hypothesis with the local parameter existence theorem.,9ffbfe6b714e3527fb58453e22a9842451f4b8e9675f2cb377f74498dad5b4d4
+1388518,window,8,8,apply,1388517,,Use the same row to obtain the window.,9ffbfe6b714e3527fb58453e22a9842451f4b8e9675f2cb377f74498dad5b4d4
+1388518,conclude,8,8,apply,1268099,literature window,Supply both outputs to the every-character result.,9ffbfe6b714e3527fb58453e22a9842451f4b8e9675f2cb377f74498dad5b4d4
+1394667,limit,22,22,apply,1394666,,Build the finite odd limit from the seed and congruence.,de31539014fa707e385d8ef5ff176900cf09ce2f04f25e8c36cf4a7d9bcd6af5
+1394667,core,22,22,pack,1344450 1392827 1394446,limit,"Combine the lift with congruence, off-set descent and the finite limit.",de31539014fa707e385d8ef5ff176900cf09ce2f04f25e8c36cf4a7d9bcd6af5
+1394667,finish,21,22,apply,1391934,core,Convert the core to CoreAll.,7da337046cba15527b0ce98e5b3b4b90c44e2ce46d57531013b4e8f05ed99063
+1484700,row,6,6,apply,1480551 1484699,,Specialize the representation theorem at the supplied theta lift.,9b1f19b756ad9cdefeec6fcbdb062e6e4c6042fe61c69ee48c430b18a4ce4055

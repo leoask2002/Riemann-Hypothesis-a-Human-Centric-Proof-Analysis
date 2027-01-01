@@ -1,0 +1,7 @@
+c,p,name,position,source
+238747,238743,UpperTheory.Top.PairGood.mono,76:15,refine hv.mono ?_ ?_
+238747,238746,UpperTheory.Top.VVle.mono,68:15,· exact hpg.mono (by rw [hXJ]; exact hxX)
+240310,240304,GlobalTheory.EX.RankVal.n_lo,85:19,have h3 := hW.n_lo
+240310,240304,GlobalTheory.EX.RankVal.n_lo,96:41,(by rw [hφord]; push_cast; exact hW.n_lo) (by rw [hφord]; push_cast; exact hW.n_up) hφo hker
+1359579,238746,UpperTheory.Top.VVle.mono,122:25,have hm' := VVminusLe.mono hm hmb
+1359579,1359566,UpperTheory.V.VVminusLe.mono,129:14,exact VVle.mono hv le_rfl htot
